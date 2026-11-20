@@ -1,0 +1,60 @@
+{
+  "goal_status": "active",
+  "goal_achieved": false,
+  "full_solution_found": false,
+  "previous_turn_classification": "Progress: the1192 finite-to-infinite equivalence and signed moment-curve obstruction were recorded and checked. The following turn's cubic-family tests and fixed-prime lifting obstruction are in tasks/conjectures-goal-20261115-cubic.json. No listed problem was solved.",
+  "revalidation": {
+    "873_886": "The current proof record was reread. No new defect was identified in the integer scaling, loss of the first divisor, logarithmic window selection, all-X quantifier, or single-sequence diagonal construction. This remains a reduction between open problems, not a solution.",
+    "record": "tasks/erdos873-886-equivalence.json",
+    "missing_result": "A uniform bound on the number of divisors just above the square root for every fixed positive exponent, or unbounded divisor clusters at one fixed exponent. The known fourth-root scale is insufficient."
+  },
+  "new_completed_search": {
+    "target": "Erdos357 finite increasing sequence with distinct consecutive sums",
+    "catalog": "https://conjectures.io/problems/erdos357-erdos-357-parts-i",
+    "required_site": "https://erdosproblems.ai/wiki/problems/integer_sequences/E0357",
+    "status_seen": "Open; known and pending upper bounds remain linear and do not settle f(n)=o(n).",
+    "construction": "Take the consecutive differences of q*i^2+b*i modulo a prime p for i=0,...,p-1, sort those differences, and add an integer shift C. Sorting gives increasing terms but destroys the original finite-field Sidon guarantee, so all consecutive sums were independently checked.",
+    "fixed_shift_record": "tasks/erdos357-sorted-field-gaps.json",
+    "fixed_shift_result": "With C=3p, all (q,b) were checked at primes 5 through 103. Full-length examples exist through p=23; none was found at any tested prime p>=29. This is an exclusion only for that finite construction and range.",
+    "variable_shift_record": "tasks/erdos357-sorted-field-offsets.json",
+    "variable_shift_scope": "Twenty coefficient pairs per prime, including (1,0),(1,1) and 18 random pairs, seed35720261115. Shifts C=Kp were tested for K=3,...,32,40,48,64,96,128,192,256,384,512,768,1024. Reported best witnesses were checked again using all exact integer prefix differences.",
+    "observed_best_sampled_K": [
+      [29,6], [31,6], [41,8], [61,12], [101,23],
+      [151,40], [251,96], [503,192], [1009,384]
+    ],
+    "limitation": "This sample does not prove that the family requires growing K. It produced no fixed-K infinite family and therefore no counterexample to357. Do not count a finite witness, or merely unique sums without increasing order, as a full result.",
+    "process_status": "The only yielded session,80853, was polled and returned exit_code0. All launched processes are terminal."
+  },
+  "source_checks_that_changed_action": {
+    "287": {
+      "url": "https://erdosproblems.ai/wiki/problems/unit_fractions/E0287",
+      "finding": "The tracker records pending finite-range proofs through a959-digit largest-denominator limit. A search at denominators in the thousands would be a substantial duplication and was not launched. These are source-reported claims, not independently replayed certificates.",
+      "scope": "The full mixed-gap1/2 unit-fraction conjecture remains open. The all-gap1 and all-gap2 progression results do not cover it."
+    },
+    "951": {
+      "url": "https://erdosproblems.ai/wiki/problems/number_theory/E0951",
+      "finding": "Finite exceptions to the all-x reading are already known. Three rational generators below5 and further finite examples do not refute the eventual-x statement encoded in the catalog. Greedy infinite extension alone preserves only a finite exception. No eventual counterexample was constructed."
+    }
+  },
+  "1192_block_candidate": {
+    "required_site": "https://erdosproblems.ai/wiki/problems/additive_bases/E1192",
+    "primary_statement": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/1192.lean",
+    "status_seen": "Ruzsa1990 already solved r=2. The universal catalog target requires every r>=2, and r>=3 remains open.",
+    "two_summand_construction_considered": "For a cyclic Singer difference set D in Z/NZ, take integer representatives D together with N-D and 2N-D. Cross sums cover [N,2N]. The difference function is bounded by an absolute constant off multiples of N and has only finitely many spikes of size O(sqrt N). Positive shifts and geometrically spaced scales appear to give a block-gluing proof of the already known order-two mean-square basis theorem.",
+    "not_full_solution": "No higher-order construction was obtained. The finite Singer construction and its two-term difference bound do not supply an r>=3 basis of size O(N^(1/r)) with bounded r-fold square mean. Reusing an order-two basis at higher order has the wrong density.",
+    "missing_finite_interface": "The finite-to-infinite step has now been supplied in tasks/erdos1192-finite-interface.json: dyadic cyclic r-bases with uniform E_r<=K_r*N suffice, and are also necessary. Minkowski's Fourier norm inequality controls geometric unions without separate mixed-correlation estimates. The all-r uniform finite family is still missing.",
+    "specific_obstruction": "For signed moment-curve sums at r=3, solving the power-sum equations generally requires a quadratic to split over the base finite field. A dimension count or generic finite fiber does not prove coverage of all targets. Coordinate-axis bases cover but have excessive r-fold energy."
+  },
+  "1192_finite_interface_update": {
+    "record": "tasks/erdos1192-finite-interface.json",
+    "check_script": "tasks/erdos1192-finite-interface-check.py",
+    "check_record": "tasks/erdos1192-finite-interface-check.json",
+    "status_rechecked": "Both requested sites were read again. Higher orders remain open. Pliego2405.04154 bounds two-term representations in an order-three basis and does not supply the required three-term energy.",
+    "new_reduction": "For each r, the infinite1192 assertion is equivalent to cyclic r-bases modulo2^j with E_r<=K_r*2^j uniformly for all largej. Cyclic lifting, finitely many positive translates, and Minkowski's L^(2r) inequality give the full conditional gluing proof.",
+    "new_obstruction": "For any r>=3 and primep>r, C={(t,t^2,...,t^r)} union(-C) misses some nonzero target(0,...,0,w). Mixed signs force all moments zero by a polynomial-ratio argument; a same-sign tuple would require T^r plus or minusw/r to split. At most two of the r power cosets are available when r dividesp-1. This excludes only that candidate, since other sets might repair its holes.",
+    "checks": "756 exact cyclic lifts,460 covering cases,756 folds,8 dyadic covering blocks, and10 signed-curve cases passed. All launched processes exited0. No Lean build or independent review.",
+    "full_solution": false
+  },
+  "continuation": "The full goal is unachieved. For1192, do not restart separate mixed-block estimates: the recorded norm proof handles them. The missing requirement is a uniform finite all-r energy basis. Do not repeat the same357 sorted-gap search, treat finite samples as an asymptotic obstruction, substitute finite-x951, restart small287 searches, or count an r=2 theorem or the new reduction as a full solution. The remaining divisor bound or a genuinely complete different-target argument is still required.",
+  "external_messages_or_submissions": false
+}

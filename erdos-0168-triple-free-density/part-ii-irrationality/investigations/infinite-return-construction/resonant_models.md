@@ -8,9 +8,9 @@ For p+q divisible by 3, the harmonic-removed drifts are universally bounded and 
 
 ### Cited Findings
 
-- The rational-floor model, low-column rules, and indicator tests are specified in [returns.md](<../../early-attacks/augmentation-and-return-attacks/returns.md>), with the necessary slope correction 3/5<p/q<2/3 in the [independent audit](<../global-boundary-proof/independent_audit.md>).
-- The harmonic decomposition and exact fractional-lattice cone conventions are proved in [skew_denominator.md](<skew_denominator.md>). The global finite formula supplying the true birth interpretation is established in the [final prefix report](<../prefix-and-phase-audit/REPORT.md>).
-- The new [resonant certificate](<resonant_models_check.py>) checks exactly the requested 7/11 and 8/13 models, their affine recurrences, correction transformations, positive-diagonal drifts, full rational sums, and reduced denominators. Its two cone formulas also pass independent finite-sum/tail checks. No broad model sweep was performed.
+- The rational-floor model, low-column rules, and indicator tests are specified in [returns.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md), with the necessary slope correction 3/5<p/q<2/3 in the [independent audit](../global-boundary-proof/independent_audit.md).
+- The harmonic decomposition and exact fractional-lattice cone conventions are proved in [skew_denominator.md](skew_denominator.md). The global finite formula supplying the true birth interpretation is established in the [final prefix report](../prefix-and-phase-audit/REPORT.md).
+- The new [resonant certificate](resonant_models_check.py) checks exactly the requested 7/11 and 8/13 models, their affine recurrences, correction transformations, positive-diagonal drifts, full rational sums, and reduced denominators. Its two cone formulas also pass independent finite-sum/tail checks. No broad model sweep was performed.
 
 ### Inferences
 
@@ -119,8 +119,8 @@ Each high-column residue class has an explicit rational lattice-cone sum. Global
 
 ### Cited Findings
 
-- The exact coefficient alphabet, low columns, and isolated/patch corrections are those in the [audited model](<../global-boundary-proof/independent_audit.md>).
-- The complete rational evaluations and independent truncation bounds are implemented in [resonant_models_check.py](<resonant_models_check.py>), which passes for both models. It does not print or compute new density decimals.
+- The exact coefficient alphabet, low columns, and isolated/patch corrections are those in the [audited model](../global-boundary-proof/independent_audit.md).
+- The complete rational evaluations and independent truncation bounds are implemented in [resonant_models_check.py](resonant_models_check.py), which passes for both models. It does not print or compute new density decimals.
 
 ### Inferences
 
@@ -218,9 +218,9 @@ No. Resonance supplies a genuinely different rational architecture, but neither 
 
 ### Cited Findings
 
-- The full-rectangle error bound is proved in [skew_denominator.md](<skew_denominator.md>).
-- Sharp nonresonant jump supply and the limitation of changing only a floor intercept are in [diophantine_supply.md](<diophantine_supply.md>).
-- The final independent audit checks the no-resonance transcendental continued-fraction obstruction in [final_return_audit.md](<final_return_audit.md>).
+- The full-rectangle error bound is proved in [skew_denominator.md](skew_denominator.md).
+- Sharp nonresonant jump supply and the limitation of changing only a floor intercept are in [diophantine_supply.md](diophantine_supply.md).
+- The final independent audit checks the no-resonance transcendental continued-fraction obstruction in [final_return_audit.md](final_return_audit.md).
 
 ### Inferences
 

@@ -1,6 +1,6 @@
 # Integration review of the new scalar-supply work
 
-Reviewed 2026-11-08. This incorporates [the scalar supply note](<../scalar-supply-barrier/supply_barrier.md>) and [the actual-model theory and computations](<theory.md>). The [manifest](<SOURCE_MANIFEST.json>) identifies all 28 source files. Their contents are preserved. Claude's additions to the consolidated progress document have been folded into its main roadmap with the qualifications below.
+Reviewed 2026-11-08. This incorporates [the scalar supply note](../scalar-supply-barrier/supply_barrier.md) and [the actual-model theory and computations](theory.md). The [manifest](SOURCE_MANIFEST.json) identifies all 28 source files. Their contents are preserved. Claude's additions to the consolidated progress document have been folded into its main roadmap with the qualifications below.
 
 Part (ii) remains unproved. This is a bounded dependency and certificate review; part (i), complete scalar-model identities, the rectangle bound and prior uniform nonvanishing theorems remain working inputs for the deferred final audit.
 
@@ -37,7 +37,7 @@ The separate finite greedy-avoidance experiment in B5 is weaker: it does not est
 
 ## Selected exact certificate checks
 
-The [review checker](<codex_review_check.py>) passed. It uses explicit integer bounds on the logarithm series, integer/Fraction arithmetic and data-only loading of the stored integer caches.
+The [review checker](codex_review_check.py) passed. It uses explicit integer bounds on the logarithm series, integer/Fraction arithmetic and data-only loading of the stored integer caches.
 
 - An interval for alpha certifies 600 continued-fraction digits. On indices 3 through 591 it reproduces 159 eligible indices, 168 next digits at least five, and 39 joint visits: 38 resonant-mediant and one balanced. The source's two-precision observations are thereby upgraded to interval-certified finite observations for this range.
 - The grouped evaluator matches the archived complete evaluator on both sides at 5/8, 12/19, 41/65 and 53/84. The complete values at 15601/24727 and resonant 665/1054 were regenerated and match their caches.
@@ -56,4 +56,4 @@ These are finite certificates, not irrationality or a Liouville classification o
 4. **An effective-window conjecture alone does not finish the resonant route.** It still needs full denominator control including powers of 2 and 3, nonvanishing, and an infinite actual supply on which the gain exceeds that full cost. A single exceptional resonant return supplies none of those infinite assertions.
 5. **No universal cost barrier has been established.** Periods, a finite lower-bound example, and a failed construction do not exclude target-specific cancellation, another scalar family, or a different proof route.
 
-The exact missing scalar statements and alternative arithmetic bridges are now listed in [ERDOS168_PROGRESS.md](<../../PROGRESS.md>). Final comprehensive rigor, novelty and Lean work remain deferred. No autonomous proof-search goal was started.
+The exact missing scalar statements and alternative arithmetic bridges are now listed in [ERDOS168_PROGRESS.md](../../PROGRESS.md). Final comprehensive rigor, novelty and Lean work remain deferred. No autonomous proof-search goal was started.

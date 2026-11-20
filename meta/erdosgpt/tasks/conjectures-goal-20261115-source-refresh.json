@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-complement-audit.json",
+  "previous_turn_classification": "Progress in validation and route selection: a fresh-context AI review and a scoped pole-divisor exclusion checked the complementary-cover work without resolving 1192.",
+  "this_turn_classification": "Progress in source verification and selection only. Newly inspected accepted results remove two stale-open candidates. No complete proof, counterexample, or new general mathematical theorem was obtained.",
+  "authoritative_status_updates": {
+    "12_iii": {
+      "status": "Exclude from selection: full target already accepted by Conjectures.io.",
+      "decision_date": "2026-11-10",
+      "certified_date": "2026-11-11",
+      "review": "https://conjectures.io/results/86e606de-af9d-4668-b5a8-ea0fed19a8ef",
+      "scope_checked": "The decision explicitly identifies the reciprocal-sum conclusion under the original divisibility condition. The older tracker text still describes this part as open.",
+      "our_independent_verification": "Read the catalog and review decision. Did not audit or rebuild the proof. This is another solver's accepted result, not work satisfying our goal."
+    },
+    "156": {
+      "status": "Exclude from selection: full target already accepted by Conjectures.io.",
+      "decision_date": "2026-11-04",
+      "certified_date": "2026-11-06",
+      "review": "https://conjectures.io/results/86a1df7c-3b48-45e9-b28c-1690a27a8570",
+      "source": "https://conjectures.io/results/86a1df7c-3b48-45e9-b28c-1690a27a8570/solution/download",
+      "scope_checked": "The review expressly accepts maximal Sidon subsets of [1,N] of size O(N^(1/3)), matching the intended problem. The older tracker pages still describe the integer-transfer gap.",
+      "source_read": "Read the quadratic seed, its bound below 2p^2, tagged-anchor interface, maximal completion, and final scale selection. The whole Lean file was not audited or built.",
+      "not_a_1192_transfer": "The displayed construction retains a translate of the p-point quadratic seed B={t+2p(t^2 mod p):0<=t<p}, contained in an interval of length <2p^2. Hence E_3(B)>=p^6/|3B|>p^4/6. Any direct use that keeps that component at total scale Theta(p^3) violates the O(p^3) third-energy requirement. A redesign that removes or disperses the component is not excluded."
+    },
+    "143_ii": {
+      "status": "Do not present a new solution based on the existing rational counterexample claim.",
+      "source": "https://erdosproblems.ai/wiki/problems/divisors/E0143/claims/2026_10_02_apicella",
+      "finding": "A manuscript and Lean project already claim a rational counterexample to the reciprocal-logarithmic convergence assertion. Independent expert acceptance is pending. No reconstruction of this existing claim was attempted here."
+    }
+  },
+  "269_source_fit": {
+    "catalog": "https://conjectures.io/problems/erdos269-erdos-269-variants-irrational",
+    "tracker": "https://erdosproblems.ai/problems/269",
+    "two_prime_source": "https://erdosproblems.ai/wiki/research/smooth_lcm_series",
+    "three_prime_source": "https://erdosproblems.ai/wiki/research/smooth_lcm_three_prime",
+    "primary_theorem_read": "https://people.mpi-sws.org/~joel/publications/hecke-mahler25.pdf",
+    "finding": "The two-prime factorization S=A*B and affine relation (p-1)A+(q-1)B=p+q-1 are already known, with transcendence deduced from the appropriate Bugeaud-Laurent theorem. The full problem requires every finite prime set of size at least two. For three primes, floors of sums retain correlated carries; the inspected one-floor or fixed-base theorems do not supply the missing result.",
+    "non_progress_boundary": "The two-prime identities were rederived during screening, then identified as known. They are not a new result. No finite enclosure computation or unsupported multivariate transcendence application was launched."
+  },
+  "80_research_candidate": {
+    "catalog": "https://conjectures.io/problems/erdos80-erdos-80-parts-ii",
+    "tracker_list": "https://erdosproblems.ai/problems?page=4",
+    "status": "The logarithmic lower-bound question remains open. The stronger power lower bound is already refuted by Fox and Loh and is not the selected target.",
+    "full_scope": "For every fixed 0<c<1/2, determine whether graphs with at least c*N^2 edges and every edge in a triangle must have maximum edge-triangle count at least C_c*log N for all large N. A counterexample needs one fixed positive c and an infinite family with maximum edge-triangle count o(log N).",
+    "primary_source": "https://www.math.cmu.edu/~ploh/docs/research/20110821-erdos-rothschild.pdf",
+    "source_read": "Read the construction, all three edge-class triangle bounds, parameter choice d=r^5, sparsification and Alon's blow-up remark.",
+    "attempt": "Considered replacing the midpoint lattice by efficient high-dimensional ball coverings. No estimate controlling common neighbors for all three edge classes at o(log N) was obtained. Reducing midpoint multiplicity alone leaves the other two edge classes uncontrolled.",
+    "standing": "Exploratory route only; no new asymptotic construction or lower bound."
+  },
+  "remaining_full_objective": "Produce a complete proof or counterexample to a verified-unsolved catalog target. Accepted results, existing claims, auxiliary constructions, and source-fit obstructions do not satisfy that objective.",
+  "new_search_programs_launched": false,
+  "live_processes_or_agents": false,
+  "external_messages_or_submissions": false,
+  "new_independent_review_or_lean_build": false,
+  "priority_or_originality_claim": false
+}

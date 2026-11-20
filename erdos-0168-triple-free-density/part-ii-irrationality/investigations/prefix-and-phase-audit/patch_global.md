@@ -10,9 +10,9 @@ For any single forbidden owner, the unrestricted and restricted maximum deficien
 
 ### Cited Findings
 
-- The exact matching reduction is \(\tau=K_j-\max_{U\subset C_j}d(U)\), where \(d(U)=|U|-\nu(B(U))\). Its cover correspondence and canonical interpretation are proved in [canonical_phase.md](<../global-boundary-proof/canonical_phase.md>).
-- The only possible axis-avoiding critical sets are the isolate and the patch. Excluding their unique exceptional horizontal root therefore removes all positive axis-avoiding sets. [Classification](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>); [independent audit](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>).
-- An active patch has \(e=2^A\), \(A\ge1\), and \(6e\le t<27e/4\). The three omitted patch owners are \(e,9e/2,6e\). When \(A=1\), the middle owner is vertical; its actual critical interval extends to \(t<18\), beyond the sufficient construction-indicator window. [Exact incidence analysis](<../global-boundary-proof/vertical_critical.md>).
+- The exact matching reduction is \(\tau=K_j-\max_{U\subset C_j}d(U)\), where \(d(U)=|U|-\nu(B(U))\). Its cover correspondence and canonical interpretation are proved in [canonical_phase.md](../global-boundary-proof/canonical_phase.md).
+- The only possible axis-avoiding critical sets are the isolate and the patch. Excluding their unique exceptional horizontal root therefore removes all positive axis-avoiding sets. [Classification](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md); [independent audit](../global-boundary-proof/combinatorial_and_coefficient_audit.md).
+- An active patch has \(e=2^A\), \(A\ge1\), and \(6e\le t<27e/4\). The three omitted patch owners are \(e,9e/2,6e\). When \(A=1\), the middle owner is vertical; its actual critical interval extends to \(t<18\), beyond the sufficient construction-indicator window. [Exact incidence analysis](../global-boundary-proof/vertical_critical.md).
 
 ### Inferences
 
@@ -78,8 +78,8 @@ For \(t\ge18\), the same common-cover collision reduction applies with an active
 
 ### Cited Findings
 
-- The restricted-maximizer root balance, explicit prefix repairs, and mandatory small-owner table are (P1)–(P2) and the following table in [canonical_audit_and_collision.md](<../boundary-dominance/canonical_audit_and_collision.md>). That source labels the prefix statements as pending separate independent audit. The local uses relevant here were checked directly below; the present compatibility lemma does not strengthen any unproved high-family comparison.
-- For an incomparable-root restricted maximizer, the vertical-strip dichotomy and the exclusion of the deep branch force its least vertical owner to exceed \(t/3\). [Deep-branch proof](<../boundary-dominance/deep_branch.md>); [independent vertical audit](<../boundary-dominance/vertical_audit_and_transfer.md>).
+- The restricted-maximizer root balance, explicit prefix repairs, and mandatory small-owner table are (P1)–(P2) and the following table in [canonical_audit_and_collision.md](../boundary-dominance/canonical_audit_and_collision.md). That source labels the prefix statements as pending separate independent audit. The local uses relevant here were checked directly below; the present compatibility lemma does not strengthen any unproved high-family comparison.
+- For an incomparable-root restricted maximizer, the vertical-strip dichotomy and the exclusion of the deep branch force its least vertical owner to exceed \(t/3\). [Deep-branch proof](../boundary-dominance/deep_branch.md); [independent vertical audit](../boundary-dominance/vertical_audit_and_transfer.md).
 
 ### Inferences
 
@@ -143,9 +143,9 @@ The only active patch below 18 is \(e=2\), \(12\le t<27/2\). Throughout this int
 
 ### Cited Findings
 
-- The new high-prefix argument being independently checked is H1–H3 in [high_phase.md](<high_phase.md>). The reconstruction below checks all new-owner incidences and the missing frontier point explicitly.
-- The preceding reduction leaves \(r=2,s=1\), \(r=1,s=1\), and \(r=1,s\ge2\) with \(64\cdot9^{s-1}\le t<8\cdot9^s\). Its edge cutoffs and exceptions were independently audited in [vertical_audit_and_transfer.md](<../boundary-dominance/vertical_audit_and_transfer.md>).
-- The upper construction \(\tau\le\min_j(K_j-I_j-P_j)\) is established in [168_grid.md](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>). The matching, root, and prefix inputs used for the lower bound are identified in Sections 1–2.
+- The new high-prefix argument being independently checked is H1–H3 in [high_phase.md](high_phase.md). The reconstruction below checks all new-owner incidences and the missing frontier point explicitly.
+- The preceding reduction leaves \(r=2,s=1\), \(r=1,s=1\), and \(r=1,s\ge2\) with \(64\cdot9^{s-1}\le t<8\cdot9^s\). Its edge cutoffs and exceptions were independently audited in [vertical_audit_and_transfer.md](../boundary-dominance/vertical_audit_and_transfer.md).
+- The upper construction \(\tau\le\min_j(K_j-I_j-P_j)\) is established in [168_grid.md](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md). The matching, root, and prefix inputs used for the lower bound are identified in Sections 1–2.
 
 ### Inferences
 

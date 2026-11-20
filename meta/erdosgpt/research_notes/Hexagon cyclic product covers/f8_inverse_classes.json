@@ -1,0 +1,69 @@
+{
+  "norm": "z0**3 + z0*z1**2 + z0*z1*z2 + z0*z2**2 + z1**3 + z1*z2**2 + z2**3",
+  "overlapping_poles": 9,
+  "relations": [
+    {
+      "inverse_chart": 0,
+      "original_chart": 16,
+      "pole": "z0*z1 + z2**2 + z2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 1,
+      "original_chart": 1,
+      "pole": "z0*z1 + z1 + z2**2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 2,
+      "original_chart": 10,
+      "pole": "z0*z1 + z1 + z2**2 + z2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 9,
+      "original_chart": 17,
+      "pole": "z0*z1 + z0*z2 + z1**2 + z2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 10,
+      "original_chart": 2,
+      "pole": "z0*z1 + z0*z2 + z1**2 + z1",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 11,
+      "original_chart": 11,
+      "pole": "z0*z1 + z0*z2 + z1**2 + z1 + z2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 15,
+      "original_chart": 15,
+      "pole": "z0*z2 + z1**2 + z2**2 + z2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 16,
+      "original_chart": 0,
+      "pole": "z0*z2 + z1**2 + z1 + z2**2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    },
+    {
+      "inverse_chart": 17,
+      "original_chart": 9,
+      "pole": "z0*z2 + z1**2 + z1 + z2**2 + z2",
+      "relation_found": false,
+      "combined_leading_residue_not_square": true
+    }
+  ]
+}

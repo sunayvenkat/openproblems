@@ -1,0 +1,3 @@
+<?xml version="1.0"?>
+<calculator><headers><max_time>60</max_time><max_input>50000</max_input><seed>1607143182</seed><version>2.29-10</version><time>0.590</time><memory>85.16MB</memory></headers><results><line>The computed Selmer set is the singleton square class 1</line><line>The root in the pure quintic field and the two known points agree</line><line>The three mixed-sign limits are more than 1/200 from every integer</line><line>No square for 2 &lt;= u &lt; 100000</line><line></line></results></calculator>
+

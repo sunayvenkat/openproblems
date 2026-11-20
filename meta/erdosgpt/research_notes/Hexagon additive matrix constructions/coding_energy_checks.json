@@ -1,0 +1,77 @@
+{
+  "energy_identity_cases": 1024,
+  "affine_fibre_checks": [
+    {
+      "dimension": 1,
+      "size": 2,
+      "weight_four_words": 0
+    },
+    {
+      "dimension": 2,
+      "size": 4,
+      "weight_four_words": 1
+    },
+    {
+      "dimension": 3,
+      "size": 8,
+      "weight_four_words": 14
+    },
+    {
+      "dimension": 4,
+      "size": 16,
+      "weight_four_words": 140
+    }
+  ],
+  "xor_cover_example": {
+    "set": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      15
+    ],
+    "xor_counts": [
+      6,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "xor_energy": 96,
+    "cyclic_counts": [
+      4,
+      4,
+      3,
+      4,
+      3,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      0,
+      2,
+      0,
+      1,
+      2
+    ],
+    "cyclic_holes": [
+      11,
+      13
+    ]
+  },
+  "full_solution": false
+}

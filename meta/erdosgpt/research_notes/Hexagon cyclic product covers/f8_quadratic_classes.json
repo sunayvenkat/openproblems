@@ -1,0 +1,402 @@
+{
+  "charts": [
+    {
+      "lines": [
+        2,
+        2,
+        2
+      ],
+      "num": "z0*z1*z2 + z0*z2 + z2**3",
+      "den": "z0*z2 + z1**2 + z1 + z2**2"
+    },
+    {
+      "lines": [
+        2,
+        2,
+        4
+      ],
+      "num": "z0**2*z2 + z0*z2**2 + z0*z2 + z1*z2**2",
+      "den": "z0*z1 + z1 + z2**2"
+    },
+    {
+      "lines": [
+        2,
+        2,
+        6
+      ],
+      "num": "z0**2*z2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1*z2**2 + z2**3",
+      "den": "z0*z1 + z0*z2 + z1**2 + z1"
+    },
+    {
+      "lines": [
+        2,
+        4,
+        2
+      ],
+      "num": "z0*z1**2*z2 + z1**2*z2**2 + z1**2*z2 + z1*z2**2 + z1*z2",
+      "den": "z0*z2 + z0 + z1**2 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        2,
+        4,
+        4
+      ],
+      "num": "z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z1**2*z2**2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        2,
+        4,
+        6
+      ],
+      "num": "z0**2*z1*z2 + z0*z1*z2**2 + z0*z1*z2 + z1**3*z2 + z1**2*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z2"
+    },
+    {
+      "lines": [
+        2,
+        6,
+        2
+      ],
+      "num": "z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**2 + z1**3*z2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2 + z2**2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        2,
+        6,
+        4
+      ],
+      "num": "z0**2*z1*z2 + z0**2*z2**2 + z0*z1**2*z2 + z0*z1*z2 + z0*z2**3 + z0*z2**2 + z1**2*z2**2 + z1*z2**3 + z1*z2 + z2**2",
+      "den": "z0*z1 + z0 + z1 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        2,
+        6,
+        6
+      ],
+      "num": "z0*z1*z2**2 + z0*z2**3 + z1**2*z2**2 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**4 + z2**2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1 + z2"
+    },
+    {
+      "lines": [
+        4,
+        4,
+        2
+      ],
+      "num": "z0**2*z1 + z0*z1*z2 + z0*z1 + z1**2*z2",
+      "den": "z0*z2 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        4,
+        4,
+        4
+      ],
+      "num": "z0*z1**2 + z0*z1*z2 + z0*z1 + z1**3",
+      "den": "z0*z1 + z1 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        4,
+        4,
+        6
+      ],
+      "num": "z0**2*z1 + z0*z1**2 + z0*z1 + z1**3 + z1**2*z2",
+      "den": "z0*z1 + z0*z2 + z1**2 + z1 + z2"
+    },
+    {
+      "lines": [
+        4,
+        6,
+        2
+      ],
+      "num": "z0**2*z1**2 + z0**2*z1*z2 + z0*z1**3 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2 + z1**3*z2 + z1**2 + z1*z2**3 + z1*z2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2"
+    },
+    {
+      "lines": [
+        4,
+        6,
+        4
+      ],
+      "num": "z0*z1**3 + z0*z1*z2**2 + z1**4 + z1**2*z2**2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0 + z1 + z2**2"
+    },
+    {
+      "lines": [
+        4,
+        6,
+        6
+      ],
+      "num": "z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z1**3*z2 + z1**2*z2**2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1"
+    },
+    {
+      "lines": [
+        6,
+        6,
+        2
+      ],
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1**2 + z0*z1 + z0*z2**2 + z0*z2 + z1**2*z2 + z2**3",
+      "den": "z0*z2 + z1**2 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        6,
+        6,
+        4
+      ],
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1**3 + z1*z2**2",
+      "den": "z0*z1 + z2**2 + z2"
+    },
+    {
+      "lines": [
+        6,
+        6,
+        6
+      ],
+      "num": "z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2 + z1**3 + z1**2*z2 + z1*z2**2 + z2**3",
+      "den": "z0*z1 + z0*z2 + z1**2 + z2"
+    }
+  ],
+  "denominator_groups": [
+    {
+      "den": "z0*z2 + z1**2 + z1 + z2**2",
+      "chart_indices": [
+        0
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z1 + z2**2",
+      "chart_indices": [
+        1
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z1**2 + z1",
+      "chart_indices": [
+        2
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z2 + z0 + z1**2 + z2**2 + z2",
+      "chart_indices": [
+        3
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0 + z2**2 + z2",
+      "chart_indices": [
+        4
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z2",
+      "chart_indices": [
+        5
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        6
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0 + z1 + z2**2 + z2",
+      "chart_indices": [
+        7
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1 + z2",
+      "chart_indices": [
+        8
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z2 + z1**2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        9
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z1 + z2**2 + z2",
+      "chart_indices": [
+        10
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z1**2 + z1 + z2",
+      "chart_indices": [
+        11
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2",
+      "chart_indices": [
+        12
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0 + z1 + z2**2",
+      "chart_indices": [
+        13
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1",
+      "chart_indices": [
+        14
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z2 + z1**2 + z2**2 + z2",
+      "chart_indices": [
+        15
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z2**2 + z2",
+      "chart_indices": [
+        16
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z1**2 + z2",
+      "chart_indices": [
+        17
+      ],
+      "odd_relation_mod_AS_and_constant": null,
+      "geometrically_irreducible_denominator": true,
+      "residue_not_square": true,
+      "residue_derivative_nonzero": [
+        true,
+        true
+      ]
+    }
+  ]
+}

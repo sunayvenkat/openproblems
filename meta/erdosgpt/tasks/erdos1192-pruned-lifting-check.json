@@ -1,0 +1,6 @@
+{
+  "full_solution": false,
+  "exact_subset_cases": 658,
+  "exact_conductor_band_checks": 1175,
+  "scope": "Finite checks of the recorded pruning obstruction only."
+}

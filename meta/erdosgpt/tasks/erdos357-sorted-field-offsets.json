@@ -1,0 +1,106 @@
+{
+  "full_solution": false,
+  "seed": 35720261115,
+  "scope": "Twenty quadratic patterns per listed prime, sampled integer multiples C=K*p. Exact verification of all consecutive sums for each reported best witness. No universal construction or bound.",
+  "results": [
+    {
+      "p": 29,
+      "best_among_sampled_patterns": {
+        "K": 6,
+        "q": 22,
+        "b": 14,
+        "length": 28,
+        "max_gap": 191,
+        "density_ratio": 0.14659685863874344
+      }
+    },
+    {
+      "p": 31,
+      "best_among_sampled_patterns": {
+        "K": 6,
+        "q": 20,
+        "b": 15,
+        "length": 30,
+        "max_gap": 206,
+        "density_ratio": 0.14563106796116504
+      }
+    },
+    {
+      "p": 41,
+      "best_among_sampled_patterns": {
+        "K": 8,
+        "q": 38,
+        "b": 32,
+        "length": 40,
+        "max_gap": 364,
+        "density_ratio": 0.10989010989010989
+      }
+    },
+    {
+      "p": 61,
+      "best_among_sampled_patterns": {
+        "K": 12,
+        "q": 40,
+        "b": 52,
+        "length": 60,
+        "max_gap": 788,
+        "density_ratio": 0.07614213197969544
+      }
+    },
+    {
+      "p": 101,
+      "best_among_sampled_patterns": {
+        "K": 23,
+        "q": 17,
+        "b": 16,
+        "length": 100,
+        "max_gap": 2404,
+        "density_ratio": 0.04159733777038269
+      }
+    },
+    {
+      "p": 151,
+      "best_among_sampled_patterns": {
+        "K": 40,
+        "q": 88,
+        "b": 41,
+        "length": 150,
+        "max_gap": 6169,
+        "density_ratio": 0.024315124007132437
+      }
+    },
+    {
+      "p": 251,
+      "best_among_sampled_patterns": {
+        "K": 96,
+        "q": 1,
+        "b": 0,
+        "length": 250,
+        "max_gap": 24319,
+        "density_ratio": 0.010280027961676055
+      }
+    },
+    {
+      "p": 503,
+      "best_among_sampled_patterns": {
+        "K": 192,
+        "q": 1,
+        "b": 0,
+        "length": 502,
+        "max_gap": 97041,
+        "density_ratio": 0.005173071176100824
+      }
+    },
+    {
+      "p": 1009,
+      "best_among_sampled_patterns": {
+        "K": 384,
+        "q": 1,
+        "b": 0,
+        "length": 1008,
+        "max_gap": 388433,
+        "density_ratio": 0.0025950421308179273
+      }
+    }
+  ]
+}

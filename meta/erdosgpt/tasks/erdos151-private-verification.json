@@ -1,0 +1,14 @@
+{
+  "scope": "Independent completeness checks of finite private-neighbour profiles only; no full151 solution.",
+  "all_checks_passed": true,
+  "exoo_pairs_verified": 741,
+  "maximal_independent_sets_examined": 2505902,
+  "maximal_sets_containing_transversals": 4053,
+  "subsets_of_those_maximal_sets_checked": 1942528,
+  "circulant_profile_counts": [
+    3438,
+    1,
+    512
+  ],
+  "elapsed_seconds": 14.182542100024875
+}

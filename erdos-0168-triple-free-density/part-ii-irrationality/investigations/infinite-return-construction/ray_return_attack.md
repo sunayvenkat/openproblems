@@ -13,9 +13,9 @@ No infinite sequence of such intervals exists. Three successive doubling cutoffs
 ### Cited Findings
 
 - The exact recurrence, with `omega^3=1` and `omega!=1`, is
-  `W(T+log2)=omega W(T)+S(floor((T+log2)/log3))`, where `S` takes values `1,−omega,0`. — [Saved exact horizontal recurrence](../../early-attacks/open-conjecture-transfer-search/168_irrationality.md).
+  `W(T+log2)=omega W(T)+S(floor((T+log2)/log3))`, where `S` takes values `1,−omega,0`. — [Saved exact horizontal recurrence](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_irrationality.md).
 - The exact three-step increment is the nine-breakpoint zero-mean step function `Phi` from the separated arithmetic calculation. — [Equations (5)–(7)](../boundary-and-arithmetic/arithmetic.md).
-- The phase-zero discrepancy sums are unbounded, by the saved Kesten argument for the thirds interval. The primary bounded-remainder criterion is that an interval length belongs to `Z theta+Z`; a rational nonintegral third does not. — [Existing complete reduction](../../early-attacks/open-conjecture-transfer-search/168_irrationality.md), [Kelly–Sadun, Theorem 1](https://arxiv.org/html/1404.0455), [Kesten's original article](https://geodesic.mathdoc.fr/articles/10.4064/aa-12-2-193-212/).
+- The phase-zero discrepancy sums are unbounded, by the saved Kesten argument for the thirds interval. The primary bounded-remainder criterion is that an interval length belongs to `Z theta+Z`; a rational nonintegral third does not. — [Existing complete reduction](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_irrationality.md), [Kelly–Sadun, Theorem 1](https://arxiv.org/html/1404.0455), [Kesten's original article](https://geodesic.mathdoc.fr/articles/10.4064/aa-12-2-193-212/).
 
 ### Inferences
 
@@ -90,7 +90,7 @@ It could only help after its exact winner switches and their weighted events are
 
 - The correct co-rotating dyadic frame is `V_n=omega^(−n)W(T0+n log2)`. Its increments are fixed rotation step functions, while its accumulated state is unbounded. — [Exact axis process](../boundary-and-arithmetic/arithmetic.md).
 - Ralston's primary heavy-point theorem concerns the scalar `1/2`-discrepancy and nonnegative sums of one function; it identifies the strictly heavy set as a singleton. It does not assert simultaneous heaviness for the two linear forms defining our lattice cone. — [Ralston, Theorem 1 and the definition of the heavy sets](https://arxiv.org/pdf/1106.0577).
-- The prior balanced-block theorem gives a positive-measure set of adjustable phases for a finite color-count return and an `O(1/q)` margin. It only proves equality at discrete cutoffs, and the saved weighted counterexample shows that endpoint equality does not equate the interval contributions. — [Balanced blocks and exact orbit segment](../../early-attacks/open-conjecture-transfer-search/168_irrationality.md), [weighted interval obstruction](../../early-attacks/open-proof-gap-attacks/weighted.md).
+- The prior balanced-block theorem gives a positive-measure set of adjustable phases for a finite color-count return and an `O(1/q)` margin. It only proves equality at discrete cutoffs, and the saved weighted counterexample shows that endpoint equality does not equate the interval contributions. — [Balanced blocks and exact orbit segment](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_irrationality.md), [weighted interval obstruction](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/weighted.md).
 
 ### Inferences
 

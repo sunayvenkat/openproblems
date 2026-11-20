@@ -1,0 +1,157 @@
+{
+  "scope": "Five fixed small identity checks, including characteristic two; no asymptotic search.",
+  "cases": [
+    {
+      "p": 2,
+      "m": 1,
+      "q": 2,
+      "r": 3,
+      "theta": 2,
+      "minimal": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "results": {
+        "positive": {
+          "covered": 1,
+          "maximum": 1,
+          "energy": 1
+        },
+        "inverse": {
+          "covered": 1,
+          "maximum": 1,
+          "energy": 1
+        },
+        "one_positive_two_lines": {
+          "covered": 3,
+          "feasible_quartic_pairs": 4,
+          "maximum": 2
+        }
+      }
+    },
+    {
+      "p": 3,
+      "m": 1,
+      "q": 3,
+      "r": 2,
+      "theta": 3,
+      "minimal": [
+        1,
+        0,
+        1
+      ],
+      "results": {
+        "positive": {
+          "covered": 3,
+          "maximum": 2,
+          "energy": 6
+        },
+        "inverse": {
+          "covered": 3,
+          "maximum": 2,
+          "energy": 6
+        }
+      }
+    },
+    {
+      "p": 5,
+      "m": 1,
+      "q": 5,
+      "r": 3,
+      "theta": 5,
+      "minimal": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "results": {
+        "positive": {
+          "covered": 19,
+          "maximum": 6,
+          "energy": 274
+        },
+        "inverse": {
+          "covered": 20,
+          "maximum": 6,
+          "energy": 256
+        }
+      }
+    },
+    {
+      "p": 2,
+      "m": 2,
+      "q": 4,
+      "r": 3,
+      "theta": 2,
+      "minimal": [
+        59,
+        58,
+        1,
+        1
+      ],
+      "results": {
+        "positive": {
+          "covered": 10,
+          "maximum": 6,
+          "energy": 93
+        },
+        "inverse": {
+          "covered": 10,
+          "maximum": 6,
+          "energy": 93
+        },
+        "three_scalar_trace_family": {
+          "size": 9,
+          "covered": 30,
+          "missing": 33
+        },
+        "one_positive_two_lines": {
+          "covered": 28,
+          "feasible_quartic_pairs": 48,
+          "maximum": 3
+        },
+        "binomial_base_field_slice": {
+          "covered": 3
+        }
+      }
+    },
+    {
+      "p": 2,
+      "m": 3,
+      "q": 8,
+      "r": 3,
+      "theta": 2,
+      "minimal": [
+        336,
+        29,
+        336,
+        1
+      ],
+      "results": {
+        "positive": {
+          "covered": 77,
+          "maximum": 9,
+          "energy": 1807
+        },
+        "inverse": {
+          "covered": 84,
+          "maximum": 6,
+          "energy": 1645
+        },
+        "three_scalar_trace_family": {
+          "size": 21,
+          "covered": 420,
+          "missing": 91
+        },
+        "one_positive_two_lines": {
+          "covered": 217,
+          "feasible_quartic_pairs": 448,
+          "maximum": 4
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "order": 23,
+    "steps": [
+      1,
+      3,
+      8,
+      15,
+      20,
+      22
+    ],
+    "alpha": 7,
+    "maximal_independent_sets": 161,
+    "witness": [
+      0,
+      17,
+      19,
+      12,
+      5,
+      21,
+      10
+    ]
+  },
+  {
+    "order": 28,
+    "steps": [
+      1,
+      3,
+      8,
+      14,
+      20,
+      25,
+      27
+    ],
+    "alpha": 8,
+    "maximal_independent_sets": 392,
+    "witness": [
+      0,
+      19,
+      2,
+      9,
+      26,
+      21,
+      4,
+      15
+    ]
+  },
+  {
+    "order": 41,
+    "description": "Circulant38 steps +/-1,+/-3,+/-5,+/-12,19; vertices38,40 have old-neighbourhoods N(0),N(1), and edges38-39-40.",
+    "edges": 191,
+    "alpha": 10,
+    "maximal_independent_sets": 6228,
+    "witness": [
+      40,
+      1,
+      3,
+      5,
+      32,
+      26,
+      12,
+      28,
+      19,
+      30
+    ]
+  }
+]

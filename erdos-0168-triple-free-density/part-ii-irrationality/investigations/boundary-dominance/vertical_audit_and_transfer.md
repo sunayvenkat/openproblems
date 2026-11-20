@@ -10,9 +10,9 @@ Yes. The two-cone inclusion, root balance, meeting chains, vertical-strip dichot
 
 ### Cited Findings
 
-- The exact statements under audit, including the high-case table and the longer small-patch interval, are in [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>).
-- The established inputs are the axis-avoiding classification, complete incidence lists, essential-cover property, and strict deletion inequality in [combinatorial_and_coefficient_audit.md](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>). The present audit independently checks their use when vertical owners are present.
-- The source checker tests every proper subset, rather than just one-point deletions, in each named finite critical example. Its source was read in this audit. [Checker](<../global-boundary-proof/vertical_critical_check.py>), [saved certificates](<../global-boundary-proof/vertical_critical_check.json>).
+- The exact statements under audit, including the high-case table and the longer small-patch interval, are in [vertical_critical.md](../global-boundary-proof/vertical_critical.md).
+- The established inputs are the axis-avoiding classification, complete incidence lists, essential-cover property, and strict deletion inequality in [combinatorial_and_coefficient_audit.md](../global-boundary-proof/combinatorial_and_coefficient_audit.md). The present audit independently checks their use when vertical owners are present.
+- The source checker tests every proper subset, rather than just one-point deletions, in each named finite critical example. Its source was read in this audit. [Checker](../global-boundary-proof/vertical_critical_check.py), [saved certificates](../global-boundary-proof/vertical_critical_check.json).
 
 ### Inferences
 
@@ -158,8 +158,8 @@ No. If \(r,s\ge1\), the low branch \(z\le2t/9\) is impossible. The horizontal an
 
 ### Cited Findings
 
-- The input forced chains, first strip, and low-branch vertical strip are V4–V8 of [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>), independently audited in the preceding section.
-- The crucial expansion is the all-incident-owner inequality (A1), whose double-coverage scope is proved above and in the [earlier independent audit](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>).
+- The input forced chains, first strip, and low-branch vertical strip are V4–V8 of [vertical_critical.md](../global-boundary-proof/vertical_critical.md), independently audited in the preceding section.
+- The crucial expansion is the all-incident-owner inequality (A1), whose double-coverage scope is proved above and in the [earlier independent audit](../global-boundary-proof/combinatorial_and_coefficient_audit.md).
 
 ### Inferences
 
@@ -250,8 +250,8 @@ For one fixed inner cover, the exact extension cost is a zero-run statistic of i
 
 ### Cited Findings
 
-- The exact decomposition over all inner covers and the two conditioned path problems are proved in [boundary_calibration.md](<../global-boundary-proof/boundary_calibration.md>). The present derivation simplifies their extension functional; it does not restrict the inner optimization to minimum covers.
-- The known local LP-cut family fails its uniform ceiling claim by the [exact 534-vertex certificate](<../global-boundary-proof/calibration_cap_probe.json>). No new cut trials are performed here.
+- The exact decomposition over all inner covers and the two conditioned path problems are proved in [boundary_calibration.md](../global-boundary-proof/boundary_calibration.md). The present derivation simplifies their extension functional; it does not restrict the inner optimization to minimum covers.
+- The known local LP-cut family fails its uniform ceiling claim by the [exact 534-vertex certificate](../global-boundary-proof/calibration_cap_probe.json). No new cut trials are performed here.
 
 ### Inferences
 
@@ -302,7 +302,7 @@ The natural first candidate was the tuple
 \((|G|,R(w_H),R(w_V),\ell_H\bmod2,\ell_V\bmod2)\).
 It determines (T2) exactly, but does not determine the best result after another shell. On \(D_4\), both \(G=\{2\}\) and \(G=\{3\}\) are covers. For extension to \(D_{24}\), their horizontal words are 010 and 000, and their common required vertical word is 0. Both signatures are \((1,2,1,1,1)\), with one-shell total four. Yet the optimal totals after two shells, through \(D_{24}\) to \(D_{144}\), are seven and eight, respectively. The middle witnesses are \(\{2,9,12,16\}\) and \(\{2,8,9,18\}\).
 
-These conditional minima were checked exactly by enumerating only the 128 outer-axis choices for each of these two fixed covers, retaining every valid extension, not merely minimum intermediate covers. [Exact checker](<transfer_signature_check.py>), [saved results](<transfer_signature_check.json>). This is a counterexample to this specific state closure, not to (C).
+These conditional minima were checked exactly by enumerating only the 128 outer-axis choices for each of these two fixed covers, retaining every valid extension, not merely minimum intermediate covers. [Exact checker](transfer_signature_check.py), [saved results](transfer_signature_check.json). This is a counterexample to this specific state closure, not to (C).
 
 #### Even complete endpoint matrices and color counts do not close
 
@@ -382,7 +382,7 @@ For explicit witnesses, use the middle covers
 6G_B\cup\{2,9,16,32,243,256\}.
 \]
 
-Each has size sixteen; their next extension costs are six and five. The checker independently confirms corner coverage, color counts, matrices, and the three short conditional response tables by enumerating only length-eight and length-five path words. [Checker and exact assertions](<transfer_signature_check.py>), [results](<transfer_signature_check.json>).
+Each has size sixteen; their next extension costs are six and five. The checker independently confirms corner coverage, color counts, matrices, and the three short conditional response tables by enumerating only length-eight and length-five path words. [Checker and exact assertions](transfer_signature_check.py), [results](transfer_signature_check.json).
 
 Thus size, the three global phase intersection counts, and even both full one-step endpoint matrices are not a sufficient state for exact shell transfer. This does not refute every bounded-state dominance inequality, nor every possible three-phase potential. It identifies which evaluated responses cannot be used as a closed state.
 

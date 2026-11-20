@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-15",
+  "source_order": 1296,
+  "graph6_sha256": "ea647de0a9ac4ea7d0b27b5b55fc9ecd4e90eccd3d51ff1d4c1a2ccc39f884c2",
+  "selected_vertices": 59,
+  "doubled_vertices": 9,
+  "time_limit_seconds": 90,
+  "selection_status": 1,
+  "selection_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "seconds": 90.41024669999024,
+  "candidate": null,
+  "scope": "Fixed-start feasibility attempt for the first 1/2-weight profile not excluded by the new second-moment inequality; not an unrestricted 151 search.",
+  "conclusion": "No primal candidate returned. A time limit is not infeasibility."
+}

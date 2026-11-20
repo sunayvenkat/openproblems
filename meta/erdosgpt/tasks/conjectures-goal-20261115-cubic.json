@@ -1,0 +1,231 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_goal_turn_classification": "Progress: the finite-to-infinite1192 reduction and signed-curve obstruction were recorded and checked. No listed problem was solved.",
+  "revalidation": {
+    "record": "tasks/erdos1192-finite-interface.json",
+    "result": "The Fourier-norm subadditivity, cyclic folding, positive finite lifting, dyadic interval joining, and energy summation were reread. No new defect was identified.",
+    "remaining": "A uniform finite all-r basis construction with E_r<=K_r*N, or a complete solution of another eligible unsolved catalog problem."
+  },
+  "cubic_mixed_map_search": {
+    "script": "tasks/erdos1192-cubic-map-search.py",
+    "record": "tasks/erdos1192-cubic-map-search.json",
+    "scope": "For p=5,7,11,13,17, every nonzero a,b,c,d was tested in (x+y+z,x^2+a*y^2+c*z^2,x^3+b*y^3+d*z^3), up to swapping the last two variables.",
+    "integer_coefficient_trials": 49188,
+    "max_image_fractions": [
+      [
+        5,
+        95,
+        125
+      ],
+      [
+        7,
+        316,
+        343
+      ],
+      [
+        11,
+        1001,
+        1331
+      ],
+      [
+        13,
+        1639,
+        2197
+      ],
+      [
+        17,
+        3689,
+        4913
+      ]
+    ],
+    "verification": "All maps were counted with exact integer arithmetic; best witnesses were counted again using an independent Counter enumeration.",
+    "limit": "This concerns one point from each curve. It does not by itself rule out the threefold sum of their union."
+  },
+  "actual_curve_union_search": {
+    "script": "tasks/erdos1192-cubic-union-search.py",
+    "record": "tasks/erdos1192-cubic-union-search.json",
+    "scope": "Three distinct curves (t,a*t^2,b*t^3), one normalized to a=b=1, with all threefold sums and repetitions allowed.",
+    "diagnostic_trials": 48089,
+    "full_basis_diagnostic_counts": [
+      [
+        5,
+        87
+      ],
+      [
+        7,
+        241
+      ],
+      [
+        11,
+        1161
+      ],
+      [
+        13,
+        872
+      ],
+      [
+        17,
+        1053
+      ]
+    ],
+    "verification": "FFT counts were checked for integer rounding, nonnegativity, and total tuple count. At each prime, the best complete basis was independently verified by exact integer convolution. The reported total numbers of full bases remain FFT diagnostics, not individually replayed exact certificates.",
+    "limit": "Different coefficients at finitely many primes do not establish a uniform infinite family or solve even the infinite r=3 case."
+  },
+  "fixed_coefficient_exclusion": {
+    "script": "tasks/erdos1192-cubic-union-survivors.py",
+    "record": "tasks/erdos1192-cubic-union-survivors.json",
+    "candidate_family": "One curve (t,t^2,t^3), plus two distinct curves (t,a*t^2,b*t^3); each nonzero integer coefficient a,b lies between -5 and5.",
+    "initial_candidates": 4851,
+    "survivor_counts": [
+      [
+        11,
+        1161
+      ],
+      [
+        13,
+        73
+      ],
+      [
+        19,
+        2
+      ],
+      [
+        29,
+        0
+      ]
+    ],
+    "exact_exclusion_counts": [
+      [
+        11,
+        3690
+      ],
+      [
+        13,
+        1088
+      ],
+      [
+        19,
+        71
+      ],
+      [
+        29,
+        2
+      ]
+    ],
+    "verification": "For every candidate excluded at any stage, an FFT located a missing target and direct integer enumeration of all pairs checked that no third point in the union completes it. Thus every exclusion has an exact checked missing-sum witness.",
+    "limit": "No one of these4851 fixed families covers all four specified fields. This does not exclude coefficients outside the range, families working only on a subsequence, more curves, or nonalgebraic constructions."
+  },
+  "named_families": {
+    "record": "tasks/erdos1192-cubic-union-survivors.json",
+    "tested": [
+      "Weighted curves (k,k^2), k=3,4,6.",
+      "Weighted curves k=1,2,3.",
+      "Weighted curves k=1,4,-3.",
+      "Common cubic coefficient b=1, quadratic coefficient a=1,2,3."
+    ],
+    "primes": [
+      11,
+      13,
+      19,
+      29,
+      37,
+      43,
+      53,
+      59,
+      61,
+      83,
+      101,
+      107,
+      109
+    ],
+    "result": "Each named family has holes at every tested prime. Up to three missing targets per family and field were directly checked using all pairs.",
+    "limit": "These are finite exclusions, not an asymptotic nonexistence theorem."
+  },
+  "root_of_unity_family": {
+    "record": "tasks/erdos1192-cubic-root-unity.json",
+    "family": "For p=1 mod3, choose omega of order3 and take curves with coefficients(k,k^2), k=1,omega,omega^2.",
+    "result": "The actual union is a complete threefold basis at p=7,13 but has holes at every tested p>=19 through127. Most holes at the larger tested primes have nonzero first coordinate, so repairing only the vertical axis cannot repair these examples.",
+    "examples": [
+      [
+        19,
+        66
+      ],
+      [
+        31,
+        90
+      ],
+      [
+        37,
+        552
+      ],
+      [
+        43,
+        1407
+      ],
+      [
+        61,
+        1800
+      ],
+      [
+        67,
+        2574
+      ],
+      [
+        73,
+        4368
+      ],
+      [
+        97,
+        7776
+      ],
+      [
+        103,
+        11934
+      ],
+      [
+        109,
+        13680
+      ],
+      [
+        127,
+        23856
+      ]
+    ],
+    "verification": "Integer rounding and total counts were checked, and the first two missing targets were directly checked at each field with holes.",
+    "mixed_map_explanation": [
+      "For the one-point-from-each-curve sum, set s=x+y+z, U=x+omega*y+omega^2*z, V=x+omega^2*y+omega*z.",
+      "The second and third output coordinates b,c satisfy 3b=2sU+V^2 and 3c=s^2*V+s*U^2+U*V^2.",
+      "For s!=0, eliminating U gives V^4-4s^3*V=9b^2-12s*c; after V=s*T this is T^4-4T=(9b^2-12s*c)/s^4.",
+      "The polynomial T^4-4T permutes F_7, explaining the294 singleton fibers on s!=0 in the p=7 mixed search. This exceptional small-field behavior must not be extrapolated.",
+      "For primes p=1 mod3 with p>=13, choose h=3*ceil((p-1)/12). Then h<p-1 and p-1<=4h<2(p-1). In sum_T (T^4-4T)^h, exactly one exponent h+3j equals p-1; its nonzero binomial coefficient makes the power sum nonzero. Hermite's power-sum criterion therefore shows this polynomial is not a permutation for any such p."
+    ]
+  },
+  "fixed_prime_lifting_obstruction": {
+    "status": "Self-derived Fourier proof, not independently reviewed. It excludes a candidate class, not the original conjecture.",
+    "statement": "Fix a prime p and r>=2. Put q=p^m and G_m=(Z/qZ)^r. If A_m is a congruence-preserving graph of one variable, with an injective coordinate (for example {(t,f_2(t),...,f_r(t))}, each f_i 1-Lipschitz p-adically), then E_r(A_m)>=p^(rm)*(1+c_(p,r)*m), where c_(p,r)=(1-p^(-(r-1)))^r/(1-p^(-r))^(r-1)>0.",
+    "equivalent_hypothesis": "For every k=0,...,m, reduction modulo p^k maps A_m onto p^k points, each with exactly p^(m-k) preimages.",
+    "proof": [
+      "Use unnormalized Fourier coefficients F(chi)=sum_{a in A_m}chi(a). Let X_k be the characters factoring through G_k=(Z/(p^k)Z)^r.",
+      "Orthogonality on G_k gives T_k=sum_{chi in X_k}|F(chi)|^2=p^(rk)*p^k*p^(2(m-k))=p^(2m+(r-1)k).",
+      "The disjoint conductor band X_k minus X_(k-1) has M_k=(1-p^(-r))*p^(rk) characters and squared Fourier mass S_k=(1-p^(-(r-1)))*p^(2m+(r-1)k).",
+      "Holder's inequality gives sum_band |F|^(2r)>=S_k^r/M_k^(r-1)=c_(p,r)*p^(2mr), independently of k.",
+      "Divide by |G_m|=p^(mr) in the energy formula and sum the m disjoint bands. Each contributes at least c_(p,r)*p^(mr). The trivial character contributes another p^(mr). This proves the bound."
+    ],
+    "apparent_coverage_construction_it_rules_out": [
+      "For i=1,...,r, one might take C_i(t)=e_i*t+p*f_i(t), with each f_i congruence-preserving. The map (t_1,...,t_r) -> sum_i C_i(t_i) is identity plus a p-adic contraction, hence a bijection modulo p^m by iteration. Thus the union really is an r-basis.",
+      "Each C_i nevertheless has the stated uniform coarse-projection property, since its ith coordinate t+p*f_ii(t) is bijective at every level. Its energy is at least c*m*|G_m|.",
+      "The union's energy is at least that of any C_i. Hence this fixed-prime Hensel-lifting route fails the required uniform energy bound despite guaranteeing coverage."
+    ],
+    "caveat": "This does not exclude curves over prime fields with p tending to infinity, arbitrary cyclic sets, or other bases."
+  },
+  "continuation": [
+    "Do not treat a favorable small field as a uniform family, or a one-from-each map as the full sumset of a union.",
+    "Do not repeat the same small fixed-coefficient sieve or attempt the p-adic contraction construction without addressing its proven logarithmic energy loss.",
+    "The finite-to-infinite reduction still stands. The critical finite construction remains missing for all higher orders, so the original goal is unachieved."
+  ],
+  "processes": "All launched processes returned exit_code0. No running process handle remains.",
+  "external_messages_or_submissions": false,
+  "lean_build_or_independent_review": false
+}

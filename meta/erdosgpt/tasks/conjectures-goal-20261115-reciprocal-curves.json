@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-multiplicative-cores.json",
+  "previous_goal_turn_classification": "Progress: disproved an unproved auxiliary1060 core majorant and excluded bounded translates of the previous1192 multiplicative curve; neither was a full solution.",
+  "this_goal_turn_classification": "Progress in route validation: checked51's open status and existing barriers; proved an all-r reciprocal-curve energy bound and verified a tempting four-sign cubic cover fails, including away from coordinate axes. No full proof or counterexample to a catalog target.",
+  "erdos51": {
+    "catalog": "https://conjectures.io/problems/erdos51-erdos-51",
+    "tracker": "https://erdosproblems.ai/problems/51",
+    "verified_status": "Open; no claim settles this problem.",
+    "full_target": "Find infinitely many totient values a such that their least preimages n_a have n_a/a tending to infinity, or prove the least-preimage ratios bounded.",
+    "screened_source": "https://erdosproblemaday.com/day/51-a-no-answer-needs-smooth-shifted-primes",
+    "existing_barrier": "The report already explains why forcing smooth totients' trivial preimages leads to smooth shifted-prime questions; its theorem and numerical records are existing work. No new51 theorem or fresh inverse-totient census was obtained.",
+    "caution": "One large preimage proves nothing about the least preimage. The report's record2.044975 and all its conditional/finiteness arguments must not be credited to this work."
+  },
+  "erdos1192": {
+    "catalog": "https://conjectures.io/problems/erdos1192-erdos-1192",
+    "tracker_access": "The direct tracker page returned an access error this turn. Its library/research sources were accessible and continue to distinguish the known r=2 case from the required all-r problem. No new solved claim was found.",
+    "full_target": "For every r>=2, an asymptotic r-basis A of the nonnegative integers with sum_{n<=x} f_r(n)^2=O_r(x). No construction or counterexample is in hand.",
+    "new_curve": "For p>r, C_r={(t,t^2,...,t^(r-1),1/t):t in F_p^*}.",
+    "energy_bound": "E_r(C_r)<=2*r!*(p-1)^r. Newton identities fix e_1,...,e_(r-1). For nonzero reciprocal sum z, e_r=e_(r-1)/z fixes the multiset and gives at most r! orders. For z=0, at most r!*(p-1) orders per target and at most (p-1)^(r-1) exceptional ordered tuples give the other half of the energy bound.",
+    "exact_cubic_energy": "For p>3, E_3(C_3)=(p-1)*(7*p^2-31*p+48+4*chi_p(-3)). The proof counts the inverse-sum-zero conic and repeated-parameter fibres; recorded in finite_higher_curves.md.",
+    "failed_cover": "A_p={0} union {(t,sigma*t^2,tau/t):t!=0,sigma,tau in {+1,-1}}. It covers several small fields but misses(1,0,2) at p=79, even though79=3 mod4. Exact pair-membership enumeration checks all97969 ordered pairs of the313-point set. Additional missed targets were independently checked at13,73,199.",
+    "large_finite_diagnostics": "On normalized x=1 plane there are94,96,220,1038 holes at p=997,1009,2003,4003, including68,60,196,944 holes with both other coordinates nonzero. These finite diagnostics are not an asymptotic exclusion or a statement about every prime class.",
+    "scope_caution": "The energy bound holds for all r but coverage is missing. A theorem for r=3 alone would still not complete1192. An observed finite counterexample to one curve family is not a counterexample to1192.",
+    "six_curve_observation": "The variation (a,b) in {+1,-1} x {1,2,-2}, t->(t,a*t^2,b/t), covers ten checked small fields p=7,11,13,17,19,23,31,43,61,73. No all-prime or infinite-prime-class coverage theorem is proved; no larger checks were made for that family. Its larger expected representation count makes small-field coverage especially weak evidence.",
+    "checker": "tasks/erdos1192-reciprocal-check.py",
+    "exact_results": "tasks/erdos1192-reciprocal-exact-check.json",
+    "verification": "Seven complete energy censuses at r=2..5, four exact missed-target checks by all ordered pairs, and a complete positive triple-sum control at p=7. Independent FFT comparisons of exploratory plane computations at p=7,13. No independent expert review or formal build.",
+    "notes": "research_notes/Hexagon additive matrix constructions/finite_higher_curves.md",
+    "round_state": "research_notes/Hexagon additive matrix constructions/ROUND_STATE.md",
+    "exploratory_data": [
+      "tasks/erdos1192-reciprocal-curves.json",
+      "tasks/erdos1192-sign-reciprocal-normalized.json",
+      "tasks/erdos1192-sign-reciprocal-large-normalized.json"
+    ]
+  },
+  "status_checks": {
+    "erdos196": "Tracker records solved/disproved by the certified Kruer-Kohlmeyer proof; excluded. This was also already recorded in older workspace notes.",
+    "erdos653": "Tracker records solved/proved by an accepted replayed Lean claim; excluded.",
+    "erdos423": "Tracker records open, with only known partial bounds; screened without a new theorem.",
+    "erdos1049": "Tracker records open with no settling claim; screened without a new theorem.",
+    "erdos774": "Its research overview explicitly says the actual unbounded dissociated-coloring step remains missing; no new proof. Older workspace graph-encoding obstruction was read to avoid repeating it."
+  },
+  "originality_claim": false,
+  "external_messages_or_submissions": false,
+  "live_processes_or_agents": false,
+  "remaining_objective": "A complete verified solution or counterexample to a genuinely unsolved catalog target. The requested goal remains unfulfilled."
+}

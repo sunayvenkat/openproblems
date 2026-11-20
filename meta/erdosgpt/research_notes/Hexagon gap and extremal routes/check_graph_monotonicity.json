@@ -1,0 +1,45 @@
+{
+  "verified": true,
+  "search_or_solver_run": false,
+  "construction": "Orthogonal polarity graph minus its absolute line and nucleus",
+  "records": [
+    {
+      "q": 2,
+      "quotient_polynomial_bits": "0b11",
+      "vertices": 3,
+      "degree": 2,
+      "edges": 3,
+      "maximum_codegree": 1,
+      "C4_free": true
+    },
+    {
+      "q": 4,
+      "quotient_polynomial_bits": "0b111",
+      "vertices": 15,
+      "degree": 4,
+      "edges": 30,
+      "maximum_codegree": 1,
+      "C4_free": true
+    },
+    {
+      "q": 8,
+      "quotient_polynomial_bits": "0b1011",
+      "vertices": 63,
+      "degree": 8,
+      "edges": 252,
+      "maximum_codegree": 1,
+      "C4_free": true
+    },
+    {
+      "q": 16,
+      "quotient_polynomial_bits": "0b10011",
+      "vertices": 255,
+      "degree": 16,
+      "edges": 2040,
+      "maximum_codegree": 1,
+      "C4_free": true
+    }
+  ],
+  "scope": "Four bounded checks of a known general construction, not nonexistence at q^2, not an infinite drop, and not a solution of Erdos85.",
+  "elapsed_seconds": 0.032947300001978874
+}

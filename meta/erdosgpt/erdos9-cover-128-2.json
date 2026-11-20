@@ -1,0 +1,34 @@
+{
+  "period": 128,
+  "powers": 2,
+  "factorization": {
+    "3": 1,
+    "5": 1,
+    "17": 1,
+    "257": 1,
+    "641": 1,
+    "65537": 1,
+    "274177": 1,
+    "6700417": 1,
+    "67280421310721": 1
+  },
+  "orders": {
+    "3": 2,
+    "5": 4,
+    "17": 8,
+    "257": 16,
+    "641": 64,
+    "65537": 32,
+    "274177": 128,
+    "6700417": 64,
+    "67280421310721": 128
+  },
+  "pairs": 8256,
+  "choices": 14484,
+  "solver_status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "verified_cover": null,
+  "seconds": 4.593801259994507,
+  "scope": "All prime divisors of 2^period-1 offered, one residue per prime. No conclusion outside this finite search; infeasibility is not independently certified.",
+  "symmetry": "Simultaneous exponent shifts fix earlier residues after their orders have been included in step; one representative of each remaining orbit suffices."
+}

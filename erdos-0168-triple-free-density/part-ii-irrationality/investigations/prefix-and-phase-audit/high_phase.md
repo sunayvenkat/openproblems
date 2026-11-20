@@ -6,7 +6,7 @@ Research derivation, 7 November 2026. The large-window raw-count shortcut is fal
 
 ### Takeaway
 
-Yes. At the lower endpoint with \(s=17\), all three raw color counts tie. Numerical window membership alone therefore cannot prove dominance. This supplies neither a critical owner set nor a counterexample to the candidate finite formula. [Arithmetic row-count source](<../boundary-and-arithmetic/arithmetic.md>).
+Yes. At the lower endpoint with \(s=17\), all three raw color counts tie. Numerical window membership alone therefore cannot prove dominance. This supplies neither a critical owner set nor a counterexample to the candidate finite formula. [Arithmetic row-count source](../boundary-and-arithmetic/arithmetic.md).
 
 ### Cited Findings
 
@@ -14,9 +14,9 @@ Yes. At the lower endpoint with \(s=17\), all three raw color counts tie. Numeri
   \[
   64\cdot9^{s-1}\le t<8\cdot9^s.
   \]
-  Its top color is \(j=s+2\pmod3\). [Two-cone and high-window derivation](<../global-boundary-proof/vertical_critical.md>).
-- Color counts admit exact integer row summation, independently of the finite-optimum candidate. [Arithmetic separation source](<../boundary-and-arithmetic/arithmetic.md>).
-- The exact finite checks, their independent row-count consistency checks, four specified prefix-incidence examples, and the large raw tie are reproducible in [high_phase_check.py](<high_phase_check.py>), with saved [certificate data](<high_phase_check.json>). The script ran successfully; it performs no broad owner-subset enumeration.
+  Its top color is \(j=s+2\pmod3\). [Two-cone and high-window derivation](../global-boundary-proof/vertical_critical.md).
+- Color counts admit exact integer row summation, independently of the finite-optimum candidate. [Arithmetic separation source](../boundary-and-arithmetic/arithmetic.md).
+- The exact finite checks, their independent row-count consistency checks, four specified prefix-incidence examples, and the large raw tie are reproducible in [high_phase_check.py](high_phase_check.py), with saved [certificate data](high_phase_check.json). The script ran successfully; it performs no broad owner-subset enumeration.
 
 ### Inferences
 
@@ -61,13 +61,13 @@ The raw-tie example is only a falsification of the raw-count window shortcut. It
 
 ### Takeaway
 
-A restricted maximum-deficiency set in the high \(r=1\) case must have \(s\le3\). The repair is a triangular prefix with one already present owner omitted; its exact deficiency gain is \(\lfloor(s+2)/3\rfloor-1\). The new exchange passed a separate adversarial audit. [Source of the prefix method and canonical hypotheses](<../boundary-dominance/canonical_audit_and_collision.md>); [independent current audit](<patch_global.md>).
+A restricted maximum-deficiency set in the high \(r=1\) case must have \(s\le3\). The repair is a triangular prefix with one already present owner omitted; its exact deficiency gain is \(\lfloor(s+2)/3\rfloor-1\). The new exchange passed a separate adversarial audit. [Source of the prefix method and canonical hypotheses](../boundary-dominance/canonical_audit_and_collision.md); [independent current audit](patch_global.md).
 
 ### Cited Findings
 
-- In an inclusion-minimal positive restricted maximizer, the predecessor cones and forced horizontal chain follow from essentiality and strict owner expansion. The allowed pool excludes the unique exceptional horizontal root \(e\), if present. [Restricted canonical reduction](<../boundary-dominance/canonical_audit_and_collision.md>).
-- In the high \(r=1\) case, with \(g=4/3,q=9/2\), the chain \(u_n=xq^n\), \(0\le n\le s\), is forced, all \(3u_n/2\), \(0\le n<s\), lie in a minimum cover \(W\), and \(y>t/3\). [Chain proof](<../global-boundary-proof/vertical_critical.md>).
-- Owned edges are \(N(u)=(u/3,2u/3)\), \(E(u)=(3u/2,u/2)\), \(R(u)=(2u,3u)\), with the usual smoothness/cutoff conditions. The first endpoint displayed has left color \(j+1\). [Owner-list audit](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>).
+- In an inclusion-minimal positive restricted maximizer, the predecessor cones and forced horizontal chain follow from essentiality and strict owner expansion. The allowed pool excludes the unique exceptional horizontal root \(e\), if present. [Restricted canonical reduction](../boundary-dominance/canonical_audit_and_collision.md).
+- In the high \(r=1\) case, with \(g=4/3,q=9/2\), the chain \(u_n=xq^n\), \(0\le n\le s\), is forced, all \(3u_n/2\), \(0\le n<s\), lie in a minimum cover \(W\), and \(y>t/3\). [Chain proof](../global-boundary-proof/vertical_critical.md).
+- Owned edges are \(N(u)=(u/3,2u/3)\), \(E(u)=(3u/2,u/2)\), \(R(u)=(2u,3u)\), with the usual smoothness/cutoff conditions. The first endpoint displayed has left color \(j+1\). [Owner-list audit](../global-boundary-proof/combinatorial_and_coefficient_audit.md).
 
 ### Inferences
 
@@ -151,12 +151,12 @@ The proof requires canonical maximality, not only criticality. It does not say t
 
 ### Takeaway
 
-Each surviving high case has an adjusted phase strictly smaller than its top vertical phase. The common-optimum compatibility and collision arguments pass the independent audit below, and the base boards are exact. Thus these lemmas give a complete candidate finite-formula proof, subject to the final assembled-proof review. [Aggregate source](<../boundary-dominance/canonical_audit_and_collision.md>).
+Each surviving high case has an adjusted phase strictly smaller than its top vertical phase. The common-optimum compatibility and collision arguments pass the independent audit below, and the base boards are exact. Thus these lemmas give a complete candidate finite-formula proof, subject to the final assembled-proof review. [Aggregate source](../boundary-dominance/canonical_audit_and_collision.md).
 
 ### Cited Findings
 
-- The \(r=2,s\le1\) and \(r=1,s\le1\) cases have finite forced sets and parameter intervals. [Earlier high-case proof](<../global-boundary-proof/vertical_critical.md>).
-- The same-optimum collision at \(\{6,12,18\}\) forces a counterexample into the top-color incomparable-root case. The old saved version assumed no active patch; the current one-owner compatibility proof extends that step. [Original reduction](<../boundary-dominance/canonical_audit_and_collision.md>); [current patch analysis](<patch_global.md>).
+- The \(r=2,s\le1\) and \(r=1,s\le1\) cases have finite forced sets and parameter intervals. [Earlier high-case proof](../global-boundary-proof/vertical_critical.md).
+- The same-optimum collision at \(\{6,12,18\}\) forces a counterexample into the top-color incomparable-root case. The old saved version assumed no active patch; the current one-owner compatibility proof extends that step. [Original reduction](../boundary-dominance/canonical_audit_and_collision.md); [current patch analysis](patch_global.md).
 
 ### Inferences
 
@@ -185,7 +185,7 @@ d(U)\le d(U\setminus\{e\})+1
 \]
 gives \(D^*\le D\le D^*+1\), including the empty-set case.
 
-If \(D=D^*+1\), every unrestricted maximizer contains \(e\), and deleting it from any such maximizer leaves deficiency exactly \(D^*\). If \(D=D^*\), select a restricted maximizer \(V\), a minimum graph cover \(W\), and the global optimum \(F=(C_p\setminus V)\cup W\). This \(F\) contains \(e\) and omits precisely \(V\) in color \(p\). In either case one obtains a single optimum whose prescribed restricted omissions maximize in color \(p\). Its omissions in the other colors automatically maximize unrestricted deficiency by the exact cover correspondence. This audit confirms the proof in [patch_global.md](<patch_global.md>); no equality exchange of a chosen canonical cover is needed.
+If \(D=D^*+1\), every unrestricted maximizer contains \(e\), and deleting it from any such maximizer leaves deficiency exactly \(D^*\). If \(D=D^*\), select a restricted maximizer \(V\), a minimum graph cover \(W\), and the global optimum \(F=(C_p\setminus V)\cup W\). This \(F\) contains \(e\) and omits precisely \(V\) in color \(p\). In either case one obtains a single optimum whose prescribed restricted omissions maximize in color \(p\). Its omissions in the other colors automatically maximize unrestricted deficiency by the exact cover correspondence. This audit confirms the proof in [patch_global.md](patch_global.md); no equality exchange of a chosen canonical cover is needed.
 
 #### Independent audit of the aggregate contradiction
 

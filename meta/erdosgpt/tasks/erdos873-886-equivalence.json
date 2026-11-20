@@ -1,0 +1,47 @@
+{
+  "full_goal_solution": false,
+  "result": "Proposed complete equivalence of the universal statements in Erdos 873 and Erdos 886, including the restriction of 886 to perfect squares.",
+  "status": "The argument below was derived and checked in this session. It does not determine the truth of either conjecture. No independent expert review, formal verification, or novelty certification is claimed.",
+  "sources_checked": [
+    "https://conjectures.io/problems/erdos873-erdos-873",
+    "https://erdosproblems.ai/wiki/problems/integer_sequences/E0873",
+    "https://erdosproblems.ai/wiki/problems/divisors/E0886",
+    "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/873.lean",
+    "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/886.lean",
+    "https://arxiv.org/html/2503.12146v1"
+  ],
+  "source_limit": "The inspected sources leave both universal problems open. The limited phrase search did not locate this equivalence, but that does not establish priority. Letendre's general divisor conjecture and the existing exponent-above-1/4 window bounds are related existing results.",
+  "statements": {
+    "P873": "For every strictly increasing sequence A of positive integers and every delta>0, there is an integer k>=1 such that F(A,X,k)<X^delta for every real X>0. Here F counts consecutive k-term windows with lcm less than X.",
+    "P886": "For every epsilon>0 there is K such that, for all sufficiently large integers N, at most K divisors lie in (sqrt(N),sqrt(N)+N^(1/2-epsilon)).",
+    "P886_square": "The same assertion as P886 with N restricted to perfect squares."
+  },
+  "square_normalization": {
+    "input": "Distinct positive divisors d_1=Y<...<d_k=Y+H of N, with k>=2, so Y,H are positive integers.",
+    "construction": "Set S=N*Y, M=S^2, and D_j=N*d_j.",
+    "exact_properties": [
+      "D_j divides M because M/D_j=N*Y^2/d_j is an integer.",
+      "D_1=S=sqrt(M). For j>=2, sqrt(M)<D_j<=sqrt(M)+N*H.",
+      "The relative width is N*H/sqrt(M)=H/Y.",
+      "Since Y divides N, Y<=N; hence M<=N^4. Also N>=Y gives M>=Y^4."
+    ],
+    "consequence": "A polynomially narrow relative cluster at any location in the divisor set of N embeds, losing only its first point, just above the square root of a perfect square of size at most N^4."
+  },
+  "proof_square886_implies873": [
+    "Fix A and 0<delta<=1. The case delta>1 follows directly from strict increase and k=1. Put epsilon=delta/16, and obtain K and M_0 from P886_square. Choose k=K+2 (or any larger integer).",
+    "Suppose that F(A,X,k)>=X^delta for arbitrarily large X. Discard starts with a_i<=Y_0, where Y_0^4>=M_0. There are at most floor(Y_0) such starts, so for large X at least X^delta/2 good starts remain.",
+    "Greedily choose disjoint k-term index windows. Each choice removes at most k good starts, so at least X^delta/(2k) disjoint good windows remain. Their increasing value ranges are disjoint and all lie in [1,X).",
+    "If their endpoints are Y_j and Y_j+H_j, the sum of log(1+H_j/Y_j) is at most log X, by telescoping the disjoint ordered value ranges. Therefore one window has log(1+H/Y)<=2k*log(X)/X^delta. For all sufficiently large X, this implies H/Y<=X^(-delta/2).",
+    "For this window N=lcm(d_1,...,d_k)<X. Apply square normalization. Its M=(N*Y)^2 satisfies M>=Y^4>M_0 and M<X^4. The k-1 divisors D_2,...,D_k lie strictly above sqrt(M), and their relative displacement is at most X^(-delta/2)<M^(-epsilon), since epsilon=delta/16. Thus all k-1=K+1 lie in the interval forbidden by P886_square, a contradiction.",
+    "Consequently F(A,X,k)<X^delta for all sufficiently large X, say X>X_0. Replace k by k'>=max(k,ceil(X_0)+1). Monotonicity in window length preserves the bound for X>X_0. For 0<X<=X_0, every k'-term window has last term at least k'>X_0 and hence lcm>X, so F=0. This proves the all-X form of P873."
+  ],
+  "proof_873_implies886_by_contrapositive": [
+    "Assume P886 is false. Then some epsilon>0 has arbitrarily large N with unboundedly many divisors in (sqrt(N),sqrt(N)+N^(1/2-epsilon)). Necessarily epsilon<1/2. Put delta=epsilon/(2*(1+epsilon)).",
+    "Choose successively N_j, tending to infinity, each with at least j+2 divisors d_1<...<d_(j+2) in that interval. Choose N_j so large that sqrt(N_j) exceeds the last term of all earlier constructed stages, and that the estimates below hold. This is possible because the unbounded divisor counts persist above every finite cutoff.",
+    "Put J_j=floor(N_j^epsilon/4). At stage j concatenate the J_j blocks {t*d_1,...,t*d_(j+2)} for t=1,...,J_j. They are strictly separated: t*(d_(j+2)-d_1)<J_j*N_j^(1/2-epsilon)<=sqrt(N_j)/4<d_1. Therefore t*d_(j+2)<(t+1)*d_1. Stages are separated by the choice of N_j, and their union defines one increasing infinite sequence A.",
+    "Each stage-j block has lcm dividing t*N_j<=J_j*N_j. Let X_j=J_j*N_j+1. For every fixed k, all sufficiently late stages have j+2>=k, and at least one consecutive k-window within each of the J_j blocks is good. Hence F(A,X_j,k)>=J_j.",
+    "For large N_j, J_j>=N_j^epsilon/8 and X_j<=N_j^(1+epsilon). Thus X_j^delta<=N_j^(epsilon/2)<J_j. Every fixed k therefore fails the requested inequality at infinitely many X_j. This refutes P873."
+  ],
+  "conclusion": "P886_square implies P873 implies P886, and P886 trivially implies P886_square. Thus the three universal statements are equivalent if the arguments above are correct. This is a reduction between open problems, not a full answer to either one.",
+  "next_action": "Do not treat 873 as an easy independent alternative to the divisor-cluster problem. A complete solution must still prove a uniform divisor bound for every positive exponent or construct an unbounded cluster family at one fixed positive exponent."
+}

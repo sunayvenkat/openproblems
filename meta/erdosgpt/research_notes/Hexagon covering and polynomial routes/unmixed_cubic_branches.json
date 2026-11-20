@@ -1,0 +1,594 @@
+{
+  "chart_count": 63,
+  "distinct_cubic_polynomials": 21,
+  "groups": [
+    {
+      "pole": "z0 + z1*z2 + z2 + 1",
+      "abc": [
+        "z2",
+        "z1 + 1",
+        "z0 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 0,
+          "H_multiplier": 1
+        },
+        {
+          "kind": 1,
+          "frobenius": 1,
+          "H_multiplier": 6
+        },
+        {
+          "kind": 2,
+          "frobenius": 2,
+          "H_multiplier": 5
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z2 + z0**3*z1**2 + z0**3*z2**2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1*z2 + z0**2*z2**4 + z0*z1**3 + z0*z1**2*z2**2 + z0*z1*z2**2 + z0*z2**4 + z0*z2**3 + z1**6 + z1**4*z2 + z1**2*z2**4 + z1**2*z2**3 + z1**2*z2**2 + z1*z2**4 + z2**6 + z2**4",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z1*z2 + z1 + z2 + 1",
+      "abc": [
+        "z1",
+        "z0 + z2 + 1",
+        "z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 0,
+          "H_multiplier": 2
+        },
+        {
+          "kind": 1,
+          "frobenius": 1,
+          "H_multiplier": 7
+        },
+        {
+          "kind": 2,
+          "frobenius": 2,
+          "H_multiplier": 1
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z1 + z0**4*z2 + z0**3*z1**2 + z0**3*z1 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**3 + z0**2*z2**2 + z0*z1**2*z2 + z0*z2**4 + z0*z2**3 + z1**6 + z1**5 + z1**3*z2**2 + z1**2*z2**4 + z1**2*z2**3 + z1*z2**3 + z2**6",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z0*z2 + z0 + z1**2 + z1 + z2**2 + 1",
+      "abc": [
+        "z1 + z2",
+        "z0 + z1 + z2 + 1",
+        "z0 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 0,
+          "H_multiplier": 3
+        },
+        {
+          "kind": 1,
+          "frobenius": 1,
+          "H_multiplier": 1
+        },
+        {
+          "kind": 2,
+          "frobenius": 2,
+          "H_multiplier": 4
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z1 + z0**3*z1 + z0**3*z2**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z2**4 + z0**2*z2**3 + z0**2*z2**2 + z0*z1**3 + z0*z1**2*z2**2 + z0*z2**3 + z1**6 + z1**5 + z1**4*z2 + z1**3*z2**2 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**2 + z1*z2**4 + z2**6",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2 + z2 + 1",
+      "abc": [
+        "z0 + z2",
+        "z1 + z2 + 1",
+        "z1 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 0,
+          "H_multiplier": 4
+        },
+        {
+          "kind": 1,
+          "frobenius": 1,
+          "H_multiplier": 5
+        },
+        {
+          "kind": 2,
+          "frobenius": 2,
+          "H_multiplier": 2
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z1 + z0**4*z2 + z0**3*z1**2 + z0**3*z1 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2 + z0**2*z1*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**2 + z0*z1**4 + z0*z1**2*z2**2 + z0*z1*z2**2 + z1**6 + z1**4*z2 + z1**3*z2**2 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**3 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z2 + z1 + 1",
+      "abc": [
+        "z0",
+        "z2 + 1",
+        "z0 + z1 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 0,
+          "H_multiplier": 5
+        },
+        {
+          "kind": 1,
+          "frobenius": 1,
+          "H_multiplier": 3
+        },
+        {
+          "kind": 2,
+          "frobenius": 2,
+          "H_multiplier": 7
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z1 + z0**3*z2**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z1*z2**2 + z0**2*z2**4 + z0**2*z2**2 + z0*z1**4 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z2**4 + z0*z2**3 + z1**6 + z1**4 + z1**3*z2**2 + z1**3*z2 + z1**2*z2**4 + z1*z2**4 + z1*z2**3 + z2**6 + z2**5 + z2**4",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0**2 + z0*z2 + z0 + z1**2 + z1*z2 + 1",
+      "abc": [
+        "z0 + z1 + z2",
+        "z0 + z1 + 1",
+        "z1 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 0,
+          "H_multiplier": 6
+        },
+        {
+          "kind": 1,
+          "frobenius": 1,
+          "H_multiplier": 2
+        },
+        {
+          "kind": 2,
+          "frobenius": 2,
+          "H_multiplier": 3
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**3 + z0**2*z2**2 + z0*z1**4 + z0*z1**3 + z0*z1**2*z2**2 + z0*z1**2*z2 + z0*z2**4 + z1**6 + z1**5 + z1**4*z2 + z1**3*z2 + z1**2*z2**4 + z1*z2**3 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0**2 + z0*z1 + z2 + 1",
+      "abc": [
+        "z0 + z1",
+        "z0 + 1",
+        "z0 + z1 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 0,
+          "H_multiplier": 7
+        },
+        {
+          "kind": 1,
+          "frobenius": 1,
+          "H_multiplier": 4
+        },
+        {
+          "kind": 2,
+          "frobenius": 2,
+          "H_multiplier": 6
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z2 + z0**4 + z0**3*z1**2 + z0**3*z1 + z0**3*z2**2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1*z2**2 + z0**2*z2**4 + z0**2*z2**3 + z0**2*z2**2 + z0*z1**4 + z0*z1**3 + z0*z1**2*z2 + z0*z1*z2**2 + z1**6 + z1**5 + z1**4 + z1**2*z2**4 + z1**2*z2**3 + z1*z2**4 + z1*z2**3 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0 + z1*z2 + z1 + z2**2 + z2 + 1",
+      "abc": [
+        "z1 + z2",
+        "z2 + 1",
+        "z0 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 1,
+          "H_multiplier": 1
+        },
+        {
+          "kind": 1,
+          "frobenius": 2,
+          "H_multiplier": 4
+        },
+        {
+          "kind": 2,
+          "frobenius": 0,
+          "H_multiplier": 3
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z1 + z0**4*z2 + z0**3*z1**2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**2 + z0*z1**4 + z0*z1**3 + z0*z1**2*z2**2 + z0*z1*z2**2 + z0*z2**3 + z1**6 + z1**4*z2 + z1**4 + z1**3*z2**2 + z1**2*z2**4 + z1**2*z2**3 + z1**2*z2**2 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z0 + z1**2 + z1*z2 + z1 + 1",
+      "abc": [
+        "z0 + z1 + z2",
+        "z1 + 1",
+        "z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 1,
+          "H_multiplier": 2
+        },
+        {
+          "kind": 1,
+          "frobenius": 2,
+          "H_multiplier": 3
+        },
+        {
+          "kind": 2,
+          "frobenius": 0,
+          "H_multiplier": 6
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z1 + z0**3*z1 + z0**3*z2**2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**3 + z0**2*z2**2 + z0*z1**2*z2**2 + z0*z1**2*z2 + z0*z2**3 + z1**6 + z1**5 + z1**4*z2 + z1**3*z2**2 + z1**2*z2**4 + z1*z2**4 + z1*z2**3 + z2**6 + z2**4",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z0*z2 + z2 + 1",
+      "abc": [
+        "z0",
+        "z1 + z2 + 1",
+        "z0 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 1,
+          "H_multiplier": 3
+        },
+        {
+          "kind": 1,
+          "frobenius": 2,
+          "H_multiplier": 7
+        },
+        {
+          "kind": 2,
+          "frobenius": 0,
+          "H_multiplier": 5
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z2 + z0**3*z1**2 + z0**3*z1 + z0**3*z2**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z1*z2**2 + z0**2*z2**4 + z0**2*z2**3 + z0*z1**4 + z0*z1**3 + z0*z2**3 + z1**6 + z1**5 + z1**4 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**3 + z1**2*z2**2 + z1*z2**4 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + 1",
+      "abc": [
+        "z0 + z1",
+        "z0 + z2 + 1",
+        "z1 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 1,
+          "H_multiplier": 4
+        },
+        {
+          "kind": 1,
+          "frobenius": 2,
+          "H_multiplier": 6
+        },
+        {
+          "kind": 2,
+          "frobenius": 0,
+          "H_multiplier": 7
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4 + z0**3*z1 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2 + z0**2*z1*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**3 + z0*z1**4 + z0*z1**2*z2**2 + z0*z1*z2**2 + z0*z2**4 + z1**6 + z1**5 + z1**4*z2 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**2 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0**2 + z0*z2 + z1 + z2 + 1",
+      "abc": [
+        "z0 + z2",
+        "z0 + 1",
+        "z0 + z1 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 1,
+          "H_multiplier": 5
+        },
+        {
+          "kind": 1,
+          "frobenius": 2,
+          "H_multiplier": 2
+        },
+        {
+          "kind": 2,
+          "frobenius": 0,
+          "H_multiplier": 4
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z1 + z0**4*z2 + z0**4 + z0**3*z1**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2 + z0**2*z2**4 + z0**2*z2**3 + z0**2*z2**2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z2**4 + z0*z2**3 + z1**6 + z1**5 + z1**3*z2**2 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**3 + z1**2*z2**2 + z1*z2**3 + z2**6",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z2 + z1*z2 + z1 + z2**2 + 1",
+      "abc": [
+        "z2",
+        "z0 + z1 + z2 + 1",
+        "z1 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 1,
+          "H_multiplier": 6
+        },
+        {
+          "kind": 1,
+          "frobenius": 2,
+          "H_multiplier": 5
+        },
+        {
+          "kind": 2,
+          "frobenius": 0,
+          "H_multiplier": 1
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z1 + z0**3*z2**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z1*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0*z1**4 + z0*z1**3 + z0*z1**2*z2 + z0*z2**4 + z1**6 + z1**3*z2**2 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**2 + z1*z2**4 + z1*z2**3 + z2**6 + z2**5 + z2**4",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z0 + z1**2 + z2 + 1",
+      "abc": [
+        "z1",
+        "z0 + z1 + 1",
+        "z0 + z1 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 1,
+          "H_multiplier": 7
+        },
+        {
+          "kind": 1,
+          "frobenius": 2,
+          "H_multiplier": 1
+        },
+        {
+          "kind": 2,
+          "frobenius": 0,
+          "H_multiplier": 2
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z2 + z0**3*z1**2 + z0**3*z1 + z0**3*z2**2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z2**4 + z0**2*z2**2 + z0*z1**3 + z0*z1**2*z2**2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z2**4 + z1**6 + z1**4*z2 + z1**2*z2**4 + z1**2*z2**3 + z1**2*z2**2 + z1*z2**4 + z1*z2**3 + z2**6",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0 + z1**2 + z1*z2 + z1 + 1",
+      "abc": [
+        "z1",
+        "z1 + z2 + 1",
+        "z0 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 2,
+          "H_multiplier": 1
+        },
+        {
+          "kind": 1,
+          "frobenius": 0,
+          "H_multiplier": 2
+        },
+        {
+          "kind": 2,
+          "frobenius": 1,
+          "H_multiplier": 7
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z1 + z0**3*z2**2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**3 + z0*z1**3 + z0*z1**2*z2**2 + z0*z1*z2**2 + z0*z2**3 + z1**6 + z1**5 + z1**4*z2 + z1**3*z2**2 + z1**2*z2**4 + z1**2*z2**2 + z1*z2**4 + z2**6",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0**2 + z0*z1 + z0 + z1*z2 + z2**2 + 1",
+      "abc": [
+        "z0 + z2",
+        "z0 + z1 + z2 + 1",
+        "z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 2,
+          "H_multiplier": 2
+        },
+        {
+          "kind": 1,
+          "frobenius": 0,
+          "H_multiplier": 4
+        },
+        {
+          "kind": 2,
+          "frobenius": 1,
+          "H_multiplier": 5
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4 + z0**3*z1 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**3 + z0*z1**4 + z0*z1**2*z2**2 + z0*z1**2*z2 + z0*z2**4 + z0*z2**3 + z1**6 + z1**5 + z1**4*z2 + z1**2*z2**4 + z1**2*z2**2 + z1*z2**3 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0**2 + z0*z1 + z0*z2 + z1 + 1",
+      "abc": [
+        "z0 + z1 + z2",
+        "z0 + 1",
+        "z0 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 2,
+          "H_multiplier": 3
+        },
+        {
+          "kind": 1,
+          "frobenius": 0,
+          "H_multiplier": 6
+        },
+        {
+          "kind": 2,
+          "frobenius": 1,
+          "H_multiplier": 2
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z1 + z0**4 + z0**3*z1 + z0**3*z2**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z1*z2**2 + z0**2*z2**4 + z0*z1**4 + z0*z1**3 + z0*z2**4 + z0*z2**3 + z1**6 + z1**3*z2**2 + z1**3*z2 + z1**2*z2**4 + z1*z2**4 + z2**6 + z2**5 + z2**4",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z0*z2 + z1**2 + z1*z2 + z2 + 1",
+      "abc": [
+        "z1 + z2",
+        "z0 + z1 + 1",
+        "z1 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 2,
+          "H_multiplier": 4
+        },
+        {
+          "kind": 1,
+          "frobenius": 0,
+          "H_multiplier": 3
+        },
+        {
+          "kind": 2,
+          "frobenius": 1,
+          "H_multiplier": 1
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z2 + z0**3*z1**2 + z0**3*z1 + z0**3*z2**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1*z2**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**3 + z0*z1**4 + z0*z1*z2**2 + z1**6 + z1**5 + z1**4 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**3 + z1*z2**4 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z2 + z0 + z1 + z2**2 + z2 + 1",
+      "abc": [
+        "z2",
+        "z0 + z2 + 1",
+        "z0 + z1 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 2,
+          "H_multiplier": 5
+        },
+        {
+          "kind": 1,
+          "frobenius": 0,
+          "H_multiplier": 1
+        },
+        {
+          "kind": 2,
+          "frobenius": 1,
+          "H_multiplier": 6
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z1 + z0**4*z2 + z0**3*z1**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**2*z2**2 + z0**2*z1**2 + z0**2*z1*z2**2 + z0**2*z2**4 + z0*z1**4 + z0*z1**2*z2**2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z2**3 + z1**6 + z1**4*z2 + z1**3*z2**2 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**3 + z1*z2**3 + z2**6 + z2**5",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z2 + z0 + z1*z2 + z2 + 1",
+      "abc": [
+        "z0 + z1",
+        "z2 + 1",
+        "z1 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 2,
+          "H_multiplier": 6
+        },
+        {
+          "kind": 1,
+          "frobenius": 0,
+          "H_multiplier": 7
+        },
+        {
+          "kind": 2,
+          "frobenius": 1,
+          "H_multiplier": 4
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**5 + z0**4*z2 + z0**3*z1**2 + z0**3*z2**2 + z0**3*z2 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z1**2*z2 + z0**2*z1**2 + z0**2*z1*z2 + z0**2*z2**4 + z0**2*z2**2 + z0*z1**3 + z0*z1**2*z2**2 + z0*z1**2*z2 + z0*z2**4 + z1**6 + z1**4*z2 + z1**4 + z1**3*z2 + z1**2*z2**4 + z1**2*z2**3 + z1**2*z2**2 + z1*z2**4 + z1*z2**3 + z2**6",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    },
+    {
+      "pole": "z0*z1 + z1 + z2 + 1",
+      "abc": [
+        "z0",
+        "z1 + 1",
+        "z0 + z1 + z2 + 1"
+      ],
+      "charts": [
+        {
+          "kind": 0,
+          "frobenius": 2,
+          "H_multiplier": 7
+        },
+        {
+          "kind": 1,
+          "frobenius": 0,
+          "H_multiplier": 5
+        },
+        {
+          "kind": 2,
+          "frobenius": 1,
+          "H_multiplier": 3
+        }
+      ],
+      "inverse_pole": "z0**6 + z0**4*z1 + z0**4*z2 + z0**3*z1**2 + z0**3*z1 + z0**2*z1**4 + z0**2*z1**3 + z0**2*z1**2*z2**2 + z0**2*z2**4 + z0**2*z2**3 + z0**2*z2**2 + z0*z1**3 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z2**4 + z1**6 + z1**5 + z1**3*z2**2 + z1**2*z2**4 + z1**2*z2**3 + z1**2*z2**2 + z1*z2**3 + z2**6 + z2**4",
+      "inverse_pole_degree": 6,
+      "inverse_has_norm_factor": false
+    }
+  ]
+}

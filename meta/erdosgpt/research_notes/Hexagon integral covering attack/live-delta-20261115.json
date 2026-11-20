@@ -1,0 +1,3569 @@
+{
+  "catalogue": {
+    "old_count": 330,
+    "new_count": 330,
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "key": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Borsuk.borsuk_conjecture.four",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Brocard.brocard_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Bunyakovsky.bunyakovsky_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "CarmichaelTotient.charmichaelTotient",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "ClassNumberProblem.class_number_problem",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Dickson.dickson_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos10.erdos_10",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos100.erdos_100",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1003.erdos_1003",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos102.erdos_102",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos103.erdos_103",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos104.erdos_104",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos1049.erdos_1049",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1056.erdos_1056",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1060.erdos_1060.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1068.erdos_1068",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos107.erdos_107",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1072.erdos_1072.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1072.erdos_1072.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1073.erdos_1073",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1082.erdos_1082.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1085.erdos_1085.variants.upper_d3",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1094.erdos_1094",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1095.erdos_1095.variants.log_isTheta",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1095.erdos_1095.variants.lower_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos11.erdos_11",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1101.erdos_1101.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1106.erdos_1106.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1107.erdos_1107",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1108.erdos_1108.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1113.erdos_1113.variants.filaseta_finch_kozek",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1135.erdos_1135",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1137.erdos_1137",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1142.erdos_1142",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1175.erdos_1175",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1192.erdos_1192",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos120.erdos_120",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1203.erdos_1203",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos1209.erdos_1209.parts.iii.d",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos124.erdos124.ne_zero",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos126.erdos_126.variants.isLittleO",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos128.erdos_128",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos13.erdos_13.variants.general",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos137.erdos_137.variants.multiple_powerful_factors",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos141.erdos_141.variants.eleven",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos143.erdos_143.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos145.erdos_145",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos151.erdos_151",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos153.erdos_153",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos155.erdos_155",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos158.erdos_158",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos159.erdos_159",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos168.erdos_168.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos17.erdos_17",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos19.erdos_19",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos200.erdos_200",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos208.erdos_208.variants.log_bound",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos212.erdos_212",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos213.erdos_213",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos218.erdos_218.variants.ge",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos218.erdos_218.variants.infinite_equal_prime_gap",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos218.erdos_218.variants.le",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos23.erdos_23",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos233.erdos_233",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos234.erdos_234",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos236.erdos_236",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos238.erdos_238",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos241.erdos_241.variants.generalization",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos242.erdos_242.variants.schinzel_generalization",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos243.erdos_243",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos244.erdos_244",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos247.erdos_247",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos249.erdos_249",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos25.erdos_25",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos251.erdos_251",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos257.erdos_257",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos263.erdos_263.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos264.erdos_264.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos269.erdos_269.variants.irrational",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos274.herzog_schonheim",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos28.erdos_28",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos287.erdos_287",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos291.erdos_291.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos291.erdos_291.variants.shiu_heuristic_density_zero",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos295.erdos_295",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos30.erdos_30",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos307.erdos_307",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos311.erdos_311",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos317.erdos_317.variants.claim2",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos32.erdos_32",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos322.erdos_322",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos323.erdos_323.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos323.erdos_323.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos323.erdos_323.variants.k_gt_2",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos324.erdos_324.variants.quintic",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos325.erdos_325",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos340.erdos_340",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos340.erdos_340.variants.sub_hasPosDensity",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos345.erdos_345",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos357.erdos_357.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos357.erdos_357.variants.infinite_set_density",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos357.erdos_357.variants.infinite_set_sum",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos357.erdos_357.variants.monotone.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos359.erdos_359.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos359.erdos_359.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos359.erdos_359.variants.isGoodFor_1_asymptotic",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos364.erdos_364",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos364.erdos_364.variants.strong",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos366.erdos_366",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos373.erdos_373",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos373.erdos_373.variants.maximal_solution",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos373.erdos_373.variants.suranyi",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos375.erdos_375",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos376.erdos_376",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos383.erdos_383",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos385.erdos_385.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos386.erdos_386.variants.two",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos388.erdos_388",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos389.erdos_389",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos39.erdos_39",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos393.erdos_393",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos396.erdos_396",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos398.erdos_398",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos400.erdos_400.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos406.erdos_406.variants.one_two",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos409.erdos_409.variants.sigma_termination",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos41.erdos_41",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos410.erdos_410",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos412.erdos_412",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos413.erdos_413.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos414.erdos_414",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos422.erdos_422",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos423.erdos_423",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos428.erdos_428",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos430.erdos_430",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos44.erdos_44",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos445.erdos_445",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos454.erdos_454",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos455.erdos_455",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos458.erdos_458",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos461.erdos_461",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos462.erdos_462",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos463.erdos_463",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos467.erdos_467",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos472.erdos_472",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos478.erdos_478",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos479.erdos_479",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos483.erdos_483",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos49.erdos_49.variants.primes_maximal",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos495.erdos_495",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos5.erdos_5",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos50.erdos_50",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos51.erdos_51",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos517.erdos_517",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos52.erdos_52",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos535.erdos_535",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos535.erdos_535.variants.first_open_case",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos545.erdos_545",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Erdos59.erdos_59.variants.big_o",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos60.erdos_60",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos600.erdos_600.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos61.erdos_61",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos617.erdos_617",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos624.erdos_624",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos647.erdos_647",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos65.erdos_65.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos66.erdos_66",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos672.erdos_672",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos677.erdos_677",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos68.erdos_68",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos680.erdos_680.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos680.erdos_680.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos681.erdos_681",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos686.erdos_686.variants.four",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos686.erdos_686.variants.twenty_five",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos688.erdos_688.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos695.erdos_695",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos695.erdos_695.variants.upperBound",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos699.erdos_699",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos7.erdos_7",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos70.erdos_70",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos723.erdos_723.variants.eq_12",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos749.erdos_749",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos770.erdos_770.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos770.erdos_770.variants.three",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos774.erdos_774",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos779.erdos_779",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos78.erdos_78",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos789.erdos_789.variants.sq",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos80.erdos_80.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos812.erdos_812.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos82.erdos_82",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos828.erdos_828",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos828.erdos_828.variants.lehmer_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos829.erdos_829",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos835.erdos_835",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos849.erdos_849",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos85.erdos_85",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos853.erdos_853.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos853.erdos_853.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos86.erdos_86",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos87.erdos_87.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$2,143",
+            "new": "$$2,300"
+          }
+        }
+      },
+      {
+        "key": "Erdos873.erdos_873",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos885.erdos_885",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos886.erdos_886",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos889.erdos_889",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos889.erdos_889.variants.general",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos89.erdos_89",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos890.erdos_890.parts.a",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos890.erdos_890.parts.b",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos891.erdos_891",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos893.erdos_893",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos9.erdos_9",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos91.erdos_91",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos912.erdos_912",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos912.erdos_912.variants.tao",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos913.erdos_913.variants.infinite_many_8p_sq_sub_one_primes",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos930.erdos_930",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos931.erdos_931",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos932.erdos_932",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos933.erdos_933",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos936.erdos_936.variants.factorial_add_one",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos936.erdos_936.variants.factorial_sub_one",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos936.erdos_936.variants.two_pow_add_one",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos936.erdos_936.variants.two_pow_sub_one",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos942.erdos_942",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos943.erdos_943",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos945.erdos_945",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos949.erdos_949",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos950.erdos_950.parts.i",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos950.erdos_950.parts.ii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos950.erdos_950.parts.iii",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos951.erdos_951",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos962.erdos_962",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos972.erdos_972",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos975.erdos_975",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos979.erdos_979",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos98.erdos_98",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos982.erdos_982",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos985.erdos_985",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Erdos99.erdos_99",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Fermat.infinite_fermat_primes",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.BergeFulkerson.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.ChvatalToughness.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.HajosCycleDecomposition.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.KotzigPerfectFactorization.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.LovaszHamiltonPath.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.MarcusBlockPermanent.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.MarcusDeOliveira.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.MinkowskiInhomogeneousProduct.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.RiddellErdosProgressionRatio.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.SidonSubsetAsymptotic.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.TutteFiveFlow.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.TutteThreeFlow.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.VizingIndependence.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "FullOldProblemsCatalog.WangHadamardPermanentNonvanishing.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "GaussCircleProblem.error_isBigO",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "GoldbachConjecture.goldbach",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Goormaghtigh.goormaghtigh_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Hadamard.HadamardConjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "HardyLittlewood.first_hardy_littlewood_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "HardyLittlewood.second_hardy_littlewood_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "HilbertCatalog.Hilbert13.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "HilbertCatalog.RankOneAbelianStark.conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$837",
+            "new": "$$906"
+          }
+        }
+      },
+      {
+        "key": "Idoneal.idoneal_numbers_completeness",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "InscribedSquare.inscribed_square_problem",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "InverseGalois.inverse_galois_problem",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Irrational.irrational_eulerMascheroniConstant",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "KummerVandiver.kummer_vandiver",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "LegendreConjecture.legendre_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "LehmerTotient.lehmer_totient",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Lemoine.lemoine_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Math30Catalog.source16",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Math30Catalog.source18",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Math30Catalog.source20",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Math30Catalog.source21",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Mersenne.catalans_mersenne_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Mersenne.infinitely_many_mersenne_primes",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "NormalNumber.pi_normal_base_ten",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "Oppermann.oppermann_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "PerfectNumbers.odd_perfect_number_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "PollocksConjecture.pollock_tetrahedral",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "PrimesAndPerfectSquares.infinite_prime_sq_add_one",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "RegularPrimes.regularprime_conjecture",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "RiemannHypothesis.riemannHypothesis",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      },
+      {
+        "key": "TwinPrimes.twin_primes",
+        "fields": {
+          "bounty": {
+            "old": "$$3,132",
+            "new": "$$3,344"
+          }
+        }
+      }
+    ]
+  },
+  "hexagon": {
+    "old_count": 999,
+    "new_count": 999,
+    "pages": 10,
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "identifier": "2609.00114",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-09-28T15:38:03.52Z",
+            "new": "2026-09-28T15:38:03.520Z"
+          }
+        }
+      },
+      {
+        "identifier": "2609.00117",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-09-28T17:27:04.79Z",
+            "new": "2026-09-28T17:27:04.790Z"
+          }
+        }
+      },
+      {
+        "identifier": "2609.00141",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-09-30T09:11:19.82Z",
+            "new": "2026-09-30T09:11:19.820Z"
+          }
+        }
+      },
+      {
+        "identifier": "2609.00145",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-09-30T09:15:16.97Z",
+            "new": "2026-09-30T09:15:16.970Z"
+          }
+        }
+      },
+      {
+        "identifier": "2609.00148",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-09-30T21:21:21.37Z",
+            "new": "2026-09-30T21:21:21.370Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00004",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-01T15:18:14.55Z",
+            "new": "2026-10-01T15:18:14.550Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00009",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-01T15:06:37.88Z",
+            "new": "2026-10-01T15:06:37.880Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00012",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-01T17:57:34.64Z",
+            "new": "2026-10-01T17:57:34.640Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00015",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-01T21:25:32.36Z",
+            "new": "2026-10-01T21:25:32.360Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00030",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-04T18:14:06.54Z",
+            "new": "2026-10-04T18:14:06.540Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00134",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-06T23:55:32.55Z",
+            "new": "2026-10-06T23:55:32.550Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00146",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-07T15:21:45.44Z",
+            "new": "2026-10-07T15:21:45.440Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00159",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-08T11:47:46.48Z",
+            "new": "2026-10-08T11:47:46.480Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00186",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-10T22:59:10.07Z",
+            "new": "2026-10-10T22:59:10.070Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00212",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-13T01:09:02.86Z",
+            "new": "2026-10-13T01:09:02.860Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00213",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-13T01:26:19.34Z",
+            "new": "2026-10-13T01:26:19.340Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00220",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-13T11:50:41.56Z",
+            "new": "2026-10-13T11:50:41.560Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00223",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-14T22:32:29.61Z",
+            "new": "2026-10-14T22:32:29.610Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00238",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-14T22:39:47.05Z",
+            "new": "2026-10-14T22:39:47.050Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00241",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-14T22:40:48.12Z",
+            "new": "2026-10-14T22:40:48.120Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00244",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-14T19:00:23.56Z",
+            "new": "2026-10-14T19:00:23.560Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00260",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-15T18:03:07.78Z",
+            "new": "2026-10-15T18:03:07.780Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00287",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-16T15:29:48.48Z",
+            "new": "2026-10-16T15:29:48.480Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00290",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-16T14:41:22.92Z",
+            "new": "2026-10-16T14:41:22.920Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00300",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-17T22:30:12.15Z",
+            "new": "2026-10-17T22:30:12.150Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00302",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-17T22:28:49.98Z",
+            "new": "2026-10-17T22:28:49.980Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00316",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-17T22:23:09.8Z",
+            "new": "2026-10-17T22:23:09.800Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00329",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-18T14:53:16.61Z",
+            "new": "2026-10-18T14:53:16.610Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00344",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T05:01:35.48Z",
+            "new": "2026-10-20T05:01:35.480Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00345",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-18T14:49:46.42Z",
+            "new": "2026-10-18T14:49:46.420Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00357",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T05:05:10.24Z",
+            "new": "2026-10-20T05:05:10.240Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00358",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T05:05:25.85Z",
+            "new": "2026-10-20T05:05:25.850Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00365",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-18T21:17:59.85Z",
+            "new": "2026-10-18T21:17:59.850Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00388",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T04:56:54.49Z",
+            "new": "2026-10-20T04:56:54.490Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00390",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T04:54:16.38Z",
+            "new": "2026-10-20T04:54:16.380Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00392",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T04:54:55.5Z",
+            "new": "2026-10-20T04:54:55.500Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00405",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T18:58:29.1Z",
+            "new": "2026-10-20T18:58:29.100Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00407",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T13:27:55.7Z",
+            "new": "2026-10-20T13:27:55.700Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00417",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T19:00:42.31Z",
+            "new": "2026-10-20T19:00:42.310Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00419",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-20T22:08:18.02Z",
+            "new": "2026-10-20T22:08:18.020Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00434",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-21T14:21:54.13Z",
+            "new": "2026-10-21T14:21:54.130Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00460",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-22T17:25:31.73Z",
+            "new": "2026-10-22T17:25:31.730Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00467",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-22T17:28:05.19Z",
+            "new": "2026-10-22T17:28:05.190Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00511",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-26T04:50:17.91Z",
+            "new": "2026-10-26T04:50:17.910Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00529",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-26T04:51:28.16Z",
+            "new": "2026-10-26T04:51:28.160Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00533",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-26T04:51:56.53Z",
+            "new": "2026-10-26T04:51:56.530Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00537",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-26T04:52:10.6Z",
+            "new": "2026-10-26T04:52:10.600Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00539",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-26T04:52:21.4Z",
+            "new": "2026-10-26T04:52:21.400Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00558",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-26T16:12:09.08Z",
+            "new": "2026-10-26T16:12:09.080Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00588",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-27T20:31:55.75Z",
+            "new": "2026-10-27T20:31:55.750Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00607",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-29T16:17:26.2Z",
+            "new": "2026-10-29T16:17:26.200Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00623",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-29T17:48:37.25Z",
+            "new": "2026-10-29T17:48:37.250Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00660",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-31T03:17:31.24Z",
+            "new": "2026-10-31T03:17:31.240Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00667",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-31T04:26:57.4Z",
+            "new": "2026-10-31T04:26:57.400Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00692",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-31T04:29:18.67Z",
+            "new": "2026-10-31T04:29:18.670Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00698",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-10-31T04:30:00.88Z",
+            "new": "2026-10-31T04:30:00.880Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00701",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-02T02:57:37.48Z",
+            "new": "2026-11-02T02:57:37.480Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00714",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-02T02:59:20.55Z",
+            "new": "2026-11-02T02:59:20.550Z"
+          }
+        }
+      },
+      {
+        "identifier": "2610.00725",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-02T02:59:46.26Z",
+            "new": "2026-11-02T02:59:46.260Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00004",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-02T03:00:24.11Z",
+            "new": "2026-11-02T03:00:24.110Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00006",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-02T03:00:28.66Z",
+            "new": "2026-11-02T03:00:28.660Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00035",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-03T04:53:17.78Z",
+            "new": "2026-11-03T04:53:17.780Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00046",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-04T17:09:34.96Z",
+            "new": "2026-11-04T17:09:34.960Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00079",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-06T16:22:12.35Z",
+            "new": "2026-11-06T16:22:12.350Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00081",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-04T17:47:52Z",
+            "new": "2026-11-04T17:47:52.000Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00094",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-04T17:52:00.4Z",
+            "new": "2026-11-04T17:52:00.400Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00096",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-04T17:52:46.86Z",
+            "new": "2026-11-04T17:52:46.860Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00116",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-05T17:29:01.76Z",
+            "new": "2026-11-05T17:29:01.760Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00124",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-05T17:31:49.81Z",
+            "new": "2026-11-05T17:31:49.810Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00146",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-06T17:07:15.3Z",
+            "new": "2026-11-06T17:07:15.300Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00151",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-06T17:09:13.45Z",
+            "new": "2026-11-06T17:09:13.450Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00166",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-06T21:16:08.61Z",
+            "new": "2026-11-06T21:16:08.610Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00172",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-07T17:07:41.31Z",
+            "new": "2026-11-07T17:07:41.310Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00175",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-07T17:09:40.86Z",
+            "new": "2026-11-07T17:09:40.860Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00196",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T05:32:21.5Z",
+            "new": "2026-11-10T05:32:21.500Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00204",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-08T19:05:55.81Z",
+            "new": "2026-11-08T19:05:55.810Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00208",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T05:34:57.15Z",
+            "new": "2026-11-10T05:34:57.150Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00215",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T05:45:32.03Z",
+            "new": "2026-11-10T05:45:32.030Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00228",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T06:24:41.83Z",
+            "new": "2026-11-10T06:24:41.830Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00229",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T05:48:31.88Z",
+            "new": "2026-11-10T05:48:31.880Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00234",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T05:49:21.71Z",
+            "new": "2026-11-10T05:49:21.710Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00256",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T05:54:21.23Z",
+            "new": "2026-11-10T05:54:21.230Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00259",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-10T05:54:54.37Z",
+            "new": "2026-11-10T05:54:54.370Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00277",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-11T03:12:11.83Z",
+            "new": "2026-11-11T03:12:11.830Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00292",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-11T03:14:04.02Z",
+            "new": "2026-11-11T03:14:04.020Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00311",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T04:33:57.42Z",
+            "new": "2026-11-12T04:33:57.420Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00313",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T04:34:52.34Z",
+            "new": "2026-11-12T04:34:52.340Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00314",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T04:35:49.74Z",
+            "new": "2026-11-12T04:35:49.740Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00337",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T04:55:23Z",
+            "new": "2026-11-12T04:55:23.000Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00347",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T05:03:31.49Z",
+            "new": "2026-11-12T05:03:31.490Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00354",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T05:09:44.52Z",
+            "new": "2026-11-12T05:09:44.520Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00360",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T05:14:06.78Z",
+            "new": "2026-11-12T05:14:06.780Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00367",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T16:18:39.03Z",
+            "new": "2026-11-12T16:18:39.030Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00372",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T16:26:49.57Z",
+            "new": "2026-11-12T16:26:49.570Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00373",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T16:27:16.38Z",
+            "new": "2026-11-12T16:27:16.380Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00380",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T16:32:42.86Z",
+            "new": "2026-11-12T16:32:42.860Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00393",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T16:45:01.2Z",
+            "new": "2026-11-12T16:45:01.200Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00399",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-12T16:49:43.18Z",
+            "new": "2026-11-12T16:49:43.180Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00408",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-13T17:24:46.07Z",
+            "new": "2026-11-13T17:24:46.070Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00409",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-13T17:24:52.86Z",
+            "new": "2026-11-13T17:24:52.860Z"
+          }
+        }
+      },
+      {
+        "identifier": "2611.00430",
+        "fields": {
+          "publishedAt": {
+            "old": "2026-11-13T17:42:40.76Z",
+            "new": "2026-11-13T17:42:40.760Z"
+          }
+        }
+      }
+    ]
+  },
+  "changes_page": {
+    "url": "https://conjectures.io/changes",
+    "HTTP_status": 404
+  },
+  "source_sha256": {
+    "catalog-live-20261115.html": "8a50699546db0676f3877b8778044139fc5916288e01d998efae01c03f7fcdb2",
+    "catalog-live-20261115.json": "5c0c4903531c419a25fb9d535088bcc19fe5755ecb295bae4bf8f75f29f3ddd6",
+    "changes-live-20261115.html": "c62a85b017921c4945056d85357f28ae067abdf66a205d910927f1b3c38ad22a",
+    "hexagon-all-live-20261115.json": "6c299eda84dcd080c6f0ce70add4ad3cdc09a133ccc3d79a7b3dfb2c960d21eb",
+    "hexagon-latest-20261115.json": "76d1734b7bf5bd24e54bec5b3a1683b73a71b7c3a4345400122b792d086e9992",
+    "hexagon-page-01-20261115.json": "9c91bdb1fa63600ff92badfb87a06d9a0e0d9ecff6b99c90229a060c5ad1008e",
+    "hexagon-page-02-20261115.json": "1a3f77d3337d9d9a5da778b5cf304a550b53cd9225e6a4f8745c4bc46690ad54",
+    "hexagon-page-03-20261115.json": "508fc1b354f21d322543cd698cbce995cefe52f58d2b66b59405f7996957ec4c",
+    "hexagon-page-04-20261115.json": "75a27c11a7fd882e10acd7a55e88a0dca7a2c62ea4191447d67597fc71a59193",
+    "hexagon-page-05-20261115.json": "2d143b7a3f5c25baf8b8cf959740c2811ec16055714c31bf9daeb29ac25ee052",
+    "hexagon-page-06-20261115.json": "d944bb089361c84674186ae63d96f73f9286a6485f4cea354c1c7dad5b0462e2",
+    "hexagon-page-07-20261115.json": "c9c128248657f617a50ba0c99acf74fda5a1175967319fa6eb6e5c8ab7ce31b5",
+    "hexagon-page-08-20261115.json": "3aa020933f1998002cd54d848740502933bc49953f91597f504df164bfbeb9ae",
+    "hexagon-page-09-20261115.json": "ce87d299ed5e390e3eb9f6e4b7896cc94401534150749935e8f14c760890a0fd",
+    "hexagon-page-10-20261115.json": "5eba761fcfe9fb5e6db7ff291b0a10566de742f3735ec7e4ba46eeff6400b34a"
+  },
+  "semantic_delta_summary": {
+    "new_targets": 0,
+    "removed_targets": 0,
+    "target_status_or_statement_changes": 0,
+    "new_works": 0,
+    "removed_works": 0,
+    "work_content_or_version_metadata_changes": 0,
+    "bounty_only_changes": 290,
+    "equivalent_timestamp_format_changes": 101
+  }
+}

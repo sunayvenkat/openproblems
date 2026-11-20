@@ -143,7 +143,7 @@ The reflected numerator is a positive-weight evaluation of the **opposite** poly
 ### Cited Findings
 
 - The actual `53/84` reduced denominator is `D/6`; this was independently audited before the present work. — [Final return audit](../infinite-return-construction/final_return_audit.md).
-- All three saved rational values are independently recovered by the numerator formula below; the certificate also gives their exact numerator valuations and the palindromic countermodel. — [New checker](numerator_reflection_check.py), [results](numerator_reflection_check.json), [saved original values](../../early-attacks/augmentation-and-return-attacks/returns_check.json).
+- All three saved rational values are independently recovered by the numerator formula below; the certificate also gives their exact numerator valuations and the palindromic countermodel. — [New checker](numerator_reflection_check.py), [results](numerator_reflection_check.json), [saved original values](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns_check.json).
 
 ### Inferences
 
@@ -234,8 +234,8 @@ Not yet. For the existing five-coordinate form, the exact three-place product is
 ### Cited Findings
 
 - The primary one-form p-adic Subspace Theorem permits one fixed algebraic linear form at a distinguished place and coordinate forms elsewhere; its conclusion is containment in finitely many proper subspaces. It uses projective Weil height. — [Luca–Ouaknine–Worrell, Theorem 1](https://arxiv.org/html/2412.07908v2#S2.Thmtheorem1), checked directly in this research turn.
-- The fixed-unit nonzero lower bound has the essential restriction `0<t≤min(1,u_i)`, and the KK application separately proves a nonzero choice before using it. — [KK primary manuscript, Proposition 7.4 and Corollary 6.5](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [saved primary text](../Erdos%20theorem%20transfer%20investigation/erdos1062-fork-free-density.pdf.txt), text lines 777–790 and 841–865.
-- Subexponential integer multiplicities are admissible only with fixed term count and their explicit coefficient loss charged. — [Derived coefficient extension](../../early-attacks/augmentation-and-return-attacks/coefficient_extension.md).
+- The fixed-unit nonzero lower bound has the essential restriction `0<t≤min(1,u_i)`, and the KK application separately proves a nonzero choice before using it. — [KK primary manuscript, Proposition 7.4 and Corollary 6.5](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [saved primary text](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), text lines 777–790 and 841–865.
+- Subexponential integer multiplicities are admissible only with fixed term count and their explicit coefficient loss charged. — [Derived coefficient extension](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/coefficient_extension.md).
 - The guaranteed nonresonant supply gives ratios above `(15+sqrt(5))/10` infinitely often for the actual slope, not the threshold five needed here. — [Supply proof and sharpness](../infinite-return-construction/diophantine_supply.md), [final audit](../infinite-return-construction/final_return_audit.md).
 
 ### Inferences

@@ -9,7 +9,7 @@ The seed gives \(\log q_{\rm next}=o(q)\). Thus a clearing factor polynomial in 
 ### Cited Findings
 
 - The PDF's latest path commit, checked through the GitHub connector on 7 November 2026, is 8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23, dated 10 October 2026. Its tree records blob c2c73046708d64d06456cfe486b1144d6f5f2ec7, size 194024 bytes. This pins the source, not journal acceptance. — [Commit](https://github.com/JENW1N/complete-math-solutions/commit/8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23); [pinned manuscript](https://github.com/JENW1N/complete-math-solutions/blob/8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23/papers/erdos1062-fork-free-density.pdf).
-- Proposition 7.4 bounds a nonzero mixed form with fixed rational coefficient vector and fixed term count by \(CtH^{-\epsilon}\), where \(t\) does not exceed one or any positive unit. The source separately constructs sparse events and a nonzero two-cutoff remainder. — [Primary §§6.4–7.3](https://github.com/JENW1N/complete-math-solutions/blob/8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23/papers/erdos1062-fork-free-density.pdf#page=10); [complete cached text](<../../../../meta/theorem-transfer-survey/erdos1062-fork-free-density.pdf.txt>).
+- Proposition 7.4 bounds a nonzero mixed form with fixed rational coefficient vector and fixed term count by \(CtH^{-\epsilon}\), where \(t\) does not exceed one or any positive unit. The source separately constructs sparse events and a nonzero two-cutoff remainder. — [Primary §§6.4–7.3](https://github.com/JENW1N/complete-math-solutions/blob/8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23/papers/erdos1062-fork-free-density.pdf#page=10); [complete cached text](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf).
 
 ### Inferences
 
@@ -57,11 +57,11 @@ This uniform form is the one used at rational mediants in the signed-cluster arg
 \]
 Thus the mediants eventually satisfy the displayed unit-ratio condition. The separate conclusion \(\log q_{\rm next}=o(q)\) additionally uses the convergent approximation bound.
 
-If an actual boundary clearing obeyed \(S\le Cq_{\rm next}^{A}\), for fixed \(A,C\), then \(\log S=o(q)\). In contrast, \(2^{q_{\rm next}}\) has logarithm \(q_{\rm next}\log2\), which is not \(o(q)\) since \(q_{\rm next}>q\). Polynomial dependence on an index and prime-power dependence with that index as exponent have different arithmetic costs. The hierarchy's boundary is still not proved rational. — [Actual hierarchy](<../hybrid-arithmetic-closure/REPORT.md>).
+If an actual boundary clearing obeyed \(S\le Cq_{\rm next}^{A}\), for fixed \(A,C\), then \(\log S=o(q)\). In contrast, \(2^{q_{\rm next}}\) has logarithm \(q_{\rm next}\log2\), which is not \(o(q)\) since \(q_{\rm next}>q\). Polynomial dependence on an index and prime-power dependence with that index as exponent have different arithmetic costs. The hierarchy's boundary is still not proved rational. — [Actual hierarchy](../hybrid-arithmetic-closure/REPORT.md).
 
 ### Gaps
 
-- No polynomial boundary clearing, signed nonvanishing or needed scalar large-gap supply is obtained. — [Current frontier](<../boundary-return-mechanisms/REPORT.md>).
+- No polynomial boundary clearing, signed nonvanishing or needed scalar large-gap supply is obtained. — [Current frontier](../boundary-return-mechanisms/REPORT.md).
 - The complete cached primary text, including §§5–7, was read; remote commit/blob metadata was verified. The PDF binary was not redownloaded byte-for-byte: the raw web fetch returned a cache miss. No fresh Lean or journal certification is claimed.
 - No varying-algebraic-coefficient logarithm theorem is invoked. A fully verified primary statement with its parameters was not needed for the results below.
 
@@ -69,12 +69,12 @@ If an actual boundary clearing obeyed \(S\le Cq_{\rm next}^{A}\), for fixed \(A,
 
 ### Takeaway
 
-No. Even with all coefficients one, positive distinct units, the actual minimum-unit scale and no vanishing subsum, \(O(\log H)\) terms permit a mixed form much smaller than \(tH^{-1/4}\). This limits an extension, not the fixed-dimensional seed theorem. — [Exact certificate](<seed_arithmetic_check.py>).
+No. Even with all coefficients one, positive distinct units, the actual minimum-unit scale and no vanishing subsum, \(O(\log H)\) terms permit a mixed form much smaller than \(tH^{-1/4}\). This limits an extension, not the fixed-dimensional seed theorem. — [Exact certificate](seed_arithmetic_check.py).
 
 ### Cited Findings
 
 - Proposition 7.4 permits positive units and a separate integer \(N\). Their positivity does not prevent cancellation against \(N\). Fixed dimension is part of its quantified data. — [Primary statement](https://github.com/JENW1N/complete-math-solutions/blob/8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23/papers/erdos1062-fork-free-density.pdf#page=12).
-- The following construction is elementary and has a standalone rational-arithmetic certificate. — [Companion checker](<seed_arithmetic_check.py>).
+- The following construction is elementary and has a standalone rational-arithmetic certificate. — [Companion checker](seed_arithmetic_check.py).
 
 ### Inferences
 
@@ -89,7 +89,7 @@ E_n=\sum_{i=1}^m u_i-1=6^{-n},\quad
 t_n=\min_i u_i=3^{-n},\quad
 H(1:u_1:\cdots:u_m)=6^n.
 \]
-The endpoint digits ensure that \(2^{-n}\) and \(3^{-n}\) occur. After clearing by \(6^n\), coordinates include \(3^n,2^n\), whose gcd is one; the coordinate of \(1\) is \(6^n\). This proves the claimed projective height and minimum exactly. — [Certificate](<seed_arithmetic_check.py>).
+The endpoint digits ensure that \(2^{-n}\) and \(3^{-n}\) occur. After clearing by \(6^n\), coordinates include \(3^n,2^n\), whose gcd is one; the coordinate of \(1\) is \(6^n\). This proves the claimed projective height and minimum exactly. — [Certificate](seed_arithmetic_check.py).
 
 No nonempty subsum of the positive units is zero. Nor does any subset cancel the integer one: such a subset would imply
 \[
@@ -103,22 +103,22 @@ For the fixed \(\epsilon=1/4\),
 \left(\frac{|E_n|}{t_nH^{-1/4}}\right)^4
 =\left(\frac38\right)^n\longrightarrow0.
 \]
-No dimension-uniform positive constant can therefore work, even for the singleton coefficient palette \(\{1\}\). Here \(m\le(2/\log6)\log H\). This does not address every sparser dimension regime or rule out valid dimension-dependent quantitative estimates. — [Exact fourth-power check](<seed_arithmetic_check.py>).
+No dimension-uniform positive constant can therefore work, even for the singleton coefficient palette \(\{1\}\). Here \(m\le(2/\log6)\log H\). This does not address every sparser dimension regime or rule out valid dimension-dependent quantitative estimates. — [Exact fourth-power check](seed_arithmetic_check.py).
 
 ### Gaps
 
-- The actual hierarchy is not asserted to have this pattern. Its boundary is not thereby rational, and thinning does not turn a dimension-dependent theorem into a uniform one. — [Hierarchy obligations](<../hybrid-arithmetic-closure/REPORT.md>).
+- The actual hierarchy is not asserted to have this pattern. Its boundary is not thereby rational, and thinning does not turn a dimension-dependent theorem into a uniform one. — [Hierarchy obligations](../hybrid-arithmetic-closure/REPORT.md).
 
 ## Does finite bounded-degree approximation restore generic state supply?
 
 ### Takeaway
 
-No. There exist transcendental slopes in the full balanced-state loop set with finite approximation exponents in every bounded algebraic degree. This strengthens the sparse-loop counterexample: excessive quadratic repetition is unnecessary. It is an existence theorem, not a statement that the actual logarithmic slope belongs to that set. — [Audited loop input](<../boundary-return-mechanisms/cf_state_audit.md>); [new constants](<seed_arithmetic_check.py>).
+No. There exist transcendental slopes in the full balanced-state loop set with finite approximation exponents in every bounded algebraic degree. This strengthens the sparse-loop counterexample: excessive quadratic repetition is unnecessary. It is an existence theorem, not a statement that the actual logarithmic slope belongs to that set. — [Audited loop input](../boundary-return-mechanisms/cf_state_audit.md); [new constants](seed_arithmetic_check.py).
 
 ### Cited Findings
 
-- After the prefix through \(12/19\), arbitrary concatenations of \(A=(3,3)\) and \(B=(1,3,2,3)\) return the full state. Every intermediate abstract critical state is balanced and nonresonant; all outgoing ratios are below four. — [CR5 and independent audit](<../boundary-return-mechanisms/cf_state_audit.md>).
-- The new proof uses exact Möbius contractions, a Bernoulli interval bound, integer-polynomial root counting and a summable union bound. It assumes no metric theorem about \(\log_3 2\). — [Matrix and constant certificate](<seed_arithmetic_check.py>).
+- After the prefix through \(12/19\), arbitrary concatenations of \(A=(3,3)\) and \(B=(1,3,2,3)\) return the full state. Every intermediate abstract critical state is balanced and nonresonant; all outgoing ratios are below four. — [CR5 and independent audit](../boundary-return-mechanisms/cf_state_audit.md).
+- The new proof uses exact Möbius contractions, a Bernoulli interval bound, integer-polynomial root counting and a summable union bound. It assumes no metric theorem about \(\log_3 2\). — [Matrix and constant certificate](seed_arithmetic_check.py).
 
 ### Inferences
 
@@ -136,7 +136,7 @@ Distinct block-depth-\(k\) cylinders have separation at least \(g\lambda^{k-1}\)
 \[
 \mu(J)\le2^{1-k}\le2g^{-s}\ell^s.
 \]
-Increasing the constant handles larger intervals. This also proves there are no atoms. — [Exact branch calculations](<seed_arithmetic_check.py>).
+Increasing the constant handles larger intervals. This also proves there are no atoms. — [Exact branch calculations](seed_arithmetic_check.py).
 
 Prepending the fixed prefix \((1,1,1,2,2)\) applies
 \[
@@ -162,7 +162,7 @@ H_{\rm alg}(\gamma)^{-11(D+2)}}
 \]
 for every real algebraic \(\gamma\) of degree at most \(D\).
 
-All these slopes still have balanced critical states and outgoing ratios below four. Thus the mere finiteness of every bounded-degree approximation exponent cannot restore the generic escape-or-ratio-\(>5\) inference. No claim compares these constants with every explicit numerical inequality for the actual logarithm, or identifies an explicit computable slope with this property. — [Full-state input](<../boundary-return-mechanisms/cf_return_state.md>).
+All these slopes still have balanced critical states and outgoing ratios below four. Thus the mere finiteness of every bounded-degree approximation exponent cannot restore the generic escape-or-ratio-\(>5\) inference. No claim compares these constants with every explicit numerical inequality for the actual logarithm, or identifies an explicit computable slope with this property. — [Full-state input](../boundary-return-mechanisms/cf_return_state.md).
 
 ### Gaps
 

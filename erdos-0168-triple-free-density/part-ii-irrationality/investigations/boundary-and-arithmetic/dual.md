@@ -17,7 +17,7 @@ The formula uses ordinary rational matrix rank, not generic rank or a numerical 
 
 ### Cited Findings
 
-- The existing reduction identifies `d(U)=|U|-nu(B(U))` and the N, E, R owned edges. Hole filling permits a maximizer whose full-plane complement is connected. — [Matching reduction](../../early-attacks/open-conjecture-transfer-search/168_grid.md), [proved normalization](../../early-attacks/open-proof-gap-attacks/hole_filling.md).
+- The existing reduction identifies `d(U)=|U|-nu(B(U))` and the N, E, R owned edges. Hole filling permits a maximizer whose full-plane complement is connected. — [Matching reduction](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md), [proved normalization](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md).
 - Exact integer matching, rational rank, and independently computed path counts agree in all **11,811** nonempty connected hole-free shapes in the three color classes of every smooth prefix through `t=486`. This includes shapes not touching the horizontal axis. Run `dual_check.py --rank`; this is a bounded consistency check, not the proof. — [Exact checker](dual_check.py).
 - The relation between matching number and ordinary adjacency rank for hexagonal systems is established in the literature. Fajtlowicz, John, and Sachs also move unmatched vertices to boundary extrema before applying a determinant argument. The proof below adapts the boundary mechanism to the present owned-edge graph, which need not be a hexagonal system in their two-connected sense. — [Authors' paper, pp. 198–199](https://www.researchgate.net/publication/27186432_On_Maximum_Matchings_and_Eigenvalues_of_Benzenoid_Graphs), [publisher record](https://hrcak.srce.hr/index.php/en/clanak/12).
 
@@ -107,7 +107,7 @@ No. Even a face-connected, hole-free positive-deficiency component on an actual 
 ### Cited Findings
 
 - The checker finds and verifies the two explicit examples below using only integer graph operations. It also checks face connectivity and connected complement. — [Exact checker](dual_check.py).
-- The known isolated point and three-face patch are valid cover improvements; the following examples do not contradict their proposed sharp bound. — [Construction and candidate](../../early-attacks/open-conjecture-transfer-search/168_grid.md).
+- The known isolated point and three-face patch are valid cover improvements; the following examples do not contradict their proposed sharp bound. — [Construction and candidate](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
 
 ### Inferences
 
@@ -165,8 +165,8 @@ The desired inequality becomes a precise rank lower bound for an explicitly comp
 
 ### Cited Findings
 
-- The finite candidate for a minimizing color j requires total deficiency at most `delta_j=I_j+P_j`, after splitting into normalized positive components. — [Exact remaining obligation](../../early-attacks/open-proof-gap-attacks/hole_filling.md).
-- The unrestricted fractional-cover ceiling method already fails at t=486, so replacing this integer rank by the old cover LP would lose necessary information. — [Exact LP obstruction](../../early-attacks/open-proof-gap-attacks/cover.md).
+- The finite candidate for a minimizing color j requires total deficiency at most `delta_j=I_j+P_j`, after splitting into normalized positive components. — [Exact remaining obligation](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md).
+- The unrestricted fractional-cover ceiling method already fails at t=486, so replacing this integer rank by the old cover LP would lose necessary information. — [Exact LP obstruction](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/cover.md).
 - Among the 11,811 shapes checked above, 74 satisfy the single-deletion criticality condition used in the following lemma. Every one satisfies its reachability conclusion. — [Exact checker, `--rank`](dual_check.py).
 
 ### Inferences

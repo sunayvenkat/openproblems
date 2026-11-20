@@ -1,6 +1,6 @@
 # Review of the claimed tail-gcd solution
 
-This reviews the earlier pair-gcd revision. For the rewritten single-clearer sources, read [the updated review](<codex_review_update.md>).
+This reviews the earlier pair-gcd revision. For the rewritten single-clearer sources, read [the updated review](codex_review_update.md).
 
 Reviewed 2026-11-10. Sources: notes.md, master_proof_synthesis.md and verify_tail_gcd.py in this folder. These files do not prove irrationality. Their claims closing M2–M7 are rejected; the canonical checklist restores those tasks. H1–H2 from the previous review remain working-complete.
 

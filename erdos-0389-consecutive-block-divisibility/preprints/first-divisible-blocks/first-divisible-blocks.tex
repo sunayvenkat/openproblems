@@ -1,0 +1,275 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb}
+\usepackage[letterpaper,margin=1.04in,headheight=14pt]{geometry}
+\usepackage[unicode,hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{1.4em}
+\raggedbottom
+\title[First divisible products]{The first divisible product of consecutive integers}
+\author{Sunay Venkat}
+\date{November 18, 2026}
+\keywords{Consecutive integers, polynomial divisibility, integral points, determinant method}
+\subjclass[2020]{Primary 11N37, Secondary 11D45}
+\hypersetup{pdftitle={The first divisible product of consecutive integers},pdfauthor={Sunay Venkat}}
+\begin{document}
+\begin{abstract}
+For a fixed length \(k\ge2\), let \(f(n,k)\) be the least \(m>n\) for which \((n+1)\cdots(n+k)\) divides \((m+1)\cdots(m+k)\). We answer two questions of Erd\H{o}s and Straus. First, \(f(n,k)\ll_k n^{k-1}\) for every \(k\ge3\) and every \(n\ge1\). We construct a return by interpolating at the \(k\) roots of the block polynomial and controlling divisibility at the primes less than \(k\). Second, for every \(0<\delta<1/k\), at most \(O_{k,\delta}(X^{k\delta}\log(2X))\) integers \(n\le X\) satisfy \(f(n,k)\le n^{1+\delta}\). The underlying estimate applies to fixed real polynomials \(F\) with positive leading coefficient and at least two distinct complex zeros. For each real \(q>1\), the equation \(F(m)=qF(n)\) has \(O_F(\log(2q))\) integral solutions with \(N\le n<2N\) and \(m>n\), uniformly in \(N\).
+\end{abstract}
+\maketitle
+
+\section{The first return}
+
+Write \(A_k(n)=\prod_{i=1}^{k}(n+i)\) for positive integers \(n,k\).
+Erd\H{o}s and Straus \cite[p.~64]{ES} defined
+\[
+ f(n,k)=\min\{m>n:A_k(n)\mid A_k(m)\}.
+\]
+The minimum exists since \(m=n+A_k(n)\) is admissible. They asked for a power saving on this upper bound for \(k>5\), for all or almost all large \(n\). They also asked whether, for fixed \(k>1\), \(f(n,k)>n^{1+\delta}\) for infinitely many \(n\), and whether this holds for almost all \(n\), for some \(\delta>0\). Here a set has natural density one if its complement has \(o(X)\) elements up to \(X\).
+
+\begin{theorem}\label{th:upper}
+For each fixed \(k\ge3\) and all integers \(n\ge1\),
+\[
+ f(n,k)\ll_k n^{k-1}.
+\]
+In particular, for every fixed \(k>5\) and every \(0<\delta<1\), \(f(n,k)<n^{k-\delta}\) for all sufficiently large \(n\).
+\end{theorem}
+
+For \(k=3,4,5\) the quadratic constructions in \cite[p.~64]{ES} already imply Theorem~\ref{th:upper}. The proof for all \(k\ge6\) is in Section~\ref{sec:upper}.
+
+\begin{theorem}\label{th:main}
+For all fixed \(k\ge2\) and all real \(N,T\ge1\),
+\begin{equation}\label{eq:box}
+ \#\{(n,m)\in\mathbb Z^2:N\le n<2N,\ n<m\le Tn,\ A_k(n)\mid A_k(m)\}
+ \ll_k T^k\log(2T).
+\end{equation}
+Consequently, for every fixed \(\delta>0\),
+\begin{equation}\label{eq:global}
+ \#\{1\le n\le X:f(n,k)\le n^{1+\delta}\}
+ \ll_{k,\delta} X^{k\delta}\log(2X) \qquad(X\ge2).
+\end{equation}
+In particular \(f(n,k)>n^{1+\delta}\) for a set of natural density one whenever \(0<\delta<1/k\). For every \(C>1/k\), the bound
+\begin{equation}\label{eq:boundary}
+ f(n,k)>\frac{n^{1+1/k}}{(\log n)^C}
+\end{equation}
+also holds on a set of natural density one.
+\end{theorem}
+
+At \(k=2\) there are infinitely many exceptions to any uniform superlinear lower bound. Indeed the odd coefficients \(V,U\) in \((1+\sqrt2)(3+2\sqrt2)^j=V+U\sqrt2\) give \(V^2-2U^2=-1\). With \(n=(U-3)/2\) and \(m=(V-3)/2\), this reads \(A_2(m)=2A_2(n)\), and \(m/n\to\sqrt2\) \cite[p.~63]{ES}.
+
+\paragraph{Relation to earlier work.}
+Bombieri and Pila's uniform integral-point theorem \cite[Theorem~5]{BP} already implies an affirmative answer to the qualitative density question. Indeed \(A_k(v)-qA_k(u)\) has no complex line component for \(q>1\). A vertical line is impossible by monicity in \(v\). Any other line would give an affine map permuting the \(k\) roots, whose slope has absolute value one, contrary to its \(k\)th power being \(q\). For \(N\le n<2N,\ m\le n^{1+\delta}\), the containing square has side \(O_\delta(N^{1+\delta})\). Each absolutely irreducible component of degree at least two therefore contributes \(O_{k,\delta,\eta}(N^{(1+\delta)(1/2+\eta)})\) integral points. A component distinct from its complex conjugate contributes \(O_k(1)\) real points by intersection with its conjugate. There are \(O_{k,\delta}(N^{k\delta})\) integer multipliers \(q\). Taking \(\eta>0\) small gives density zero for the exceptional set whenever \(\delta<1/(2k+1)\). Theorem~\ref{th:main} improves the exponent and bounds the count separately for each multiplier.
+
+Choi, Lam and Tarnu \cite{CLT} established pointwise divergence of \(f(n,k)/n\) for \(k\ge3\) through their classification of polynomial gap orders. Chan \cite[Theorem~2]{Chan} proved a pointwise logarithmic improvement for three consecutive terms by centering the cubic and using Diophantine approximation. The argument in Section~\ref{sec:elementary} starts from the rational approximation for centered equal-length products used in the author's work on equal prime supports \cite[\S2.3]{Rad}. Here divisibility makes the multiplier an integer. Section~\ref{sec:det} uses a determinant to exploit more coefficients at infinity.
+
+\section{A rational-slope proof for consecutive products}\label{sec:elementary}
+
+\begin{proposition}\label{prop:slope}
+In the notation of \eqref{eq:box}, the number of pairs is \(O_k(T^{k+1})\). This alone proves that \(f(n,k)>n^{1+\delta}\) for almost every \(n\) if \(0<\delta<1/(k+1)\).
+\end{proposition}
+
+\begin{proof}
+Write \(u=2n+k+1,\ v=2m+k+1\) and
+\[
+ H(z)=\prod_{i=1}^k(z+2i-k-1),\qquad 2^kA_k(n)=H(u).
+\]
+Let \(S\) be the set of positive shifts among \(2i-k-1\) and \(B=\sum_{s\in S}s^2\). For \(z>k-1\), pairing opposite shifts gives \(H(z)=z^k\prod_{s\in S}(1-s^2/z^2)\). Since \(\prod(1-a_i)\ge1-\sum a_i\) for \(a_i\in[0,1]\), and taking the \(k\)th root increases a number in \([0,1]\),
+\[
+ 0\le z-H(z)^{1/k}\le B/z.
+\]
+For a return, \(q=H(v)/H(u)\) is an integer with \(2\le q\le T^k\), by comparison of the \(k\) factor ratios. Set \(t=q^{1/k}\) and \(c=v/u>1\). The formula
+\begin{equation}\label{eq:mon}
+ \frac{H(cu)}{H(u)}
+ =c^k\prod_{s\in S}\left(1+\frac{(1-c^{-2})s^2}{u^2-s^2}\right)
+\end{equation}
+gives \(t>c\). Subtracting \(H(v)^{1/k}=tH(u)^{1/k}\) from the linear terms yields \(0<t-c\le tB/u^2\). Put \(U=2N+k+1\), so \(U\le u<2U\). All slopes \(c\) for this \(q\) lie in an interval of length at most \(tB/U^2\). Distinct rational slopes with denominators less than \(2U\) differ by at least \(1/(4U^2)\); hence there are at most \(1+4Bt\). For a fixed \(c>1\) the right side of \eqref{eq:mon} strictly decreases as \(u\) increases, because \(S\) is nonempty. Each slope contributes at most one pair. Summing \(1+4Bq^{1/k}\) over \(2\le q\le T^k\) proves the box estimate. Apply it with \(T=(2N)^\delta\) and sum over \(N=1,2,4,\ldots\) to obtain \(O_{k,\delta}(X^{(k+1)\delta})\) exceptional starts up to \(X\).
+\end{proof}
+
+\section{Integral points for a fixed multiplier}\label{sec:det}
+
+\begin{theorem}\label{th:mult}
+Let \(F\) be a real polynomial of degree \(d\ge2\) with positive leading coefficient and at least two distinct complex zeros. For every real \(q>1\) and \(N\ge1\),
+\[
+ \#\{(n,m)\in\mathbb Z^2:N\le n<2N,\ m>n,\ F(m)=qF(n)\}
+ \ll_F \log(2q).
+\]
+\end{theorem}
+
+The hypothesis on the zeros is necessary in general. For \(F(x)=x^d\), the multiplier \(2^d\) gives the entire line \(m=2n\).
+
+\begin{proof}
+Divide \(F\) by its leading coefficient so it is monic, and set \(t=q^{1/d}>1\). At large positive \(u\) write \(w(u)=F(u)^{1/d}=u\phi(1/u)\), where \(\phi\) is holomorphic in a disk about zero and \(\phi(0)=1\). This follows by taking the root of \(z^dF(1/z)\) equal to one at zero. The map \(z\mapsto z/\phi(z)\) has derivative one there, so its local analytic inverse gives \(w^{-1}(s)=s\psi(1/s)\) near positive infinity, with \(\psi(0)=1\). On the increasing positive branch the unique solution \(v=g_t(u)\) of \(F(v)=qF(u)\) thus has the expansion
+\begin{equation}\label{eq:exp}
+ g_t(u)=tu\sum_{j\ge0}a_j(t)u^{-j},\qquad |a_j(t)|\le L^{j+1}.
+\end{equation}
+Indeed the series is that of \(\phi(z)\psi(z/(t\phi(z)))\) at \(z=0\). These functions are uniformly bounded on a fixed disk for all \(t\ge1\). Cauchy's estimate supplies a single \(L\ge2\) depending only on \(F\). We enlarge it so that \(F\) is positive and increasing on \([4L,\infty)\) and \eqref{eq:exp} represents the real branch there. For \(N<4L\), there are \(O_F(1)\) possible \(n\) and at most \(d\) choices of \(m\) per \(n\). Assume henceforth \(N\ge4L\).
+
+\paragraph{The determinant.}
+Fix \(D\ge1\) and let
+\[
+ M=2D+1,\qquad S=D(D+1)/2,\qquad E=M(M-1)/2=D(2D+1).
+\]
+Take \(M\) graph points with distinct integral first coordinates in a subinterval of \([N,2N]\) of length \(h\). Let \(\Delta\) be the determinant of the matrix evaluating the columns
+\[
+ 1,u,\ldots,u^D,\qquad v,uv,\ldots,u^{D-1}v
+\]
+at these points. The original determinant is an integer. For \(1\le i\le D\) subtract from the column \(u^{i-1}v\) its polynomial part in \eqref{eq:exp}, using the first \(D+1\) columns. Its remainder is \(t\sum_{j\ge1} a_{i+j}(t) u^{-j}\). Multilinearity expands \(\Delta\) into an absolutely convergent series. Repeated negative powers give identical columns, so only distinct \(j_1,\ldots,j_D\) occur. In particular \(J=\sum j_i\ge S\). After rescaling \(u=Nx\), each term carries the factor \(N^{S-J}\).
+
+We record the bounds with their dependence on \(D\), since \(D\) will grow with \(q\). For \(M\) nodes \(x_r\in[1,2]\) in an interval of length \(h/N\), the determinant with columns \(1,x,\ldots,x^D,x^{-j_1},\ldots,x^{-j_D}\) has absolute value at most
+\begin{equation}\label{eq:diff}
+ M!\,2^E(5/2)^S 2^J(h/N)^E .
+\end{equation}
+To see this, transform the rows of evaluations into rows of successive Newton divided differences on the first \(r+1\) nodes, \(0\le r<M\). The determinant of evaluations is the resulting determinant times the Vandermonde product, of absolute value at most \((h/N)^E\). Each divided difference of order \(r\) is bounded by the maximum absolute \(r\)th derivative on \([1,2]\), divided by \(r!\). On a complex circle of radius \(1/2\) about a point of \([1,2]\), Cauchy's estimate gives bounds \(2^r(5/2)^e\) for \(x^e\), \(e\ge0\), and \(2^r2^j\) for \(x^{-j}\). The determinant expansion now gives \eqref{eq:diff}.
+
+The product of the coefficients of the \(D\) remainders is at most \(t^D L^{S+D+J}\). Since \(J\ge S\) and \(N\ge4L\),
+\[
+ N^{S-J}(2L)^J\le(4L)^S 2^{-J},
+ \qquad
+ \sum_{j_1,\ldots,j_D\ge1}2^{-\sum_i j_i}=1.
+\]
+Combining these inequalities with \eqref{eq:diff} gives a constant \(K\ge1\), depending only on \(F\), such that
+\begin{equation}\label{eq:small}
+ |\Delta|\le t^D(Kh/N)^E .
+\end{equation}
+Indeed \(S,D\le E\) and \(M!\le M^M\le3^E\) because \(2D+1\le3^D\). Thus all fixed factors can be absorbed into \(K^E\) uniformly in \(D\).
+
+\paragraph{The auxiliary equation.}
+Take \(D=\lceil\log(2t)\rceil\) and partition \([N,2N)\) into \(O_F(1)\) intervals of length at most \(N/(3K)\). Since \(t^{D/E}=t^{1/(2D+1)}<e^{1/2}<3\), every determinant in such an interval is an integer of absolute value less than one. If there are fewer than \(M\) points, the interval contributes \(O(D)\). Otherwise, vanishing of all \(M\)-row minors supplies polynomials \(P,Q\), not both zero, with \(\deg P\le D,\ \deg Q\le D-1\) and
+\[
+ P(n)+Q(n)m=0
+\]
+at every point of that interval. If \(Q=0\), there are at most \(D\) possible \(n\). If \(Q\ne0\), consider the polynomial
+\[
+ R(u)=Q(u)^d F(-P(u)/Q(u))-qQ(u)^dF(u).
+\]
+Its degree is at most \(dD\), and it vanishes at each first coordinate, including any common zero of \(P,Q\). It is a nonzero polynomial. Otherwise \(F(-P/Q)=qF\) identically. Any finite pole of the rational function \(-P/Q\) would give a pole on the left, so it must be polynomial; comparison of degrees then makes it affine. This affine map permutes the finite set of distinct zeros of \(F\). The set has positive diameter, so the slope has absolute value one. Its \(d\)th power equals \(q>1\), a contradiction. As there is a unique \(m>n\) on the positive branch, the interval contributes at most \(dD\) points in this case. Summing over the partition and using \(D\ll_d\log(2q)\) proves the theorem.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+For \(n<m\le Tn\) every factor satisfies \(1<(m+i)/(n+i)\le T\). A divisible pair therefore has an integral multiplier \(2\le q\le T^k\). Apply Theorem~\ref{th:mult} to \(F=A_k\) and sum \(\log(2q)\) over these multipliers to obtain \eqref{eq:box}. On \(N\le n<2N\), a return \(m\le n^{1+\delta}\) has \(m/n\le(2N)^\delta\). Summing \eqref{eq:box} over the powers of two proves \eqref{eq:global}. For \eqref{eq:boundary}, use \(T=(2N)^{1/k}/(\log N)^C\) for large \(N\). The number of exceptions on the interval is \(O_{k,C}(N(\log N)^{1-kC})=o(N)\). Summing dyadically gives natural density zero.
+\end{proof}
+
+\section{Constructing a return by polynomial interpolation}\label{sec:upper}
+
+We prove Theorem~\ref{th:upper}. Fix \(k\ge6\), abbreviate \(A=A_k\) and put \(D=(k-1)!\). For \(1\le i\le k\) use the cardinal polynomials
+\[
+ D_i=(i-1)!(k-i)!,\qquad B_i=D/D_i=\binom{k-1}{i-1},\qquad
+ L_i(x)=\frac{(-1)^{i-1}}{D_i}\prod_{\substack{1\le s\le k\\ s\ne i}}(x+s).
+\]
+Thus \(L_i(-j)\) equals one for \(i=j\) and zero otherwise. The absolute value of \(L_i(n)\) for positive \(n\) is \(\binom{n+i-1}{i-1}\binom{n+k}{k-i}\), an integer.
+
+\paragraph{A divisibility test.}
+Let \(P\) be an integer-valued polynomial in the span over \(\mathbb Z\) of \(1,L_1,\ldots,L_k\), with each \(P(-i)\) in \(\{-1,\ldots,-k\}\). The polynomial \(A(x)\) divides \(A(P(x))\) in \(\mathbb Q[x]\) since its roots are distinct. The quotient is in \(\mathbb Z[1/D][x]\) by monic division. Consequently at any prime \(p\ge k\) the full \(p\)-part of \(A(n)\) divides \(A(P(n))\). To handle \(p<k\), for any \(1\le j\le k\), set
+\begin{equation}\label{eq:K}
+ K_j(n)=\prod_{p<k}p^{\max(0,v_p(A(n))-v_p(D_j))},
+\end{equation}
+where products indexed by \(p\) run over primes. If \(K_j(n)\mid P(n)+j\), then \(A(n)\mid A(P(n))\). Indeed
+\(\prod_{s\ne j}(P(n)+s)\) is always divisible by \(D_j\): its two consecutive products have lengths \(j-1\) and \(k-j\). This proves the claim at each remaining prime, including when \(P(n)\) is an integer root.
+
+At each \(p<k\) freeze one index \(i_p\) maximizing \(v_p(n+i_p)\). For every unfrozen index \(i\) we have
+\begin{equation}\label{eq:frozen}
+ v_p(n+i)\le v_p(|i-i_p|),\qquad
+ v_p(|L_i(n)|)=v_p(A(n))-v_p(n+i)-v_p(D_i).
+\end{equation}
+The first inequality holds because \(p^{v_p(n+i)}\) divides both \(n+i\) and \(n+i_p\).
+
+\paragraph{Many available indices.}
+Take \(j=\lceil k/2\rceil\), \(a=j-1=\min(j-1,k-j)\). If necessary freeze one more index to ensure at least two are frozen. Let \(I\) be the remaining indices. Then \(|I|\ge r=k-\pi(k-1)\), since \(\pi(k-1)\ge2\). Write \(K=K_j(n)\) and \(G=\gcd(K,\{|L_i(n)|:i\in I\})\). The subgroup generated by the \(L_i(n)\) in \(\mathbb Z/K\mathbb Z\) has order \(K/G\). Write \(H=\operatorname{lcm}(1,\ldots,k-1)\). Equations \eqref{eq:K} and \eqref{eq:frozen} give
+\begin{equation}\label{eq:order}
+ K/G\mid H B_j .
+\end{equation}
+Indeed at each \(p<k\), \(v_p(n+i)\le v_p(H)\) and \(D_i\mid D\). If \(p\mid K\), these bounds give \(v_p(K)-v_p(|L_i(n)|)\le v_p(H)+v_p(D)-v_p(D_j)\) for each \(i\in I\), which implies \eqref{eq:order}.
+
+Suppose \(j^r>HB_j\). The sums \(\sum_{i\in I} e_iL_i(n)\) with \(0\le e_i\le a\) then include two equal residues modulo \(K\). Subtracting the vectors gives integers \(d_i\in[-a,a]\), not all zero, with \(K\mid W(n)\), where \(W(x)=\sum_{i\in I}d_iL_i(x)\). This polynomial is nonzero by evaluation at its nodes. It vanishes at two distinct frozen nodes, so \(2\le\deg W\le k-1\). Choose the sign in \(P(x)=-j\pm W(x)\) to give positive leading coefficient. All the values \(P(-i)\) belong to the required range, and \(K\mid P(n)+j\). The divisibility test applies.
+
+For \(k\ge64\), primes greater than three occupy just the residues \(\pm1\bmod 6\), so \(\pi(k-1)\le k/3+2\) and \(r\ge3k/5\). Since \(j\ge32\), \(j^r\ge8^k>HB_j\). Here \(B_j\le2^{k-1}\) and \(\operatorname{lcm}(1,\ldots,s)\le4^s\). For the latter bound, the ratio of the least common multiples at \(s\) and \(\lceil s/2\rceil\) divides \(\binom{s}{\lfloor s/2\rfloor}\): a new prime power is larger than both lower factorial indices. Induction gives \(4^s\), using \(\binom{s}{\lfloor s/2\rfloor}\le2^{s-1}\) when \(s\) is odd. For \(22\le k\le63\), direct integer arithmetic gives
+\[
+\begin{array}{c|rrr}
+ [u,v]&[22,31]&[32,47]&[48,63]\\ \hline
+ \displaystyle\min_{u\le k\le v}\lfloor j^{\,k-\pi(k-1)}/(HB_j)\rfloor
+ &2&891&493598409194 .
+\end{array}
+\]
+This proves the construction for \(k\ge22\).
+
+\paragraph{The remaining lengths.}
+For \(6\le k\le21\) keep only the indices frozen at the primes, and let \(I\) be their complement. For \(i\in I\), define
+\[
+ s_i=\prod_{p<k}p^{\max(0,v_p(|i-i_p|)-v_p(B_i))}.
+\]
+If \(s_i\le k-1\), we can use a single polynomial \(L_i\). For positive leading coefficient of \(L_i\), choose \(P=-k+s_iL_i\). For negative leading coefficient choose \(P=-1-s_iL_i\). These choices preserve the node range and give a positive leading term of degree \(k-1\). With the corresponding endpoint \(j=k\) or \(1\) we have \(D_j=D\). Equations \eqref{eq:K} and \eqref{eq:frozen} imply \(K_j(n)\mid s_iL_i(n)\), since \(v_p(s_i)\ge v_p(n+i)-v_p(B_i)\). Thus again \(A(n)\mid A(P(n))\).
+
+It remains to show that such an \(i\) exists independently of the frozen indices. Put
+\[
+ E_p=\max_{1\le t\le k}\sum_{\substack{1\le i\le k\\i\ne t}}
+      \max(0,v_p(|i-t|)-v_p(B_i)),\qquad M_k=\prod_{p<k}p^{E_p}.
+\]
+Then \(\prod_{i\in I}s_i\mid M_k\). For every width in the following table except \(8\) and \(16\), \(M_k<k^{\,k-\pi(k-1)}\), so some \(s_i<k\).
+\[
+\begin{array}{r|r@{\qquad}r|r}
+ k&M_k &k&M_k\\ \hline
+ 6&60&14&259459200\\
+ 7&720&15&29059430400\\
+ 8&5040&16&1307674368000\\
+ 9&5040&17&40864824000\\
+ 10&5040&18&694702008000\\
+ 11&100800&19&308756448000\\
+ 12&1108800&20&5866372512000\\
+ 13&19958400&21&234654900480000
+\end{array}
+\]
+For \(k=8\) there are at least four \(s_i\). If all were at least eight, at least three of any four would equal eight, since \(8^2 9^2>5040\). Their product cannot divide \(5040\), whose 2-adic valuation is four. For \(k=16\) consider any ten \(s_i\). If all were at least sixteen, at least eight would equal sixteen, as \(16^7 17^3>15!=M_{16}\). This contradicts \(v_2(15!)=11\). Both tables are recomputed from their displayed definitions in the accompanying file \texttt{anc/verify\_upper\_widths.py}; no range of starting integers is sampled.
+
+For each fixed \(k\) the constructions use only finitely many polynomials \(P\), each with positive leading coefficient and degree in \([2,k-1]\). Hence there are constants \(n_0(k),C_k\) for which every one satisfies \(n<P(n)\le C_kn^{k-1}\) for \(n\ge n_0(k)\). For each such \(n\) at least one of these polynomials gives a return. Enlarging \(C_k\) to cover the finitely many smaller \(n\) proves Theorem~\ref{th:upper}.
+
+\begin{corollary}
+Fix \(0<\varepsilon<1\). For all sufficiently large \(k\), set \(s=\lfloor(1-\varepsilon)\log_2 k\rfloor\). Then \(f(n,k)\ll_{k,\varepsilon}n^{k-1-s}\) for every \(n\ge1\).
+\end{corollary}
+
+\begin{proof}
+In the preceding pigeonhole argument record, alongside the residue modulo \(K\), the \(s\) integer sums
+\[
+ \sum_{i\in I} e_i(-1)^{i-1}B_i i^\ell,\qquad 0\le\ell<s.
+\]
+Each has absolute value at most \(k^{\ell+1}2^{k-1}\) by the binomial theorem. The logarithm of the number of possible records is at most
+\[
+ \log(HB_j)+s k\log 2+O(s^2\log k)
+ \le (1-\varepsilon)k\log k+o(k\log k).
+\]
+The input vectors have logarithmic cardinality at least \((k-\pi(k-1))\log j=(1-o(1))k\log k\), since \(\pi(k)=o(k)\). Thus a collision still exists. In \(DW(x)\), the coefficient of \(x^{k-1-h}\) uses the \(h\)th elementary symmetric function of \(\{1,\ldots,k\}\setminus\{i\}\) at the \(i\)th term. This function is a polynomial in \(i\) of degree at most \(h\): its value is the coefficient of \(z^h\) in \(\prod_{j'=1}^k(1+j'z)/(1+iz)\). Equality of the recorded moments kills all these coefficients for \(0\le h<s\). The two frozen zeros still force \(\deg W\ge2\). The same divisibility test and finite choice of polynomials now give the stated bound.
+\end{proof}
+
+\section{Attainment of the quadratic bounds}
+
+Erd\H{o}s and Straus \cite[p.~64]{ES} gave upper bounds \(n^2+4n+1,\ n^2+5n+2,\ n^2+6n+4\) for \(f(n,k)\) at \(k=3,4,5\), respectively. They suggested that equality might occur infinitely often and perhaps for almost every \(n\). At width three, Greathouse recorded the stronger bound in \cite{OEIS}. In the present indexing, put \(Q=(n+1)(n+2)\). Then \(Q-2=n(n+3)\), so \(A_3(n)\mid A_3(Q-3)\). For every \(n\ge1\) this gives \(f(n,3)\le n^2+3n-1\), strictly below the 1977 bound.
+
+For widths four and five, let \(Y=(n+2)(n+3)/2\) and \(Z=(n+3)(n+4)/2\). We have
+\[
+ Y-1=(n+1)(n+4)/2,\qquad Y-3=n(n+5)/2.
+\]
+Since \(A_4(n)=4(Y-1)Y\), the quotient \(A_4(Y-3)/A_4(n)=(Y-2)(Y+1)/4\) is integral for \(n\equiv0,1,2,3\bmod8\). For width five use \((Y-3)(Y-1)Y=(n/8)A_5(n)\) and \((Z-3)(Z-1)Z=((n+6)/8)A_5(n)\). The table gives disjoint classes on which the numerator in the middle column is divisible by eight, as one checks modulo sixteen in \(n\).
+\[
+\begin{array}{c|c|l}
+ m&8A_5(m)/A_5(n)&\text{classes of }n\\ \hline
+ Y-5& n(Y-4)(Y-2)&0,1,2,5,6\bmod8\\
+ Y-4& n(Y-2)(Y+1)&3\bmod16\ \text{or }4\bmod8\\
+ Z-4& (n+6)(Z-2)(Z+1)&7\bmod16
+\end{array}
+\]
+All these starts equal \(n^2/2+O(n)>n\) for large \(n\). Consequently equality in the 1977 quadratic upper bounds fails on sets of density at least \(1/2\) and \(7/8\) for widths four and five, respectively. Infinitely many attainments remain possible in both widths.
+
+\section*{AI disclosure}
+OpenAI's GPT-6.2 Astra carried out the mathematical research, developed and checked the arguments, and wrote this manuscript. Sunay Venkat, the author, takes full responsibility for its contents, including any errors.
+
+\begin{thebibliography}{9}
+\bibitem{BP} E. Bombieri and J. Pila, \href{https://people.maths.ox.ac.uk/pila/Ovals.pdf}{The number of integral points on arcs and ovals}, Duke Math. J. \textbf{59} (1989), 337--357.
+\bibitem{Chan} T. H. Chan, \href{https://doi.org/10.1007/s10998-025-00635-3}{The Diophantine equation \(b(b+1)(b+2)=t a(a+1)(a+2)\) and gap principle}, Period. Math. Hungar. (2025), \href{https://arxiv.org/abs/2408.01306}{arXiv:2408.01306}.
+\bibitem{CLT} S. Choi, P. C.-H. Lam and D. Tarnu, \href{https://www.sfu.ca/~schoia/paper/gap2.pdf}{Gap principle of divisibility sequences of polynomials}, J. Number Theory \textbf{223} (2021), 153--167.
+\bibitem{ES} P. Erd\H{o}s and E. G. Straus, \href{https://www.renyi.hu/~p_erdos/1977-18.pdf}{On products of consecutive integers}, in \emph{Number Theory and Algebra} (H. Zassenhaus, ed.), Academic Press, New York, 1977, 63--70.
+\bibitem{OEIS} OEIS Foundation Inc., \href{https://oeis.org/A069753}{The On-Line Encyclopedia of Integer Sequences, A069753}, formula contributed by C. R. Greathouse IV, August 13, 2024.
+\bibitem{Rad} S. Venkat, \href{https://doi.org/10.5281/zenodo.24346976}{Equal prime divisors in disjoint blocks of consecutive integers}, companion preprint, 2026, \S2.3.
+\end{thebibliography}
+\end{document}

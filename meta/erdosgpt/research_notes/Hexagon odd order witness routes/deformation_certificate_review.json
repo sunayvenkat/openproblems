@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "independent replay of saved rank certificate; no new rank/minor selection, deformation or candidate search",
+  "source_equations_and_jacobian_rows_checked": 120,
+  "null_pairings_checked": 480,
+  "independent_similarity_vectors": 4,
+  "null_independence_determinant": -2,
+  "saved_gauge_minor_dimension": 35,
+  "saved_gauge_minor_determinant": -396718580736,
+  "rank_lower_bound_from_minor": 35,
+  "rank_upper_bound_from_independent_nulls": 35,
+  "rank": 35,
+  "nullity": 4,
+  "fixed_anchor_indices": [
+    7,
+    12
+  ],
+  "collinear_triple_indices": [
+    3,
+    7,
+    12
+  ]
+}

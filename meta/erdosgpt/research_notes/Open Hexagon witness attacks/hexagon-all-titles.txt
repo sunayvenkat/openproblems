@@ -1,0 +1,999 @@
+2611.00432 Irrationality of $\chi_2(1/q)$, $\mathrm{Ti}_2(1/q)$ and $\chi_2(2/q)$
+2611.00431 Regularity criteria and an effective bound for irregular extensions of Euler triples
+2611.00406 A proof of Lusztig's connectedness conjecture in finite type
+2611.00411 A proof of Lusztig’s conjectures for extended affine Weyl groups
+2611.00293 An Upper Bound Exponent of 0.9999873 for Square-Difference-Free Sets
+2611.00262 The central charge of an arithmetic system: a seven-world framework
+2611.00430 The Sharp Exponential Constant for 6-Regular Circulant Matrices
+2611.00429 A Conjecture on the Permanent of Positive Semidefinite Matrices
+2611.00428 A √3 growth criterion for weighted reciprocal series
+2611.00427 A proof of the Hausel–Rodriguez-Villegas conjecture
+2611.00426 A proof of Brauer's $k(B)$-conjecture at the prime two
+2611.00425 Global twistor sources for analytic Einstein spacetimes
+2611.00424 An order-eleven counterexample to triangular realization of sign matrix permanents
+2611.00423 Landau's problems through ratios of $L$-functions
+2611.00422 A law of large numbers for infinitesimal characters of real reductive Lie algebras
+2611.00421 Joint marked moments and optimized zero-free half-planes for unitary Hecke L-functions
+2611.00419 Bounded Presentations and Normalization in Arithmetic Reconstruction
+2611.00418 Higher invariants of complex Hadamard matrices
+2611.00416 Convergence Criteria for Measure-Valued Population Dynamics with Mutation and Horizontal Transfer
+2611.00415 Every even integer greater than 2 is a prime plus a product of at most 18 primes
+2611.00413 Algebra-Valued Yang-Mills-Type Theories: Polynomial Obstructions and Holonomy Reductions
+2611.00412 Class-two Lie algebras and quadratic-dual current constructions
+2611.00410 Verification of the Markov Uniqueness Conjecture for the First One Trillion Markov Values: Meridians on the Markov Surface and Farey Addresses
+2611.00349 Cross-Energy of Dirichlet Partial Sums. Part 33: Optimised mollifiers and the bound $\Lambda\le0.174$ for the de Bruijn--Newman constant
+2611.00409 The Shapiro–Shapiro conjecture for ordered positive flags
+2611.00408 A proof of the scheme-theoretic Humphreys conjectures
+2611.00407 The Wasserstein cost of the Girsanov Theorem
+2611.00405 Domino insertion and cells in type B
+2611.00404 Causal prediction of rare recovery responses and the optimal scale of observation time
+2611.00403 Stability conditions on twisted derived categories I: Existence and full numerical support
+2611.00402 Automorphic realization of Langlands parameters for split groups over global function fields, III. Classical groups
+2611.00401 Fixed points of the polar projection body operator and its square
+2611.00400 Isomorphism Loci and Coherence in Equivalence Extension
+2611.00399 Automorphic realization of Langlands parameters for split groups over global function fields, II. The geometric construction
+2611.00398 Automorphic realization of Langlands parameters for split groups over global function fields, I. Arithmetic foundations and the main theorems
+2611.00397 Limit Cycles under Concave Per-Capita Growth
+2611.00396 Quadratic Strictly Positive Real Factors of Stable Transfer Functions
+2611.00395 Certified lower bounds for the first and the signed third autocorrelation constants
+2611.00394 A formal proof in Lean of the finiteness of planar five-body central configurations for all positive masses
+2611.00393 A Lean 4 formalization of the area law for three-dimensional U(1) lattice gauge theory with the Wilson action
+2611.00392 Formal Verification of a Computer-Assisted Proof in Celestial Mechanics
+2611.00391 Sorting networks on 13 inputs need at least 44 comparators
+2611.00390 The 24-cell conjecture in the all-contact case and near D4
+2611.00389 Subplanes of order 3 and maximal arcs in projective planes of order 12
+2611.00388 Which Fine-Grained Lower Bounds Survive the Refutation of 3SUM and APSP?
+2611.00387 On the minimal dimension of range-criterion counterexamples to the PPT² conjecture
+2611.00386 The PPT² conjecture holds for spin-factor maps
+2611.00385 The L¹ Poincaré constant of the Hamming cube
+2611.00383 A thrackle on n vertices has fewer than 4n/3 edges
+2611.00382 A lower bound of 0.8366 for Lebesgue's universal covering problem
+2611.00381 Lower bounds for the Beardwood–Halton–Hammersley constant
+2611.00380 The automorphism group of an extremal [72,36,16] code is trivial
+2611.00379 The Steiner ratio is at least 0.8564
+2611.00378 The number of planar central configurations of four bodies
+2611.00377 Smale's sixth problem for six bodies in the plane: finiteness of central configurations for generic masses, with a proof formalized in Lean
+2611.00376 The kissing numbers in dimensions five and seven are at most 43 and 132
+2611.00375 Local optimality of rank-47 schemes for 4×4 matrix multiplication over F2
+2611.00374 Exact sizes of networks that select the three or four largest of n elements
+2611.00373 Re-proving native_decide facts in Lean's kernel: a study of 16 public packages and a converter
+2611.00372 The rank of 4×4 matrix multiplication over F2 is at least 35
+2611.00371 Certified lower bounds on the optimal-decoding threshold of the surface code
+2611.00327 Entanglement from the Diósi–Penrose Model: An Exact Criterion, and Why It Stays Small at Any Distance
+2611.00370 Euler's 1747 conjecture on sums of integers with restricted prime factors
+2611.00369 Osterwalder–Schrader axioms for scalar QED$_3$ in the Coulomb phase
+2611.00368 Supersymmetric Analysis of a Random Band Matrix at Criticality, Volume I
+2611.00367 Supersymmetric Analysis of a Random Band Matrix at Criticality, Volume II
+2611.00362 Lusztig's Fourier matrix conjecture for finite noncrystallographic Coxeter groups
+2611.00366 Divisors of Mersenne numbers under doubling
+2611.00128 A polynomial-time algorithm to compute Theta functions of Schottky groups
+2611.00330 Explicit Weak abc Inequalities and the Discrete Obstruction to Full abc in the DIC Framework
+2611.00323 Expressiveness, Verifiability, Tractability: Toward a Computational Thermodynamics
+2611.00271 Gysin Sequences in Supergeometry
+2611.00365 The Cranston–Li–Su–Wang–Xu (2026) conjecture is true
+2611.00364 The Humphreys support conjecture
+2611.00363 Bootstrapping GAGA Theorems
+2611.00361 A unimodular continued fraction for cubic irrationals
+2611.00360 A congruence obstruction to Ibn al-Khawwām’s eleventh problem
+2611.00359 Optimal Packing of Eleven Unit Squares: The Formalized Voronoi-Cell Proof
+2611.00358 The independence number of the generalized Johnson graph $J(13,5,3)$
+2611.00357 A Fibonacci Analogue of the Fifteen Theorem
+2611.00356 Finite-length permutation modules for\\free-amalgamation structures of arbitrary arity
+2611.00355 The Maximum of $\operatorname{per}(I-A)$ in Odd Order
+2611.00354 A counterexample to the Foregger-Sinkhorn tie-point conjecture
+2611.00353 The Maximum Permanent of a Stochastic Matrix of Bounded Rank
+2611.00352 The Marcus-Minc Transform Inequality
+2611.00351 Cross-Energy of Dirichlet Partial Sums. Part 38: The energy of the Chebyshev race: an explicit unconditional floor for the prime race between the lanes $6k\pm1$
+2611.00350 Cross-Energy of Dirichlet Partial Sums. Part 37: The $6k\pm1$ race: sieve structure, Chebyshev's bias and a GRH-equivalent inequality
+2611.00348 Cross-Energy of Dirichlet Partial Sums. Part 16: How many positive directions does the Archimedean place have? A counting law with a boundary phase
+2611.00347 Cross-Energy of Dirichlet Partial Sums. Part 10: The Caceres Prime Function. A square-root damped prime weight, its exact Prime Zeta structure, and a dual spectrum of the Riemann zeros
+2611.00346 At least one of β(4), β(6), …, β(32) is irrational
+2611.00345 Some positivity properties of Riemann $\Xi$ under smoothing
+2611.00344 Exact projector-rank thresholds for state-independent contextuality
+2611.00342 On the structure of countable hyperspaces of regular subcontinua
+2611.00341 An Unconditional  Artin-Matthews Theorem For Simultaneous Primitive Roots
+2611.00340 On the local geometry of the tight 39-point code in the octonionic projective plane
+2611.00339 An effective André–Oort theorem for Shimura varieties
+2611.00337 The classic enumeration of genera of even definite lattices
+2611.00336 Irrational even beta values from powered hypergeometric kernels
+2611.00335 Classification of fixed points of the centroid body operator
+2611.00334 Unitary character moments and a zero-free half-plane for unitary Weil L-functions
+2611.00333 The exact diameter of the symmetric group 𝑆𝑛 with LRX generators
+2611.00332 Explicit bounds for odd perfect and quasiperfect numbers
+2611.00331 A proof that $\mathbb{Z}$ is Diophantine in $\mathbb{Q}$ through congruent-number twists
+2611.00329 Genuinely multipartite bound entanglement of three qubits
+2611.00328 Laurent Phenomenon Algebras on Minuscule Grassmannians and their Mirrors
+2611.00326 Marked-point modules and central nilpotents at roots of unity
+2611.00325 Sharp Ionization Bounds for Helium and Lithium
+2611.00324 Quantum-Information Probes of Collapse Dynamics in Causal Fermion Systems
+2611.00322 The Quantum Kazhdan–Lusztig Conjecture for Quantum Loop Algebras
+2611.00321 Osterwalder–Schrader axioms for scalar QED$_3$ in the Higgs phase
+2611.00320 An Elementary Proof of Fundamental Theorem of Algebra over Rationals
+2611.00318 An Explicit Lower Bound for the Proportion of Isolated Zeros of the Riemann Zeta Function
+2611.00316 Finite-preparation response under heavy-tailed catastrophes: exact amplitudes and separation from Poisson coverage
+2611.00315 A boundary limit for Suzuki's arithmetic canonical system
+2611.00314 A superlogarithmic lower bound for deterministic word separation
+2611.00313 An ergodic classification of smooth type subshifts over odd two-letter alphabets
+2611.00312 Periodic counterexamples to three conjectures on Kolakoski transforms
+2611.00311 Nonstabilization of the Predictive Boolean Lookahead Hierarchy
+2611.00310 Joint distribution of factorial units and valuations in translated intervals
+2611.00309 Borel Ruziewicz problem
+2611.00306 Smale's mean value constant (1981) exceeds 1.1559, and other miscellanea
+2611.00282 Smale's mean value constant (1981) equals 4
+2611.00283 Smale's mean value constant (1981) equals 4, and other miscellanea
+2611.00305 Cayley graphs of abelian groups and their quantum symmetries
+2611.00304 Singular perpendicular orbits and complete periodicity in rational triangles
+2611.00303 Non-perpendicular periodic orbits in mirror directions of right triangles
+2611.00302 Triangles in sets of positive upper density in the plane
+2611.00301 The Benson-Etingof-Ostrik conjecture
+2611.00300 Integral torus partition functions just above c=1 have no fixed spectral gap
+2611.00299 The Daugavet Property of Bidual Spaces
+2611.00298 The Wang Transform Inequality
+2611.00297 A linear gap for the maximal cp-rank
+2611.00296 The Maximum Diagonal Product of a Stochastic Matrix of Bounded Rank
+2611.00295 Notes on Wasserstein distance and the JT gravitational ensemble
+2611.00294 The Ultimate Matching Theorem
+2611.00292 Energy complexity and dissipation of noisy consensus
+2611.00291 Closing the identification step in the GFF limit: Uniqueness of the zero-slope six-vertex phase for −1 ≤ Δ < 1/2
+2611.00290 Stochastic Connections on Surface Bundles
+2611.00289 Positivity for Weighted Linear Laurent Phenomenon Algebras
+2611.00288 Broué's Abelian Defect Group Conjecture for 2-Blocks
+2611.00287 Higher Galois Recognition and Parameter Descent
+2611.00286 A Michael Space in the Laver model
+2611.00285 Watkins's Conjecture for Elliptic Curves with Rational Two-Torsion
+2611.00284 Positive bases and polytopes for Laurent phenomenon algebras
+2611.00281 The 51-state beeper $M_{51}$: every battle ends, and what Peano Arithmetic can prove about it
+2611.00280 COUNTABLY INFINITE-DIMENSIONAL SPACES OF CRYSTALLINE MEASURES
+2611.00279 Another proof of quantum Laurent positivity, II
+2611.00278 Twisted conjugacy in spherical Artin groups and their crystallographic quotients
+2611.00277 Smooth functions with isolated critical values and systems of fibers
+2611.00182 The Exact Second Order Term In Ramanujan's Bound For $\sigma(n)/n$
+2611.00276 Definability and Lifting in Model Subgroupoids
+2611.00275 The Schur-Siegel-Smyth trace problem: the lower bound 1.8022246
+2611.00274 Ideal generation for general reduced projective points
+2611.00273 An exact moment criterion for survival under renewed spatial catastrophes
+2611.00270 Quartic exponential matching in the unit square
+2611.00269 Sublinear-space recognition for Boolean grammars
+2611.00268 Palindromic sections in two Kolakoski phase actions
+2611.00267 Two exact frequency extrema for smooth sequences over {1,3}
+2611.00266 A Counterexample to the Subtraction-Free Conjecture for Bounded Ratios of Minors
+2611.00265 Irrationality of χ₂ and Ti₂ at units of real quadratic fields
+2611.00228 Singularity Projection in Three-Dimensional Space and the Discretization of a Continuous Interval
+2611.00260 The Cereceda (2007) conjecture holds for bipartite 2-degenerate graphs
+2611.00259 The Rising-Sea Theses: Twelve Theses on Mathematics and Machine Reasoning
+2611.00258 Smale's mean value constant (1981) exceeds 1.1559
+2611.00257 Spectral synthesis for the Báez–Duarte step space
+2611.00256 Period relations as period terms: linear independence at CM and Beta periods
+2611.00233 Prime factors of fusion-category dimensions: weak group-theoreticity, rank and decomposition
+2611.00255 The rational points of the non-split Cartan modular curve of level 121
+2611.00254 Critical edges in labelled complete graphs
+2611.00253 Shared triangular sides in pseudoline arrangements
+2611.00252 Holographic entropy inequalities without unscaled contraction proofs
+2611.00251 Nonuniqueness of site percolation on nonamenable quasi-transitive graphs
+2611.00250 No arrivals: complete periodicity and degenerate orbits in rational right triangles
+2611.00249 Propagation and Optimization of Low-Frequency Spectral Alignment in ReLU Networks on a Fixed Sample Graph
+2611.00248 R(12,12) ≥ 1661 by extending the Mathon–Shearer coloring
+2611.00246 Second moments of pattern counts in dual Melas codewords
+2611.00245 Seven Research Directions in Differential Geometry and Differential Topology Enabled by AI
+2611.00244 On the Hodge, Tate, and standard conjectures for abelian varieties
+2611.00243 Non-computable derivatives of the fractional-part autocorrelation
+2611.00241 Autocorrelation Phase Lattices on Cyclic Groups: Unit Supports, 2pq Orbit Profiles, and Binary Reconstruction
+2611.00240 A Parity Theorem for Reverse-Complement-Invariant Minimum Decycling Sets in q-ary de Bruijn Graphs
+2611.00239 Another proof of Laurent positivity for skew-symmetric quantum cluster algebras
+2611.00238 Another Proof of Laurent Positivity for Generalized Cluster Algebras
+2611.00237 The Grothendieckian Programme: An Overview — Seven Open Works on Mathematics and Machine Reasoning
+2611.00236 Sharp thresholds for five-colour cube assemblies
+2611.00235 Decomposable disjoint-union circuits for primitive words
+2611.00234 Torsion of elliptic curves over number fields of degree $10$
+2611.00232 A proof of a conjecture of Cazenave on graph eigenvalues
+2611.00231 Rational points on the non-split Cartan modular curve of level $121$
+2611.00230 Nonexistence of DSRGs with ten parameter sets: the rank of A − θI versus a submatrix prescribed at a vertex
+2611.00229 Actual images and local fibers in the second commutator layer
+2611.00227 An analytic lower bound for the cubic-lattice dimer constant
+2611.00226 A family of finite dimensional Hopf algebras over $\mathbb{C}$ with varying algebra structure
+2611.00225 Spectrally Simple Spectra without Irreducible Nonnegative Realizations
+2611.00224 A Zariski-Open Family of Proper Septic Polynomials with Full Traceless Images
+2611.00223 Images of Multilinear Polynomials with a Standard-Polynomial Unit Specialization
+2611.00221 On Fourier and Hadamard matrices of prime order
+2611.00220 The Mesirov-Sweet property over F_2 up to degree 33, with two quotients of degree two up to degree 28
+2611.00219 Monomial Immanants of Totally Nonnegative Matrices
+2611.00218 A LOWER BOUND FOR THE FILLING AREA OF THE CIRCLE
+2611.00217 The Logical Anatomy of Optimization: Reverse Mathematics, Proof Mining, and the Price of Convergence
+2611.00216 Almost all $k$-Markov numbers are unique
+2611.00215 Monotonicity of Erdős sums
+2611.00214 Haagerup symmetry in a rank-six lattice conformal field theory
+2611.00213 The necklace of a rational right triangle: exact counting and complete periodicity
+2611.00212 Consecutive Divisors of Sums of Fibonacci Polynomials: a Luca–Marques Analogue in Finite-Field Polynomial Rings
+2611.00211 Making the coprimality convention explicit in a mean value theorem of Halupczok for the ternary Goldbach problem
+2611.00210 Lusztig's sharp bound for Hecke algebras
+2611.00209 Improved scaling in the metric cotype inequality
+2611.00208 The 57 Grothendieckian Problems: Open Problems for Mathematics and Machine Reasoning from the Grothendieckian Programme
+2611.00207 Pretorsion theories and image-closed subcategories
+2611.00206 The L’vov–Kaplansky Conjecture for Matrices of Sufficiently Large Order
+2611.00205 Lusztig's conjectures for \(B_n\), \(\widetilde B_n\), and \(\widetilde C_n\)
+2611.00203 Odd/Odd Records for a Relative Approximation Error: Three Quadratic Classifications and an Exact Certificate
+2611.00202 Subrings of $\mathbb{Z}^n$ of prime-power index and modular forms
+2611.00201 The Kopotun Subpermanent Transform Inequality
+2611.00200 Formalizing the interpolation lemma of the openai/math Landau–Siegel paper and substituting it into a Comparator-accepted proof
+2611.00199 An affine criterion for a classical four-point family
+2611.00198 Complex and real counterexamples to an inequality arising from Drury's conjecture
+2611.00197 A Dittert-like inequality for homogeneous stable polynomials
+2611.00196 An Optimal Deterministic Adversary for Sorting
+2611.00195 The L’vov–Kaplansky conjecture in degrees three and four over arbitrary fields
+2611.00194 The singular-support characterization of Lusztig sheaves
+2611.00187 An explicit counterexample of degree 29440 to Smale's mean value problem with constant one
+2611.00192 Self-injective dimensions under stable equivalences of Morita type
+2611.00204 Counterexamples in positive characteristics
+2611.00191 The orphan theorem: degenerate perpendicular orbits in rational right triangles
+2611.00190 Positivity of Canonical Basis Multiplication in Modified Quantum Groups
+2611.00189 The tangent line at a marked point on $M_{0,n}/\mathfrak S_{n-1}$, after a table of Grothendieck
+2611.00188 A bigon-free dichotomy for pseudoline arrangements, after a note of Grothendieck
+2611.00186 Counterexamples to Source–Sink Recursions for Denominator Vectors
+2611.00185 Singleton Dominance Regions in Affine Cluster Algebras
+2611.00184 The L’vov–Kaplansky Conjecture for Standard Polynomials
+2611.00183 Globally periodic rational difference equations of arbitrary order
+2611.00181 Height-bounded mutation to acyclic quivers on four vertices
+2611.00180 Complexity of Mutation-Acyclicity and Matrix Mutation Equivalence
+2611.00179 The Lu–Wenzel Conjecture
+2611.00178 A certified exponent of 0.48758 for worst-case Subset Sum, and limits of the alias–checksum analysis
+2611.00176 Four-cycle supersaturation and polarity stability at $q^2+q$ vertices
+2611.00175 The Hawking-Page transition at weak coupling
+2611.00137 Disproof of Xi’s conjecture on the representation dimension of idempotent corners
+2611.00174 The spinless modular bootstrap at large central charge
+2611.00173 The L'vov--Kaplansky conjecture for multilinear polynomials of degrees four to six
+2611.00172 Degree Transport and a Smaller Cubic Coefficient for Reset Thresholds
+2611.00171 Four exponentials at CM and Beta periods
+2611.00170 A Lean formalization of Waldschmidt's subgroup theorem with period term for groups with elliptic factors
+2611.00169 Foregger's Conjecture on Minimum Permanents of Nearly Decomposable Doubly Stochastic Matrices
+2611.00168 HOLOMORPHIC SECTIONAL CURVATURE OF FLAG MANIFOLDS VIA KÄHLER REDUCTION
+2611.00167 On a counting conjecture for binary rich words
+2611.00166 The constant Steiner kernel is not optimal at large girth
+2611.00165 Anomalous regularization of passive scalars up to the Obukhov-Corrsin exponent
+2611.00164 The Haagerup center at central charge eight via conformal nets
+2611.00163 Decidability of Mutation-Acyclicity
+2611.00162 Schmeisser’s Conjecture in Large Degree
+2611.00161 The four-dimensional Hessian conjecture for potentials of degree at most five
+2611.00136 Normal Cone Is All You Need: Unsoftened Symplectic Integration Of The Newtonian N-Body Problem Across Collisions In Finite Steps
+2611.00160 Irrational even beta values in shifted intervals
+2611.00159 Saouter's primality criterion in Lean, a ladder constant, and a 25 rung route to odd Goldbach up to $10^{20}$
+2611.00158 Undecidability of Quiver Mutation Equivalence
+2611.00157 An explicit prime gap under the Riemann hypothesis, formalized in Lean with its prime power input made elementary
+2611.00156 Equivalence of the Four-Variable Hessian and Planar Jacobian Conjectures
+2611.00155 Quartic Fekete points on every real simplex
+2611.00154 Sheil-Small's (1974) covering problem has a positive answer
+2611.00153 EVERY CLOSED SMOOTH \(n\)-MANIFOLD EMBEDS     ISOMETRICALLY IN \(\mathbb{R}^{\,n(n+1)/2+28}\)
+2611.00152 Proof-Carrying Modernization: LLM Translations of COBOL Batch Programs, Each Proved Against the Original in Lean
+2611.00151 Contracting a pendant edge can increase the mean subtree order
+2611.00150 Era statistics for the vacuum Bianchi IX flow
+2611.00149 What the ETH refutations do not give: barriers for the counting engines, with machine-checked lemmas
+2611.00147 Bures Geometry of Projection States
+2611.00146 Formalization of Robust Strictly Positive Real Synthesis for Fourth-Order Interval Polynomial Families
+2611.00145 Degeneracy and the level-one Maass spectrum: a measured verdict on arithmetic quantum chaos
+2611.00143 Non-Uniqueness of Leray-Hopf Solutions to the Unforced Three-Dimensional Navier-Stokes Equations
+2611.00142 Origin-Centered Mobius Circles, Bernoulli Lemniscates, and Beta–Gamma Dyadic Pairings of the Riemann Zeta Function on the Critical Line
+2611.00140 Vertex splitting, global rigidity and nondegenerate equilibrium stresses
+2611.00139 Explicit lower bounds for the number of irrational even beta values
+2611.00138 A modular theory of contractive projections on Banach spaces with applications to noncommutative $\mathrm{L}^p$-spaces
+2611.00135 Deterministic Polynomial-Time Factorization over Finite Fields
+2611.00134 The four-dimensional Hessian conjecture for quintic potentials with a ternary cone top
+2611.00079 Regular complex Hadamard matrices of order 7,8
+2611.00133 The Price of Bayes-Optimal In-Context Learning
+2611.00132 Fast Attention after SETH: The Exact Exponent and the Hypotheses Behind It
+2611.00131 Disproof of minimum CAD existence for algebraic sets in dimensions \(n\ge4\)
+2611.00130 Cumulative Prime Sums and Riemann Zeros: A fine grid, its ripple, and a family of prime races
+2611.00127 A Sixth-Order Hurwitz Interval Polynomial Family Without Degree-Five Weak Strictly Positive Real Numerator
+2611.00126 Exact Intervals and Arithmetic Structure in Fuchs' Extremal Problem
+2611.00125 Grothendieck Montpellier. Énoncés des lectures modernisées démontrés.
+2611.00124 Finite Field Grothendieck Inequality, Finite Field Johnson-Lindenstrauss Flattening and Finite Field Bourgain-Tzafriri Restricted Invertibility Problems
+2611.00123 A projective twistor correspondence for local analytic Einstein germs
+2611.00122 Acyclic Networks: Causal Comparisons, Convex Minors, and Gauge Descent
+2611.00121 Supremum estimates for $\bar\partial$ on bounded convex domains in $\mathbb{C}^2$
+2611.00120 Points of prime order on elliptic curves over number fields of degree $9$ to $22$
+2611.00119 The L'vov–Kaplansky conjecture for polynomials of degree four
+2611.00118 A new proof of van der Waerden's inequality, and beyond
+2611.00117 The generalized Lax conjecture holds for mixed determinants
+2611.00116 The parity of the prime-counting function in time $x^{o(1)}$
+2611.00115 Class numbers, square roots and quadratic non-residues in time $2^{O(n/\sqrt{\log n})}$, assuming the new #SAT algorithms
+2611.00114 Universal Modules, Natural Pairings, and Weighted Isometries for Noncommutative $L^p$-Spaces
+2611.00112 Three-Relator Universal Group, Four-Relator Adian–Rabin Family, and Unrecognizability of $\#^2(S^2\times S^2)$
+2611.00109 Voblint: End-to-End Soundness of a Context-Sensitive Goblint-Style Analyzer in Isabelle/HOL
+2611.00108 TRANSCENDENCE OF THE 3x+ 1 CONJUGACY MAP ON STURMIAN WORDS
+2611.00107 Terminal Symplectic Singularities for Parabolic Base Affine Spaces
+2611.00106 An improved upper bound on the number of representations of an integer as a binomial coefficient
+2611.00105 THE CRITICAL CAPACITY OF THE HOPFIELD MODEL
+2611.00102 Hadamard difference sets in groups with a cyclic odd quotient
+2611.00101 The Hankel determinants of the Baum-Sweet sequence are 2-automatic
+2610.00681 Three Axes of Collatz Dynamics: 2-adic Measures, the Dimension Spectrum of Inverse Trees, and Critical Exponents of Density Propagation
+2611.00093 Noncommutative von Neumann-Riesz and von Neumann-Riesz-Lorch Mean Ergodic Theorems
+2611.00085 The Discriminant Structure of Frey Curve Isogeny Classes: Crater–Peak Duality, the Volcano Law, and a Mass Criterion
+2611.00059 Derivatives of Hardy's function at close pairs of zeros and an exact unitary constant $\pi^2/15$
+2611.00097 Nonconstant Congruence Speeds of Integer Tetration in Non-Squarefree Radices
+2611.00096 Fully ordinary subfamilies and the Fontaine--Mazur conjecture in the residually reducible mixed case
+2611.00095 A composite modulus and Frobenius digits in the Heilbronn triangle construction
+2611.00094 Classical Extensions and Strongly Positive Realizations of Decoherent History Probabilities
+2611.00092 REAL ZEROS OF L-FUNCTION DERIVATIVES: DENSITY-ONE ASYMPTOTICS IN ARITHMETIC FAMILIES
+2611.00091 Every $C_4$-free graph on $49$ vertices has a vertex of degree at most $6$: an independent verification
+2611.00090 Exact amplitudes of sparse quantum circuits in subexponential time, assuming the new #SAT algorithms
+2611.00089 Inertia and Elementary Theories of Hermitian Nilpotent Operators
+2611.00088 Counting Eulerian circuits in subexponential time, assuming the new #SAT algorithms
+2611.00087 Uniform irreducibility and Galois groups of generalized Laguerre polynomials
+2611.00086 Class Numbers of Imaginary Quadratic Orders in the Polynomial Hierarchy
+2611.00082 Selected character moments, zero-free half-planes for Hecke L-functions over number fields, and Quasi-Riemann Hypothesis
+2611.00081 Nonpolynomial Hall numbers for tame and wild algebras
+2611.00080 Landau--Siegel zeros over varying number fields
+2611.00078 GRAM OBSERVATIONS AND THETA-SERIES RECONSTRUCTION OF EUCLIDEAN LATTICES
+2611.00077 A congruence modulo p^2 for the p-th coefficient of e(1-z)^((1-z)/z)
+2611.00076 The exact multiplicity of the Wilson supercongruence in F_q[t]
+2611.00074 The p-adic valuations of the coefficients in Yang's expansion of (1+1/x)^x
+2611.00073 Torsion of elliptic curves over number fields of degree $6$, $7$, $8$ and $9$
+2611.00072 A sharper Type I/II estimate for primes in arithmetic progressions to smooth moduli, and H_m << e^{3.8043 m}
+2611.00071 Serre modularity over real quadratic fields
+2611.00070 Three-colour cuboids from four-colour cubes
+2611.00069 Turán's pure power sum problem: certified bounds for finite $n$ and $\limsup R_n\le 0.68637$
+2611.00068 Arcs of Π(1+z^p): prime races, the Gaussian core, Dirichlet L-functions and a certified solver for Subset Sum
+2611.00067 On the Fontaine--Mazur conjecture for $2$-adic representations
+2611.00066 Off-Diagonal Commonality of a Shorter Even Cycle and a Longer Odd Cycle
+2611.00065 Computer-assisted bounds 0.556921 <= p_c <= 0.6463 for site percolation on the square lattice
+2611.00064 Intuitionistic Compression and Optimal Verification Trees
+2611.00063 A certified lower bound for the essential minimum of the Zhang-Zagier height
+2611.00062 Cartan determinants for almost laura, quasi-laura, semilinear clannish and piecewise Bäckström algebras
+2611.00061 Kernel Dimension of the Z/2 Connection Laplacian on a Finite Simple Graph (A Formalisation in Lean 4 / Mathlib v4.11.0)
+2611.00060 Three-machine unit-job scheduling in time O((L+2)^276)
+2611.00058 Two improved lower bounds for the 2-adic valuation of the constant of the Prouhet-Tarry-Escott problem
+2611.00057 The 2-adic valuation of the constant for symmetric ideal Prouhet-Tarry-Escott solutions
+2611.00056 Log-concavity in the Newton basis and support of rank-two scattering coefficients
+2611.00055 Ulam Metric \(k\)-Center in Parameterized Linear Time
+2611.00054 The Exact One-Half Threshold for Arbitrary-Capacity Bottleneck Multiple Subset Sum
+2611.00053 Universal-Clique Amplification and Hardness of Assignment-Optimal Edge Clique Covers
+2611.00052 Stationary diffusion on nonnegatively curved graphs
+2611.00051 Least-Atom Extremizers for Resampling Noise
+2611.00049 Nested Squares and Distinct-Prime Goldbach Partitions
+2611.00047 Energy Solutions and Harnack Estimates for Nonlocal Drift–Diffusion
+2611.00046 Non-Archimedean Riesz-Frechet Representation
+2611.00045 Torus fibrations on $3$-dimensional manifolds which are smooth functions with finitely many critical values and stable fold maps
+2611.00044 Linear independence of even Dirichlet beta values
+2611.00043 The Siriaisa Algorithm for Minimum Independent Dominating Set
+2611.00042 Soluble subgroup pairs in symmetric and alternating groups
+2611.00041 A Bound Helium Dianion Does Not Exist
+2611.00040 Recycled roots under reduction and descent in the Casas-Alvero problem
+2611.00039 Exact diameter of the symmetric group with LX generators
+2611.00038 Column rigidity in noncommutative $\L^1$-spaces and completely isometric embeddings of Hilbertian operator spaces
+2611.00035 Hecke eigenvalues in level 1 modulo powers of 2 and 3: Hatada's question (1981) and the Coleman-Stein conjecture
+2611.00034 Haagerup symmetries of the $E_8$ theory and conformal nets at central charge eight
+2611.00033 On Bounds for Reciprocal Sums and Residues in Collatz Orbits, and Their Consequences
+2611.00032 The Hankel determinants of an automatic sequence need not be automatic
+2611.00031 The binary Collatz dynamics of the trinomials x^n+x+1: an independent proof of two conjectures of Gallardo and Rahavandrainy
+2611.00030 On the largest irreducible factor of an odd perfect polynomial over $\mathbb{F}_2$
+2611.00029 The inverse problem for the number of connected induced subgraphs
+2611.00028 Hilton’s conjecture on cycle multiplicities
+2611.00027 Powers of a Prime in the Image of Summatory Valuation Functions
+2611.00026 Iterating the Gupta–Ndiaye–Norin–Wei method: a computer-verified bound $R(k)\le 3.7698^{k+o(k)}$
+2611.00025 The invariant $c_M$ of Gallardo and Rahavandrainy at Mersenne prime exponents, and the case $p=7$
+2611.00024 Modular Dvoretzky, Type-Cotype, Khinchin-Kahane and Grothendieck Inequality Problems
+2611.00023 PARAMETER MONOTONICITY FOR GENERALIZED k-MARKOV NUMBERS
+2611.00022 DEEP LOCI OF DOUBLE BOTT–SAMELSON VARIETIES
+2611.00021 The dodecahedron web and its instanton homology
+2610.00678 Geometric Computation: Twin Helices and the Algebra of Flow
+2610.00712 Asymptotic closed forms for the Faltings height of Fermat Jacobians and the spectrum of logarithmic derivatives of L-functions
+2610.00691 Arithmetic Dynamics as the Seventh World: The Law of Forgetting for z^2+c
+2610.00687 The Law of Forgetting in Moments of Sato-Tate Measures: Invariant Tensors, Maximal Tori, and the Rank Law
+2610.00676 Existence of SRB measures for some Rössler systems
+2611.00019 Minimal recurrences for binomial power sums
+2611.00017 Gersten injectivity and Morel's purity conjecture
+2611.00016 The ten minimum universal sets of MacMahon cubes
+2611.00015 Positive polytopes and the full Fock–Goncharov conjecture
+2611.00014 The Möbius pseudodistance of the annulus and an improved lower bound for Korenblum's constant
+2611.00013 Projected stated (SL_n)-skein algebras and the Huang–Wang conjectures
+2611.00012 A certified upper bound for the distortion of the trefoil knot
+2611.00011 Improved and sharp bounds for illumination
+2611.00010 Illumination of complex 1-unconditional convex bodies
+2611.00009 On Problem 5 of Vitorino and Vukusic: $\sup_{k\ge 0} B(2^k\alpha)\ge 12$
+2611.00008 Certified ropelength bounds for torus knots and the tight knot constant
+2611.00007 Illumination of several families of complex convex bodies
+2611.00006 Equality of the Mirković–Vilonen and theta bases
+2611.00005 Coincidences of $q$-analogues of Markoff numbers outside the known families: an answer to a question of Labbé, Lapointe and Steiner
+2611.00004 A Sublinear Treewidth Exponent for Binary Constraint Satisfaction
+2611.00003 Noncommutative Cauchy Bound and Noncommutative Montel Bound for Roots of Polynomials
+2611.00002 Rational limits in Markov–Euclid asymptotics
+2611.00001 On the maximality conjecture for quantum permutation groups
+2610.00735 On a Family of Counterexamples to Richard Guy's Mex Sequence Problem
+2610.00734 Density coexistence for hard spheres with a long-range attractive pair interaction
+2610.00733 Haagerup vertex operator algebras at central charge eight
+2610.00732 Wigner–Yanase–Dyson Metrics Have Monotone Curvature
+2610.00731 A sharp Brégman–Minc bound for permanents
+2610.00730 The Macdonald $(q,t)$-permanent II: Probability laws and their regions of validity
+2610.00729 The Macdonald $(q,t)$-permanent I: Algebra and positivity
+2610.00728 Weak positivity of Schur forms under decomposable curvature
+2610.00727 A Koteljanskii inequality for permanents
+2610.00726 The $p$-Bures–Wasserstein distance via $3\times3$ block matrices (with application to $p$-Bures–Wasserstein barycenters)
+2610.00725 On majorization inequalities for normalized Jack and Macdonald polynomials
+2610.00724 The $q$-Foulkes problem III: On Foulkes' conjecture with a graded inner factor
+2610.00723 The $q$-Foulkes problem II: Schur positivity with high probability
+2610.00722 The $q$-Foulkes problem I: A fusion inequality for Macdonald plethysms
+2610.00721 Sharp order-four sign regularity of a Jacobi theta kernel
+2610.00720 Monotonicity of Turán-ratios of symmetric polynomials
+2610.00719 Lower bounds for the quantum permanent
+2610.00718 Beyond Small Balls: A Determinant Inequality for Functions of Matrix Gaussian Series
+2610.00717 A Proof of Petz's Conjecture on the Scalar Curvature of the Kubo–Mori Metric
+2610.00716 A 7/8 zero-free half-plane for angular Hecke L-functions over the Eisenstein field
+2610.00715 Density functionals for the Pauli-Fierz Hamiltonian
+2610.00714 Every real primitive Dirichlet L-function has de Bruijn–Newman constant at most 9/32: a kernel-checked proof in Lean 4
+2610.00713 Claw-free perfect graphs are chromatic-choosable.
+2610.00711 An Improved Subexponential Bound for Deterministic Integer Factorization
+2610.00709 Upper bounds for the Chvátal–Sankoff constants $\gamma_k$, $k\ge3$
+2610.00708 A closed-form bound for linear forms in three $p$-adic logarithms of rational numbers
+2610.00707 The exponent of $p$ in $x^{p-1}-1$: Yamada's constant 283 lowered to 69
+2610.00706 A kit for linear forms in three $p$-adic logarithms
+2610.00705 Riordan lattice paths counted by area
+2610.00704 An optimal multiplicity estimate for interpolation determinants in three logarithms
+2610.00703 The Esperanza Algorithm for Maximum Independent Set
+2610.00702 Robin's Inequality at Colossally Abundant Numbers and Nicolas' Inequality at Their Largest Prime Factor
+2610.00701 The Shared Randomness Cost of Optimal One Use Loop Communication
+2610.00700 Shared Randomness and Normalization in One-Use Loop Communication
+2610.00699 Cyclic reductions of elliptic curves at a positive proportion of primes
+2610.00698 Noncommutative Lagrange-Fujiwara, Carmichael-Mason and Kuniyeda Bounds for Roots of Polynomials
+2610.00697 Deterministic Polynomial-Time Primality Testing with a Single Binomial Congruence
+2610.00696 A contact and coefficient correction for Korenblum's constant
+2610.00695 A trace upper-bound certificate with classical auxiliaries on an adaptive density
+2610.00694 Derivative controls and Boolean completion in the relevant-variable recurrence
+2610.00693 An exact computer-assisted certificate for R(5,6)≤84
+2610.00692 The partition exponent in the graded pieces of the Claude 3-SAT algorithm is optimal for pieces of that shape
+2610.00690 Isometric embeddings of parallelizable and stably parallelizable Riemannian manifolds
+2610.00688 The Riemann hypothesis as a margin: a two-sided criterion verified to 2*10^29, the fourth-moment anatomy of Mobius cancellation, and one constant seen from every side
+2610.00686 Uniformizability of elementary Anderson $t$-motives of dimension $2$
+2610.00685 Ultrametric Bourgain-Figiel-Milman, Enflo Type and Mendel-Naor Cotype Problems
+2610.00684 Curvature-Induced Killing at Stochastic Algebraic Folds
+2610.00682 Arithmetic Expression Spaces: Expansion and Motion, Eikonal Equation, Horocycle Pullbacks, Commutativization, Contact Structure, and Tearing
+2610.00680 Closed three-manifolds as hypersurfaces of Euclidean fourspace: compactness, the homogeneous geometries, and total absolute curvature
+2610.00677 Local independent sets and colourings of triangle-free graphs
+2610.00675 Smallest Gaps between Eigenvalues of Wigner Matrices without Smoothness Assumptions
+2610.00674 Finite Alphabet Communication with Noisy Forward Memory in a Normalized Loop
+2610.00673 Small-index subsequences in finite cyclic groups
+2610.00672 Counting Hamiltonian cycles in sparse graphs in subexponential time, assuming the new #SAT algorithms
+2610.00671 Improved basis-change transformations for $2 \times 2$ matrix multiplication
+2610.00670 Nonunimodal Laurent coefficients of cluster monomials
+2610.00669 The covering number C(13,7,4) is 30: A classification-assisted exact proof
+2610.00668 Counterexamples to log-concavity of cluster monomials and theta structure constants
+2610.00667 First-order phase transition in Onsager's model of hard rods in $\mathbb R^3$
+2610.00665 A Linear In Rank Bound For Integral Arithmetic Progressions On Elliptic Curves
+2610.00664 Low-discrepancy quasi-uniform digital sequences in every dimension
+2610.00663 Maximal Independent Sets in Long Graph Subdivisions
+2610.00661 Cross-Energy of Dirichlet Partial Sums. Part 11: A two-sided criterion for the Riemann hypothesis from weighted prime sums, verified up to $2\cdot10^{29}$
+2610.00660 Computing Jacobsthal’s Function on Primorials: Exact Values and Constructive Bounds
+2610.00662 Integral crystalline Tate classes of codimension two at supersingular points of Mumford's fourfolds
+2610.00625 A true theorem Lean can state but can never verify
+2610.00658 Riemannian three-manifolds as hypersurfaces of Euclidean four-space: the realizability operator, its symbol, and its linearisation at the round sphere
+2610.00659 Nonpathological extensions of $F_\sigma$ ideals and fractional coloring
+2610.00651 Power-Kernel Fluctuations, the Lambert W Subpolynomial Source, and a Local CRT Conditional Law
+2610.00655 An improved zero-free half-plane for Hecke L-functions over number fields and Quasi-Riemann Hypothesis
+2610.00630 A lattice-theoretic approach to the abc conjecture: Weighted arithmetic derivatives, a master inequality, and the structure of the residual family
+2610.00646 An Integral-Structure Inflation in the Hull Operation of IUT Corollary 3.12
+2610.00654 Collision Geometry and Holonomy of Finite Blaschke Model Spaces
+2610.00653 Non-Archimedean John, Non-Archimedean Dvoretzky-Milman, Non-Archimedean Type-Cotype and Non-Archimedean Kwapien Problems
+2610.00652 Polynomial parametrization of quadratic Diophantine equations: decision and construction
+2610.00650 Symmetric Volume Descent from U4 and a Four-Dimensional Lower Bound
+2610.00649 A bridge between analysis on local fields and quantum groups: the noncompact case
+2610.00648 A bridge between analysis on local fields and quantum groups: the compact case
+2610.00645 Algebraicity of rank-two scattering wall functions
+2610.00644 Three cubic trinomial series for $1/\pi$
+2610.00643 Davenport constants with growing binary rank
+2610.00642 Near-Null Limits and Contact Distributions for Maxwell Composite Operators
+2610.00640 Laurent and g-vector counterexamples for quivers with homotopies
+2610.00639 Asymptotic growth of rank-two scattering coefficients in the Badlands
+2610.00638 Infinite divisibility of hitting times for symmetric stable processes
+2610.00636 Associated Varieties of Finite-Group Orbifolds
+2610.00635 A Boolean Lévy group with a free nonsingular action
+2610.00634 A lower bound for the sixth moment of the Riemann zeta function
+2610.00629 Analytic symmetric floating bodies
+2610.00628 Weak amenability and Cowling’s conjecture for almost connected groups
+2610.00627 Universal Support Theorems for Resilient Coverage
+2610.00624 A Spectral Blakley–Roy Inequality for Nonnegative Matrices
+2610.00623 On Lin's Arithmetic–Geometric Means Conjecture for Singular Values
+2610.00622 A Proof of McLeod's 1959 Conjecture on Complete Homogeneous Symmetric Ratios
+2610.00621 Counterexamples to Hironaka's Characteristic-$p$ Resolution: A Report On Queries to Frontier Agents
+2610.00620 Positive definite functions of noncommuting contractions, Hua-Bellman matrices, and a new distance metric
+2610.00631 Automated Conjecturing: Generation, Selection and Evaluation
+2610.00619 Universal test rings for rational Gersten injectivity
+2610.00618 From Döblin to Aleksandrov
+2610.00617 Natural Cohomology of General Steiner Bundles
+2610.00616 Binary Reconstruction from the Fourth Deck: Torsion Phases, Local Gluing, and Sign Extinction
+2610.00615 Factorial denominators of rank-two scattering coefficients
+2610.00614 The Mirković–Vilonen basis and cluster pointedness
+2610.00613 What Does the Refutation of the Exponential Time Hypothesis Mean for Learning Theory?
+2610.00612 Equality of the Jellium and the Uniform Electron Gas Energies
+2610.00611 Continuity, Testing Regions and Fragility of Quantum Channel Divergences
+2610.00610 Dynamics of the spherical Sherrington–Kirkpatrick model, Part II: Mixing profiles and critical dynamics
+2610.00609 Dynamics of the spherical Sherrington–Kirkpatrick model, Part I: Foundations and tools
+2610.00608 Existence of the $q$-Colorability Threshold for Sparse Random Graphs
+2610.00607 A computer-assisted proof of the four-uniform Erdős matching conjecture
+2610.00606 FINITE LENGTH DATA DO NOT UNIVERSALLY DETERMINE FLAT THREE-TORI EXPLICIT CONSTRUCTIONS, PROOFS, AND A CAUTION FOR COSMIC TOPOLOGY
+2610.00604 The Euclidean algorithm is not optimal among uniform processes
+2610.00603 Biperfectness of the theta basis of a maximal unipotent subgroup
+2610.00602 Tsallis Metrics on Density Matrices via the S-Divergence
+2610.00601 Collision Systems, with Applications to Geodesic Networks and Point Billiards
+2610.00600 Deterministic Factoring in Time $N^{o(1)}$
+2610.00599 A logarithmic error term for subset sums of zero-sum-free sets
+2610.00594 Subexponential Weighted Counting and Exact Optimisation
+2610.00593 Stability and Convergence of a Regularized Immersed Boundary Method under Dynamic Cartesian Refinement. Part III: Fluid-Driven Rigid-Body Motion
+2610.00592 Stability and Convergence of a Regularized Immersed Boundary Method under Dynamic Cartesian Refinement. Part II: General Prescribed Motion
+2610.00591 Integrality of iterated averages and pointwise prime powers
+2610.00589 Nonconstant congruence speeds of integer tetration: period spectra, prime bases, explicit bounds, and densities
+2610.00590 The sharp iid Berry–Esseen inequality: Analytic reductions and exact certificate proof
+2610.00595 Metric, Schauder and Operator-Valued Frames
+2610.00583 On the scope of computability and formal axiomatic systems
+2610.00598 Do Self-Improving Coding Agents Beat Textbook Baselines? Evidence from a Darwin Gödel Machine Port and Two Published Systems
+2610.00597 Serre’s conjecture on the Artin character for a regular local ring
+2610.00588 Hankel determinants and the length of finite Pierce expansions
+2610.00584 On some positivity properties of the Riemann $\Xi$ function
+2610.00587 Lefschetz coefficients of quantum theta functions
+2610.00586 Infinitely many elliptic curves with torsion $\mathbb{Z}/2\mathbb{Z}\times\mathbb{Z}/4\mathbb{Z}$ and rank at least six
+2610.00571 Thakur's Conjectures in Function Field Arithmetic: A Report On Queries to Frontier Agents
+2610.00580 The Generalized Vanishing Conjecture: The Two-Variable Theorem and the First Failing Dimension
+2610.00579 Analytic q-inequalities and a proof of Bergeron's conjecture
+2610.00578 Sun's supercongruence for an Apéry-like sequence
+2610.00574 On counting satisfying assignments via polynomial separation
+2610.00573 Periodic Forcing, Echo Constraints and the Non-Periodicity of the Rule 30 Centre Column: Reductions, Structural Lemmas, Certified Computations and Barriers
+2610.00572 Some exposition of “The Exponential Time Hypothesis Is False”
+2610.00565 The maximum Laplacian ratio of a tree: a complete answer to a question of Brualdi and Goldwasser, kernel-checked in Lean
+2610.00582 Stability and Convergence of a Regularized Immersed Boundary Method under Dynamic Cartesian Refinement. Part I: Fixed Geometry
+2610.00581 A Uniform Calculation of Weight-Preserving Infinitesimal Braid Deformations in Type D
+2610.00576 Improved Cauchy-Schwarz-Kaplansky Inequality
+2610.00577 A $2^{o(n)}$ Time Algorithm for 3-SAT
+2610.00570 A continuum whose hyperspace of regular subcontinua is homeomorphic to the irrationals
+2610.00569 Polynomial parametrizations for two classes of Diophantine equations
+2610.00575 The Unbalanced Group Theorem
+2610.00568 A proof Gauss might have found
+2610.00567 The regular pentagonal system and the Smith--Ward problem
+2610.00561 Volume Computation and Comparison for Four-Dimensional Bodies of Constant Width
+2610.00547 Functional van Lint-Seidel Relative and Gerzon Universal Bounds
+2610.00564 Proving Conjectures of Ashoke Sen: F-Theory Limits, Small Black Holes and Dyon Indices
+2610.00557 Gibbs Approximation from Coarse-Graining of Finite Systems
+2610.00551 Uniqueness of four-body convex central configurations for all masses
+2610.00559 Finite Truncated Lattice-Length Data on Three-Dimensional Flat Tori
+2610.00566 Deformations of Deligne's S_t
+2610.00563 Explicit Finite $p$-Group Counterexamples to the Amit--Ashurst Conjecture
+2610.00556 Risk Aversion and Information in Robust Contracting
+2610.00560 A lower explicit threshold for Chen's theorem under GRH
+2610.00550 Smale's sixth problem for five bodies in the plane, with a proof formalized in Lean
+2610.00562 Edge multiset dimension of subdivided complete graphs
+2610.00555 The operator Hilbert space $\mathrm{OH}$ embeds completely isometrically into a noncommutative $\mathrm{L}^1$-space
+2610.00544 The Height-Conductor Ratio on Curve Towers: Closed Forms for the Fermat Tower, the One-Third Barrier, and the Attainable Set
+2610.00548 The rank of 3×3 matrix multiplication over F2 is 23
+2610.00558 Uniform sheafy Tate rings that are not stably uniform
+2610.00552 Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling
+2610.00549 Sorting networks on 13 inputs need 45 comparators
+2610.00546 ALL FINITE CARDINALITIES OF THE HYPERSPACE OF REGULAR SUBCONTINUA
+2610.00545 The missing Lin(ni)k
+2610.00543 Recurrent tubes and connectedness-preserving bijections of Euclidean spaces
+2610.00542 Goldbach numbers in intervals of length $4.45 \log^2 x$ under the Riemann Hypothesis
+2610.00541 Maximal Sublattices of Convex Geometries with Unbounded Complement Minima
+2610.00540 A note of the Gorenstein symmetry conjecture (II)
+2610.00539 A note of the Gorenstein symmetry conjecture (I)
+2610.00538 Nonlinear Wave Limits of Reversible Finite-State Cellular Automata
+2610.00537 A note of the Cartan determinant conjecture
+2610.00536 Illumination of complex convex bodies
+2610.00535 Coefficient Dynamics and Consecutive Toeplitz Minors for the de Bruijn–Newman Famil
+2610.00534 The maximum cardinality of a planar seven-distance set
+2610.00533 Complete planar arcs over nonsquare binary fields
+2610.00532 Forced $3$-adic anomalies of $S_3$ cubic fields
+2610.00531 Long solutions to small equations
+2610.00530 A matching threshold of 2×10⁻³ for the rotated surface code under circuit-level noise
+2610.00529 A Counterexample to Huppert's Conjecture
+2610.00528 $10/24/26$: Factoring a Pythagorean Date
+2610.00527 Galois groups of Taylor polynomials: prescriptions and arithmetic families
+2610.00526 Rigidity of Newtonian Centered Co-Circular Central Configurations
+2610.00525 A modular obstruction to the $P$-adic Leopoldt conjecture for the Carlitz module
+2610.00523 Positive density of Collatz convergence at every rate above 3/log(4/3)
+2610.00522 Bayesian Weak Commutativity Does Not Guarantee Attainability of the Nagaoka–Hayashi Bound
+2610.00521 Coefficient Dynamics and Consecutive Toeplitz Minors for the de Bruijn–Newman Family
+2610.00520 Perfect t-embeddings: existence
+2610.00519 Robin's Inequality and Superabundant Counterexamples
+2610.00516 One of $\zeta(7),\zeta(9),\dots,\zeta(21)$ is irrational
+2610.00515 Optimizing a cube–ball lower bound for the reverse Brunn–Minkowski constant
+2610.00514 A degree-three local-weight cap and an improved relevant-variable bound
+2610.00512 The continuum limit of three-dimensional SU(2) lattice Yang–Mills theory on a torus V: Short-distance and weak-coupling asymptotics
+2610.00511 The continuum limit of three-dimensional SU(2) lattice Yang–Mills theory on a torus IV: Wilson flow and continuum measure
+2610.00510 The continuum limit of three-dimensional SU(2) lattice Yang–Mills theory on a torus III: Regional renormalization and large-field control
+2610.00509 The continuum limit of three-dimensional SU(2) lattice Yang–Mills theory on a torus II: Fluctuation integration and local reconstruction
+2610.00508 Vertex operator algebra realizations of untwisted Haagerup--Izumi centers
+2610.00506 The continuum limit of three-dimensional SU(2) lattice Yang–Mills theory on a torus I: Foundations and classical fields
+2610.00505 Multiplicative bases and deformations of representation-finite algebras
+2610.00504 Minimum Prime Bound in Square Intervals
+2610.00503 Polynomial Fault Detection Without Bounded Width: Exact Reachable Sets in Priority Controllers
+2610.00502 Galois embedding problems and number field counting
+2610.00501 A counterexample to a conjecture of Graffiti.pc on the forest number
+2610.00500 Counterexamples to five conjectures of Graffiti.pc on domination
+2610.00499 Regular Morley tetrahedra from $p$-secting planes
+2610.00498 Upper $k$-star-forming sets and $k$-independence in bipartite graphs
+2610.00497 Maximal sublattices of finite semidistributive lattices: the complement need not be an interval
+2610.00496 Finite Field Hudzik-Landes-Dragomir-Kato-Saito-Tamura Inequality
+2610.00495 Maximal sublattices of convex geometries: four counterexamples
+2610.00494 Unbounded strong-product ratios for the Grundy domination number
+2610.00493 Explicit String Vacua and the Geometric Selection Conjecture
+2610.00491 Largest Gaps between Eigenvalues of the Gaussian Orthogonal Ensemble
+2610.00490 Vertex Operator Algebra Realizations of Twisted Haagerup–Izumi Doubles
+2610.00489 On the tightness of the Parthasarathy and Schmidt rank bounds for extremal tracial couplings
+2610.00487 Origin-Centered Möbius Circles and Dyadic Pairings of the Riemann Zeta Function on the Critical Line
+2610.00486 Explicit onsets, rates and the tail of the collision constant for heat-evolved Weyl polynomials
+2610.00485 A 256-step certificate for Turán's pure power-sum constant
+2610.00484 A counterexample to the table conjecture on the sphere
+2610.00483 The Real-Rooting Time Of Heat-Evolved Random Polynomials
+2610.00481 A counterexample to Liu's conjecture on Fano indices in dimension four
+2610.00480 Nilpotent-free spaces of 3 x 3 matrices over the field with three elements
+2610.00479 Densest packings of two translates of a lattice in five dimensions
+2610.00478 The Number of Terms in Greedy Fibonacci--Lucas Representations
+2610.00477 Weil classes on abelian sixfolds of Weil type for $\mathbb{Q}(i)$ with discriminant $-3$
+2610.00475 The bridge index and the nonorientable four-genus of knots with at most thirteen crossings
+2610.00474 Even-intersecting families of lattice paths and the Catalan numbers
+2610.00473 The minimum number of distinct abelian squares in a binary circular word
+2610.00472 The Welch function is not third-order sum-free
+2610.00471 Residual-dimension obstructions for null-projected supersymmetric Yang--Mills theories
+2610.00470 Gluing defects for projected coarse graining in finite spin-foam models
+2610.00469 A truncated theta-type series with triangular weights
+2610.00468 Arithmetic of Jacobi polynomials
+2610.00467 Finiteness of Planar Central Configurations for Five Positive Masses
+2610.00466 Exceptional zeros of Hecke $L$-functions
+2610.00465 Nonexistence of lim Cohen–Macaulay modules following [Che26] and [Ang26]
+2610.00464 Ramsey’s Theorem for Pairs in Pincus’s Model XI
+2610.00463 Non-Archimedean Smale Mean Value and Dubinin–Sugawa Dual Mean Value Problems
+2610.00462 Asymptotically optimal degree for the double Hall property
+2610.00461 An explicit elementary proof of no Landau--Siegel zeros
+2610.00460 Two conjectures of Wormald on Hamilton cycles in tournaments
+2610.00459 All $\tau_k$-maximal graphs have the same size
+2610.00458 A 15/16 zero-free half-plane for angular Hecke L-functions over the Eisenstein field
+2610.00457 Projective-plane determinant bounds for sparse binary matrices
+2610.00456 Reflexive Descent to Minimal Seeds in the Kreuzer--Skarke List
+2610.00455 The book Ramsey number $R(B_{57},B_{58})=231$
+2610.00454 A sixteen-prime-factor bound for Lehmer's totient problem and exact prime-completion criteria
+2610.00453 Faster-than-power-law decay of order parameter correlations in the two-dimensional RP2 model: a rigorous result by vibe-proving
+2610.00452 Cross-Energy of Dirichlet Partial Sums. Part 9: Zeros of the prime zeta function in its half-plane of absolute convergence
+2610.00451 Small algebraic integers and Frobenius prime sums
+2610.00450 Superfluid Stiffness and Nonclassical Rotational Inertia of the Dilute Hard-Sphere Bose Gas
+2610.00449 A quantitative refinement of Lu's elementary prime number theorem
+2610.00448 A polynomial algorithm for general d-position in trees
+2610.00447 Point Separation for Adjoint Line Bundles
+2610.00446 Which String Vibrations Become Which Generations on the Dwork Quintic
+2610.00445 Vanishing of Higher Magnitude Homology for Finite Prefix Models
+2610.00443 Distinct partial products in prime dihedral groups
+2610.00442 Inscribed Square Problem and an Embedding of M¨obius Band in a Family of Solid Toruses
+2610.00441 Zero-divisor methods for absolute concentration robustness
+2610.00440 Chemical heredity without genetic templates
+2610.00439 Unistationarity of Type II_l and Type V autocatalytic cores with nonnegative degradation
+2610.00438 Optimal affinity of autocatalytic networks beyond gross stoichiometry
+2610.00437 Unistationarity of Type II_l autocatalytic cores
+2610.00436 Counterexamples to the weakly Gorenstein symmetry conjecture
+2610.00435 Area Nondecreasing Drawstrings and 	Counterexamples to Euclidean Rigidity and Zero Mass Stability
+2610.00434 Counterexamples to the Two-Bases Conjecture for the Tutte Polynomial
+2610.00433 Highly connected counterexamples to the permutation Tutte inequality
+2610.00431 Counterexamples to Three Conjectures of Ok on Tutte-Polynomial Deletion Ratios
+2610.00430 Highly Connected Counterexamples to the Multiplicative Merino–Welsh Inequality
+2610.00428 Every algebraic number is a critical value of an integer polynomial
+2610.00427 Total mutual visibility in Fibonacci and Lucas cubes
+2610.00426 An explicit upper-bound certificate for the essential minimum of the Zhang–Zagier height
+2610.00425 An explicit upper-bound certificate for the Schur–Siegel–Smyth trace constant
+2610.00423 Waring--Goldbach Problem: One square, four fifth powers and twenty-two seventh powers
+2610.00422 Waring--Goldbach Problem: One square, four fifth powers and fifteen sixth powers
+2610.00421 Disjoint union activation of difference distance magic labelings
+2610.00420 The Riemann Hypothesis on Young's Lattice
+2610.00419 Finite prime gaps from weighted Selberg sieves and pair penalties
+2610.00417 The third unit in the adjoint tower of group involutions
+2610.00414 Superlinear complexity of the $(3/2)^n$ steering word
+2610.00413 Testing the non-vanishing of the Ceresa cycle of $X_0(N)$
+2610.00412 Intrinsic Spectral Cosmology
+2610.00411 Beyond the Event Horizon: An Operator-First Theory of Persistent Geometry and Black Hole Dynamics
+2610.00410 Relative $P$-Ideals of Hypergraphs and Ultrafilter Spectra
+2610.00409 A Frobenius determinant proof of the non-existence of Landau–Siegel zeros
+2610.00408 On the irrationality of the $3$-adic zeta value $\zeta_3(5)$
+2610.00406 Classical regularity and attainment in portfolio choice with nonhomothetic utility
+2610.00405 Quaternionic Heisenberg-Robertson-Schrodinger and  Maccone-Pati Uncertainty Principles
+2610.00404 Quillen's local parameter conjecture in dimension four
+2610.00407 Optimal bounds for the length and number of unit fraction representations
+2610.00403 Hall polynomials for representation-finite algebras
+2610.00402 Lower and Upper Bounds for Glauber Dynamics from Typical States of the Low-Temperature Sherrington–Kirkpatrick Model
+2610.00401 Irrationality measures for $G\pm5\pi^2/48$ and $L(2,\chi_{-3})$
+2610.00400 Approximations in lp and Morrey sequence spaces.
+2610.00399 A covering-strip and moment certificate for Korenblum's constant
+2610.00398 $\log_p 2 \cdot \log_p(3+\sqrt2)$ is not a $p$-adic linear form in logarithms
+2610.00394 An explicit counterexample to the six-neighbor square tiling conjecture
+2610.00393 Algebraicity of the $\mathrm{G}_2$-invariant tensors on Yun's exceptional motives
+2610.00391 An intrinsic interval-deletion characterization of digraph support families
+2610.00387 Weil classes on every abelian sixfold of Weil type for $\mathbb{Q}(\sqrt{-3})$
+2610.00386 A transfer theorem for Weil classes on Prym--Tyurin factors of Galois covers
+2610.00385 Convolution Smoothing in the Turán Hierarchy: The Blind Zone Extends from Order 43 to Order 61, and Empirically to Order 68
+2610.00384 A counterexample to the Eisenbud–Mazur conjecture
+2610.00383 Non-flat toroidal compactifications of the universal abelian variety in genus five and above
+2610.00382 BLLM: Beyond the LLM with Deep Human-Mind-AI
+2610.00381 A proof of the second pinching theorem in dimension four
+2610.00380 Note on variable role-reversals
+2610.00379 Octonionic Heisenberg-Robertson-Schrodinger and Maccone-Pati Uncertainty Principles
+2610.00378 Smooth Local Isometric and Conformal Embeddings in Optimal Dimension
+2610.00375 Ramanujan's prime counting inequality holds for all x ≥ 38,358,837,683: ranges from the zeros, a spectral barrier, and trade-offs
+2610.00374 Antimatroid characterization of RAF interior operators
+2610.00373 Equivalence of the RAF abundance conjecture and Frankl's union-closed sets conjecture
+2610.00372 χ₂(1/3) and χ₂(1/5) are irrational
+2610.00371 Algebraicity of Weil classes on non-split abelian sixfolds of Weil type over $\mathbb{Q}(\sqrt{-3})$ with Hermitian determinant $-2$
+2610.00370 Graph Puzzles IV.1-preview: Factorisations of hypohamiltonian and permutation snarks
+2610.00369 Counterexamples to the D-unstable-core conjecture for parameter-rich and elementary mass-action networks
+2610.00367 A critical-point criterion for D-stability in every dimension
+2610.00366 Finite Multiset Codes and Affine Lattice Restrictions
+2610.00364 Partitioning $\{1,\dots,n\}$ into parts of size at most three whose sums are powers of three
+2610.00363 Durfee inequalities for quasihomogeneous complete intersections of codimension two
+2610.00360 Certified rational-anchor filtering for exact GPU scans of power-residue runs
+2610.00359 Succinct Rabung certificates and recurrence-closed lower bounds for van der Waerden numbers
+2610.00358 Prescribed Eigenvalues in Power Bands of Finite Prime-Cover Graphs
+2610.00357 Arithmetic coding against unknown small-prime signs
+2610.00356 Correlation laws and identifiability of multiplicative functions on quadratic traces
+2610.00355 Local freedom and capacity barriers in quadratic trace reconstruction
+2610.00354 Selective normality and algebraic rigidity of multiplicative traces
+2610.00353 Arithmetic reconstruction and error recovery from three quadratic traces
+2610.00352 Prime perturbations of polynomial observations: instability and incidence criteria
+2610.00351 Prime noise, polynomial observations and trace-preserving completion of multiplicative functions
+2610.00350 Reflected sign patterns of the Liouville function at every large total
+2610.00349 Prime-Star Localization and Second-Order Spectra of Finite Divisibility Cover Graphs
+2610.00348 Classical correspondences between per-prime Tate curves: a matching obstruction
+2610.00321 Endotactic permanence and quantitative recovery with vanishing reverse rates
+2610.00344 Image Reconstruction from Projections using Fourier Slice Theorem
+2610.00395 Additive Rounding for LP-Tight Three-Item Bin Packing
+2610.00388 Exact interfaces for modular autocatalytic networks
+2610.00389 Linear-size autocatalytic sets are asymptotically absent in the sparse binary polymer model
+2610.00376 Slow Equilibration and Persistent Stationary Correlations in Spherical Spin Glasses
+2610.00397 Reduction of the Gorenstein symmetry conjecture to finite rings
+2610.00396 A reduction of the Gorenstein symmetry conjecture to gendo-symmetric algebras
+2610.00392 Cartan determinants in finite representation type over arbitrary fields
+2610.00390 Unconstrained detection of productive autocatalytic cores is NP-complete
+2610.00368 Deciding D-stability is coNP-hard
+2610.00346 Optimal windowed test functions for bounding analytic ranks of elliptic curves
+2610.00361 Arithmetic structure in a complete atlas of power-residue runs below $2^{32}$: Rabung profiles, Kummer densities, norm dependencies, and local codes
+2610.00347 Gaussian weights on fractals and Edelman's ghosts and shadows
+2610.00362 Cubic-residue quadruplets: elliptic formulas and arithmetic fluctuations
+2610.00365 Adelic Galois representations are maximal for almost all Drinfeld modules
+2610.00332 Rare events in multiplicative sequences: Poisson laws, clusters, and observation
+2610.00336 Sparse prime surgery in completely multiplicative sequences: Normality, rare-event realization and optimal repair
+2610.00338 A Lean formalization of Roy's strong six exponentials theorem
+2610.00343 Cross-Energy of Dirichlet Partial Sums. Part 18: The Euler-Caceres bound
+2610.00324 Three-Element Lucky Sets of Stirling Permutations
+2610.00325 A Nonunimodal Acyclic Polynomial with All Roots in the Left Half-Plane
+2610.00326 A Bipartite Graph with a Nonunimodal Acyclic Polynomial
+2610.00329 Counterexamples to the multicolor nonnested matching conjecture
+2610.00339 Marked Heegaard Boundary Modules: Filling, Joint Completion, and Integral Lattices
+2610.00333 Records, scale flows, and Gaussian limits from lattice Poisson fields
+2610.00334 Poisson laws and arithmetic clusters for rare multiplicative patterns
+2610.00335 Moving prime environments and arithmetic cluster limits
+2610.00345 A lower bound for two-interval quantum backflow
+2610.00340 Integral root fibers and closed factorizations: Pairing maps, Rees covariance, caps, and sewing
+2610.00341 One Cube Estimate Implies the Yang--Mills Mass Gap
+2610.00342 Cancellation of all ultraviolet divergences of quantum gravity by a scale-invariant gas of branes
+2610.00323 A sqrt(17/2) Lower Bound for Depth Reduction in Explainable Planar k-Center Clustering
+2610.00327 A Three-Polynomial Counterexample to the Generalized Effective Hypercube Nullstellensatz
+2610.00328 A Counterexample to Affine-Subspace Union Stability under Small Deletions
+2610.00337 An Approximate Solution to the Minimum Vertex Cover Problem: The Salvador Algorithm
+2610.00331 Values of the Huang–Ma invariant
+2610.00330 A  construction of the sphere-packing magic functions in dimensions 8 and 24
+2610.00322 The Willow Transform and the Blind Zone Theorem: A Sharp Obstruction in the Turán Hierarchy for the Riemann ξ-Function
+2610.00312 Sharp equilibrium and stable-state capacities of multisite phosphorylation
+2610.00298 Almost all simple lengths are unique up to isometry
+2610.00304 An explicit finite cylinder cover of the regular tetrahedron saving $3.86\times10^{-4}$ below the half-area bound
+2610.00295 A converse to the discrete four-vertex theorem
+2610.00309 Quantitative analysis of critical-window profiles for autocatalytic emergence
+2610.00300 Low-rank Grothendieck rings: an AI-assisted classification project, constructions, and open problems
+2610.00313 Attracting oscillations in sequential distributive multisite phosphorylation
+2610.00302 The Grothendieck construction between the telescope monad and contextads
+2610.00297 Bounds for Erdős Problem #188: $7\le k\le 60$
+2610.00305 Three conjectures on the first two graph eigenvalues
+2610.00306 A Product Formula for Partition-Restricted Boundary Hypermatrix Counts
+2610.00316 Tools for proving that graphs are not graceful
+2610.00317 No lattice tiling of $\mathbb{Z}^{35}$ or $\mathbb{Z}^{805}$ by Lee balls of radius three
+2610.00318 A graph with three card types and five vertex orbits
+2610.00319 Every odd antihole is strongly chromatic-choosable
+2610.00320 The $\mathfrak{sl}(2)$ weight system at $c=-3/32$ extends to a graph 4-invariant
+2610.00314 Non-unique vanishing-viscosity solutions of 2D Euler with vorticity in $L^p$
+2610.00267 The fifteenth cohomology of moduli spaces of stable curves
+2610.00303 A Counterexample to Beauville's Stability Conjecture
+2610.00315 Dense Algebraic Loci of Hodge Classes
+2610.00301 The Exact Junta Bound for Degree-Two Boolean Functions on q-ary Hamming Cubes
+2610.00307 Set Cover by Cyclic Rotations Is NP-Complete
+2610.00308 A Polynomial Separation for Adaptive Fourier-Overlap Parity Decision Trees
+2610.00311 On Landau--Siegel zeros
+2610.00299 Polylogarithmic Descent for Almost All Collatz Orbits in Natural Density
+2610.00294 Rational points on elliptic curves that are primitive modulo a positive proportion of primes
+2610.00292 A Probabilistic Proof of a Positivstellensatz of Baldi-Sinn-Telek-Weigert
+2610.00291 A nontrivial critical window for autocatalytic emergence in the binary polymer model
+2610.00262 A Formally Verified Certificate Proof of the Maximum Number of Stable Matchings for Six Men and Six Women
+2610.00279 Pattern-avoiding binary arrays and a Stirling-type table: explicit formulas, exact recurrence orders, and non-D-finiteness
+2610.00286 Gallai's conjecture with two exceptional even vertices
+2610.00276 Fixed-Level TQFT Transport of Marked Handleslide Coherence:  Disjoint Cubes and a Three-Handle Pentagon
+2610.00287 Integral tail signatures and the Hilbert--Smith conjecture
+2610.00289 Linchpin Theorems
+2610.00282 Noncommutative Maccone-Pati Uncertainty Principles
+2610.00281 Almost all Markoff numbers are unique.
+2610.00285 One of  β(4), β(6),..., β(36) is irrational
+2610.00290 Finite Valuation Words and Terminal Obstructions for the Accelerated Syracuse Map
+2610.00284 A fourteen-dimensional biperfect Lie bialgebra
+2610.00278 A universal group with thirteen relators
+2610.00280 An elliptic curve of rank $\geq 34$ and root number $-1$ over a quadratic field
+2610.00265 Rational Fourth Powers Summing to 82
+2610.00256 The Pólya–Vinogradov inequality with log log q for every character
+2610.00275 The Willow Transform and the Blind Zone Theorem: A Sharp Information-Theoretic Obstruction in the Turán Hierarchy for the Riemann xi-Function
+2610.00270 Linear Trace-Deficit Decay for Permanents of Positive Semidefinite Contractions
+2610.00268 A finite-delay code for lexicographic graph products
+2610.00269 Sharp fractional Helly bounds for common affine flats
+2610.00273 The rank-one Dixmier conjecture for elements of mass at most six
+2610.00272 Diameter-Free Pointwise Gaussian KDE in Near-Additive Query Time
+2610.00274 Finite Projective Source Geometry for GL2: Abel Resolvents and Central-Jet Degree Laws
+2610.00271 Fractional DAG treewidth controls DAG treewidth: profile reorientation and VC-dimension rounding
+2610.00266 The Coloured Sand Theorem: the p-part of the sandpile group of the Hamming graph, for every prime p dividing q and every dimension d
+2610.00260 Stable algebraic families of polarized dynamical systems and exceptional extensions
+2610.00254 Separated distances in fixed dimension
+2610.00261 Subset Sum in time O(2^{0.4877n})
+2610.00259 The Hodge Conjecture for CM abelian varieties
+2610.00257 Sequential Games
+2610.00258 An Intrinsic Formula for the Ray–West Correction Term
+2610.00253 $C_2$-cofiniteness of logarithmic $W$-algebras
+2610.00252 Cubic augmentation of a two-moment model: an exact finite absorption theorem and its limits
+2610.00251 Phase-Labeled Doubles and Disjoint Handleslide Cubes with Complete Markings
+2610.00248 Improved Kissing Numbers in Nineteen and Twenty-One Dimensions
+2610.00249 Explicit positive lower density for the Collatz Conjecture
+2610.00241 A six-spin obstruction to antiferromagnetic biclique maximization
+2610.00240 A cubic variance bound for matching deficiency
+2610.00238 A nonlinear connectivity code larger than every linear code
+2610.00225 The Bannai–Munemasa–Venkov lattice method for strongly regular graphs: a uniform discriminant-form condition and new nonexistence results
+2610.00245 Finite Analytic Characters and Tannakian Source Reconstruction: A Finite Tensor–Quiver Framework for Beyond Endoscopy
+2610.00243 Steinhaus Piercing with Slack: The Exact Asymptotic Constant
+2610.00239 Small witnesses for eventual Erdős--Straus binomial divisibility
+2610.00236 A counterexample to Haglund's monotonic-zeros conjecture for the Riemann $\Xi$ approximants
+2610.00234 An unavoidable set of divisors for the nearest integers to ξ(3/2)^n
+2610.00229 Non-Archimedean Massera-Schaffer-Maligranda-Pecaric-Rajic Inequality
+2610.00223 Long runs and rare patterns of a random completely multiplicative function
+2610.00246 Algebraicity of Weil classes on abelian sixfolds of Weil type for $\mathbb{Q}(\sqrt{-3})$ with discriminant $-2$
+2610.00244 First Proof Third Batch
+2610.00227 Marked Positive Handleslide Pentagons in Compression Bodies: Relative Coherence
+2610.00217 Low-discrepancy quasi-uniform digital nets in every dimension
+2610.00224 Stable Algebraic Families for $\mathbb{P}^2$
+2610.00232 Another Counterexample to Little Finitistic Dimension Conjecture
+2610.00237 Unipotent tensor categories and pronilpotent Lie quasibialgebras
+2610.00231 The Watermark and Double Ladder Theorems: the discriminant group of the Néron–Severi lattice of a Fermat surface of prime degree
+2610.00230 A Positive Dispersion Optimum for the Rounded Sample Mean: Sufficiency and Necessity of Finite Variance
+2610.00242 Average-radius list decoding of random linear matrix codes at rank-metric capacity
+2610.00235 An Arbor Polytope with Nonreal Ehrhart Roots
+2610.00218 A Note on Laminar Presentations and Finite Chain Models for Ample Groupoid Homology
+2610.00228 Every nonsquare integer not equal to $-1$ is a primitive root modulo a positive lower density of primes
+2610.00226 Milne's rationality conjecture
+2610.00221 Deterministic Integer 3SUM in O(n^1.999017) Time via a Sharper Binomial-Tail Analysis
+2610.00216 A seven-eighths zero-free half-plane for unitary Weil L-functions
+2610.00220 A zero-free strip for the $L$-functions of the elliptic curves $y^2=x^3+d$
+2610.00215 Non-Archimedean Hudzik-Landes-Dragomir-Kato-Saito-Tamura Inequality
+2610.00219 Gonality and quintic points on intermediate modular curves
+2610.00214 Hilbert functions of chopped ideals of general plane points
+2610.00203 Point Density Measures: A Measure-Theoretic Framework with Applications to Geometric Probability
+2610.00213 An order-five Haagerup--Izumi vertex operator algebra at central charge eight
+2610.00212 The Chaise Longue Theorem: Conjecture 1.2 of Degtyarev–Shimada for the Fermat varieties of every degree in every even dimension, and the integral Hodge conjecture for those whose degree is prime, equal to 4, or prime to (n+1)!
+2610.00211 Axiomatic degree theory on topological manifolds
+2610.00210 The truncated octahedral conjecture
+2610.00209 An analogue of the Erdos-Kac theorem for signed Iwasawa invariants of modular forms
+2610.00208 Strongly regular graphs on 160, 232, 261 and 280 vertices from fusions of orbitals of PΓL(2,8) and 2^4:(S3×S3)
+2610.00207 Cross-Energy of Dirichlet Partial Sums. Part 35: How long can an off-line zero survive the de Bruijn-Newman heat flow? An explicit lower bound for $\Lambda$ forced by a zero off the critical line
+2610.00206 A 23-Point Counterexample to a Modified Half-Frequency Conjecture for Union–Intersection Systems
+2610.00205 The Dancing Sand Theorem: the 2-part of the sandpile group of the hypercube, for every n
+2610.00201 Finite quantum theta functions for skew-symmetrizable seeds
+2610.00168 Mobility Edge for Sparse Complex Gaussian Matrices
+2610.00177 An $N^{-7/10}$ Bound for the Finite-Size Bias of the Sherrington-Kirkpatrick Free Energy
+2610.00198 Infinitely Many Elliptic Curves of Exact Ranks Five, Six, and Seven
+2610.00199 Finite Field Riesz-Frechet Representation
+2610.00200 A quasi-Riemann hypothesis for Dedekind zeta functions
+2610.00195 Fröberg's Conjecture through 2d in sufficiently many variables
+2610.00194 Strongly regular graphs on 306, 400, 576, 784 and 1296 vertices from multi-orbit coset fusion and Bush-type Hadamard matrices
+2610.00190 Aging in Spherical Spin Glass Dynamics
+2610.00192 A Machine-Checked Kernel for Federated Automated Adjudication: Credibility Lattice Completion, Certificate Lifecycle Invariants, Certified Numerical Anchors, and a Parameterized Rice Template
+2610.00193 A characterization of cut-percolating bigraphs
+2610.00191 BRUDNO’S FAMILIES OF EQUAL SUMS OF SIXTH POWERS AND BREMNER’S K3 SURFACE
+2610.00187 An Irrationality Measure for Catalan's Constant
+2610.00178 Unconditional implications of the Quasi-Riemann Hypothesis
+2610.00188 A counterexample to Vaught's Conjecture for $L_{\omega_1,\omega}$
+2610.00189 Bruck loops with abelian inner mapping groups: a short proof
+2610.00186 Stark units for real quadratic fields and reciprocity laws
+2610.00175 The Haagerup VOA at Central Charge Eight
+2610.00182 A counterexample to Han’s conjecture over arbitrary fields
+2610.00180 A variational formula for affine semicircular determinants
+2610.00185 Arithmetic progressions with prescribed lp gaps
+2610.00176 Superexponentially decaying sequences in the Erdos similarity problem
+2610.00179 Representation embeddings and the third Brauer--Thrall conjecture
+2610.00165 Multi-coverings by lattice translates of convex bodies
+2610.00161 THE CROSS-ENERGY OF DIRICHLET PARTIAL SUMS AND THE ZEROS OF THE RIEMANN ZETA FUNCTION
+2610.00169 Classical infinite divisibility, self-decomposability and bell-shape of free stable laws
+2610.00173 Wave Mechanics
+2610.00167 The Sharp Commutator Bound for the Polymath14 Inequality
+2610.00170 The number of multiplicity sets of n-point plane line collections grows as exp(Theta(sqrt(n)))
+2610.00171 Measurable Independence Density Equals the Finite Independence-Ratio Infimum in the Euclidean Plane
+2610.00172 From Snapshots to Processes: Dynamic Contact Algebras as a Foundation for Process-Oriented GIS
+2610.00162 Nearly Minimax Variance Estimation Under Rough Random Design
+2610.00163 An exponential improvement for Borsuk's problem
+2610.00160 Binary Regression for BV Class Conditional Probability
+2610.00159 The torus with asymptotically the fewest simple closed geodesics
+2610.00157 Nearly Minimax Rates for Functional Estimation Under Rough Random Design
+2610.00155 The Parisi Formula for the Edwards–Anderson Model in the High-Dimensional Limit
+2610.00156 Modularity of elliptic curves over totally real field and CM fields not containing \zeta_5
+2610.00154 Parisi formula for Ising and Spherical Perceptrons
+2610.00153 The generalized Fermat equation $x^2+y^5=z^7$
+2610.00152 A Verified Constructive Reduction of the Cook-Levin Theorem in Lean 4: Bridging the Gap Between Complexity Theory and Formal SAT Encodings
+2610.00151 Square-difference-free sets of exponent 0.7580758
+2610.00148 Uniform Kazhdan Monsters and Schmidt's Property M
+2610.00146 Phase retrieval for stationary Schrödinger evolutions
+2610.00147 Moment defects and sharp iid Berry–Esseen bounds
+2610.00145 The inverse quiver problem is NP-complete
+2610.00142 Noncommutative Buzano-Dragomir Inequality and Applications
+2610.00141 Constant-Time O(1) AST Reduction and Native Delegate Compilation in RICIS-III
+2610.00143 A note on counterexamples to homological conjectures
+2610.00140 A note of refinements to an algebra of infinite little finitistic dimension
+2610.00138 Weak chromatic splitting fails at n = p for every odd prime p
+2610.00137 Proof of the Non-existence of Perfect Cuboids via Mordell-Weil Rank Exhaustion and Minimal Polynomial Irreducibility of the Perfect Cuboid Surface
+2610.00136 The generalized Fermat equation $x^3+y^3=z^n$
+2610.00135 Improved sum-difference inequalities in abelian groups
+2610.00134 Poisson boundaries of type III factors and the relative bicentralizer conjecture
+2610.00083 Strongly positive bases and quantum greedy expansions
+2610.00031 Algebraic dependence of cluster X-variables
+2610.00032 An explicit nonideal rooted cluster morphism
+2610.00030 Crystalline and infinitesimal Poisson stacks
+2610.00029 Theta Bases for Rank-Two Quantum Cluster Algebras of Geometric Type
+2610.00026 The Anti-Arithmetic Product of Symmetric Functions
+2610.00024 Reflexive equivalence and reflexive-minimal algebras
+2610.00025 Minimality of the Rank-Two Quantum Greedy Basis
+2610.00023 A Finite Polyhedral Construction of the Rank-Two Quantum Greedy Basis
+2610.00022 Continuity of solutions to abstract linear control systems
+2610.00019 The Negative Spherical Perceptron: Capacity, Isostatic Jamming, and Full Replica Symmetry Breaking
+2610.00021 A Fourier Consequence for Lattice Kissing Numbers and Average Contacts
+2610.00017 On the ternary pentagonal numbers conjecture
+2610.00018 Linnik's constant is at most $3.99$
+2610.00016 An Exponent of 1.043 for the Unit Distance Problem
+2610.00013 Explicit non-inducible rooted cluster morphisms
+2610.00015 Tilings of an equilateral triangle by at most five lattice trapezoids with 60° base angles: a complete structural classification
+2610.00014 On the escape rate of favorite sites of planar random walks
+2610.00012 A finite criterion for total sign skew symmetry in order three
+2610.00011 A generalized Gerver sofa for angled corridors
+2610.00010 A contractible open four-manifold with a complete metric of uniformly positive scalar curvature
+2610.00003 Arrow and Gibbard Satterthwaite Theorems in Lean
+2610.00004 A Lean Formalization of the Shapley Value Characterization for Finite Cooperative Games
+2610.00005 Nash Bargaining Characterization in Lean
+2610.00008 Finite Nash Equilibria and Dependent Mixed Strategies in Lean
+2610.00002 A Finite Coordinate Reduction for Approachability Loss in Lean
+2610.00006 An Executable Stallings Recognizer for Finite Generating Lists in Lean
+2610.00007 Prime-Generated Localization Descent for Unique Factorization in Lean
+2610.00001 A Lean Formalization of Myerson-Satterthwaite Impossibility for Continuous Bilateral Trade
+2610.00009 A Lean Certificate for the Single Source Unsplittable Flow Cost Counterexample
+2609.00152 A Lean Formalization of the Classical Seifert van Kampen Groupoid Theorem
+2609.00149 Deferred Acceptance in Lean for Finite Strict Preference Markets
+2609.00151 A Lean Formalization of Roberts Theorem on Unrestricted Valuations
+2609.00150 Finite VCG and Groves Payments in Lean
+2609.00148 A Lean Formalization of Finite Zero Sum Minimax via Sion's Theorem
+2609.00147 Signed Mukai diagonals and derived equivalences of fivefolds
+2609.00145 The support conjecture for rank-two quantum triangular bases
+2609.00144 On the Asymptotic \(W_1\) Cost of Two-Dimensional Semi-Discrete Matching
+2609.00146 FINITE HAUSDORFF HYPERSPACES AND GROMOV–HAUSDORFF GEOMETRY
+2609.00141 Ordinal-definable families in Cohen, random, and collapse extensions
+2609.00142 Collapsibility of Alexander duals for shade maps
+2609.00143 Strongly positive bases in rank-two quantum cluster algebras
+2609.00140 Coefficientwise positivity for alternating sums of $q$-factorials
+2609.00138 Signed seeds and G-gradings on cluster algebras
+2609.00128 On properties of Plancherel algebras
+2609.00137 On a non-basis of the coinvariant algebra
+2609.00132 Primitive Integer Solutions of x^4 + 3y^3 + 2z^3 = 0
+2609.00134 Five equations for first-order logic, modulo the structure of existential graphs
+2609.00133 A Universal Noncommutative Splitting Algebra for Polynomials
+2609.00135 A counterexample to the Burman--Kulishov conjecture on Lie elements
+2609.00130 Primitive Integer Solutions of x^4 + 4y^3 + z^3 = 0
+2609.00124 Quantum Laurent Positivity for Mutation-Acyclic Cluster Algebras
+2609.00126 Pauli problem in dimension 4
+2609.00123 Breaking the Fourth Wall: The Planar Centroid Banach–Mazur Diameter Is Strictly Less than $4$
+2609.00121 Polynomials over Symmetric Polynomials
+2609.00122 Generalized Bawo: A Finite-State Model and an EXPTIME Upper Bound
+2609.00118 A counterexample to ordering-independence for chromatic operators
+2609.00119 Hilbert-type inequality with primes
+2609.00117 Splitting a Polynomial into Linear Factors after an Injective Ring Extension
+2609.00116 A Counterexample to a Conjecture on Fused Specht Polynomials
+2609.00114 Under Measurables, HOD_{Ord^{\omega}} is locally arbitrary
+2609.00112 Swan induction for the finite-local sphere
+2609.00111 Torsion in $K_1$ and $p$-adic vanishing cycles
+2609.00110 Frobenius orbit maps and rank-four group schemes
+2609.00102 Inclusions between p-bounded crystalline loci in dimension two
+2609.00105 Graded absolute integral closures and Picard groups
+2609.00104 Derived invariance of the signature and Hodge numbers of fourfolds
+2609.00001 Strict negativity and non-vanishing of Chen--Larson hypergeometric coefficients

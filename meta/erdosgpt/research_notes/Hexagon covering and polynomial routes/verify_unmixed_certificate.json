@@ -1,0 +1,47 @@
+{
+  "verified": true,
+  "independent_implementation": true,
+  "standard_library_only": true,
+  "self_checks_passed": true,
+  "input_sha256": {
+    "unmixed_branch.json": "de6ade20f60761cc62de068bf87ad0d6b776d5c898a4a50bcfaca3d79c3d3631",
+    "unmixed_symbolic.json": "f5c604299e30baa988f11685016c77fc5a72075e7dd9cf201dae7741c349aece"
+  },
+  "D_degree": 6,
+  "D_smooth_F2_point": [
+    1,
+    0,
+    0
+  ],
+  "D_only_F2_zero": [
+    1,
+    0,
+    0
+  ],
+  "kronecker_degree": 245,
+  "independently_irreducible_factor_degrees": [
+    3,
+    5,
+    10,
+    31,
+    41,
+    63,
+    92
+  ],
+  "factor_product_verified": true,
+  "proper_factor_subsets_checked": 126,
+  "degree_at_most_3_candidate_masks": [
+    1
+  ],
+  "all_candidates_rejected_by_independent_division": true,
+  "D_F2_irreducible_certificate_verified": true,
+  "Jacobian_recomputed_from_coordinate_map": true,
+  "Jacobian_multidegree": [
+    2,
+    2,
+    2
+  ],
+  "single_double_root_fibre_and_derivative_verified": true,
+  "scope": "Finite factor, smooth-point, Jacobian, and special-fibre certificate only; no resultant, mixed252, monodromy, purity, or Lang-Weil calculation was rerun.",
+  "elapsed_seconds": 0.006378799967933446
+}

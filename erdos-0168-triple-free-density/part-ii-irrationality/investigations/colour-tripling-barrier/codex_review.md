@@ -1,6 +1,6 @@
 # Bounded integration review of Claude's colour-tripling work
 
-Reviewed 2026-11-08. Source: [Claude's report](<REPORT.md>) and its eight accompanying scripts. These are the additional files found in ErdosGPT. The original 29-file external part (i) folder still matches the saved snapshot. Claude's source files have been preserved unchanged.
+Reviewed 2026-11-08. Source: [Claude's report](REPORT.md) and its eight accompanying scripts. These are the additional files found in ErdosGPT. The original 29-file external part (i) folder still matches the saved snapshot. Claude's source files have been preserved unchanged.
 
 Part (ii) remains unproved in these files. This review incorporates the useful arguments and corrects their scope; it does not replace the final comprehensive rigor and novelty review requested for later. W1–W5 below refer to the working inputs in Claude's report.
 
@@ -63,7 +63,7 @@ The present nominal exponent c=6 gives 5q-Q. An exact O(2^(2q)) cost would give 
 
 ## Selected computations and their limits
 
-The accompanying [exact checker](<codex_review_check.py>) ran successfully with Python 3.14 using standard-library arithmetic. It checked:
+The accompanying [exact checker](codex_review_check.py) ran successfully with Python 3.14 using standard-library arithmetic. It checked:
 
 - L1 at every index in the claimed windows for 12/19, 41/65, 53/84, and 306/485, including the first failure at a=Q. The guaranteed triple-return window lengths are 27, 0, 317, and 84.
 - The two reported cyclotomic losses using the supplied model-value routine: 11/17 with the minus convention loses 103; 33/52 with minus loses 1249. The plus convention retains both tested full cyclotomic factors in both examples.

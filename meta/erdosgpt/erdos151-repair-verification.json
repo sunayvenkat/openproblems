@@ -1,0 +1,6 @@
+{
+  "endpoints_checked": 20,
+  "all_valid": true,
+  "method": "Enumerate every subset of each saved 10-set. Every clique of size at least two has an extending vertex outside it.",
+  "scope": "Exact integer checks of the saved final graphs only. No exhaustive search of all 41-vertex graphs or universal proof."
+}

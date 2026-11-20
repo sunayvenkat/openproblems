@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "kind": "crossing",
+      "selected_eigenvector_rayleigh_gradient_max_error": 3.198213915922565e-11,
+      "constraint_jacobian_max_error": 1.1182237358298153e-09,
+      "exact_saved_matrix_comparison_error": 2.220446049250313e-16,
+      "initial_eigenvalues": [
+        -0.2838781017484736,
+        -0.183750013848297,
+        -0.13587929551723202,
+        -0.09061172040368408
+      ],
+      "top_eigenvalue_gap": 0.04526757511354794,
+      "repeated_eigenvalue_uses_selected_rayleigh_subgradient": false,
+      "initial_minimum_constraint": 0.062275
+    },
+    {
+      "kind": "ordered",
+      "selected_eigenvector_rayleigh_gradient_max_error": 2.4584778657299466e-12,
+      "constraint_jacobian_max_error": 2.6636115535438876e-10,
+      "exact_saved_matrix_comparison_error": 2.7755575615628914e-17,
+      "initial_eigenvalues": [
+        -0.12029284772836929,
+        -0.03875618278919516,
+        -0.03762417323629276,
+        -0.012309476787191164
+      ],
+      "top_eigenvalue_gap": 0.025314696449101594,
+      "repeated_eigenvalue_uses_selected_rayleigh_subgradient": false,
+      "initial_minimum_constraint": 0.009055873895167682
+    },
+    {
+      "kind": "nested",
+      "selected_eigenvector_rayleigh_gradient_max_error": 1.4583820262537017e-10,
+      "constraint_jacobian_max_error": 2.0194779182247657e-10,
+      "exact_saved_matrix_comparison_error": 8.881784197001252e-16,
+      "initial_eigenvalues": [
+        -0.7048168904494524,
+        -0.7048168904494513,
+        -0.4859134494661843,
+        -0.4859134494661834
+      ],
+      "top_eigenvalue_gap": 8.881784197001252e-16,
+      "repeated_eigenvalue_uses_selected_rayleigh_subgradient": true,
+      "initial_minimum_constraint": 0.0350608151023288
+    }
+  ]
+}

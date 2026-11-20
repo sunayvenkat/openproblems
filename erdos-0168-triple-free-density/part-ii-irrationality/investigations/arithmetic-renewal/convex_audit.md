@@ -82,12 +82,12 @@ The supplied checker passed once and left the saved certificate unchanged. The s
 
 Skipped Lean, installations, external posts, novelty checks and new research. Material risk: treating aggregate rationalization or this generic equivalence as the missing arithmetic supply.
 
-[convex]: <convex.md>
-[renewal]: <renewal.md>
-[data]: <renewal_source_data.json>
-[results]: <convex_interval_results.json>
-[supplied]: <convex_check.py>
-[check]: <convex_audit_check.py>
-[symbolicaudit]: <symbolic_audit.md>
-[transport]: <../occupation-arithmetic-bridge/exact_transport.md>
-[calibration]: <../finite-volume-calibration/REPORT.md>
+[convex]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 arithmetic renewal/convex.md>
+[renewal]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 arithmetic renewal/renewal.md>
+[data]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 arithmetic renewal/renewal_source_data.json>
+[results]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 arithmetic renewal/convex_interval_results.json>
+[supplied]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 arithmetic renewal/convex_check.py>
+[check]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 arithmetic renewal/convex_audit_check.py>
+[symbolicaudit]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 arithmetic renewal/symbolic_audit.md>
+[transport]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Erdos 168 occupation arithmetic bridge/exact_transport.md>
+[calibration]: <C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/reports/Erdos 168 finite volume calibration.md>

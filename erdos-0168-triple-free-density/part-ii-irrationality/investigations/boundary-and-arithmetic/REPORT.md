@@ -1,6 +1,6 @@
 # Boundary reductions sharpen an unfinished transfer
 
-**No different currently unsolved conjectures.io problem has been proved.** Erdős #168(ii) remained presented as unsolved at **2026-11-07 04:34:05 UTC**, or 23:34:05 on 6 November in America/Indianapolis. It asks whether the limiting density of sets avoiding every triple \(\{n,2n,3n\}\) is irrational. Kohlmeyer–Kruer's #1062 tools remain a proposed route, but the necessary combinatorial and arithmetic inputs are incomplete. This round proves a single-root matching theorem, an exact boundary path-matrix identity, and an unconditional separation of color discrepancies; it derives further arithmetic formulas conditional on the finite-cover conjecture. Independent reviews found no fatal gap in these deductions. **The original objective remains unmet**, and no priority claim is made for the auxiliary results. ([Target](https://conjectures.io/problems/erdos168-erdos-168-parts-ii), [timestamped review](<arithmetic_review.md>))
+**No different currently unsolved conjectures.io problem has been proved.** Erdős #168(ii) remained presented as unsolved at **2026-11-07 04:34:05 UTC**, or 23:34:05 on 6 November in America/Indianapolis. It asks whether the limiting density of sets avoiding every triple \(\{n,2n,3n\}\) is irrational. Kohlmeyer–Kruer's #1062 tools remain a proposed route, but the necessary combinatorial and arithmetic inputs are incomplete. This round proves a single-root matching theorem, an exact boundary path-matrix identity, and an unconditional separation of color discrepancies; it derives further arithmetic formulas conditional on the finite-cover conjecture. Independent reviews found no fatal gap in these deductions. **The original objective remains unmet**, and no priority claim is made for the auxiliary results. ([Target](https://conjectures.io/problems/erdos168-erdos-168-parts-ii), [timestamped review](arithmetic_review.md))
 
 ## The finite construction still needs a global lower bound
 
@@ -9,17 +9,17 @@ Write \(F(N)\) for the largest triple-avoiding subset size in \([1,N]\), and \(c
 \{x,9x/2,6x\}\longmapsto\{3x/2,2x\},
 \qquad x=2^a, a\ge1,\quad 6x\le t<27x/4.
 \]
-Each correction belongs to the color of its removed axis point. The proved construction gives \(\tau\le\min_j(K_j-I_j-P_j)\); **(C) denotes the unproved assertion of equality**. The known smooth-component density reduction connects this finite problem to #168(ii). ([Primary density analysis](https://arxiv.org/html/2604.15515v1), [construction](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>))
+Each correction belongs to the color of its removed axis point. The proved construction gives \(\tau\le\min_j(K_j-I_j-P_j)\); **(C) denotes the unproved assertion of equality**. The known smooth-component density reduction connects this finite problem to #168(ii). ([Primary density analysis](https://arxiv.org/html/2604.15515v1), [construction](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md))
 
 For \(U\subseteq C_j\), let \(B(U)\) join the other two vertices of each corner whose color-j point lies in U. Then
 \[
 d(U)=|U|-\nu(B(U)),\qquad \tau=K_j-\max_U d(U).
 \]
-Earlier hole filling permits a maximizer with connected complement in the full face lattice. Its positive-deficiency components can be taken simply connected and must meet the horizontal axis \(b=0\). This maximal-cardinality normalization is **not** the separate choice of an inclusion-minimal positive, or “critical,” set. ([Hole-filling proof](<../../early-attacks/open-proof-gap-attacks/hole_filling.md>))
+Earlier hole filling permits a maximizer with connected complement in the full face lattice. Its positive-deficiency components can be taken simply connected and must meet the horizontal axis \(b=0\). This maximal-cardinality normalization is **not** the separate choice of an inclusion-minimal positive, or “critical,” set. ([Hole-filling proof](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md))
 
 ## One horizontal root now forces the known defects
 
-**Single-root theorem.** If U avoids the vertical axis \(a=0\) and contains at most one horizontal-axis label, then \(d(U)\le I_j+P_j\), without assuming simple connectivity. The north-parent edges \(N(u)=\{u/3,2u/3\}\) match all \(Q=\{u\in U:b>0\}\). With one root, positive deficiency therefore means this baseline is already maximum. ([Proof](<boundary.md>), [independent audit](<boundary_review.md>))
+**Single-root theorem.** If U avoids the vertical axis \(a=0\) and contains at most one horizontal-axis label, then \(d(U)\le I_j+P_j\), without assuming simple connectivity. The north-parent edges \(N(u)=\{u/3,2u/3\}\) match all \(Q=\{u\in U:b>0\}\). With one root, positive deficiency therefore means this baseline is already maximum. ([Proof](boundary.md), [independent audit](boundary_review.md))
 
 Index left and right vertices by their N owners. The residual arcs are
 \[
@@ -29,7 +29,7 @@ From a reachable left index \(9w/2\), with \(w\le4t/9\), either E exits immediat
 \[
 U\subset(4t/27,t/6]\cup(2t/3,t].
 \]
-Its sole horizontal root is therefore the isolate or the patch root. ([Reviewed rotation argument](<arithmetic_review.md>))
+Its sole horizontal root is therefore the isolate or the patch root. ([Reviewed rotation argument](arithmetic_review.md))
 
 Separately, criticality forces deficiency one and requires every minimum-cover vertex to uniquely cover edges of at least two owners. Leaf arguments place the smallest label on \(b=0\) and force the initial triple \(\{x,9x/2,6x\}\). **Only inside the patch window does this force the entire critical set to equal that triple**; outside it, continuation remains possible.
 
@@ -43,7 +43,7 @@ Thus charge \(q_2-p_0\le h\) permits filling. For a finite-board complementary c
 -\mathbf1_{v=1}-\mathbf1_{b=0,\,v>t/2}
 -\mathbf1_{v>2t/3\ \mathrm{or}\ (a=0,\,v>t/3)}.
 \]
-Every surviving pocket of a largest-cardinality maximizer must have charge at least \(h+1\). This is necessary, not a total-deficiency bound. ([Charge proof and endpoint audit](<boundary_review.md>))
+Every surviving pocket of a largest-cardinality maximizer must have charge at least \(h+1\). This is necessary, not a total-deficiency bound. ([Charge proof and endpoint audit](boundary_review.md))
 
 ## An exact path matrix preserves the missing bottlenecks
 
@@ -52,11 +52,11 @@ For normalized U, let \(r=|U|-|Q|\). Define \(P_U(x,y)\) as the number of nonemp
 \boxed{\nu(B(U))=|Q|+\operatorname{rank}_{\mathbb Q}P_U,
 \qquad d(U)=r-\operatorname{rank}_{\mathbb Q}P_U.}
 \]
-This uses ordinary rational rank. Signing the **rectangular bipartite adjacency matrix** A produces a nilpotent core \(I-T\); its Schur complement is \(-P_U\). Connected full-plane complement ensures the relevant alternating cycles enclose complete hexagonal patches, making their determinant terms have the same sign. Hence \(\operatorname{rank}A=\nu\). The full symmetric adjacency matrix instead has rank \(2\nu\). ([Self-contained proof](<dual.md>), [audit](<boundary_review.md>))
+This uses ordinary rational rank. Signing the **rectangular bipartite adjacency matrix** A produces a nilpotent core \(I-T\); its Schur complement is \(-P_U\). Connected full-plane complement ensures the relevant alternating cycles enclose complete hexagonal patches, making their determinant terms have the same sign. Hence \(\operatorname{rank}A=\nu\). The full symmetric adjacency matrix instead has rank \(2\nu\). ([Self-contained proof](dual.md), [audit](boundary_review.md))
 
 Bipartition sizes cannot replace this matrix. At \(t=128\), the hole-free, axis-avoiding component \(U=\{16,54,72,96,128\}\) has two bipartitions of size five but matching number four. Its deficiency is the allowed isolate, accompanied by a neutral attachment. Distinct residual rows also do not guarantee disjoint complete paths: their exits can coincide. That earlier inference has been withdrawn.
 
-Exact matching, rational rank, and path counts agreed in **11,811 bounded cases through \(t=486\)**; the reviewer inspected the checker but did not rerun that enumeration. Three MILPs at \(t=1536,3072,24576\) reported infeasibility when seeking positive deficiency while retaining a patch vertex and fixing the vertical-axis color. They sought **alternative mechanisms matching or improving the patched bound**, not strictly beating it; their statuses are numerical, not exact certificates. ([Evidence and qualifications](<boundary_review.md>))
+Exact matching, rational rank, and path counts agreed in **11,811 bounded cases through \(t=486\)**; the reviewer inspected the checker but did not rerun that enumeration. Three MILPs at \(t=1536,3072,24576\) reported infeasibility when seeking positive deficiency while retaining a patch vertex and fixing the vertical-axis color. They sought **alternative mechanisms matching or improving the patched bound**, not strictly beating it; their statuses are numerical, not exact certificates. ([Evidence and qualifications](boundary_review.md))
 
 ## Axis separation exposes the unresolved arithmetic
 
@@ -70,7 +70,7 @@ Partitioning the exponent triangle into a rectangle and two arms proves the **un
 Z_{a,b}=A_a+B_b-1+C_{a\bmod3,b\bmod3},\qquad
 C=\begin{pmatrix}0&0&0\\0&1&-\omega^2\\0&-\omega&1\end{pmatrix}.
 \]
-The reviewer reran 120 separation checks, 54 cone comparisons against certified optima, and 18 strip checks. These supplement the proof and do not establish (C). ([Arithmetic derivation](<arithmetic.md>), [review](<arithmetic_review.md>))
+The reviewer reran 120 separation checks, 54 cone comparisons against certified optima, and 18 strip checks. These supplement the proof and do not establish (C). ([Arithmetic derivation](arithmetic.md), [review](arithmetic_review.md))
 
 For \(b\ge4\), let \(\varepsilon_b\) be the isolated/patch indicator vector rotated to the inserted color; it is independent of a. Define
 \[
@@ -90,10 +90,10 @@ The underlying axis state evolves by a nine-breakpoint, mean-zero step-function 
 R_b\in\mathbb Q\quad\Longleftrightarrow\quad
 (\eta_{a,b})_{a\ge0}\text{ is eventually periodic}.
 \]
-Neither periodicity nor nonperiodicity is proved. A finite number of base-8 series is **not** a finite number of S-unit terms. ([Complete formulas and limitations](<arithmetic.md>))
+Neither periodicity nor nonperiodicity is proved. A finite number of base-8 series is **not** a finite number of S-unit terms. ([Complete formulas and limitations](arithmetic.md))
 
 ## Conclusion
 
-Kohlmeyer–Kruer Proposition 7.4 fixes the number of terms and rational coefficient vector. Their application supplies at most 404 terms, suitable height, an extra exponential error saving, and nonvanishing. Here a previous unconditional weighted identity controls height, but fixed-dimensional compression, the stronger error estimate, and nonvanishing remain missing. Endpoint returns alone do not supply weighted cancellation. ([Primary #1062 manuscript, §§6–7](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [weighted obstruction](<../../early-attacks/open-proof-gap-attacks/weighted.md>))
+Kohlmeyer–Kruer Proposition 7.4 fixes the number of terms and rational coefficient vector. Their application supplies at most 404 terms, suitable height, an extra exponential error saving, and nonvanishing. Here a previous unconditional weighted identity controls height, but fixed-dimensional compression, the stronger error estimate, and nonvanishing remain missing. Endpoint returns alone do not supply weighted cancellation. ([Primary #1062 manuscript, §§6–7](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [weighted obstruction](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/weighted.md))
 
 The smallest next combinatorial obligation is an adequate nonzero minor proving \(\sum_i\operatorname{rank}P_{U_i}\ge\sum_i r_i-(I_j+P_j)\) for a winning color, beginning with axis-avoiding multi-root components; vertical-axis components still need global color comparison. This synthesis performed no new search or computation. Status is timestamped, not a global priority certification; an inaccessible benzenoid attribution was not independently verified, and the rank result rests on its self-contained proof. No Lean verification or external submission was undertaken. The missing finite-cover and S-unit proofs remain the material limitations.

@@ -1,0 +1,143 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\begin{document}
+\title{Consecutive-product ratios: approximation reduction and a finite search}
+\author{Research notes; no full solution claimed}
+\date{14 November 2026}
+\maketitle
+
+The two selected existence targets in Erd\H{o}s Problem 686 ask for
+$q=4$ or $q=25$ and integers $k\geq2$, $n\geq0$, $m\geq n+k$ such that
+\[
+ \prod_{i=1}^k(m+i)=q\prod_{i=1}^k(n+i).
+\]
+Neither existence target has been resolved here.
+
+\begin{proposition}
+Fix $q>1$ and $k\geq2$. Put $\alpha=q^{1/k}$ and
+\[
+ C=\frac{k^2-1}{6}(\alpha-\alpha^{-1}).
+\]
+For any solution, set $M=2m+k+1$ and $N=2n+k+1$. Then
+\[
+ 0<(\alpha N-M)N
+ \leq C\frac{N^2}{N^2-(k-1)^2}.
+\]
+Consequently, along solutions with $N\to\infty$,
+\[
+ (\alpha N-M)N=C+O_{q,k}(N^{-2}).
+\]
+\end{proposition}
+\begin{proof}
+Let $\mathcal H=\{k-1,k-3,\ldots\}\cap\mathbb Z_{>0}$ and
+$Q(z)=\prod_{i=1}^k(z+2i-k-1)$.
+For $z>k-1$,
+\[
+ Q(z)=z^k\prod_{h\in\mathcal H}(1-h^2/z^2),\qquad
+ \sum_{h\in\mathcal H}h^2=\frac{k(k^2-1)}6.
+\]
+The product equation is $Q(M)=qQ(N)$. Since $M>N>k-1$,
+\[
+ k\log\frac{\alpha N}{M}
+ =\sum_{h\in\mathcal H}
+   \log\frac{1-h^2/M^2}{1-h^2/N^2}>0.
+\]
+This gives $M<\alpha N$. Writing $D=(\alpha N-M)N$ and using
+$\log(1+x)\leq x$ and $-\log(1-x)\geq x$ gives
+\[
+ \frac{kD}{\alpha N^2}
+ \leq k\log\frac{\alpha N}{M}
+ \leq\frac{\sum h^2}{N^2-(k-1)^2}
+       \left(1-\frac{N^2}{M^2}\right)
+ \leq\frac{\sum h^2}{N^2-(k-1)^2}(1-\alpha^{-2}).
+\]
+This proves the bound. In particular $M/N=\alpha+O(N^{-2})$.
+Expanding the same identity to order $N^{-2}$ then yields
+$D=C+O(N^{-2})$.
+\end{proof}
+
+For a reduced fraction $M_0/N_0$ and an integer scale $g$, the centers
+are $M=gM_0$, $N=gN_0$. Thus the leading approximation predicts
+\[
+ g\simeq\sqrt{\frac{C}{(\alpha N_0-M_0)N_0}}.
+\]
+The program enumerates convergents and small integer combinations of
+adjacent continued-fraction convergents to $\alpha$, then tests a finite
+window of integer scales around this prediction. Parity and separation
+are checked before eight modular product tests; any surviving result is
+tested by exact integer multiplication. The known disjoint example
+$(q,k,n,m)=(9,3,11,25)$ is recovered as a positive control.
+
+The program's finite coefficient bound, primitive-denominator cutoff,
+Decimal approximation, and scale window have not been certified as an
+exhaustive search. Failure to find a witness supplies no nonexistence
+theorem. The JSON output records the completed run and its limits.
+
+\begin{proposition}
+Neither $q=4$ nor $q=25$ is possible at block length $k=4$.
+\end{proposition}
+\begin{proof}
+For $t\geq0$, put $X_t=t^2+5t+5\geq5$. Then
+\[
+ (t+1)(t+2)(t+3)(t+4)=X_t^2-1.
+\]
+If the ratio is $a^2$, where $a=2$ or $5$, it follows that
+\[
+ (aX_n-X_m)(aX_n+X_m)=a^2-1.
+\]
+Here $aX_n>X_m>0$, so both factors are positive integers. If their
+values are $u,v$, then $uv=a^2-1$ implies
+$u+v\leq uv+1=a^2$. Hence $2aX_n\leq a^2$, or $X_n\leq a/2<5$,
+a contradiction. This does not use disjointness.
+\end{proof}
+
+\begin{proposition}
+Neither $q=4$ nor $q=25$ is possible at block length $k=6$ or $k=8$.
+\end{proposition}
+\begin{proof}
+Write $q=a^2$, $a\in\{2,5\}$, and use the same doubled centers.
+The preceding proposition gives $N\geq k+1$ and
+$N<M<q^{1/k}N<aN$.
+
+For $k=6$, direct expansion gives
+\[
+ 4Q(z)=T(z)^2-189z^2-900,\qquad T(z)=2z^3-35z.
+\]
+The polynomial $T$ is positive and strictly increasing on $[7,\infty)$.
+Consequently $U=aT(N)-T(M)$ is a positive integer, and
+\[
+ U=\frac{189(a^2N^2-M^2)+900(a^2-1)}{aT(N)+T(M)}
+  <(a-1)\frac{189N^2+900}{N(2N^2-35)}.
+\]
+For $N\geq400$, this is at most
+$4\cdot19000/(199N)<1$, a contradiction. Thus $N<400$.
+
+For $k=8$, direct expansion instead gives
+\[
+ Q(z)=Y(z)^2-4096z^2,\qquad Y(z)=z^4-42z^2+105.
+\]
+Here $Y$ is positive and strictly increasing on $[9,\infty)$, and
+$V=aY(N)-Y(M)$ is a positive integer. As above,
+\[
+ V=\frac{4096(a^2N^2-M^2)}{aY(N)+Y(M)}
+   <\frac{4096(a-1)N^2}{Y(N)}.
+\]
+For $N\geq200$ we have $Y(N)>(99/100)N^4$, so
+$V<1638400/(99N^2)<1$. Thus $N<200$.
+
+It remains to check odd integers $N$ in $[k+1,400)$ for $k=6$, or
+$[k+1,200)$ for $k=8$, and odd $M$ with $N+2k\leq M<aN$.
+The companion exact-integer program enumerates all these pairs and
+finds no equality $Q(M)=qQ(N)$. It checks respectively
+18,915 and 4,278 pairs for $q=4$, and 78,800 and 19,200 pairs for
+$q=25$. The program also checks both displayed polynomial identities
+on a finite control range and a known positive product-ratio example.
+The bounds and the identities above, rather than those control tests,
+justify reduction of all integers to this finite check.
+\end{proof}
+
+These are fixed-length exclusions only. Other lengths, including
+arbitrarily large lengths, are not excluded by these propositions.
+
+\end{document}

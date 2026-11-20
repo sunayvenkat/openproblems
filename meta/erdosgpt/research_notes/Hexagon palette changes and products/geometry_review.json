@@ -1,0 +1,14 @@
+{
+  "pass_replay": true,
+  "three_piece_sha256": "a39b260534601562f4ed17729203e30bcff823a5e5786a0ccaf5a1ef63db5c00",
+  "positives_replayed": 162,
+  "pair_distances_checked": 19440,
+  "triple_determinants_checked": 90720,
+  "exact_output_classes": {
+    "X": 42,
+    "-X": 120
+  },
+  "partition_menu_rerun": false,
+  "unclassified_monochromatic_partition_outputs": 7079928,
+  "elapsed_seconds": 0.4224396999925375
+}

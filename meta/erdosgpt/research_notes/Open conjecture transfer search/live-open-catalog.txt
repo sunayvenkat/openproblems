@@ -1,0 +1,1699 @@
+Erdos5.erdos_5
+https://conjectures.io/problems/erdos5-erdos-5
+Let $C\geq 0$. Is there an infinite sequence of $n_i$ such that $$\lim_{i\to \infty}\frac{p_{n_i+1}-p_{n_i}}{\log n_i}=C?$$ We formalise "an infinite sequence of $n_i$" as a strictly monotone sequence of indices `n : ℕ → ℕ`. Note that the numerator is the gap between the two *consecutive* primes $p_{n_i}$ and…
+STATUS: null; attempts: 0
+
+Erdos7.erdos_7
+https://conjectures.io/problems/erdos7-erdos-7
+Is there a covering system all of whose moduli are odd (and greater than 1)?
+STATUS: null; attempts: 0
+
+Erdos9.erdos_9
+https://conjectures.io/problems/erdos9-erdos-9
+Is the upper density of the set of odd numbers that cannot be expressed as a prime plus
+two powers of 2 positive?
+STATUS: null; attempts: 0
+
+Erdos10.erdos_10
+https://conjectures.io/problems/erdos10-erdos-10
+Is there some $k$ such that every integer is the sum of a prime and at most $k$
+powers of $2$?
+STATUS: null; attempts: 0
+
+Erdos11.erdos_11
+https://conjectures.io/problems/erdos11-erdos-11
+Is every odd $n > 1$ the sum of a squarefree number and a power of 2?
+STATUS: null; attempts: 0
+
+Erdos12.erdos_12.parts.iii
+https://conjectures.io/problems/erdos12-erdos-12-parts-iii
+Erdős problem 12(iii)
+
+Let \(A\) be an infinite set of positive integers with no distinct
+\(a,b,c\in A\) satisfying \(a\mid b+c\) and \(b,c>a\).
+
+Must \(\sum_{n\in A}1/n\) converge?
+
+**Open.**
+
+Source: [Erdős Problems, #12](https://www.erdosproblems.com/12).
+STATUS: in_review; attempts: 2
+
+Erdos13.erdos_13.variants.general
+https://conjectures.io/problems/erdos13-erdos-13-variants-general
+A general version asks, for a fixed $r \in \mathbb{N}$, if a set
+$A \subseteq \{1, ..., N\}$ has no $a \in A$ and $b_1, ..., b_r \in A$ such that
+$a | (b_1 + ... + b_r)$ and $a < \min(b_1, ..., b_r)$, then is it true that
+$|A| \le N/(r+1) + O(1)$?
+STATUS: null; attempts: 0
+
+Erdos17.erdos_17
+https://conjectures.io/problems/erdos17-erdos-17
+**Erdős Problem 17.** Are there infinitely many cluster primes?
+STATUS: null; attempts: 1
+
+Erdos19.erdos_19
+https://conjectures.io/problems/erdos19-erdos-19
+If $G$ is an edge-disjoint union of $n$ copies of $K_n$, then is $\chi(G) = n$?
+STATUS: null; attempts: 0
+
+Erdos23.erdos_23
+https://conjectures.io/problems/erdos23-erdos-23
+Can every triangle-free graph on $5n$ vertices be made bipartite by deleting at most $n^2$ edges?
+STATUS: null; attempts: 0
+
+Erdos25.erdos_25
+https://conjectures.io/problems/erdos25-erdos-25
+Let $n_1 < n_2 < \dots$ be an arbitrary sequence of integers, each with an associated residue class
+$a_i \pmod{n_i}$. Let $A$ be the set of integers $n$ such that for every $i$ either $n < n_i$ or
+$n \not\equiv a_i \pmod{n_i}$. Must the logarithmic density of $A$ exist?
+STATUS: null; attempts: 0
+
+Erdos28.erdos_28
+https://conjectures.io/problems/erdos28-erdos-28
+If $A ⊆ \mathbb{N}$ is such that $A + A$ contains all but finitely many integers then
+$\limsup 1_A ∗ 1_A(n) = \infty$.
+STATUS: null; attempts: 0
+
+Erdos30.erdos_30
+https://conjectures.io/problems/erdos30-erdos-30
+Is it true that, for every $\varepsilon > 0$, $h(N) = \sqrt N + O_{\varepsilon}(N^\varepsilon)$
+STATUS: null; attempts: 0
+
+Erdos32.erdos_32
+https://conjectures.io/problems/erdos32-erdos-32
+Does there exist a set $A \subseteq \mathbb{N}$ such that $|A \cap \{1, \ldots, N\}| = o((\log N)^2)$
+and every sufficiently large integer can be written as $p + a$ for some prime $p$ and $a \in A$?
+STATUS: null; attempts: 0
+
+Erdos39.erdos_39
+https://conjectures.io/problems/erdos39-erdos-39
+Is there an infinite Sidon set $A\subset \mathbb{N}$ such that
+$\lvert A\cap \{1\ldots,N\}\rvert \gg_\epsilon N^{1/2-\epsilon}$
+for all $\varepsilon > 0$?
+STATUS: null; attempts: 0
+
+Erdos41.erdos_41
+https://conjectures.io/problems/erdos41-erdos-41
+Let $A \subset \mathbb{N}$ be an infinite set such that the triple sums $a+b+c$ are all distinct
+for $a,b,c \in A$ (aside from the trivial coincidences). Is it true that
+$$\liminf_{N \to \infty} \frac{\lvert A \cap \{1,\ldots,N\}\rvert}{N^{1/3}}=0?$$
+STATUS: null; attempts: 0
+
+Erdos44.erdos_44
+https://conjectures.io/problems/erdos44-erdos-44
+**Erdős Problem 44:** Let N ≥ 1 and `A ⊆ {1,…,N}` be a Sidon set. Is it true that, for any ε > 0, there exist M = M(ε) and `B ⊆ {N+1,…,M}` such that `A ∪ B ⊆ {1,…,M}` is a Sidon set of size at least `(1−ε)M^{1/2}`? This problem asks whether any Sidon set can be extended to achieve a density arbitrarily close to the…
+STATUS: null; attempts: 0
+
+Erdos49.erdos_49.variants.primes_maximal
+https://conjectures.io/problems/erdos49-erdos-49-variants-primes-maximal
+Are the primes the largest possible example, i.e. is $f(N) = \pi(N)$ for all $N \geq 2$?
+STATUS: null; attempts: 0
+
+Erdos50.erdos_50
+https://conjectures.io/problems/erdos50-erdos-50
+Let $f$ be the asymptotic distribution function of $\varphi(n)/n$, so that for each $c \in [0,1]$,
+$f(c)$ is the natural density of $\{n : \varphi(n) < cn\}$. Is it true that there is no $x$ such
+that the derivative $f'(x)$ exists and is positive?
+STATUS: null; attempts: 0
+
+Erdos51.erdos_51
+https://conjectures.io/problems/erdos51-erdos-51
+Is there an infinite set $A \subset \mathbb{N}$ such that for every $a \in A$,
+there is an integer n such that $\phi(n)=a$, and
+yet if $n_a$ is the smallest such integer, then $\frac{n_a}{a} → \infty$ as $a → ∞$?
+STATUS: null; attempts: 0
+
+Erdos52.erdos_52
+https://conjectures.io/problems/erdos52-erdos-52
+Let $A$ be a finite set of integers. Is it true that for every $\epsilon>0$
+$\max( \lvert A+A\rvert,\lvert AA\rvert)\gg_\epsilon \lvert A\rvert^{2-\epsilon}?$
+STATUS: null; attempts: 0
+
+Erdos59.erdos_59.variants.big_o
+https://conjectures.io/problems/erdos59-erdos-59-variants-big-o
+It is still possible (and conjectured by Morris and Saxton) that the weaker bound of
+$$2^{O(\mathrm{ex}(n;G))}$$
+holds for all $G$ containing a cycle.
+STATUS: null; attempts: 0
+
+Erdos60.erdos_60
+https://conjectures.io/problems/erdos60-erdos-60
+Does every graph on $n$ vertices with $>\mathrm{ex}(n;C_4)$ edges contain $\gg n^{1/2}$ many
+copies of $C_4$?
+STATUS: null; attempts: 0
+
+Erdos61.erdos_61
+https://conjectures.io/problems/erdos61-erdos-61
+The Erdős–Hajnal Conjecture states that there is a constant $c(H) > 0$ for each
+$H$ such that we can take $f(n) = n^{c(H)}$ in the above formulation.
+STATUS: null; attempts: 0
+
+Erdos65.erdos_65.parts.ii
+https://conjectures.io/problems/erdos65-erdos-65-parts-ii
+Is the sum $\sum\frac{1}{a_i}$ minimised when $G$ is a complete bipartite graph?
+
+This problem is #65 in Extremal Graph Theory in the graphs problem collection.
+STATUS: null; attempts: 0
+
+Erdos66.erdos_66
+https://conjectures.io/problems/erdos66-erdos-66
+Is there and $A \subset \mathbb{N}$ is such that
+$$\lim_{n\to \infty}\frac{1_A\ast 1_A(n)}{\log n}$$
+exists and is $\ne 0$?
+STATUS: null; attempts: 0
+
+Erdos68.erdos_68
+https://conjectures.io/problems/erdos68-erdos-68
+Is
+$$\sum_{n=2}^\infty \frac{1}{n!-1}$$
+irrational?
+STATUS: null; attempts: 0
+
+Erdos70.erdos_70
+https://conjectures.io/problems/erdos70-erdos-70
+**Erdős Problem 70**: Let $\mathfrak{c}$ be the order type of the real numbers, let $\beta$ be a countable ordinal, and let $2 \le n < \omega$. Is it true that $\mathfrak{c} \to (\beta, n)^3_2$? Note: The cases $n \le 3$ are trivially true (compare `omega_three`), so the genuine content of the conjecture begins at…
+STATUS: null; attempts: 0
+
+Erdos78.erdos_78
+https://conjectures.io/problems/erdos78-erdos-78
+Let $R(k)$ be the Ramsey number for $K_k$. Give a constructive proof that $R(k) > C^k$ for some constant $C > 1$. Equivalently, give an explicit construction of graphs on $n$ vertices which contain no clique and no independent set of size $\geq c \log n$, for some constant $c > 0$. We formalise "explicit" as: the…
+STATUS: null; attempts: 0
+
+Erdos80.erdos_80.parts.ii
+https://conjectures.io/problems/erdos80-erdos-80-parts-ii
+The weaker question from the same problem: is $f_c(n) \gg \log n$?
+
+Same feasibility bound on `c` as above.
+STATUS: null; attempts: 0
+
+Erdos82.erdos_82
+https://conjectures.io/problems/erdos82-erdos-82
+$$F(n) / \log n \to \infty as n \to \infty$
+STATUS: null; attempts: 0
+
+Erdos85.erdos_85
+https://conjectures.io/problems/erdos85-erdos-85
+Is it true that, for all large $n$, $f(n + 1) \ge f(n)$?
+STATUS: null; attempts: 0
+
+Erdos86.erdos_86
+https://conjectures.io/problems/erdos86-erdos-86
+Let $Q_n$ be the $n$-dimensional hypercube graph (so that $Q_n$ has $2^n$ vertices and $n2^{n-1}$ edges). Is it true that every subgraph of $Q_n$ with $$\geq \left(\frac{1}{2}+o(1)\right)n2^{n-1}$$ many edges contains a $C_4$?
+STATUS: null; attempts: 0
+
+Erdos87.erdos_87.parts.i
+https://conjectures.io/problems/erdos87-erdos-87-parts-i
+Let $0 < \epsilon < 1$. Is it true that, if $k$ is sufficiently large, then
+$$R(G) > (1-\epsilon)^k R(k)$$
+for every graph $G$ with chromatic number $\chi(G)=k$?
+
+The restriction $\epsilon < 1$ excludes negative bases in $(1-\epsilon)^k$.
+
+This problem is #12 in Ramsey Theory in the graphs problem collection.
+STATUS: null; attempts: 0
+
+Erdos89.erdos_89
+https://conjectures.io/problems/erdos89-erdos-89
+Erdős [Er46] asked whether every set of $n$ distinct points in $\mathbb{R}^2$
+determines $\gg \frac{n}{\sqrt{\log n}}$ many distinct distances.
+STATUS: null; attempts: 0
+
+Erdos91.erdos_91
+https://conjectures.io/problems/erdos91-erdos-91
+Suppose $A\subset \mathbb{R}^2$ has $\lvert A\rvert=n$ and minimises the number of distinct
+distances between points in $A$. Prove that for large $n$ there are at least two
+(and probably many) such $A$ which are non-similar.
+STATUS: null; attempts: 0
+
+Erdos94.erdos_94.variants.regular_ngon
+https://conjectures.io/problems/erdos94-erdos-94-variants-regular-ngon
+Erdős and Fishburn also make the stronger conjecture that $\sum f(u_i)^2$ is maximal for the
+regular $n$-gon (for large enough $n$).
+STATUS: null; attempts: 0
+
+Erdos98.erdos_98
+https://conjectures.io/problems/erdos98-erdos-98
+Let $h(n)$ be such that any $n$ points in $\mathbb{R}^2$, with no three on a line
+and no four on a circle, determine at least $h(n)$ distinct distances. Does
+$h(n)/n\to \infty$?
+STATUS: null; attempts: 0
+
+Erdos99.erdos_99
+https://conjectures.io/problems/erdos99-erdos-99
+For sufficiently large n, is it the case that any set of n points with minimum distance $1$
+that minimizes diameter must contain an equilateral triangle of side length 1?
+STATUS: null; attempts: 0
+
+Erdos100.erdos_100
+https://conjectures.io/problems/erdos100-erdos-100
+Is the diameter of $A$ at least $Cn$ for some constant $C > 0$?
+STATUS: null; attempts: 0
+
+Erdos102.erdos_102
+https://conjectures.io/problems/erdos102-erdos-102
+Let $c > 0$ and let $h_c(n)$ be such that for any $n$ points in $\mathbb{R}^2$ with at least
+$cn^2$ lines that each contain more than three of the points, some line contains $h_c(n)$ of
+the points. Is it true that, for fixed $c > 0$, $h_c(n) \to \infty$?
+STATUS: null; attempts: 0
+
+Erdos103.erdos_103
+https://conjectures.io/problems/erdos103-erdos-103
+Let $h(n)$ count the number of incongruent sets of $n$ points in $\mathbb{R}^2$ which minimise
+the diameter subject to the constraint that $d(x,y)\geq 1$ for all points $x\neq y$. Is it true
+that $h(n)\to \infty$?
+STATUS: null; attempts: 0
+
+Erdos104.erdos_104
+https://conjectures.io/problems/erdos104-erdos-104
+Given $n$ points in $\mathbb{R}^2$ the number of distinct unit circles containing at least three points is $o(n^2)$.
+STATUS: null; attempts: 0
+
+Erdos107.erdos_107
+https://conjectures.io/problems/erdos107-erdos-107
+Let $f(n)$ be minimal such that any $f(n)$ points in $ℝ^2$, no three on a line,
+contain $n$ points which form the vertices of a convex $n$-gon.
+Prove that $f(n) = 2^{n-2} + 1$.
+STATUS: null; attempts: 0
+
+Erdos120.erdos_120
+https://conjectures.io/problems/erdos120-erdos-120
+Let $A \subseteq \mathbb{R}$ be an infinite set. Must there be a set $E \subseteq \mathbb{R}$
+of positive measure which does not contain any set of the shape $a * A + b$
+for some $a,b \in \mathbb{R}$ and $a \neq 0$?
+STATUS: null; attempts: 0
+
+Erdos124.erdos124.ne_zero
+https://conjectures.io/problems/erdos124-erdos124-ne-zero
+Let $k \ne 0$ and $3\leq d_1 < d_2 < \cdots < d_r$ be integers of gcd equal to $1$ such that $$\sum_{1 \le i \le r}\frac 1{d_i - 1} \ge 1.$$ Can all sufficiently large integers be written as a sum of the shape $\sum_i c_ia_i$ where $c_i \in \{0, 1\}$ and $a_i$ is divisible by $d_i ^ k$ and has only the digits $0, 1$…
+STATUS: null; attempts: 0
+
+Erdos126.erdos_126.variants.isLittleO
+https://conjectures.io/problems/erdos126-erdos-126-variants-islittleo
+Erdős says that $f(n) = o(\frac{n}{\log n})$ has never been proved.
+STATUS: null; attempts: 0
+
+Erdos128.erdos_128
+https://conjectures.io/problems/erdos128-erdos-128
+Let G be a graph with n vertices such that every induced subgraph on ≥ $n/2$
+vertices has more than $n^2/50$ edges. Must G contain a triangle?
+STATUS: null; attempts: 0
+
+Erdos137.erdos_137.variants.multiple_powerful_factors
+https://conjectures.io/problems/erdos137-erdos-137-variants-multiple-powerful-factors
+Erdős [Er82c] conjectures that, if $k$ is fixed, then for all $n$ sufficiently large and all positive integers $m$, there must be at least $k$ distinct primes $p$ such that $p\mid m(m+1)\cdots (m+n)$ and yet $p^2$ does not divide the right hand side. [Er82c] Erdős, Paul, "Miscellaneous problems in number theory".…
+STATUS: null; attempts: 0
+
+Erdos141.erdos_141.variants.eleven
+https://conjectures.io/problems/erdos141-erdos-141-variants-eleven
+Are there $11$ consecutive primes in arithmetic progression?
+STATUS: null; attempts: 0
+
+Erdos143.erdos_143.parts.ii
+https://conjectures.io/problems/erdos143-erdos-143-parts-ii
+Or
+$$
+\sum_{x \in A} \frac{1}{x \log x} < \infty,
+$$
+STATUS: null; attempts: 0
+
+Erdos145.erdos_145
+https://conjectures.io/problems/erdos145-erdos-145
+Let $s_1 < s_2 < \cdots$ be the sequence of squarefree numbers. Is it true that, for any
+$\alpha\geq 0$,
+$$
+\lim_{x\to\infty} \frac{1}{x}\sum_{s_n\leq x}(s_{n+1}-s_n)^\alpha
+$$
+exists?
+STATUS: null; attempts: 0
+
+Erdos153.erdos_153
+https://conjectures.io/problems/erdos153-erdos-153
+Let $A$ be a finite Sidon set and $A+A=\{s_1<\cdots<s_t\}$. Is it true that
+$$\frac{1}{t}\sum_{1\leq i<t}(s_{i+1}-s_i)^2 \to \infty$$
+as $\lvert A\rvert\to \infty$?
+STATUS: null; attempts: 0
+
+Erdos155.erdos_155
+https://conjectures.io/problems/erdos155-erdos-155
+Is it true that for every $k \geq 1$ we have
+$$
+F(N + k) \leq F(N) + 1
+$$
+for all sufficiently large $N$?
+STATUS: null; attempts: 0
+
+Erdos158.erdos_158
+https://conjectures.io/problems/erdos158-erdos-158
+Let `A` be an infinite `B₂[2]` set. Must `liminf |A ∩ {1, ..., N}| * N ^ (- 1 / 2) = 0`?
+STATUS: null; attempts: 0
+
+Erdos168.erdos_168.parts.ii
+https://conjectures.io/problems/erdos168-erdos-168-parts-ii
+Is the limit $F(N)/N$ as $N \to \infty$ irrational?
+STATUS: null; attempts: 0
+
+Erdos200.erdos_200
+https://conjectures.io/problems/erdos200-erdos-200
+Does the longest arithmetic progression of primes in $\{1,\ldots,N\}$ have length $o(\log N)$?
+STATUS: null; attempts: 0
+
+Erdos208.erdos_208.variants.log_bound
+https://conjectures.io/problems/erdos208-erdos-208-variants-log-bound
+In [Er79] Erdős says perhaps $s_{n+1} - s_n \ll \log s_n$, but he is 'very doubtful'.
+
+[Er79] Erdős, Paul, __Some unconventional problems in number theory__. Math. Mag. (1979), 67-70.
+STATUS: null; attempts: 0
+
+Erdos212.erdos_212
+https://conjectures.io/problems/erdos212-erdos-212
+Is there a dense subset of ℝ^2 such that all pairwise distances
+are rational?
+STATUS: null; attempts: 0
+
+Erdos213.erdos_213
+https://conjectures.io/problems/erdos213-erdos-213
+Let $n \geq 4$. Are there $n$ points in $\mathbb{R}^2$, no three on a line and no four on a circle,
+such that all pairwise distances are integers?
+STATUS: null; attempts: 0
+
+Erdos218.erdos_218.variants.ge
+https://conjectures.io/problems/erdos218-erdos-218-variants-ge
+The set of indices $n$ for which a prime gap is preceded by a larger or equal prime gap has a
+natural density of $\frac 1 2$.
+STATUS: null; attempts: 0
+
+Erdos218.erdos_218.variants.infinite_equal_prime_gap
+https://conjectures.io/problems/erdos218-erdos-218-variants-infinite-equal-prime-gap
+There are infinitely many indices $n$ such that the prime gap at $n$ is equal to the prime gap
+at $n+1$. This is equivalent to the existence of infinitely many arithmetic progressions of
+length $3$, see `erdos_141.variants.infinite_three`.
+STATUS: null; attempts: 0
+
+Erdos218.erdos_218.variants.le
+https://conjectures.io/problems/erdos218-erdos-218-variants-le
+The set of indices $n$ for which a prime gap is followed by a larger or equal prime gap has a
+natural density of $\frac 1 2$.
+STATUS: null; attempts: 0
+
+Erdos233.erdos_233
+https://conjectures.io/problems/erdos233-erdos-233
+A conjecture by Heath-Brown:
+The sum of squares of the first $N$ gaps between consecutive primes behaves like $N * (log N)^2$.
+STATUS: null; attempts: 0
+
+Erdos234.erdos_234
+https://conjectures.io/problems/erdos234-erdos-234
+Is it true that for all `c ≥ 0`, the density `f c` of integers for which
+`(p (n + 1) - p n) / log n < c` exists and is a continuous function of `c`?
+STATUS: null; attempts: 0
+
+Erdos236.erdos_236
+https://conjectures.io/problems/erdos236-erdos-236
+Let $f(n)$ count the number of solutions to $n=p+2^k$ for prime $p$ and $k\geq 0$. Show that $f(n)=o(\log n)$.
+STATUS: null; attempts: 0
+
+Erdos238.erdos_238
+https://conjectures.io/problems/erdos238-erdos-238
+Let `c₁, c₂ > 0`. Is it true that for any sufficiently large `x`, there exists more than
+`c₁ * log x` many consecutive primes `≤ x` such that the difference between any two is `> c₂`?
+STATUS: null; attempts: 0
+
+Erdos241.erdos_241.variants.generalization
+https://conjectures.io/problems/erdos241-erdos-241-variants-generalization
+More generally, Bose and Chowla [BoCh62] conjectured that the maximum size of
+$A\subseteq \{1,\ldots,N\}$ with all $r$-fold sums distinct (aside from the trivial coincidences)
+then $\lvert A\rvert \sim N^{1/r}.$
+STATUS: null; attempts: 0
+
+Erdos242.erdos_242.variants.schinzel_generalization
+https://conjectures.io/problems/erdos242-erdos-242-variants-schinzel-generalization
+Schinzel conjectured (see [Si56]) the generalisation that, for any fixed $a$, if $n$ is sufficiently
+large in terms of $a$ then there exist distinct integers $1\leq x < y < z$ such that
+$\frac{a}{n} = \frac{1}{x}+\frac{1}{y}+\frac{1}{z}.$
+STATUS: null; attempts: 0
+
+Erdos243.erdos_243
+https://conjectures.io/problems/erdos243-erdos-243
+Let $a_1 < a_2 < \dots$ be a sequence of integers such that
+$\lim_{n\to\infty} \frac{a_n}{a_{n-1}^2} = 1$ and $\sum \frac{1}{a_n} \in \mathbb{Q}$.
+
+Then, for all sufficiently large $n \ge 1$, $a_n = a_{n-1}^2 - a_{n-1} + 1$.
+STATUS: null; attempts: 0
+
+Erdos244.erdos_244
+https://conjectures.io/problems/erdos244-erdos-244
+Let $C > 1$. Does the set of integers of the form $p + \lfloor C^k \rfloor$,
+for some prime $p$ and $k\geq 0$, have density $>0$?
+STATUS: null; attempts: 0
+
+Erdos247.erdos_247
+https://conjectures.io/problems/erdos247-erdos-247
+Let $n_1 < n_2 < \cdots$ be a sequence of integers such that
+$$
+  \limsup \frac{n_k}{k} = \infty.
+$$
+Is
+$$
+  \sum_{k=1}^{\infty} \frac{1}{2^{n_k}}
+$$
+transcendental?
+STATUS: null; attempts: 0
+
+Erdos249.erdos_249
+https://conjectures.io/problems/erdos249-erdos-249
+Is
+$$\sum_{n} \frac{\phi(n)}{2^n}$$
+irrational? Here $\phi$ is the Euler totient function.
+STATUS: null; attempts: 0
+
+Erdos251.erdos_251
+https://conjectures.io/problems/erdos251-erdos-251
+Is $\sum_{n=1}^\infty \frac{p_n}{2^n}$ irrational? Here $p_n$ is the $n$-th prime ($p_1=2, p_2=3, \dots$).
+STATUS: null; attempts: 0
+
+Erdos257.erdos_257
+https://conjectures.io/problems/erdos257-erdos-257
+Let $A\subseteq\mathbb{N}$ be an infinite set. Is
+$$
+\sum_{n\in A} \frac{1}{2^n - 1}
+$$
+irrational?
+STATUS: null; attempts: 0
+
+Erdos263.erdos_263.parts.i
+https://conjectures.io/problems/erdos263-erdos-263-parts-i
+Is $a_n = 2^{2^n}$ an irrationality sequence in the above sense?
+STATUS: null; attempts: 0
+
+Erdos264.erdos_264.parts.ii
+https://conjectures.io/problems/erdos264-erdos-264-parts-ii
+Is $n!$ an example of an irrationality sequence?
+STATUS: null; attempts: 0
+
+Erdos269.erdos_269.variants.irrational
+https://conjectures.io/problems/erdos269-erdos-269-variants-irrational
+Let $P$ be a finite set of primes with $|P| \ge 2$ and let
+$\{a_1 < a_2 < \dots\}$ be the set of positive integers whose prime factors
+are all in $P$. Is the sum
+$$ \sum_{n=1}^\infty \frac{1}{[a_1,\ldots,a_n]} $$
+irrational?
+STATUS: null; attempts: 0
+
+Erdos274.herzog_schonheim
+https://conjectures.io/problems/erdos274-herzog-schonheim
+Let $G$ be a group, and let $A = \{a_1G_1, \dots, a_kG_k\}$ be a finite system of left cosets of
+subgroups $G_1, \dots, G_k$ of $G$.
+
+Herzog and Schönheim conjectured that if $A$ forms a partition of $G$ with $k > 1$, then the
+indices $[G:G_1], \dots, [G:G_k]$ cannot be distinct.
+STATUS: null; attempts: 0
+
+Erdos287.erdos_287
+https://conjectures.io/problems/erdos287-erdos-287
+Let $k\geq2$. Is it true that, for any distinct integers
+$1 < n_1 < \cdots < n_k$ such that $\sum_{i=1}^k \frac{1}{n_i} = 1$,
+we must have $\max(n_{i+1} - n_i) \geq 3$?
+STATUS: null; attempts: 0
+
+Erdos291.erdos_291.parts.i
+https://conjectures.io/problems/erdos291-erdos-291-parts-i
+Let $n\geq 1$ and define $L_n$ to be the least common multiple of $\{1,\ldots,n\}$ and $a_n$ by
+$\sum_{1\leq k\leq n}\frac{1}{k}=\frac{a_n}{L_n}$.
+
+Is it true that $(a_n,L_n)=1$ occurs for infinitely many $n$?
+STATUS: null; attempts: 0
+
+Erdos291.erdos_291.variants.shiu_heuristic_density_zero
+https://conjectures.io/problems/erdos291-erdos-291-variants-shiu-heuristic-density-zero
+In particular, there should be infinitely many $n$, but the set of such $n$ should have
+density zero. Unfortunately this heuristic is difficult to turn into a proof.
+STATUS: null; attempts: 0
+
+Erdos307.erdos_307
+https://conjectures.io/problems/erdos307-erdos-307
+Are there two finite set of primes $P$ and $Q$ such that
+
+$$
+1 = \left( \sum_{p \in P} \frac{1}{p} \right) \left( \sum_{q \in Q} \frac{1}{q} \right)
+$$
+?
+
+Asked by Barbeau [Ba76].
+
+[Ba76] Barbeau, E. J., _Computer challenge corner: Problem 477: A brute force program._
+STATUS: null; attempts: 0
+
+Erdos313.erdos_313.variants.primary_pseudoperfect_are_infinite
+https://conjectures.io/problems/erdos313-erdos-313-variants-primary-pseudoperfect-are-infinite
+It is conjectured that the set of primary pseudoperfect numbers is infinite.
+STATUS: null; attempts: 0
+
+Erdos317.erdos_317.variants.claim2
+https://conjectures.io/problems/erdos317-erdos-317-variants-claim2
+Is it true that for sufficiently large $n$, for any $\delta_k\in \{-1,0,1\}$,
+$$\left\lvert \sum_{1\leq k\leq n}\frac{\delta_k}{k}\right\rvert > \frac{1}{[1,\ldots,n]}$$
+whenever the left-hand side is not zero?
+STATUS: null; attempts: 0
+
+Erdos323.erdos_323.parts.i
+https://conjectures.io/problems/erdos323-erdos-323-parts-i
+Is it true that $f_{k,k}(x) \gg_\epsilon x^{1-\epsilon}$ for all $\epsilon>0$?
+
+This would have significant applications to Waring's problem. Erdős and Graham describe this as
+'unattackable by the methods at our disposal'.
+STATUS: null; attempts: 0
+
+Erdos323.erdos_323.parts.ii
+https://conjectures.io/problems/erdos323-erdos-323-parts-ii
+Is it true that if $m < k$ then $f_{k,m}(x) \gg x^{m/k}$ for sufficiently large $x$?
+STATUS: null; attempts: 0
+
+Erdos323.erdos_323.variants.k_gt_2
+https://conjectures.io/problems/erdos323-erdos-323-variants-k-gt-2
+For $k>2$ it is not known if $f_{k,k}(x)=o(x)$.
+STATUS: null; attempts: 0
+
+Erdos324.erdos_324.variants.quintic
+https://conjectures.io/problems/erdos324-erdos-324-variants-quintic
+Probably $f(x) = x^5$ has the property that the sums $f(a)+f(b)$ with
+$a < b$ nonnegative integers are distinct.
+STATUS: null; attempts: 0
+
+Erdos325.erdos_325
+https://conjectures.io/problems/erdos325-erdos-325
+Writing $f_{k, 3}(x)$ for the number of integers $\leq x$ which are the sum of three $k$th powers,
+is it true that $f_{k, 3}(x) \gg x ^ (3 / k)$?
+STATUS: null; attempts: 0
+
+Erdos340.erdos_340
+https://conjectures.io/problems/erdos340-erdos-340
+Let $A = \{1, 2, 4, 8, 13, 21, 31, 45, 66, 81, 97, \ldots\}$ be the greedy Sidon sequence: we begin with $1$ and iteratively include the next smallest integer that preserves the Sidon property (i.e. there are no non-trivial solutions to $a + b = c + d$). What is the order of growth of $A$? Is it true that…
+STATUS: null; attempts: 0
+
+Erdos340.erdos_340.variants.sub_hasPosDensity
+https://conjectures.io/problems/erdos340-erdos-340-variants-sub-hasposdensity
+Erdős and Graham [ErGr80] also asked about the difference set $A - A$ and whether this has
+positive density.
+
+[ErGr80] Erdős, P. and Graham, R., Old and new problems and results in combinatorial number
+theory. Monographies de L'Enseignement Mathematique (1980).
+STATUS: null; attempts: 0
+
+Erdos357.erdos_357.parts.i
+https://conjectures.io/problems/erdos357-erdos-357-parts-i
+Let $f(n)$ be the maximal $k$ such that there exist integers $1 \le a_1 < \dotsc < a_k \le n$
+such that all sums of the shape $\sum_{u \le i \le v} a_i$ are distinct. Is $f(n)=o(n)$?
+STATUS: null; attempts: 0
+
+Erdos357.erdos_357.variants.infinite_set_density
+https://conjectures.io/problems/erdos357-erdos-357-variants-infinite-set-density
+Suppose $A$ is an infinite set such that all finite sums of consecutive terms of $A$ are distinct.
+Then it is conjectured that $A$ has density 0.
+STATUS: null; attempts: 0
+
+Erdos357.erdos_357.variants.infinite_set_sum
+https://conjectures.io/problems/erdos357-erdos-357-variants-infinite-set-sum
+Suppose $A$ is an infinite set such that all finite sums of consecutive terms of $A$ are distinct.
+Then it is conjectured that the sum $\sum_k \frac{1}{a_k}$ converges.
+STATUS: null; attempts: 0
+
+Erdos357.erdos_357.variants.monotone.parts.i
+https://conjectures.io/problems/erdos357-erdos-357-variants-monotone-parts-i
+Let $h(n)$ be the maximal $k$ such that there exist integers $1 \le a_1 \leq \dotsc \leq a_k \le n$
+such that all sums of the shape $\sum_{u \le i \le v} a_i$ are distinct. Is $h(n)=o(n)$?
+STATUS: null; attempts: 0
+
+Erdos359.erdos_359.parts.i
+https://conjectures.io/problems/erdos359-erdos-359-parts-i
+Let $a_1< a_2 < ⋯ $ be an infinite sequence of integers such that $a_1=1$ and $a_{i+1}$ is the
+least integer which is not a sum of consecutive earlier $a_j$s. Show that $a_k / k \to \infty$.
+STATUS: null; attempts: 0
+
+Erdos359.erdos_359.parts.ii
+https://conjectures.io/problems/erdos359-erdos-359-parts-ii
+Let $a_1< a_2 < ⋯ $ be an infinite sequence of integers such that $a_1=1$ and $a_{i+1}$ is the
+least integer which is not a sum of consecutive earlier $a_j$s. Show that $a_k / k ^ {1 + c} \to 0$
+for any $c > 0$.
+STATUS: null; attempts: 0
+
+Erdos359.erdos_359.variants.isGoodFor_1_asymptotic
+https://conjectures.io/problems/erdos359-erdos-359-variants-isgoodfor-1-asymptotic
+Suppose monotone sequence $A$ satisfies the following: `A 0 = 1` and for all `j`, `A (j + 1)` is the
+smallest natural number that cannot be written as a sum of consecutive terms of `A 0, ..., A j`.
+Then it is conjectured that $$a_k ~ \frac{k \log k}{\log \log k}$$.
+STATUS: null; attempts: 0
+
+Erdos364.erdos_364
+https://conjectures.io/problems/erdos364-erdos-364
+There is no consecutive triple of powerful numbers.
+STATUS: null; attempts: 0
+
+Erdos364.erdos_364.variants.strong
+https://conjectures.io/problems/erdos364-erdos-364-variants-strong
+Erdős [Er76d] conjectured a stronger statement: if $n_k$ is the $k$th powerful number, then $n_{k+2} - n_k > n_k^c$ for some constant $c > 0$. [Er76d] Erdős, P., Problems and results on number theoretic properties of consecutive integers and related questions. Proceedings of the Fifth Manitoba Conference on Numerical…
+STATUS: null; attempts: 0
+
+Erdos366.erdos_366
+https://conjectures.io/problems/erdos366-erdos-366
+Are there any $2$-full $n$ such that $n+1$ is $3$-full?
+STATUS: null; attempts: 0
+
+Erdos373.erdos_373
+https://conjectures.io/problems/erdos373-erdos-373
+Show that the equation `n!=a_1!a_2!···a_k!`, with `n−1 > a_1 ≥ a_2 ≥ ··· ≥ a_k`, has
+only finitely many solutions.
+STATUS: null; attempts: 0
+
+Erdos373.erdos_373.variants.maximal_solution
+https://conjectures.io/problems/erdos373-erdos-373-variants-maximal-solution
+Hickerson conjectured the largest solution the equation `n!=a_1!a_2!···a_k!`, with
+`n−1 > a_1 ≥ a_2 ≥ ··· ≥ a_k`, is `16!=14!5!2!`.
+STATUS: null; attempts: 0
+
+Erdos373.erdos_373.variants.suranyi
+https://conjectures.io/problems/erdos373-erdos-373-variants-suranyi
+Surányi was the first to conjecture that the only non-trivial solution to `a!b!=n!`
+is `6!7!=10!`.
+STATUS: null; attempts: 0
+
+Erdos375.erdos_375
+https://conjectures.io/problems/erdos375-erdos-375
+Is `Erdos375Prop` true?
+STATUS: null; attempts: 0
+
+Erdos376.erdos_376
+https://conjectures.io/problems/erdos376-erdos-376
+Are there infinitely many $n$ such that ${2n\choose n}$ is coprime to $105$?
+STATUS: null; attempts: 0
+
+Erdos383.erdos_383
+https://conjectures.io/problems/erdos383-erdos-383
+Is it true that for every $k$ there are infinitely many primes $p$ such that the largest prime
+divisor of
+$$
+  \prod_{i = 0}^k (p ^ 2 + i)
+$$
+is $p$?
+STATUS: null; attempts: 0
+
+Erdos385.erdos_385.parts.i
+https://conjectures.io/problems/erdos385-erdos-385-parts-i
+Let $F(n) := \max\{m + p(m) \mid  \textrm{$m < n$ composite}\}\}$ where $p(m)$ is the least
+prime divisor of $m$. Is it true that $F(n)>n$ for all sufficiently large $n$?
+STATUS: null; attempts: 0
+
+Erdos386.erdos_386.variants.two
+https://conjectures.io/problems/erdos386-erdos-386-variants-two
+Can $\binom{n}{2}$ be the product of consecutive primes infinitely often?
+STATUS: null; attempts: 0
+
+Erdos396.erdos_396
+https://conjectures.io/problems/erdos396-erdos-396
+Is it true that for every $k$ there exists $n$ such that
+$$\prod_{0\leq i\leq k}(n-i) \mid \binom{2n}{n}?$$
+STATUS: null; attempts: 0
+
+Erdos398.erdos_398
+https://conjectures.io/problems/erdos398-erdos-398
+**Brocard's Problem**
+Are $n = 4, 5, 7$ the only natural numbers for which $n! + 1 = m^2$ has a natural-number solution?
+STATUS: null; attempts: 0
+
+Erdos400.erdos_400.parts.i
+https://conjectures.io/problems/erdos400-erdos-400-parts-i
+Can one show that $\sum_{n\leq x}g_k(n) \sim c_k x\log x$ for some constant $c_k$?
+STATUS: null; attempts: 0
+
+Erdos406.erdos_406.variants.one_two
+https://conjectures.io/problems/erdos406-erdos-406-variants-one-two
+If we only allow the digits $1$ and $2$ then $2^{15}$ seems to be the largest such power
+of $2$.
+STATUS: null; attempts: 0
+
+Erdos409.erdos_409.variants.sigma_termination
+https://conjectures.io/problems/erdos409-erdos-409-variants-sigma-termination
+If $n > 1$ then the iteration $n\mapsto\sigma(n) - 1$ necessarily reaches a prime.
+Note: this is open — it is not clear that the σ iteration always terminates,
+since it is non-decreasing (unlike the φ iteration which is strictly decreasing).
+STATUS: null; attempts: 0
+
+Erdos410.erdos_410
+https://conjectures.io/problems/erdos410-erdos-410
+Let $σ_1(n) = σ(n)$, the sum of divisors function, and $σ_k(n) = σ(σ_{k-1}(n))$. Is it true that $\lim_{k → ∞} σ_k(n)^{\frac 1 k} = ∞$? This is problem (iii) from Erdos, Granville, Pomerance, Spiro "On the normal behavior of the iterates of some arithmetical functions" (page 169 of the book "Analytic Number Theory"…
+STATUS: null; attempts: 0
+
+Erdos412.erdos_412
+https://conjectures.io/problems/erdos412-erdos-412
+Let $σ_1(n)=σ(n)$, the sum of divisors function, and $σ_k(n) = σ(σ_{k-1}(n))$.
+Is it true that, for every $m, n ≥ 2$, there exist some $i, j$ such that $σ_i(m) = σ_j(n)$?
+STATUS: null; attempts: 0
+
+Erdos413.erdos_413.parts.i
+https://conjectures.io/problems/erdos413-erdos-413-parts-i
+Are there infinitely many barriers for `ω`?
+STATUS: null; attempts: 0
+
+Erdos414.erdos_414
+https://conjectures.io/problems/erdos414-erdos-414
+Let $h_1(n) = h(n)$ and $h_k(n) = h(h_{k-1}(n))$. Is it true, for any $m,n$, there exist
+$i$ and $j$ such that $h_i(m) = h_j(n)$?
+STATUS: null; attempts: 0
+
+Erdos428.erdos_428
+https://conjectures.io/problems/erdos428-erdos-428
+Is there a set $A\subseteq \mathbb{N}$ such that, for infinitely many $n$, all of $n-a$
+are prime for all $a\in A$ with $0 < a < n$ and $$\liminf\frac{\lvert A\cap [1,x]\rvert}{\pi(x)}>0?$$
+STATUS: null; attempts: 0
+
+Erdos445.erdos_445
+https://conjectures.io/problems/erdos445-erdos-445
+Is it true that, for any $c>1/2$, if $p$ is a sufficiently large prime then, for any
+$n\geq 0$, there exist $a,b\in(n,n+p^c)$ such that $ab\equiv 1\pmod{p}$?
+
+This is discussed in this MathOverflow question [MathOverflow].
+STATUS: null; attempts: 0
+
+Erdos454.erdos_454
+https://conjectures.io/problems/erdos454-erdos-454
+Is it true that `limsup (fun n => (f n - 2 * n.nth Prime : ℕ∞)) atTop = ⊤`?
+STATUS: null; attempts: 0
+
+Erdos455.erdos_455
+https://conjectures.io/problems/erdos455-erdos-455
+Let `q : ℕ → ℕ` be a strictly increasing sequence of primes such that
+`q (n + 2) - q (n + 1) ≥ q (n + 1) - q n`. Must `lim q n / (n ^ 2) = ∞`?
+STATUS: null; attempts: 0
+
+Erdos458.erdos_458
+https://conjectures.io/problems/erdos458-erdos-458
+Let $\operatorname{lcm}(1, \dots, n)$ denote the least common multiple of $\{1, \dots, n\}$.
+Let $p_k$ be the $k$-th prime.
+Is it true that for all $k \geq 1$, $\operatorname{lcm}(1, \dots, p_{k+1}-1) < p_k \cdot \operatorname{lcm}(1, \dots, p_k)$?
+STATUS: null; attempts: 0
+
+Erdos463.erdos_463
+https://conjectures.io/problems/erdos463-erdos-463
+Is there a function $f$ with $f(n)\to\infty$ as $n\to\infty$ such that,
+for all large $n$, there is a composite number $m$ such that
+$$
+n + f(n) < m < n + p(m)
+$$
+Here $p(m)$ is the least prime factor of $m$.
+STATUS: null; attempts: 0
+
+Erdos479.erdos_479
+https://conjectures.io/problems/erdos479-erdos-479
+Is it true that, for every integer $k\neq 1$, there are infinitely many $n$ such that
+$2^n\equiv k\pmod{n}$?
+STATUS: null; attempts: 0
+
+Erdos495.erdos_495
+https://conjectures.io/problems/erdos495-erdos-495
+Let $\alpha,\beta \in \mathbb{R}$. Is it true that$$\liminf_{n\to \infty} n \| n\alpha \|
+\| n\beta\| =0$$? This is also known as the Littlewood conjecture.
+STATUS: null; attempts: 0
+
+Erdos517.erdos_517
+https://conjectures.io/problems/erdos517-erdos-517
+If `f(z) = ∑ aₖzⁿₖ` is an entire function (with `aₖ ≠ 0` for all `k`) such that `nₖ / k → ∞`,
+is it true that `f` assumes every value infinitely often?
+STATUS: null; attempts: 0
+
+Erdos535.erdos_535
+https://conjectures.io/problems/erdos535-erdos-535
+Let $r \geq 3$, and let $f_r(N)$ denote the size of the largest subset of $\{1,\ldots,N\}$ such that no subset of size $r$ has the same pairwise greatest common divisor between all elements. Erdős [Er64] proved that $f_3(N) > N^{c/\log\log N}$ for some constant $c > 0$, and conjectured this should also be an upper…
+STATUS: null; attempts: 0
+
+Erdos535.erdos_535.variants.first_open_case
+https://conjectures.io/problems/erdos535-erdos-535-variants-first-open-case
+The first open case of Erdős Problem 535 is $r = 3$: there should exist $c > 0$ such that
+$f_3(N) \leq N^{c/\log\log N}$ for all sufficiently large $N$.
+STATUS: null; attempts: 0
+
+Erdos600.erdos_600.parts.i
+https://conjectures.io/problems/erdos600-erdos-600-parts-i
+Let $r \geq 2$. Is it true that $e(n,r+1) - e(n,r) \to \infty$ as $n \to \infty$?
+STATUS: null; attempts: 0
+
+Erdos617.erdos_617
+https://conjectures.io/problems/erdos617-erdos-617
+Let $r\geq 3$. If the edges of $K_{r^2+1}$ are $r$-coloured then there exist $r+1$ vertices with at
+least one colour missing on the edges of the induced $K_{r+1}$.
+
+In other words, there is no balanced colouring.
+
+A conjecture of Erdős and Gyárfás [ErGy99].
+STATUS: null; attempts: 0
+
+Erdos624.erdos_624
+https://conjectures.io/problems/erdos624-erdos-624
+Let $X$ be a finite set of size $n$ and $H(n)$ be such that there is a function
+$f:\{A : A\subseteq X\}\to X$ so that for every $Y\subseteq X$ with $\lvert Y\rvert \geq H(n)$
+we have $\left\{ f(A) : A\subseteq Y\right\}=X$.
+Prove that $H(n)-\log_2 n \to \infty$.
+STATUS: null; attempts: 0
+
+Erdos647.erdos_647
+https://conjectures.io/problems/erdos647-erdos-647
+Let $\tau(n)$ count the number of divisors of $n$. Is there some $n > 24$ such that
+$$
+  \max_{m < n}(m + \tau(m)) \leq n + 2?
+$$
+STATUS: null; attempts: 0
+
+Erdos672.erdos_672
+https://conjectures.io/problems/erdos672-erdos-672
+Can the product of an arithmetic progression of positive integers $n, n + d, ..., n + (k - 1)d$
+of length ≥ 4, with $(n, d) = 1$, be a perfect power?
+STATUS: null; attempts: 0
+
+Erdos677.erdos_677
+https://conjectures.io/problems/erdos677-erdos-677
+Denote by $M(n, k)$ the least common multiple of the finite set $\{n+1, \dotsc, n+k\}$.
+Is it true that for all $m \geq n + k$, we get $M(m, k) \neq M(n, k)$?
+STATUS: null; attempts: 0
+
+Erdos680.erdos_680.parts.i
+https://conjectures.io/problems/erdos680-erdos-680-parts-i
+Is it true that, for all sufficiently large $n$, there exists some $k$ such that
+$$
+p(n+k)>k^2+1,
+$$
+where $p(m)$ denotes the least prime factor of $m$?
+STATUS: null; attempts: 0
+
+Erdos680.erdos_680.parts.ii
+https://conjectures.io/problems/erdos680-erdos-680-parts-ii
+Can one prove this is false if we replace $k^2+1$ by $e^{(1+\epsilon)\sqrt{k}}+C_\epsilon$, for all
+$\epsilon>0$, where $C_\epsilon>0$ is some constant?
+STATUS: null; attempts: 0
+
+Erdos681.erdos_681
+https://conjectures.io/problems/erdos681-erdos-681
+**Erdős problem 681.**
+Is it true that for all large $n$ there exists $k$
+such that $n + k$ is composite and $p(n+k) > k^2$,
+where $p(m)$ is the least prime factor of $m$ ?
+STATUS: null; attempts: 0
+
+Erdos686.erdos_686.variants.four
+https://conjectures.io/problems/erdos686-erdos-686-variants-four
+Can $4$ be written as
+$$4=\frac{\prod_{1\leq i\leq k}(m+i)}{\prod_{1\leq i\leq k}(n+i)}$$
+for some $k≥2$ and $m≥n+k$?
+STATUS: null; attempts: 0
+
+Erdos686.erdos_686.variants.twenty_five
+https://conjectures.io/problems/erdos686-erdos-686-variants-twenty-five
+Can $25$ be written as
+$$25=\frac{\prod_{1\leq i\leq k}(m+i)}{\prod_{1\leq i\leq k}(n+i)}$$
+for some $k≥2$ and $m≥n+k$?
+STATUS: null; attempts: 0
+
+Erdos688.erdos_688.parts.ii
+https://conjectures.io/problems/erdos688-erdos-688-parts-ii
+In particular, is it true that $\epsilon_n = o(1)$?
+STATUS: null; attempts: 0
+
+Erdos695.erdos_695
+https://conjectures.io/problems/erdos695-erdos-695
+Let $q_1 < q_2 < \cdots$ be a sequence of primes such that $q_{i + 1} \equiv 1 \pmod{q_i}$. Is it
+true that
+$$
+\lim_{k \to \infty} q_k^{1/k} = \infty?
+$$
+STATUS: null; attempts: 0
+
+Erdos695.erdos_695.variants.upperBound
+https://conjectures.io/problems/erdos695-erdos-695-variants-upperbound
+Is there a sequence of primes $q_1 < q_2 < \cdots$ such that $q_{i + 1} \equiv 1 \pmod{q_i}$ and
+$$
+q(k) \leq \exp(k (\log k)^{1 + o(1)})?
+$$
+STATUS: null; attempts: 0
+
+Erdos699.erdos_699
+https://conjectures.io/problems/erdos699-erdos-699
+**Erdős Problem 699.** Is it true that for every $1 \le i < j \le n / 2$ there exists a prime
+$p \ge i$ with $p \mid \gcd\big(\binom{n}{i}, \binom{n}{j}\big)$?
+STATUS: null; attempts: 0
+
+Erdos723.erdos_723.variants.eq_12
+https://conjectures.io/problems/erdos723-erdos-723-variants-eq-12
+It is open whether there exists a projective plane of order 12.
+STATUS: null; attempts: 0
+
+Erdos749.erdos_749
+https://conjectures.io/problems/erdos749-erdos-749
+Let $\epsilon>0$. Does there exist $A\subseteq \mathbb{N}$
+such that the lower density of $A+A$ is at least $1-\epsilon$
+and yet $1_A\ast 1_A(n) \ll_\epsilon 1$ for all $n$?
+STATUS: null; attempts: 0
+
+Erdos770.erdos_770.parts.i
+https://conjectures.io/problems/erdos770-erdos-770-parts-i
+For every prime `p`, does the density of integers with `h n = p` exist?
+STATUS: null; attempts: 0
+
+Erdos770.erdos_770.variants.three
+https://conjectures.io/problems/erdos770-erdos-770-variants-three
+It is probably true that `h n = 3` for infinitely many `n`.
+STATUS: null; attempts: 1
+
+Erdos774.erdos_774
+https://conjectures.io/problems/erdos774-erdos-774
+Is every proportionately dissociated (infinite) set the union of a finite
+number of dissociated sets?
+STATUS: null; attempts: 0
+
+Erdos779.erdos_779
+https://conjectures.io/problems/erdos779-erdos-779
+A Conjecture of Marian Deaconescu, see p.120 in https://doi.org/10.2307/2975810
+
+[Needed to index shift in order to avoid trivial case $n = 0$,
+where the conjecture is trivially false.]
+STATUS: null; attempts: 0
+
+Erdos789.erdos_789.variants.sq
+https://conjectures.io/problems/erdos789-erdos-789-variants-sq
+Let $h(n)$ be maximal such that if $A\subseteq \mathbb{Z}$ with $\lvert A\rvert=n$
+then there is $B\subseteq A$ with $\lvert B\rvert \geq h(n)$ such that if
+$a_1+\cdots+a_r=b_1+\cdots+b_s$ with $a_i,b_i\in B$ then $r=s$.
+
+Is $h(n) = \Theta(\sqrt{n})$?
+STATUS: null; attempts: 0
+
+Erdos812.erdos_812.parts.i
+https://conjectures.io/problems/erdos812-erdos-812-parts-i
+Is it true that $\frac{R(n+1)}{R(n)}\geq 1+c$ for some constant $c>0$, for all large $n$?
+STATUS: null; attempts: 0
+
+Erdos828.erdos_828
+https://conjectures.io/problems/erdos828-erdos-828
+Is it true that, for any $a \in \mathbb{Z}$, there are infinitely many $n$ such that
+$$\phi(n) | n + a$$?
+STATUS: null; attempts: 0
+
+Erdos828.erdos_828.variants.lehmer_conjecture
+https://conjectures.io/problems/erdos828-erdos-828-variants-lehmer-conjecture
+When $n > 1$, Lehmer conjectured that $\phi(n) | n - 1$ if and only if $n$ is prime.
+STATUS: null; attempts: 0
+
+Erdos829.erdos_829
+https://conjectures.io/problems/erdos829-erdos-829
+**Erdős Problem 829 (open).**  Let $A \subseteq \mathbb{N}$ be the set of perfect cubes.  Is
+it true that $(1_A \ast 1_A)(n) \ll (\log n)^{O(1)}$?  That is, does there exist a natural
+number $C$ such that the number of representations of $n$ as a sum of two cubes is
+$O((\log n)^C)$ as $n \to \infty$?
+STATUS: null; attempts: 0
+
+Erdos835.erdos_835
+https://conjectures.io/problems/erdos835-erdos-835
+Does there exist a $k>2$ such that the $k$-sized subsets of {1,...,2k} can be coloured with
+$k+1$ colours such that for every $A\subset \{1,\ldots,2k\}$ with $\lvert A\rvert=k+1$ all $k+1$
+colours appear among the $k$-sized subsets of $A$?
+STATUS: null; attempts: 0
+
+Erdos849.erdos_849
+https://conjectures.io/problems/erdos849-erdos-849
+Is it true that, for every integer $t\geq1$, there is some integer $a$ such that ${n \choose k} = a$
+with $1\leq k \le \frac{n}{2}$ has exactly $t$ solutions?
+STATUS: null; attempts: 0
+
+Erdos853.erdos_853.parts.i
+https://conjectures.io/problems/erdos853-erdos-853-parts-i
+Let $d_n = p_{n+1} - p_n$, where $p_n$ is the $n$th prime. Let $r(x)$ be the smallest even
+integer $t$ such that $d_n = t$ has no solutions for $n \le x$.
+
+Is it true that $r(x) \to \infty$?
+STATUS: null; attempts: 0
+
+Erdos853.erdos_853.parts.ii
+https://conjectures.io/problems/erdos853-erdos-853-parts-ii
+Let $d_n = p_{n+1} - p_n$, where $p_n$ is the $n$th prime. Let $r(x)$ be the smallest even
+integer $t$ such that $d_n = t$ has no solutions for $n \le x$.
+
+Is it true that $r(x) / \log x \to \infty$?
+STATUS: null; attempts: 0
+
+Erdos873.erdos_873
+https://conjectures.io/problems/erdos873-erdos-873
+Let $A = \{a_1 < a_2 < \dots\} \subseteq \mathbb{N}$ and let $F(A,X,k)$ count the number of $i$
+such that $[a_i,a_{i+1}, \dots ,a_{i+k−1}] < X$, where the left-hand side is the least common
+multiple. Is it true that, for every $\epsilon > 0$, there exists some $k$ such that
+$F(A,X,k) < X^\epsilon$?
+STATUS: null; attempts: 0
+
+Erdos885.erdos_885
+https://conjectures.io/problems/erdos885-erdos-885
+Is it true that, for every $k \geq 1$, there exist integers $N_1 < \dots < N_k$ such that
+$|\cap_i D(N_i)| \geq k$?
+STATUS: null; attempts: 0
+
+Erdos886.erdos_886
+https://conjectures.io/problems/erdos886-erdos-886
+Let $\epsilon>0$. Is it true that, for all large $n$, the number of divisors of $n$ in
+$(n^{1/2},n^{1/2}+n^{1/2-\epsilon})$ is $O_\epsilon(1)$?
+
+Erdős attributes this conjecture to Ruzsa.
+STATUS: null; attempts: 0
+
+Erdos889.erdos_889
+https://conjectures.io/problems/erdos889-erdos-889
+Let $v(n,k)$ count the prime factors of $n+k$ which
+do not divide $n+i$ for $0\leq i < k$. Is it true that
+$v_0(n)=\max_{k\geq 0}v(n,k)\to \infty$ as $n\to \infty$?
+STATUS: null; attempts: 0
+
+Erdos889.erdos_889.variants.general
+https://conjectures.io/problems/erdos889-erdos-889-variants-general
+Let $v_l(n) = \max_{k\geq l} v(n,k)$. For every fixed $l$,
+$v_l(n) \to \infty$ as $n \to \infty$
+
+[ErSe67] Erdős, P. and Selfridge, J. L., Some problems on the prime factors of consecutive integers. Illinois J. Math. (1967), 428--430.
+STATUS: null; attempts: 0
+
+Erdos890.erdos_890.parts.a
+https://conjectures.io/problems/erdos890-erdos-890-parts-a
+If $\omega_k(n)$ counts the number of distinct prime factors of $n$ which are $>k$, then is it true
+that, for every $k\geq 1$,
+$$\liminf_{n\to \infty}\sum_{0\leq i < k}\omega_k(n+i)\leq k?$$
+STATUS: null; attempts: 0
+
+Erdos890.erdos_890.parts.b
+https://conjectures.io/problems/erdos890-erdos-890-parts-b
+Is it true that
+$$\limsup_{n\to \infty}\left(\sum_{0\leq i < k}\omega(n+i)\right) \frac{\log\log n}{\log n}=1,$$
+where $\omega$ counts the number of distinct prime factors without restriction?
+STATUS: null; attempts: 0
+
+Erdos891.erdos_891
+https://conjectures.io/problems/erdos891-erdos-891
+Let $2=p_1 < p_2 < \cdots$ be the primes and $k\geq 2$. Is it true that, for all sufficiently large
+$n$, there must exist an integer in $[n,n+p_1\cdots p_k)$ with $>k$ many prime factors?
+STATUS: null; attempts: 0
+
+Erdos893.erdos_893
+https://conjectures.io/problems/erdos893-erdos-893
+Does the limit $\lim_{n\to\infty} \frac{f(2n)}{f(n)}$ tend to infinity?
+
+(Other finite limits have been ruled out by [KoLu25], see below)
+STATUS: null; attempts: 0
+
+Erdos912.erdos_912
+https://conjectures.io/problems/erdos912-erdos-912
+Prove that there exists some $c>0$ such that
+$$h(n) \sim c \left(\frac{n}{\log n}\right)^{1/2}$$
+as $n\to \infty$.
+STATUS: null; attempts: 0
+
+Erdos912.erdos_912.variants.tao
+https://conjectures.io/problems/erdos912-erdos-912-variants-tao
+A heuristic of Tao using the Cramér model for the primes suggests this is true with
+$c=\sqrt{2\pi}$.
+STATUS: null; attempts: 0
+
+Erdos913.erdos_913.variants.infinite_many_8p_sq_sub_one_primes
+https://conjectures.io/problems/erdos913-erdos-913-variants-infinite-many-8p-sq-sub-one-primes
+It is likely that there are infinitely many primes $p$ such that $8p^2 - 1$ is also prime.
+STATUS: null; attempts: 0
+
+Erdos930.erdos_930
+https://conjectures.io/problems/erdos930-erdos-930
+Is it true that, for every $r$, there is a $k$ such that
+if $I_1,\ldots,I_r$ are disjoint intervals of consecutive integers,
+all of length at least $k$, then
+$$
+  \prod_{1\leq i\leq r}\prod_{m\in I_i}m
+$$
+is not a perfect power?
+STATUS: null; attempts: 0
+
+Erdos931.erdos_931
+https://conjectures.io/problems/erdos931-erdos-931
+Let $k_1 \geq k_2 \geq 3$. Are there only finitely many $n_2\geq n_1 + k_1$
+such that
+$$
+  \prod_{1\leq i\leq k_1}(n_1 + i)\ \text{and}\ \prod_{1\leq j\leq k_2} (n_2 + j)
+$$
+have the same prime factors?
+STATUS: null; attempts: 0
+
+Erdos932.erdos_932
+https://conjectures.io/problems/erdos932-erdos-932
+Let $p_k$ denote the $k$th prime. For infinitely many $r$ there are at least two
+integers $p_r < n < p_{r+1}$ all of whose prime factors are $< p_{r + 1} - p_r$.
+STATUS: null; attempts: 0
+
+Erdos933.erdos_933
+https://conjectures.io/problems/erdos933-erdos-933
+If $n(n+1)=2^k3^lm$, where $(m,6)=1$, then is it true that
+$\limsup_{n\to \infty} \frac{2^k3^l}{n\log n}=\infty$?
+STATUS: null; attempts: 0
+
+Erdos936.erdos_936.variants.factorial_add_one
+https://conjectures.io/problems/erdos936-erdos-936-variants-factorial-add-one
+Is $n! + 1$ powerful for finitely many $n$?
+STATUS: null; attempts: 0
+
+Erdos936.erdos_936.variants.factorial_sub_one
+https://conjectures.io/problems/erdos936-erdos-936-variants-factorial-sub-one
+Is $n! - 1$ powerful for finitely many $n$?
+STATUS: null; attempts: 0
+
+Erdos936.erdos_936.variants.two_pow_add_one
+https://conjectures.io/problems/erdos936-erdos-936-variants-two-pow-add-one
+Is $2^n + 1$ powerful for finitely many $n$?
+STATUS: null; attempts: 0
+
+Erdos936.erdos_936.variants.two_pow_sub_one
+https://conjectures.io/problems/erdos936-erdos-936-variants-two-pow-sub-one
+Is $2^n - 1$ powerful for finitely many $n$?
+STATUS: null; attempts: 0
+
+Erdos942.erdos_942
+https://conjectures.io/problems/erdos942-erdos-942
+Is there some constant $c > 0$ such that $h(n) < (\log n)^{c + o(1)}$ and, for infinitely many $n$,
+$h(n) > (\log n)^{c - o(1)}$.
+STATUS: null; attempts: 0
+
+Erdos943.erdos_943
+https://conjectures.io/problems/erdos943-erdos-943
+Let $A$ be the set of powerful numbers. Is is true that $1_A\ast 1_A(n)=n^{o(1)}$ for every $n$?
+STATUS: null; attempts: 0
+
+Erdos945.erdos_945
+https://conjectures.io/problems/erdos945-erdos-945
+Is it true that $F(x) \leq (\log x)^{O(1)}$?
+STATUS: null; attempts: 0
+
+Erdos949.erdos_949
+https://conjectures.io/problems/erdos949-erdos-949
+Let $S \subseteq \mathbb{R}$ be a set containing no solutions to $a + b = c$.
+Must there be a set $A \subseteq \mathbb{R} \setminus S$ of cardinality continuum such that
+$A + A \subseteq \mathbb{R}\setminus S$?
+STATUS: null; attempts: 0
+
+Erdos950.erdos_950.parts.i
+https://conjectures.io/problems/erdos950-erdos-950-parts-i
+Is it true that $\liminf f(n)=1$?
+STATUS: null; attempts: 0
+
+Erdos950.erdos_950.parts.ii
+https://conjectures.io/problems/erdos950-erdos-950-parts-ii
+Is it true that $\limsup f(n)=\infty$?
+STATUS: null; attempts: 0
+
+Erdos950.erdos_950.parts.iii
+https://conjectures.io/problems/erdos950-erdos-950-parts-iii
+Is it true that $f(n)=o(\log\log n)$ for all $n$?
+STATUS: null; attempts: 0
+
+Erdos951.erdos_951
+https://conjectures.io/problems/erdos951-erdos-951
+If `1 < a 0 < ...` has property `Erdos951Prop`, is it true that `#{a i ≤ x} ≤ π x`?
+STATUS: null; attempts: 0
+
+Erdos962.erdos_962
+https://conjectures.io/problems/erdos962-erdos-962
+Main conjecture:
+
+$\log k(n) \le (\log n)^{(1/2 + o(1))}$
+STATUS: null; attempts: 0
+
+Erdos972.erdos_972
+https://conjectures.io/problems/erdos972-erdos-972
+**Erdős problem 972.**
+Let $\alpha > 1$ be irrational. Are there infinitely many primes $p$
+such that $\lfloor p\alpha \rfloor$ is also prime?
+STATUS: null; attempts: 0
+
+Erdos975.erdos_975
+https://conjectures.io/problems/erdos975-erdos-975
+For an irreducible polynomial $f \in \mathbb{Z}[x]$ with $f(n) \ge 1$ for sufficiently large $n$, does there exists a constant $c = c(f) > 0$ such that $\sum_{n \le x} \tau(f(n)) \approx c \cdot x \log x$? Note that it is unclear whether the polynomial should have integer coefficients or merely be integer-valued. We…
+STATUS: null; attempts: 0
+
+Erdos979.erdos_979
+https://conjectures.io/problems/erdos979-erdos-979
+Let $k ≥ 2$, and let $f_k(n)$ count the number of solutions to $n = p_1^k + \dots + p_k^k$,
+where the $p_i$ are prime numbers. Is it true that $\limsup f_k(n) = \infty$?
+STATUS: null; attempts: 0
+
+Erdos982.erdos_982
+https://conjectures.io/problems/erdos982-erdos-982
+If $n$ distinct points in $\mathbb{R}^2$ form a convex polygon then some vertex has at least
+$\lfloor\frac{n}{2}\rfloor$ different distances to other vertices.
+STATUS: null; attempts: 0
+
+Erdos985.erdos_985
+https://conjectures.io/problems/erdos985-erdos-985
+Is it true that, for every prime $p$, there is a prime $q \leq p$ which is a primitive root modulo $p$?
+STATUS: null; attempts: 0
+
+Erdos1003.erdos_1003
+https://conjectures.io/problems/erdos1003-erdos-1003
+Are there infinitely many solutions to $\phi(n) = \phi(n+1)$, where $\phi$ is the Euler totient
+function?
+STATUS: null; attempts: 1
+
+Erdos1049.erdos_1049
+https://conjectures.io/problems/erdos1049-erdos-1049
+Let $t>1$ be a rational number. Is
+$\sum_{n=1}^\infty\frac{1}{t^n-1}=\sum_{n=1}^\infty \frac{\tau(n)}{t^n}$ irrational, where
+$\tau(n)$ counts the divisors of $n$?
+
+A conjecture of Chowla.
+STATUS: null; attempts: 1
+
+Erdos1056.erdos_1056
+https://conjectures.io/problems/erdos1056-erdos-1056
+Let $k ≥ 2$. Does there exist a prime $p$ and consecutive intervals $I_0,\dots,I_k$
+such that $\prod\limits_{n{\in}I_i}n \equiv 1 \mod n$ for all $1 \le i \le k$?
+STATUS: null; attempts: 0
+
+Erdos1060.erdos_1060.parts.ii
+https://conjectures.io/problems/erdos1060-erdos-1060-parts-ii
+Part (ii) of Erdős Problem 1060: bound on the number of $k \le n$ with $k \sigma_1(k) = n$.
+STATUS: null; attempts: 0
+
+Erdos1068.erdos_1068
+https://conjectures.io/problems/erdos1068-erdos-1068
+Does every graph with chromatic number $\aleph_1$ contain a countable subgraph which is
+infinitely connected?
+STATUS: null; attempts: 0
+
+Erdos1072.erdos_1072.parts.i
+https://conjectures.io/problems/erdos1072-erdos-1072-parts-i
+Is it true that there are infinitely many $p$ for which $f(p) = p − 1$?
+STATUS: null; attempts: 0
+
+Erdos1072.erdos_1072.parts.ii
+https://conjectures.io/problems/erdos1072-erdos-1072-parts-ii
+Is it true that $f(p)/p \to 0$ for $p \to \infty$ in a density 1 subset of the primes?
+STATUS: null; attempts: 0
+
+Erdos1073.erdos_1073
+https://conjectures.io/problems/erdos1073-erdos-1073
+Is it true that $A(x) \le x^{o(1)}$?
+STATUS: null; attempts: 0
+
+Erdos1082.erdos_1082.parts.i
+https://conjectures.io/problems/erdos1082-erdos-1082-parts-i
+Let $A\subset \mathbb{R}^2$ be a set of $n$ points with no three on a line.
+Does $A$ determine at least $\lfloor n/2\rfloor$ distinct distances?
+STATUS: null; attempts: 0
+
+Erdos1085.erdos_1085.variants.upper_d3
+https://conjectures.io/problems/erdos1085-erdos-1085-variants-upper-d3
+Is the $n^{4/3}\log\log n$ lower bound in 3D also an upper bound?.
+STATUS: null; attempts: 0
+
+Erdos1094.erdos_1094
+https://conjectures.io/problems/erdos1094-erdos-1094
+For all $n\ge 2k$ the least prime factor of $\binom{n}{k}$ is $\le\max(n/k,k)$, with only
+finitely many exceptions.
+STATUS: null; attempts: 0
+
+Erdos1095.erdos_1095.variants.log_isTheta
+https://conjectures.io/problems/erdos1095-erdos-1095-variants-log-istheta
+Sorenson, Sorenson, and Webster [SSWE20] give heuristic evidence that $\log g(k) \asymp \frac{k}{\log k}$.
+STATUS: null; attempts: 0
+
+Erdos1095.erdos_1095.variants.lower_conjecture
+https://conjectures.io/problems/erdos1095-erdos-1095-variants-lower-conjecture
+Erdős, Lacampagne, and Selfridge [ELS93] write 'it is clear to every right-thinking person' that
+$g(k)\geq\exp(c\frac{k}{\log k})$ for some constant $c>0$.
+STATUS: null; attempts: 0
+
+Erdos1101.erdos_1101.parts.i
+https://conjectures.io/problems/erdos1101-erdos-1101-parts-i
+1. Is there a good sequence with polynomial growth?
+STATUS: null; attempts: 0
+
+Erdos1106.erdos_1106.parts.ii
+https://conjectures.io/problems/erdos1106-erdos-1106-parts-ii
+Let $p(n)$ be the partition number of $n$ and $F(n)$ be the number of distinct prime factors of
+$∏_{i= 1} ^ {n} p(n)$, $F(n)>n$ for sufficiently large $n$.
+STATUS: null; attempts: 0
+
+Erdos1107.erdos_1107
+https://conjectures.io/problems/erdos1107-erdos-1107
+Let $r \ge 2$. Is every large integer the sum of at most $r + 1$ many $r$-powerful numbers?
+STATUS: null; attempts: 0
+
+Erdos1108.erdos_1108.parts.i
+https://conjectures.io/problems/erdos1108-erdos-1108-parts-i
+For each $k \geq 2$, does the set $A = \left\{ \sum_{n\in S}n! : S\subset \mathbb{N}\text{ finite}\right\}$ of all finite sums of distinct factorials contain only finitely many $k$-th powers?
+STATUS: null; attempts: 0
+
+Erdos1113.erdos_1113.variants.filaseta_finch_kozek
+https://conjectures.io/problems/erdos1113-erdos-1113-variants-filaseta-finch-kozek
+**Filaseta–Finch–Kozek conjecture (2008).** Every Sierpiński number is either a perfect power
+or possesses a finite covering set of primes.
+STATUS: null; attempts: 0
+
+Erdos1135.erdos_1135
+https://conjectures.io/problems/erdos1135-erdos-1135
+The Collatz conjecture states that for any positive integer $n$, there exists a natural
+number $m$ such that the $m$-th term of the sequence is 1.
+STATUS: null; attempts: 0
+
+Erdos1137.erdos_1137
+https://conjectures.io/problems/erdos1137-erdos-1137
+Let $d_n=p_{n+1}-p_n$, where $p_n$ denotes the $n$th prime. Is it true that
+$$\frac{\max_{n < x}d_{n}d_{n-1}}{(\max_{n < x}d_n)^2}\to 0$$ as $x\to \infty$?
+STATUS: null; attempts: 0
+
+Erdos1142.erdos_1142
+https://conjectures.io/problems/erdos1142-erdos-1142
+Are there infinitely many $n > 2$ such that $n - 2^k$ is prime for all $k \geq 1$ with $2^k < n$?
+
+The only known such $n$ are $4, 7, 15, 21, 45, 75, 105$ (OEIS [A039669](https://oeis.org/A039669)).
+STATUS: null; attempts: 0
+
+Erdos1175.erdos_1175
+https://conjectures.io/problems/erdos1175-erdos-1175
+Let $\kappa$ be an uncountable cardinal. Must there exist a cardinal $\lambda$ such that every graph with chromatic number $\lambda$ contains a triangle-free subgraph with chromatic number $\kappa$? Shelah proved that a negative answer is consistent when $\kappa = \lambda = \aleph_1$ (see…
+STATUS: null; attempts: 0
+
+Erdos1192.erdos_1192
+https://conjectures.io/problems/erdos1192-erdos-1192
+Does there exist, for all $r\geq 2$, a basis $A$ of order $r$ (so that $f_r(n)>0$ for all
+large $n$) such that $$\sum_{n\leq x}f_r(n)^2 \ll x$$ for all $x$?
+STATUS: null; attempts: 0
+
+Erdos1203.erdos_1203
+https://conjectures.io/problems/erdos1203-erdos-1203
+Prove that $F(n)\to \infty$ as $n\to \infty$.
+STATUS: null; attempts: 0
+
+Erdos1209.erdos_1209.parts.iii.d
+https://conjectures.io/problems/erdos1209-erdos-1209-parts-iii-d
+Are there $n$ such that $n+2^{2^k}$ is infinitely often squarefree?
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.BergeFulkerson.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-bergefulkerson-conjecture
+All finite bridgeless cubic multigraphs; six perfect matchings; each edge exactly twice. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.ChvatalToughness.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-chvataltoughness-conjecture
+A universal positive real threshold for Hamiltonicity of all tough simple graphs of order at least three. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.ErdosPurdyDegenerateQuadruples.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-erdospurdydegeneratequadruples-conjecture
+For every epsilon > 0, all sufficiently large finite planar sets A have at most |A|^(3+epsilon) four-point subsets with fewer than six distinct pair distances. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.HajosCycleDecomposition.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-hajoscycledecomposition-conjecture
+All finite nonempty simple even graphs; exact floor((n-1)/2) bound. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.KotzigPerfectFactorization.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-kotzigperfectfactorization-conjecture
+Every even n >= 4; K_n partitions into n-1 perfect matchings with every pair Hamiltonian. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.LovaszHamiltonPath.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-lovaszhamiltonpath-conjecture
+Every connected finite vertex-transitive graph has a Hamilton path. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.MarcusBlockPermanent.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-marcusblockpermanent-conjecture
+For every complex Hermitian PSD block matrix A, permanent(A) >= permanent([permanent(A_ij)]); with block size >= 2 and positive definite diagonal blocks, equality iff every off-diagonal block is zero. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.MarcusDeOliveira.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-marcusdeoliveira-conjecture
+For all complex normal matrices A,B of every positive order, det(A+B) lies in the real convex hull of products of pairwise sums over all permutations of their complete eigenvalue lists. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.MinkowskiInhomogeneousProduct.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-minkowskiinhomogeneousproduct-conjecture
+Every nonsingular real n-by-n matrix A and real shift b admit an integer z with product_i |(Az-b)_i| <= |det A|/2^n, in every positive dimension. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.RiddellErdosProgressionRatio.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-riddellerdosprogressionratio-conjecture
+For every fixed k >= 3, R_k(N)/G_k(N) tends to 1, where R_k is the maximum progression-free subset size in [1,N] and G_k is the minimum such maximum across all N-element integer sets. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.SidonSubsetAsymptotic.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-sidonsubsetasymptotic-conjecture
+Sharp universal asymptotic l(N) ~ sqrt(N) for arbitrary finite real sets; both bounds encoded. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.TutteFiveFlow.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-tuttefiveflow-conjecture
+Every finite bridgeless multigraph has a nowhere-zero integer 5-flow. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.TutteThreeFlow.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-tuttethreeflow-conjecture
+Every finite 4-edge-connected multigraph has a nowhere-zero integer 3-flow. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.VizingIndependence.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-vizingindependence-conjecture
+Every connected Delta-critical finite simple graph; independence number at most n/2. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+FullOldProblemsCatalog.WangHadamardPermanentNonvanishing.conjecture
+https://conjectures.io/problems/fulloldproblemscatalog-wanghadamardpermanentnonvanishing-conjecture
+Every real sign Hadamard matrix of order > 2 has nonzero permanent; encoded over integers, without a Sylvester or circulant restriction. See the sources in the module documentation.
+STATUS: null; attempts: 0
+
+RiemannHypothesis.riemannHypothesis
+https://conjectures.io/problems/riemannhypothesis-riemannhypothesis
+The **Riemann Hypothesis**: all non-trivial zeros of the Riemann zeta function have real part $\frac{1}{2}$. That is, if $\zeta(s) = 0$, $s \neq 1$, and $s$ is not a trivial zero $-2(n+1)$ for some $n \in \mathbb{N}$, then $\operatorname{Re}(s) = \frac{1}{2}$. This is the official Millennium Prize Problem as posed by…
+STATUS: null; attempts: 0
+
+Math30Catalog.source27
+https://conjectures.io/problems/math30catalog-source27
+Incomplete challenge 27: All positive-index Dirichlet Polya inequalities on convex planar domains. Source: https://arxiv.org/html/2410.04769v2
+STATUS: null; attempts: 0
+
+Math30Catalog.source18
+https://conjectures.io/problems/math30catalog-source18
+Incomplete challenge 18: Complex 3x3 border rank at least 18. Source: https://arxiv.org/abs/1911.07981
+STATUS: null; attempts: 0
+
+Math30Catalog.source16
+https://conjectures.io/problems/math30catalog-source16
+Incomplete challenge 16: Complex 4x4 exact bilinear multiplication with at most 47 products. Source: https://epoch.ai/frontiermath/open-problems/matrix-multiplication
+STATUS: null; attempts: 0
+
+Math30Catalog.source21
+https://conjectures.io/problems/math30catalog-source21
+Incomplete challenge 21: Uniform cubic ordinary-sensitivity upper bound for block sensitivity. Source: https://eccc.weizmann.ac.il/report/2026/010/
+STATUS: null; attempts: 0
+
+Math30Catalog.source20
+https://conjectures.io/problems/math30catalog-source20
+Incomplete challenge 20: Uniform subquadratic sensitivity-versus-exact-real-degree upper bound. Source: https://arxiv.org/abs/2005.00566v2
+STATUS: null; attempts: 0
+
+ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i
+https://conjectures.io/problems/artinprimitiverootsconjecture-artin-primitive-roots-parts-i
+**Artin's Conjecture on Primitive Roots**, first half.
+Let $a$ be an integer that is not a square number and not $−1$. Then the set $S(a)$
+of primes $p$ such that $a$ is a primitive root modulo $p$ has a positive asymptotic
+density inside the set of primes. In particular, $S(a)$ is infinite.
+STATUS: null; attempts: 0
+
+Borsuk.borsuk_conjecture.four
+https://conjectures.io/problems/borsuk-borsuk-conjecture-four
+**Borsuk's conjecture** in dimension $4$, the smallest open case.
+STATUS: null; attempts: 0
+
+Brocard.brocard_conjecture
+https://conjectures.io/problems/brocard-brocard-conjecture
+**Brocard's Conjecture**
+For every `n ≥ 2`, between the squares of the `n`-th and `(n+1)`-th primes,
+there are at least four prime numbers.
+STATUS: null; attempts: 0
+
+Bunyakovsky.bunyakovsky_conjecture
+https://conjectures.io/problems/bunyakovsky-bunyakovsky-conjecture
+**Bunyakovsky conjecture**
+If a polynomial $f$ over integers satisfies both Schinzel and Bunyakovsky conditions,
+there exist infinitely many natural numbers $m$ such that $f(m)$ is prime.
+STATUS: null; attempts: 0
+
+CarmichaelTotient.charmichaelTotient
+https://conjectures.io/problems/carmichaeltotient-charmichaeltotient
+*Carmichael's totient function conjecture*: For every positive natural number $n$,
+there exists a natural number $m$ with $m ≠ n$, such that $φ(n) = φ(m)$.
+STATUS: null; attempts: 0
+
+ClassNumberProblem.class_number_problem
+https://conjectures.io/problems/classnumberproblem-class-number-problem
+There are infinitely many real quadratic fields `ℚ(√d)` with class number one,
+where `d > 1` is a squarefree integer.
+STATUS: null; attempts: 0
+
+Dickson.dickson_conjecture
+https://conjectures.io/problems/dickson-dickson-conjecture
+**Dickson's conjecture**
+If a finite set of linear integer forms $f_i(n) = a_i n+b_i$ satisfies Schinzel condition,
+there exist infinitely many natural numbers $m$ such that $f_i(m)$ are primes for all $i$.
+STATUS: null; attempts: 0
+
+Fermat.infinite_fermat_primes
+https://conjectures.io/problems/fermat-infinite-fermat-primes
+Are there infinitely many Fermat primes?
+STATUS: null; attempts: 0
+
+GaussCircleProblem.error_isBigO
+https://conjectures.io/problems/gausscircleproblem-error-isbigo
+It is conjectured that the correct bound is
+$$
+  |E(r)| = O\left(r^{1/2 + o(1)}\right)
+$$
+
+[Ha59]  Hardy, G. H. (1959). _Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work_(3rd ed.). New York: Chelsea Publishing Company. p. 67
+
+See also https://arxiv.org/abs/2305.03549
+STATUS: null; attempts: 0
+
+GoldbachConjecture.goldbach
+https://conjectures.io/problems/goldbachconjecture-goldbach
+Can every even integer greater than 2 be written as the sum of two primes?
+STATUS: null; attempts: 0
+
+Goormaghtigh.goormaghtigh_conjecture
+https://conjectures.io/problems/goormaghtigh-goormaghtigh-conjecture
+The only Goormaghtigh numbers are $31$ and $8191$.
+STATUS: null; attempts: 0
+
+Hadamard.HadamardConjecture
+https://conjectures.io/problems/hadamard-hadamardconjecture
+There exists a Hadamard matrix for all $n = 4k$.
+STATUS: null; attempts: 0
+
+HardyLittlewood.first_hardy_littlewood_conjecture
+https://conjectures.io/problems/hardylittlewood-first-hardy-littlewood-conjecture
+Let $P = (m_1, \dots, m_k)$ be a tuple of distinct positive even integers. Let $\pi_P(n)$ denote the number of primes $p\leq n$ such that $(p, p + m_1, \dots, p + m_k)$ forms an admissible prime constellation. Let $w(q; m_1, \dots, m_k)$ denote the number of distinct residues of $0, m_1, \dots, m_k$ modulo $q$, and…
+STATUS: null; attempts: 0
+
+HardyLittlewood.second_hardy_littlewood_conjecture
+https://conjectures.io/problems/hardylittlewood-second-hardy-littlewood-conjecture
+For integers $x, y \geq 2$,
+$$
+  \pi(x + y) \leq \pi(x) + \pi(y),
+$$
+where $\pi(z)$ denotes the prime-counting function, giving the number of primes up to
+and including $z$.
+STATUS: null; attempts: 0
+
+Idoneal.idoneal_numbers_completeness
+https://conjectures.io/problems/idoneal-idoneal-numbers-completeness
+Idoneal numbers completeness conjecture.
+STATUS: null; attempts: 0
+
+InscribedSquare.inscribed_square_problem
+https://conjectures.io/problems/inscribedsquare-inscribed-square-problem
+**Inscribed square problem**
+Does every Jordan curve admit an inscribed square?
+STATUS: null; attempts: 0
+
+InverseGalois.inverse_galois_problem
+https://conjectures.io/problems/inversegalois-inverse-galois-problem
+The **Inverse Galois Problem**: every finite group is
+isomorphic to the Galois group of a Galois extension of the
+rationals.
+STATUS: null; attempts: 0
+
+Irrational.irrational_eulerMascheroniConstant
+https://conjectures.io/problems/irrational-irrational-eulermascheroniconstant
+Is the Euler-Mascheroni constant $\gamma$ irrational?
+STATUS: null; attempts: 0
+
+KummerVandiver.kummer_vandiver
+https://conjectures.io/problems/kummervandiver-kummer-vandiver
+Kummer–Vandiver conjecture states that for every prime $p$, the class number of the maximal
+real subfield of $\mathbb{Q}(\zeta_p)$ is not divisible by $p$.
+-
+STATUS: null; attempts: 0
+
+LegendreConjecture.legendre_conjecture
+https://conjectures.io/problems/legendreconjecture-legendre-conjecture
+Does there always exist at least one prime between consecutive perfect squares?
+STATUS: null; attempts: 0
+
+LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem
+https://conjectures.io/problems/lehmermahlermeasureproblem-lehmer-mahler-measure-problem
+Let `M(f)` denote the Mahler measure of `f`.
+There exists a constant `μ>1` such that for any `f(x)∈ℤ[x], M(f)>1 → M(f)≥μ`.
+STATUS: null; attempts: 0
+
+LehmerTotient.lehmer_totient
+https://conjectures.io/problems/lehmertotient-lehmer-totient
+Does there exist a composite number $n > 1$ such that Euler’s totient function
+$\varphi(n)$ divides $n - 1$?
+STATUS: null; attempts: 0
+
+Lemoine.lemoine_conjecture
+https://conjectures.io/problems/lemoine-lemoine-conjecture
+For all odd integers $n ≥ 7$ there are prime numbers $p,q$ such that $n = p+2q$.
+STATUS: null; attempts: 0
+
+Mersenne.catalans_mersenne_conjecture
+https://conjectures.io/problems/mersenne-catalans-mersenne-conjecture
+The first five Catalan-Mersenne numbers $c_0, \ldots, c_4$ are known to be prime.
+Catalan conjectured that they are prime "up to a certain limit".
+Are all Catalan-Mersenne numbers $c_n$ with $n \geq 5$ prime?
+STATUS: null; attempts: 0
+
+Mersenne.infinitely_many_mersenne_primes
+https://conjectures.io/problems/mersenne-infinitely-many-mersenne-primes
+Are there infinitely many Mersenne primes?
+STATUS: null; attempts: 0
+
+NormalNumber.pi_normal_base_ten
+https://conjectures.io/problems/normalnumber-pi-normal-base-ten
+$$\pi$ is normal in base 10.
+STATUS: null; attempts: 0
+
+Oppermann.oppermann_conjecture
+https://conjectures.io/problems/oppermann-oppermann-conjecture
+**Oppermann's Conjecture**:
+For every integer $x \ge 2$, the following hold:
+- There exists a prime between $x(x-1)$ and $x^2$.
+- There exists a prime between $x^2$ and $x(x+1)$.
+STATUS: null; attempts: 0
+
+PerfectNumbers.odd_perfect_number_conjecture
+https://conjectures.io/problems/perfectnumbers-odd-perfect-number-conjecture
+**Odd Perfect Number Conjecture.**
+The Odd Perfect Number Conjecture states that all perfect numbers are even.
+
+*Reference:*
+[Wikipedia](https://en.wikipedia.org/wiki/Perfect_number#Odd_perfect_numbers)
+STATUS: null; attempts: 0
+
+PollocksConjecture.pollock_tetrahedral
+https://conjectures.io/problems/pollocksconjecture-pollock-tetrahedral
+Pollock's (tetrahedral numbers) conjecture:
+every integer is the sum of at most $5$ tetrahedral numbers.
+STATUS: null; attempts: 0
+
+PrimesAndPerfectSquares.infinite_prime_sq_add_one
+https://conjectures.io/problems/primesandperfectsquares-infinite-prime-sq-add-one
+Are there infinitely many primes $p$ such that $p - 1$ is a perfect square? In other words: Are there infinitely many primes of the form $n^2 + 1$?
+STATUS: null; attempts: 0
+
+RegularPrimes.regularprime_conjecture
+https://conjectures.io/problems/regularprimes-regularprime-conjecture
+Conjecture: The set of regular primes is infinite.
+STATUS: null; attempts: 0
+
+TwinPrimes.twin_primes
+https://conjectures.io/problems/twinprimes-twin-primes
+Are there infinitely many primes p such that p + 2 is prime?
+STATUS: null; attempts: 0

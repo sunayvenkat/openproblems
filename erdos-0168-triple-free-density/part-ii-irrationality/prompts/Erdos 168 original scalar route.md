@@ -1,6 +1,6 @@
 Finish the ORIGINAL SCALAR ROUTE to Erdős #168(ii): prove irrationality of the limiting maximum density c of subsets of {1,…,N} avoiding every complete triple {n,2n,3n}.
 
-Work in the original workspace. Read ERDOS168_PROGRESS.md, reports/Erdos 168 correlated return arithmetic.md, and research_notes/Erdos 168 correlated return arithmetic/state_supply.md and supply_audit.md. Consult the signed-return and numerator/residual reports for dependencies.
+Work in C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT. Read ERDOS168_PROGRESS.md, reports/Erdos 168 correlated return arithmetic.md, and research_notes/Erdos 168 correlated return arithmetic/state_supply.md and supply_audit.md. Consult the signed-return and numerator/residual reports for dependencies.
 
 WORKING INPUTS
 Part (i) is provisionally complete; final comprehensive rigor/novelty review is deferred. Use its results, flag dependency errors, and concentrate on the remaining supply theorem.

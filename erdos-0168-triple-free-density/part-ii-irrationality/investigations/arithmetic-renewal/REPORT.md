@@ -1,6 +1,6 @@
 # Ordered stopping rationalizes the complete source
 
-**For every nonnegative integer radius, an ordered first-exit construction now gives a rational complete source with a strictly positive error tending to zero.** The construction combines renewal stopping, factored discounted operators and positivity after occupation pairing. It retains every high block, every low row and the density coefficient. This improves the construction available in the preceding report, whose unrestricted coupled Dirichlet sources remained unknown reals. **The adequate infinite arithmetic return is still unproved:** clearing the new rational sources can overwhelm their small errors. Convex boundary tuning greatly reduces some finite denominators, but an adversarial Farey argument proves that its optimized infinite condition is equivalent to the original irrationality assertion. Three independent audits pass within these scopes; no solution or historical novelty is claimed. ([Renewal audit](<renewal_audit.md>), [convex audit](<convex_audit.md>), [symbolic audit](<symbolic_audit.md>))
+**For every nonnegative integer radius, an ordered first-exit construction now gives a rational complete source with a strictly positive error tending to zero.** The construction combines renewal stopping, factored discounted operators and positivity after occupation pairing. It retains every high block, every low row and the density coefficient. This improves the construction available in the preceding report, whose unrestricted coupled Dirichlet sources remained unknown reals. **The adequate infinite arithmetic return is still unproved:** clearing the new rational sources can overwhelm their small errors. Convex boundary tuning greatly reduces some finite denominators, but an adversarial Farey argument proves that its optimized infinite condition is equivalent to the original irrationality assertion. Three independent audits pass within these scopes; no solution or historical novelty is claimed. ([Renewal audit](renewal_audit.md), [convex audit](convex_audit.md), [symbolic audit](symbolic_audit.md))
 
 ## Ordered exits turn a signed interface into a positive error
 
@@ -8,7 +8,7 @@ Let \(F(N)\) be the largest size of a subset of \(\{1,\ldots,N\}\) containing no
 \[
 Z=9c-6=2-3Q_{\rm full}(0).
 \]
-Here \(Q_{\rm full}\) is the unexceptional all-row birth readout. The exceptional birth at \((0,1)\), of weight \(1/3\), is already included once in the constant two. The completed finite optimization remains an input to this investigation. ([Finite foundation](<../prefix-and-phase-audit/REPORT.md>), [complete normalization](<../numerator-and-residuals/occupation_audit.md>))
+Here \(Q_{\rm full}\) is the unexceptional all-row birth readout. The exceptional birth at \((0,1)\), of weight \(1/3\), is already included once in the constant two. The completed finite optimization remains an input to this investigation. ([Finite foundation](../prefix-and-phase-audit/REPORT.md), [complete normalization](../numerator-and-residuals/occupation_audit.md))
 
 Write \(\omega^2+\omega+1=0\). The actual horizontal and vertical lifts advance three physical indices and have pullbacks \(U_A,U_B\), discounted bases eight and twenty-seven, and product adjoint
 \[
@@ -25,7 +25,7 @@ The low rows have their own accepted Boolean kernels. The occupation measures us
 \Omega=\sum_{n\ge0}8^{-n}\delta_{(A_{3n},\{n\alpha\})},\qquad
 \Pi_j=\sum_{m\ge m_j}27^{-m}\delta_{(B_{3m},\{m\beta\})},
 \]
-where \(\alpha=\log_3 2\), \(\beta=1/\alpha\), and \(m_j=(2,1,1)_j\). Thus \(\Omega\) begins at \((1,0)\), while each vertical measure retains its own actual starting state and phase. These definitions explain the line source in (3); replacing either measure by a state-only marginal would lose its phase dependence. ([Actual lifts, kernels and product transport](<../occupation-arithmetic-bridge/exact_transport.md>))
+where \(\alpha=\log_3 2\), \(\beta=1/\alpha\), and \(m_j=(2,1,1)_j\). Thus \(\Omega\) begins at \((1,0)\), while each vertical measure retains its own actual starting state and phase. These definitions explain the line source in (3); replacing either measure by a state-only marginal would lose its phase dependence. ([Actual lifts, kernels and product transport](../occupation-arithmetic-bridge/exact_transport.md))
 
 First solve horizontally, then vertically:
 \[
@@ -42,7 +42,7 @@ Uniform finite pure-axis exits make both solutions finite rational phase-step fu
 q_R(\xi)=\sum_{n<a}8^{-n-1}h(T_A^n\xi)
 +8^{-a}(1+h(T_A^a\xi))/7.
 \]
-The analogous vertical sum has reward \(q_R\), discount \(27\), and its prescribed terminal value. Every pulled-back reward cut and endpoint is retained. No invariant phase partition or uniform exit under arbitrary alternating moves is assumed. ([Finite formulas and audit](<renewal_audit.md>))
+The analogous vertical sum has reward \(q_R\), discount \(27\), and its prescribed terminal value. Every pulled-back reward cut and endpoint is retained. No invariant phase partition or uniform exit under arbitrary alternating moves is assumed. ([Finite formulas and audit](renewal_audit.md))
 
 The bounds \(0\le q_R\le2/7\), \(0\le p_R\le9/182\) give errors
 \[
@@ -64,7 +64,7 @@ can have signed interfaces, its complete pairing is positive. If \(\Omega\) is t
 =8\langle e_B(1,\cdot,0,\cdot),\Pi_j\rangle\ge0.
 \tag{3}
 \]
-The factor eight survives. This is the mechanism that avoids imposing pointwise positivity on the product residual. ([Ordered pairing proof and terminal checks](<renewal_audit.md>))
+The factor eight survives. This is the mechanism that avoids imposing pointwise positivity on the product residual. ([Ordered pairing proof and terminal checks](renewal_audit.md))
 
 With \(b_j=(6,4,5)_j\), the complete source is
 \[
@@ -84,7 +84,7 @@ Infinite actual high support supplies strict positivity. The full height-tail th
 0<\Psi_R\le\frac{881}{91}(6\,2^{-m_R}-3\,3^{-m_R}).
 \tag{6}
 \]
-All low rows remain horizontally infinite before pairing. Bounded potentials justify removal of the complete terminal edges and corner. ([Complete-source and tail audit](<renewal_audit.md>))
+All low rows remain horizontally infinite before pairing. Bounded potentials justify removal of the complete terminal edges and corner. ([Complete-source and tail audit](renewal_audit.md))
 
 ## Column discrepancy supplies the vertical exit theorem
 
@@ -101,13 +101,13 @@ The accepted vertical recurrence agrees with
 -\omega^{-1}\sum_{a=0}^{L_m}\omega^{\lceil(1+\alpha)a\rceil}.
 \tag{7}
 \]
-The first sum is bounded. For positive \(a\), the summands of the second sum have real parts \(-1/2,-1/2,1\) on successive thirds of \(\{a(1+\alpha)/3\}\). Its real partial sum is therefore \(3/2\) times final-third discrepancy. The \(a=0\) term is retained as a constant. ([Original-column derivation and independent reconstruction](<renewal_audit.md>))
+The first sum is bounded. For positive \(a\), the summands of the second sum have real parts \(-1/2,-1/2,1\) on successive thirds of \(\{a(1+\alpha)/3\}\). Its real partial sum is therefore \(3/2\) times final-third discrepancy. The \(a=0\) term is retained as a constant. ([Original-column derivation and independent reconstruction](renewal_audit.md))
 
-Kesten's interval criterion, in the fixed-start form stated by Kelly–Sadun, makes this discrepancy unbounded: \(1/3\notin\mathbb Z(1+\alpha)/3+\mathbb Z\). The sampling gaps \(L_{m+1}-L_m\) are four or five. Bounded increments prevent bounded sampling from hiding unbounded partial sums, so the precise actual \(B_{3m}\) is unbounded. This uses a primary published theorem at its checked scope, rather than a generic-phase or numerical substitute. ([Kelly–Sadun, Theorem 1](https://arxiv.org/html/1404.0455), [application audit](<renewal_audit.md>))
+Kesten's interval criterion, in the fixed-start form stated by Kelly–Sadun, makes this discrepancy unbounded: \(1/3\notin\mathbb Z(1+\alpha)/3+\mathbb Z\). The sampling gaps \(L_{m+1}-L_m\) are four or five. Bounded increments prevent bounded sampling from hiding unbounded partial sums, so the precise actual \(B_{3m}\) is unbounded. This uses a primary published theorem at its checked scope, rather than a generic-phase or numerical substitute. ([Kelly–Sadun, Theorem 1](https://arxiv.org/html/1404.0455), [application audit](renewal_audit.md))
 
-A bounded cocycle at any phase would bound all its orbit translates. Density and continuity of each finite sum at phase zero would then contradict actual unboundedness. One-sided limiting itineraries differ by only finitely many cut effects. Compactness excludes arbitrarily long surviving itineraries in a fixed finite state box. The finite lattice variable is the **combined offset \(y+w\)**, not the raw pair \((y,w)\); bounded event corrections enlarge its box by a fixed amount. This proves the uniform pure-axis exit needed in (1), without asserting joint alternating termination. ([Phase, endpoint and compactness audit](<renewal_audit.md>))
+A bounded cocycle at any phase would bound all its orbit translates. Density and continuity of each finite sum at phase zero would then contradict actual unboundedness. One-sided limiting itineraries differ by only finitely many cut effects. Compactness excludes arbitrarily long surviving itineraries in a fixed finite state box. The finite lattice variable is the **combined offset \(y+w\)**, not the raw pair \((y,w)\); bounded event corrections enlarge its box by a fixed amount. This proves the uniform pure-axis exit needed in (1), without asserting joint alternating termination. ([Phase, endpoint and compactness audit](renewal_audit.md))
 
-This uniformity is qualitative. No useful general upper bound for the stopping horizons is proved here. The state-height input gives a lower bound on the index of an exterior arrival and thereby controls the discounted tail. It does not bound the largest exit horizon used in a source evaluation. Consequently finite computability of the potentials supplies no affordable denominator estimate by itself. ([Exit and arithmetic limitations](<renewal_audit.md>))
+This uniformity is qualitative. No useful general upper bound for the stopping horizons is proved here. The state-height input gives a lower bound on the index of an exterior arrival and thereby controls the discounted tail. It does not bound the largest exit horizon used in a source evaluation. Consequently finite computability of the potentials supplies no affordable denominator estimate by itself. ([Exit and arithmetic limitations](renewal_audit.md))
 
 ## Complete denominators overwhelm the fixed-boundary returns
 
@@ -116,7 +116,7 @@ Rationality in (5) alone does not finish the problem. If \(z_R=2-3S_R^{\rm ord}\
 0<d_R(Z-z_R)=3d_R\Psi_R\longrightarrow0.
 \tag{8}
 \]
-Hypothetical \(Z=A/B\) would make its multiples by \(B\) positive integers tending to zero. The current construction establishes positivity and decay before clearing; its arithmetic cost remains decisive. ([Acceptance criterion and source audit](<renewal_audit.md>))
+Hypothetical \(Z=A/B\) would make its multiples by \(B\) positive integers tending to zero. The current construction establishes positivity and decay before clearing; its arithmetic cost remains decisive. ([Acceptance criterion and source audit](renewal_audit.md))
 
 Let \(H_R\) be the largest horizontal exit used in any source evaluation and \(T_R\) the largest vertical exit. The complete source, including every physical weight, has common clearing factor
 \[
@@ -128,7 +128,7 @@ d_R^{\rm src}\Psi_R\ge
 \frac{26\,8^{H_R-\tau_R}27^{T_R}}{g_R}.
 \tag{9}
 \]
-Consequently the common factor itself always fails; adequate reduced clearing would require substantial whole-source gcd saving. This is a restriction on this fixed-boundary family, not a universal obstruction. ([Complete arithmetic derivation](<renewal_audit.md>))
+Consequently the common factor itself always fails; adequate reduced clearing would require substantial whole-source gcd saving. This is a restriction on this fixed-boundary family, not a universal obstruction. ([Complete arithmetic derivation](renewal_audit.md))
 
 | Radius | \((H_R,T_R,\tau_R)\) | Reduced source denominator bits | Certified \(d_R^{\rm src}\Psi_R\) |
 |---|---|---:|---|
@@ -136,14 +136,14 @@ Consequently the common factor itself always fails; adequate reduced clearing wo
 | 1 | \((200,125,32)\) | 1202 | \(>2^{1097}\) |
 | 2 | \((1282,689,1065)\) | 7125 | \(>2^{3921}\) |
 
-These exact lower bounds come from occupied witnesses, not error estimates. Independent reconstruction reproduces the complete numerators, denominators and gcds. A local CRT choice can cancel a vertical \(27^t\) when its allowed boundary interval covers every residue, but that leaves the horizontal cost and supplies no infinite full-source theorem. ([Verified data and limited CRT lemma](<renewal_audit.md>))
+These exact lower bounds come from occupied witnesses, not error estimates. Independent reconstruction reproduces the complete numerators, denominators and gcds. A local CRT choice can cancel a vertical \(27^t\) when its allowed boundary interval covers every residue, but that leaves the horizontal cost and supplies no infinite full-source theorem. ([Verified data and limited CRT lemma](renewal_audit.md))
 
 The local arithmetic shows why complete assembly matters. Along one stopped vertical prefix, write the horizontal rewards as \(q_m=N_m/(7\,8^{a_m})\) and \(H=\max_{m<t}a_m\). Then
 \[
 p_0=\frac{26\sum_{m<t}27^{t-1-m}8^{H-a_m}N_m+8^H(8+h_t)}
 {182\,8^H27^t}.
 \]
-The terminal value \(h_t\) is Boolean. Its numerator is nonzero modulo thirteen, so thirteen survives in this individual source. It can nevertheless cancel after all block weights are summed: the radius-two denominator does cancel it. Neither an uncancelled local prime nor a small local denominator decides the arithmetic of the complete density source. The same distinction governs the local CRT lemma. ([Local numerator and whole-source checks](<renewal_audit.md>))
+The terminal value \(h_t\) is Boolean. Its numerator is nonzero modulo thirteen, so thirteen survives in this individual source. It can nevertheless cancel after all block weights are summed: the radius-two denominator does cancel it. Neither an uncancelled local prime nor a small local denominator decides the arithmetic of the complete density source. The same distinction governs the local CRT lemma. ([Local numerator and whole-source checks](renewal_audit.md))
 
 ## Boundary tuning compresses sources but restates irrationality
 
@@ -162,7 +162,7 @@ The derivative maximum principle proves
 \frac34W_R\le\Psi_{R,0}\le\frac97W_R,\qquad W_R\to0.
 \tag{11}
 \]
-In particular, varying the horizontal boundary adds a nonnegative vertical correction; no hidden signed source is discarded. The identically zero low row \(b=0\) can be represented by zero potentials, subtracting its equal contributions from the baseline source and horizontal width. ([Sensitivity proof and independent interval audit](<convex_audit.md>))
+In particular, varying the horizontal boundary adds a nonnegative vertical correction; no hidden signed source is discarded. The identically zero low row \(b=0\) can be represented by zero potentials, subtracting its equal contributions from the baseline source and horizontal width. ([Sensitivity proof and independent interval audit](convex_audit.md))
 
 Every rational \(r\in[S_{R,0}^{\rm ord},S_{R,0}^{\rm ord}+W_R]\) is realized by the rational parameter \(\theta=(r-S_{R,0}^{\rm ord})/W_R\). Its model \(z=2-3r\) satisfies
 \[
@@ -174,7 +174,7 @@ Only \(\operatorname{den}(z)\) enters the final integer-affine expression. Large
 0<4303\left(Z-\frac{5201}{4303}\right)<2^{-10}.
 \tag{13}
 \]
-An independent original-board \(96\times96\) head and complete tails verify the sign and bound. This certificate is weaker than the existing \(>2^{56}\) denominator exclusion; the dramatic compression does not improve that exclusion. ([Exact interval certificates](<convex_interval_results.json>), [independent checks](<convex_audit.md>))
+An independent original-board \(96\times96\) head and complete tails verify the sign and bound. This certificate is weaker than the existing \(>2^{56}\) denominator exclusion; the dramatic compression does not improve that exclusion. ([Exact interval certificates](convex_interval_results.json), [independent checks](convex_audit.md))
 
 **The optimized infinite condition is equivalent to the target irrationality.** Let \(z_R=p_R/d_R\) have smallest denominator in the model interval
 \[
@@ -190,11 +190,11 @@ Both parent denominators diverge: a bounded one would give a fixed rational pare
 d_RW_R\ge7/(48B).
 \tag{14}
 \]
-Thus interval shrinkage and rational feasibility do not establish an independent supply theorem. The hoped-for shortcut has been rigorously broken. ([Farey equivalence proof and audit](<convex_audit.md>))
+Thus interval shrinkage and rational feasibility do not establish an independent supply theorem. The hoped-for shortcut has been rigorously broken. ([Farey equivalence proof and audit](convex_audit.md))
 
 ## Prime recurrences and duality identify the remaining obligations
 
-The unrestricted coupled Dirichlet construction is a different family, denoted \(S_R^{\rm coupled}\). Its rationality at growing radii remains unproved. The coupled source and prime data below use the large exterior prescriptions \(p_H=1+h/182\) and \(p_L=1+h/7\); Picard iteration starts at zero inside, with these exterior values held fixed. All actual radius-zero high source grids terminate under every interior horizontal, vertical and diagonal branch; the low starts terminate separately. Exact backward substitution gives a rational complete source with an 89-bit denominator, but its cleared positive residual exceeds \(7.8\times10^{27}\). This is an actual-source certificate, **not full-phase joint termination**; an unsupported stronger cross-reference was removed during audit. ([Corrected closure and strict residual interval](<symbolic_audit.md>))
+The unrestricted coupled Dirichlet construction is a different family, denoted \(S_R^{\rm coupled}\). Its rationality at growing radii remains unproved. The coupled source and prime data below use the large exterior prescriptions \(p_H=1+h/182\) and \(p_L=1+h/7\); Picard iteration starts at zero inside, with these exterior values held fixed. All actual radius-zero high source grids terminate under every interior horizontal, vertical and diagonal branch; the low starts terminate separately. Exact backward substitution gives a rational complete source with an 89-bit denominator, but its cleared positive residual exceeds \(7.8\times10^{27}\). This is an actual-source certificate, **not full-phase joint termination**; an unsupported stronger cross-reference was removed during audit. ([Corrected closure and strict residual interval](symbolic_audit.md))
 
 Finite-field dynamics detects cancellations in the full coupled Picard source. At depth \(m\), scale high values by \(182\,216^m\) to integers \(\widehat q_m\), and low values by \(7\,8^m\). The complete common numerator
 \[
@@ -211,26 +211,26 @@ v_3(\operatorname{den}S_{R,m}^{\rm coupled})=3m+3.
 \tag{15}
 \]
 Inside, from depth two, the scaled residue evolves by
-\(\widehat q_m=-\widehat q_{m-1,B}-\widehat q_{m-1,AB}\pmod3\), with zero exterior residue. The 71 nonzero residues among the first 100 radius-one depths prove no infinite supply. ([Full-source scaling and killed cellular recurrence](<symbolic_audit.md>))
+\(\widehat q_m=-\widehat q_{m-1,B}-\widehat q_{m-1,AB}\pmod3\), with zero exterior residue. The 71 nonzero residues among the first 100 radius-one depths prove no infinite supply. ([Full-source scaling and killed cellular recurrence](symbolic_audit.md))
 
 The certified source-error majorant is
 \[
 |S_R^{\rm coupled}-S_{R,m}^{\rm coupled}|
 \le(61/9)6^{-m}+(640/27)8^{-m}.
 \]
-At nonzero-residue depths, clearing its high term costs at least \(183(9/2)^m\). This defeats that majorant as a certificate; it is no lower bound on the actual error. A Frobenius shortcut also fails: unrestricted shifts commute, but killing inserts noncommuting intermediate projections. Exact actual cells witness this failure. ([Error and commutator audit](<symbolic_audit.md>))
+At nonzero-residue depths, clearing its high term costs at least \(183(9/2)^m\). This defeats that majorant as a certificate; it is no lower bound on the actual error. A Frobenius shortcut also fails: unrestricted shifts commute, but killing inserts noncommuting intermediate projections. Exact actual cells witness this failure. ([Error and commutator audit](symbolic_audit.md))
 
 Convex duality separately excludes the simplest potential class. In the full lifted radius-one box, five equations at certified phase/state combinations for state-only \(P\) and arbitrary additive pure-phase forcing have integer annihilator
 \[
 (-8,9,-1,7,-7).
 \]
-It cancels every potential and forcing value while leaving the coefficient \(\lambda\) of the target \(\mathcal F\), forcing \(\lambda=0\). The result also excludes uniform error below \(1/32\) when \(\lambda=1\). It does not exclude phase-dependent potentials, identities only on actual occupied pairs, or weighted-value constructions. ([Generated five-row witness and precise scope](<convex_audit.md>))
+It cancels every potential and forcing value while leaving the coefficient \(\lambda\) of the target \(\mathcal F\), forcing \(\lambda=0\). The result also excludes uniform error below \(1/32\) when \(\lambda=1\). It does not exclude phase-dependent potentials, identities only on actual occupied pairs, or weighted-value constructions. ([Generated five-row witness and precise scope](convex_audit.md))
 
 A separate real improvement retains the Boolean current term in the interface estimate. With zero forcing, the smaller exterior prescription \((1+h)/182\) already gives a bounded coupled solution and
 \[
 144/182\le\mathcal Lp-h\le161/91
 \]
-on every exterior interface. Matching low prescriptions \((1+h)/7\) remain positive. These smaller offsets change source seeds; the offset-one prime and numerical data cannot be transferred to them. ([Small-offset proof and audit](<symbolic_audit.md>))
+on every exterior interface. Matching low prescriptions \((1+h)/7\) remain positive. These smaller offsets change source seeds; the offset-one prime and numerical data cannot be transferred to them. ([Small-offset proof and audit](symbolic_audit.md))
 
 The three supplied and three independent exact checkers pass. They reconstruct boards, source arithmetic and complete tails; written proofs supply the infinite exit and decay statements. The next required result must use **actual numerator or phase structure** to establish affordable nonzero integer-affine returns. Generic interval rationalization merely restates the goal. The ordered construction removes unknown source rationality for its own family and exposes concrete whole-source arithmetic; it does not complete step 9 or prove Erdős #168(ii).
 

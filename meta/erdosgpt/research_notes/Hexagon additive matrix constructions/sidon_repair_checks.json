@@ -1,0 +1,61 @@
+{
+  "subset_extension_checks": 2288,
+  "records": [
+    {
+      "q": 2,
+      "modulus": 7,
+      "source": [
+        0,
+        1,
+        3
+      ],
+      "external_points": 4,
+      "minimum_cyclic_deletions": 1,
+      "minimum_integer_deletions": 1
+    },
+    {
+      "q": 3,
+      "modulus": 13,
+      "source": [
+        0,
+        1,
+        3,
+        9
+      ],
+      "external_points": 9,
+      "minimum_cyclic_deletions": 2,
+      "minimum_integer_deletions": 1
+    },
+    {
+      "q": 4,
+      "modulus": 21,
+      "source": [
+        0,
+        1,
+        4,
+        14,
+        16
+      ],
+      "external_points": 16,
+      "minimum_cyclic_deletions": 2,
+      "minimum_integer_deletions": 1
+    },
+    {
+      "q": 5,
+      "modulus": 31,
+      "source": [
+        0,
+        1,
+        3,
+        8,
+        12,
+        18
+      ],
+      "external_points": 25,
+      "minimum_cyclic_deletions": 2,
+      "minimum_integer_deletions": 1
+    }
+  ],
+  "status": "All exact structural and finite subset checks passed.",
+  "scope": "Four explicit source sets only; not a solution of Erd\u0151s44 or357."
+}

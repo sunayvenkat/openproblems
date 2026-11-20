@@ -1,0 +1,121 @@
+{
+  "scope": "All proper residue subsets, moduli2..14, r3..6; scalable one-interval ansatz only.",
+  "rows": [
+    {
+      "r": 3,
+      "tested": 32738,
+      "best_proper_density": "13/56",
+      "target_density": "1/4",
+      "witness": {
+        "modulus": 14,
+        "residues": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "first_quotient": 4
+      }
+    },
+    {
+      "r": 4,
+      "tested": 32738,
+      "best_proper_density": "13/70",
+      "target_density": "1/5",
+      "witness": {
+        "modulus": 14,
+        "residues": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "first_quotient": 5
+      }
+    },
+    {
+      "r": 5,
+      "tested": 32738,
+      "best_proper_density": "13/84",
+      "target_density": "1/6",
+      "witness": {
+        "modulus": 14,
+        "residues": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "first_quotient": 6
+      }
+    },
+    {
+      "r": 6,
+      "tested": 32738,
+      "best_proper_density": "13/98",
+      "target_density": "1/7",
+      "witness": {
+        "modulus": 14,
+        "residues": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "first_quotient": 7
+      }
+    }
+  ],
+  "counterexamples": [],
+  "repeated_only_example": {
+    "N": 12,
+    "A": [
+      7,
+      9,
+      10,
+      11,
+      12
+    ],
+    "forbidden_mixed_triple": [
+      7,
+      9,
+      12
+    ]
+  }
+}

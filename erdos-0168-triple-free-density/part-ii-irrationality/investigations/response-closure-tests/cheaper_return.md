@@ -178,7 +178,7 @@ The exact checker passes in about three seconds with stdlib rational and integer
 
 ### Cited Findings
 
-Command: `python -B research_notes/Erdos 168 response closure tests/cheaper_return_check.py`. The checker reconstructs the archived models read-only, verifies the full toric quotient, tests the reduced-denominator formula on named positive and negative monomial cases, and certifies rank four after the two toric columns are adjoined. — [Checker source](cheaper_return_check.py).
+Command: `C:/Users/sunay/AppData/Local/Python/pythoncore-3.14-64/python.exe -B research_notes/Erdos 168 response closure tests/cheaper_return_check.py`. The checker reconstructs the archived models read-only, verifies the full toric quotient, tests the reduced-denominator formula on named positive and negative monomial cases, and certifies rank four after the two toric columns are adjoined. — [Checker source](cheaper_return_check.py).
 
 ### Inferences
 

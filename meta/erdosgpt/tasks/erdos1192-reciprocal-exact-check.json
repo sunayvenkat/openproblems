@@ -1,0 +1,113 @@
+{
+  "scope": "Energy proof controls and exact failed-family witnesses; no full1192 solution.",
+  "energy_checks": [
+    {
+      "p": 7,
+      "r": 2,
+      "energy": 90,
+      "bound": 144,
+      "max_generic": 2,
+      "max_exceptional": 6
+    },
+    {
+      "p": 7,
+      "r": 3,
+      "energy": 1068,
+      "bound": 2592,
+      "max_generic": 6,
+      "max_exceptional": 12
+    },
+    {
+      "p": 7,
+      "r": 4,
+      "energy": 18306,
+      "bound": 62208,
+      "max_generic": 24,
+      "max_exceptional": 24
+    },
+    {
+      "p": 7,
+      "r": 5,
+      "energy": 384156,
+      "bound": 1866240,
+      "max_generic": 120,
+      "max_exceptional": 60
+    },
+    {
+      "p": 11,
+      "r": 3,
+      "energy": 5500,
+      "bound": 12000,
+      "max_generic": 6,
+      "max_exceptional": 9
+    },
+    {
+      "p": 11,
+      "r": 4,
+      "energy": 177310,
+      "bound": 480000,
+      "max_generic": 24,
+      "max_exceptional": 30
+    },
+    {
+      "p": 31,
+      "r": 3,
+      "energy": 174540,
+      "bound": 324000,
+      "max_generic": 6,
+      "max_exceptional": 60
+    }
+  ],
+  "missed_targets": [
+    {
+      "p": 13,
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "set_size": 49,
+      "ordered_triples": 0,
+      "ordered_pairs_checked": 2401
+    },
+    {
+      "p": 73,
+      "target": [
+        1,
+        28,
+        0
+      ],
+      "set_size": 289,
+      "ordered_triples": 0,
+      "ordered_pairs_checked": 83521
+    },
+    {
+      "p": 79,
+      "target": [
+        1,
+        0,
+        2
+      ],
+      "set_size": 313,
+      "ordered_triples": 0,
+      "ordered_pairs_checked": 97969
+    },
+    {
+      "p": 199,
+      "target": [
+        1,
+        72,
+        21
+      ],
+      "set_size": 793,
+      "ordered_triples": 0,
+      "ordered_pairs_checked": 628849
+    }
+  ],
+  "positive_control": {
+    "p": 7,
+    "set_size": 25,
+    "image": 343
+  },
+  "all_checks_passed": true
+}

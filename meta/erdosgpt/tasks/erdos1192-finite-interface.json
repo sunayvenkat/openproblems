@@ -1,0 +1,86 @@
+{
+  "problem": "Erdos1192",
+  "full_solution": false,
+  "status": "Self-checked conditional equivalence and obstruction; not independently reviewed and no originality claim.",
+  "sources": {
+    "catalog": "https://conjectures.io/problems/erdos1192-erdos-1192",
+    "required_status": "https://erdosproblems.ai/wiki/problems/additive_bases/E1192",
+    "observed_status": "Open for r>=3; Ruzsa1990 already settles r=2.",
+    "pliego": "https://arxiv.org/abs/2405.04154",
+    "pliego_scope": "Bounded two-term representations in an order-three basis. This does not bound the three-term energy."
+  },
+  "notation": [
+    "Fix an integer r>=2. For a finite set B of integers put R_r(B;n)=#{(b_1,...,b_r) in B^r: sum b_i=n} and E_r(B)=sum_n R_r(B;n)^2.",
+    "For B subset Z/NZ, define cyclic representation counts and E_r^cyc(B) in the same way, summing over residues.",
+    "All tuples are ordered and repeated entries are allowed."
+  ],
+  "subadditivity": {
+    "statement": "E_r(union_j B_j)^(1/(2r)) <= sum_j E_r(B_j)^(1/(2r)) for any finite family of finite integer sets.",
+    "proof": [
+      "Replace B_j by the disjoint subsets D_j=B_j minus union_{i<j}B_i. Monotonicity of nonnegative convolution gives E_r(D_j)<=E_r(B_j).",
+      "Writing P_D(t)=sum_{d in D}exp(2*pi*i*d*t), Fourier orthogonality gives E_r(D)=integral_0^1 |P_D(t)|^(2r) dt.",
+      "For the disjoint union, P_union=sum_j P_Dj. Minkowski's L^(2r) inequality gives the claimed bound."
+    ],
+    "consequence": "If positive blocks have minimum at least c*N_j, E_r(B_j)<=K*N_j, and N_j grow geometrically, their union has E_r(A intersect [0,x])=O_r,K,c(x). Separate estimates for balanced mixed correlations are unnecessary."
+  },
+  "equivalence": {
+    "statement": "For each fixed r>=2, the infinite assertion of #1192 is equivalent to the following finite assertion: there is K such that for every sufficiently large j, a set B_j subset Z/(2^j)Z has rB_j=Z/(2^j)Z and E_r^cyc(B_j)<=K*2^j.",
+    "forward": [
+      "Suppose A is an asymptotic r-basis with sum_{n<=x}f_r(n)^2<=C*x eventually. Take N large and X=A intersect [0,2N), and let B be the set of its residues modulo N.",
+      "Every n in [N,2N) is represented by A and all its nonnegative summands lie below 2N. Hence rB=Z/NZ.",
+      "Let g(t) count the elements of X in residue t, so 1_B<=g. Folding the integer r-fold representation function of X gives g^{*r}(t)=sum_{n congruent t mod N}R_r(X;n).",
+      "The support of R_r(X;.) is in [0,2rN). At most 2r+1 integer sums in this support share any given residue, so Cauchy-Schwarz yields E_r^cyc(B)<=E_r^cyc(g)<=(2r+1)*E_r(X).",
+      "Since E_r(X)<=sum_{n<=2rN}f_r(n)^2<=2r*C*N for large N, the finite assertion holds for every sufficiently large modulus, in particular dyadic ones."
+    ],
+    "reverse_lifting": [
+      "Suppose B subset Z/NZ is an r-basis with E_r^cyc(B)<=K*N; take representatives in [0,N). Set C_N=union_{ell=0}^{r-1}(B+ell*N).",
+      "For n=(r-1)N+t, 0<=t<N, choose a cyclic representation with integer sum t+kN, where 0<=k<=r-1. Add (r-1-k)N to one chosen summand. This proves [(r-1)N,rN) subset rC_N.",
+      "For N>=2r, let h=floor(N/r), M=4r-4, and D_N=union_{t=0}^{M}(C_N+N+t*h).",
+      "Each translated copy self-covers the integer interval [(2r-1)N+t*r*h, 2rN+t*r*h). These intervals have length N and their consecutive starting points differ by r*h<=N.",
+      "Also r*h>=N/2, so M*r*h>=(2r-2)N. Consequently rD_N contains [(2r-1)N,2(2r-1)N).",
+      "Every element of D_N is in [N,(r+5)N). It is a union of L=r*(4r-3) translates of B. Integer E_r(B)<=E_r^cyc(B), and subadditivity therefore gives E_r(D_N)<=L^(2r)*K*N."
+    ],
+    "reverse_gluing": [
+      "For all sufficiently large dyadic N_j=2^j, form D_Nj as above and set A=union_j D_Nj.",
+      "The covered intervals [(2r-1)2^j,(2r-1)2^(j+1)) join without gaps, so A is an asymptotic r-basis.",
+      "To count representations of n<=x, only elements <=x matter. Since min D_Nj>=2^j, this truncation is contained in the finite union over 2^j<=x.",
+      "Subadditivity gives E_r(A intersect [0,x])^(1/(2r)) <= L*K^(1/(2r))*sum_{2^j<=x}2^(j/(2r)) <= L*K^(1/(2r))*x^(1/(2r))/(1-2^(-1/(2r))).",
+      "Raising to the power 2r proves sum_{n<=x}f_r(n)^2<=E_r(A intersect [0,x])=O_r,K(x)."
+    ],
+    "remaining_requirement": "The uniform finite family has not been constructed for every r>=3. The equivalence is a reduction, not a full answer."
+  },
+  "signed_moment_curve_obstruction": {
+    "statement": "For r>=3 and prime p>r, let C={(t,t^2,...,t^r):t in F_p}. The set C union (-C) is not an r-basis of F_p^r, even though its r-fold energy is O_r(p^r).",
+    "energy": [
+      "Newton's identities in characteristic p>r show that the first r power sums determine the multiset of r inputs. Thus E_r(C)<=r!*p^r.",
+      "The Fourier norm argument for finite groups gives E_r(C union (-C))<=2^(2r)*r!*p^r."
+    ],
+    "obstruction_proof": [
+      "Consider a target (0,...,0,w), with w nonzero. A putative representation has signs epsilon_i in {1,-1} and parameters t_i.",
+      "If both signs occur, form P(T)=product_{epsilon_i=1}(1-t_i*T) and Q(T)=product_{epsilon_i=-1}(1-t_i*T). Their constant terms are 1 and their degrees are at most r-1.",
+      "The first r-1 signed power sums vanish, so the formal expansion log(P/Q) has zero coefficients of T through T^(r-1). Since p>r, all denominators involved are invertible. Hence P congruent Q modulo T^r. Their degree bounds force P=Q, which also makes the rth signed power sum zero. This contradicts w!=0.",
+      "If all signs are positive, Newton's identities force product_i(T-t_i)=T^r-w/r. Such a nonzero polynomial splits completely over F_p only if r divides p-1 and w/r is an rth power.",
+      "If all signs are negative, the same condition applies to -w/r.",
+      "If r does not divide p-1, every nonzero w is missed. If r divides p-1, the rth-power subgroup has index r>=3, while the two signs cover at most two of its cosets. Choose w/r outside those cosets. This target is missed in all cases."
+    ],
+    "limitation": "This rules out the signed curve union as a complete finite basis. Adding other sets could repair its holes. It is not an impossibility theorem for general finite bases or #1192."
+  },
+  "checks": {
+    "script": "tasks/erdos1192-finite-interface-check.py",
+    "record": "tasks/erdos1192-finite-interface-check.json",
+    "exact_lifting_cases": 756,
+    "exact_covering_cases": 460,
+    "exact_folding_cases": 756,
+    "exact_dyadic_block_cases": 8,
+    "signed_curve_cases": "r=3 at p=5,7,11,13,17,19; r=4 at p=5,7,11; r=5 at p=7.",
+    "result": "All assertions passed; process exited0.",
+    "limits": "Arithmetic checks are supplementary. No Lean build, external review, complete higher-order finite family, or full solution."
+  },
+  "continuation": [
+    "Do not continue working on mixed-block correlation estimates as an independent required step; the Fourier norm bound handles them.",
+    "The exact finite target is now dyadic cyclic r-bases with E_r^cyc(B)<=K_r*N uniformly as N grows.",
+    "Do not count signed moment-curve energy, finite examples at finitely many moduli, or Pliego's order-three B_2[g] theorem as a full solution.",
+    "The original user goal remains active and unachieved."
+  ],
+  "external_messages_or_submissions": false
+}

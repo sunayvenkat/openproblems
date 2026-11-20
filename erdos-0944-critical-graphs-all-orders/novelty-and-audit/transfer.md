@@ -4,17 +4,17 @@
 
 ### Takeaway
 
-I found no mathematical defect in the transfer theorem, its explicit sufficient thresholds, or the passage from arbitrary finite seeds to `f_4(N) -> infinity`. This is a conditional conclusion: the proof assumes an actual finite `(4,r)` seed for each requested `r`, and auditing the transfer does not establish that seed theorem. The audited file was [erdos944-all-orders-transfer.tex](<../erdos944-all-orders-transfer.tex>); it was not modified.
+I found no mathematical defect in the transfer theorem, its explicit sufficient thresholds, or the passage from arbitrary finite seeds to `f_4(N) -> infinity`. This is a conditional conclusion: the proof assumes an actual finite `(4,r)` seed for each requested `r`, and auditing the transfer does not establish that seed theorem. The audited file was [erdos944-all-orders-transfer.tex](../erdos944-all-orders-transfer.tex); it was not modified.
 
 ### Cited Findings
 
 - The external substitution statement explicitly allows `k >= 4`, assumes a `(k,r)` input for every skeleton edge and a skeleton that is `k`-critical, and gives output order `h + sum_i(n_i-1)`. Taking `k=4` and every `n_i=g` gives exactly the local lemma. Its definition of `k`-critical includes both vertex and edge criticality. [Skottova–Steiner, definitions and Lemma 2.1](https://arxiv.org/html/2508.08703)
 - Their Problem 1.1 uses the same edge-tolerance convention and the same `f_k(n)=0` convention when no positive tolerance is available. Their Lemma 2.2 also uses odd wheels and Hajós joins; the local construction is compatible with those ingredients. [Skottova–Steiner, Problems/lemmas in Sections 1–2](https://arxiv.org/html/2508.08703)
-- The exact finite checks passed: all 20 Grötzsch edge-deletion certificates generated from the three displayed rows and dihedral symmetries; all 12 certificates for the optional `M(C_3)` below; and all claimed arithmetic identities and semigroup upper bounds for `4 <= g <= 128`. These checks supplement, rather than replace, the general arguments below. [Assertion script](<transfer_check.py>)
+- The exact finite checks passed: all 20 Grötzsch edge-deletion certificates generated from the three displayed rows and dihedral symmetries; all 12 certificates for the optional `M(C_3)` below; and all claimed arithmetic identities and semigroup upper bounds for `4 <= g <= 128`. These checks supplement, rather than replace, the general arguments below. [Assertion script](transfer_check.py)
 
 ### Inferences
 
-The following table is an independent verification of every substantive step of the [local draft](<../erdos944-all-orders-transfer.tex>). The locations are one-based source lines; “pass” means the stated argument proves the claim under its displayed assumptions.
+The following table is an independent verification of every substantive step of the [local draft](../erdos944-all-orders-transfer.tex). The locations are one-based source lines; “pass” means the stated argument proves the claim under its displayed assumptions.
 
 | Draft location | Assumptions/source clause | Adversarial check and verdict |
 |---|---|---|
@@ -39,9 +39,9 @@ The following table is an independent verification of every substantive step of 
 | 262–273: even `g` | `A,B` even, `C` odd | **Pass.** `9(A/2)-5(B/2)=1`. For `t >= C+2Q`, choose zero or one `C` according to the parity of `t`; the remainder is even and at least `2Q`. Expanding `6g-2+19g-9+2((5g-4)/2)((9g-6)/2)` gives `(45/2)g^2-8g+1`. Both advertised thresholds are at most `45g^2`. The even threshold is sufficient, not claimed optimal. |
 | 71–75: all-orders quantifier | For each `r` a finite seed really exists | **Pass.** Given fixed `r`, choose its seed once and use one fixed threshold `45g(r)^2` for **every** later `N`. This is `forall r exists N_0 forall N>=N_0`, exactly divergence to infinity. Neither monotonicity of `f_4` nor a quantitative upper bound for `g(r)` is needed. |
 
-Additional edge-case checks: a four-chromatic seed automatically has `g>=4`, so every increment is positive and every conductor invocation uses positive inputs. In fact for positive tolerance, each of the three neighbor color classes around any pivot must contain at least `r+1` vertices; otherwise deleting its edges would extend the punctured coloring. Thus `g>=3r+4`, although the proof does not need this stronger necessary condition. All graphs constructed for a given finite coefficient tuple are finite. These are deductions from the [draft's definitions](<the original workspace/erdos944-all-orders-transfer.tex:33>).
+Additional edge-case checks: a four-chromatic seed automatically has `g>=4`, so every increment is positive and every conductor invocation uses positive inputs. In fact for positive tolerance, each of the three neighbor color classes around any pivot must contain at least `r+1` vertices; otherwise deleting its edges would extend the punctured coloring. Thus `g>=3r+4`, although the proof does not need this stronger necessary condition. All graphs constructed for a given finite coefficient tuple are finite. These are deductions from the [draft's definitions](../erdos944-all-orders-transfer.tex).
 
-One tempting but invalid shortcut is to apply Hajós joins directly to robust seeds. If `r>=1`, the edge-deleted first seed is still four-chromatic and remains as a subgraph after deleting a nonshared vertex of the other seed. The resulting graph is therefore not vertex-critical. The draft correctly applies Hajós only to edge-critical skeletons. This distinction follows directly from the [two definitions](<the original workspace/erdos944-all-orders-transfer.tex:33>).
+One tempting but invalid shortcut is to apply Hajós joins directly to robust seeds. If `r>=1`, the edge-deleted first seed is still four-chromatic and remains as a subgraph after deleting a nonshared vertex of the other seed. The resulting graph is therefore not vertex-critical. The draft correctly applies Hajós only to edge-critical skeletons. This distinction follows directly from the [two definitions](../erdos944-all-orders-transfer.tex).
 
 ### Gaps
 
@@ -75,7 +75,7 @@ This independently verifies the earlier bridge's mechanism. In particular, Hajó
 - odd `g`: `g+(A-1)(B-1) = 45g^2-51g+15`;
 - even `g`: `g+C+2(A/2-1)(B/2-1) = (45/2)g^2-13g+3`.
 
-These are algebraic deductions from the cited substitution and the [local conductor proof](<the original workspace/erdos944-all-orders-transfer.tex:224>). The numerical improvements do not, by themselves, establish publishable novelty. The draft's scope sentence saying the search had not located an earlier completion is now factually outdated. Dating and attribution of the immutable public record are addressed by the separate novelty audit, rather than inferred from a file's “prepared” date.
+These are algebraic deductions from the cited substitution and the [local conductor proof](../erdos944-all-orders-transfer.tex). The numerical improvements do not, by themselves, establish publishable novelty. The draft's scope sentence saying the search had not located an earlier completion is now factually outdated. Dating and attribution of the immutable public record are addressed by the separate novelty audit, rather than inferred from a file's “prepared” date.
 
 ### Gaps
 
@@ -91,7 +91,7 @@ Yes, a short optional variant gives a universal sufficient bound `20g^2`, with p
 ### Cited Findings
 
 - Odd wheels of every even order are critical; their criticality is proved in the source and by the same deletion cases used in the local draft. [Skottova–Steiner, proof of Lemma 2.2](https://arxiv.org/html/2508.08703)
-- The three explicit `M(C_3)` certificates below and all their dihedral images were checked exactly, covering all 12 edges. [Assertion script](<transfer_check.py>)
+- The three explicit `M(C_3)` certificates below and all their dihedral images were checked exactly, covering all 12 edges. [Assertion script](transfer_check.py)
 
 ### Inferences
 
@@ -125,7 +125,7 @@ For even `g`, `E` is odd; choose zero or one `E` to fix parity and use the two-g
 
 `N >= N_*+E+2(A/2-1)(D/2-1) = 10g^2-g+1`.
 
-Both are at most `20g^2` for feasible `g>=4`. This derivation and the certificates are complete finite mathematical proofs; the script's range checks merely guard the expansions and typed certificates. The ingredients and criticality arguments are those already justified above and in the [local draft](<the original workspace/erdos944-all-orders-transfer.tex:99>).
+Both are at most `20g^2` for feasible `g>=4`. This derivation and the certificates are complete finite mathematical proofs; the script's range checks merely guard the expansions and typed certificates. The ingredients and criticality arguments are those already justified above and in the [local draft](../erdos944-all-orders-transfer.tex).
 
 ### Gaps
 

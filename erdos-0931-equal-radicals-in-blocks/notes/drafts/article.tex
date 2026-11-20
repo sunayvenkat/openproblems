@@ -1,0 +1,284 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={Equal prime divisors in disjoint intervals},pdfsubject={Erdos problem 931}}
+\setcounter{tocdepth}{1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries Equal prime divisors in disjoint intervals\par}
+{\large Erd\H{o}s problem 931 and the 1976 conjecture\par}
+\medskip
+\textbf{Abstract.} A Pell equation gives infinitely many disjoint blocks of three and four consecutive integers whose products have the same prime divisors. Their starting positions disprove the finiteness prediction and proposed separation bound in Erd\H{o}s\textquoteright{}s 1976 paper. The current catalog requires the longer block to come first. For that order we give a power-saving counting bound and establish finiteness on each fixed conic. The general catalog question remains open.
+\smallskip\noindent\hrulefill\par
+\section{An infinite family of counterexamples}\label{sec:main}
+
+The products \(34\cdot35\cdot36\) and \(48\cdot49\cdot50\cdot51\) have exactly the same five prime divisors \(2,3,5,7,17\). They are the first pair in an infinite family that disproves a conjecture of Erdős from 1976 and Conjecture 11 of Lebowitz-Lockard from 2025. The modern Erdős problem \#931 imposes a further condition on which block comes first. It remains open. \hyperlink{ref1}{[1]} \,\textperiodcentered\, \hyperlink{ref2}{[2]} \,\textperiodcentered\, \hyperlink{ref3}{[3]}
+
+\subsection*{Which finiteness assertions does the construction settle?}
+
+Write \(P_k(n)=\prod_{i=1}^k(n+i)\) and \(\operatorname{rad}(a)=\prod_{p\mid a}p\), the product over distinct prime divisors. On page 29 of his 1976 paper, Erdős conjectured that \(P_{k_1}(n_1)\) and \(P_{k_2}(n_2)\) could have equal radicals only finitely often when \(\min(k_1,k_2)\ge3\) and \(n_2\ge n_1+k_1\). He also suggested that equality might imply \(n_2>2(n_1+k_1)\). His printed display (10) permits the shorter block to come first. \hyperlink{ref1}{[1]}
+
+The catalog asks whether, for each fixed \(k_1\ge k_2\ge3\), there are finitely many pairs \((n_1,n_2)\) with \(n_2\ge n_1+k_1\) and equal radicals. Thus it requires the earlier block to be at least as long as the later one. In 1980 Erdős also proposed finiteness for two blocks of the same fixed length \(k>2\), using least common multiples, which have the same prime divisors as the products. Both questions remain open. \hyperlink{ref4}{[4]} \,\textperiodcentered\, \hyperlink{ref3}{[3]} \,\textperiodcentered\, \hyperlink{ref5}{[5]}
+
+Lebowitz-Lockard's Conjecture 11 predicts finiteness for fixed lengths \(k,\ell>1\) other than \((2,2)\), with starting values \(m<n\). When a two-term block is allowed, the earlier triple \(v-1,v,v+1\) and the later pair \(v^2-1,v^2\) already give a counterexample for every integer \(v\ge3\). Their products differ by a factor of \(v\). The Pell construction gives infinitely many pairs with both lengths at least three, as required by Erdős in 1976. \hyperlink{ref2}{[2]}
+
+\subsection*{The Pell construction}
+
+For four consecutive integers centered at \(U/2\), the inner pair has product \((U^2-1)/4\) and the outer pair has product \((U^2-9)/4\). The difference is two. The two numbers \(2v^2\) and \(2(v-1)(v+1)\) also differ by two, and together they contain exactly the primes in the three-term block centered at \(v\). Equating the inner product with \(2v^2\) gives the Pell equation \(U^2-8v^2=1\) and automatically matches the outer product as well.
+
+\textbf{Theorem.} For every \(j\ge3\), write \((3+\sqrt8)^j=U_j+v_j\sqrt8\). Put \(v=v_j\) and \(U=U_j\). The earlier block \([v-1,v+1]\) and the later block \([(U-3)/2,(U+3)/2]\) are disjoint integer intervals whose products have the same radical. In Erdős's notation their positions satisfy
+
+\[\frac{n_2}{n_1+k_1}=\frac{U-5}{2(v+1)}<2,\qquad \lim_{j\to\infty}\frac{n_2}{n_1+k_1}=\sqrt2.\]
+
+\textbf{Proof.} Multiplication by \(3+\sqrt8\) sends \((U,v)\) to \((3U+8v,U+3v)\). Starting at \((1,0)\) gives positive, strictly increasing \(U_j,v_j\) for \(j\ge1\), with every \(U_j\) odd. Taking norms gives \(U^2-8v^2=1\). Since \(v\ge v_3=35\), we have \(U>\sqrt8\,v>2v+5\), so the later block starts beyond \(v+1\).
+
+Pair the two outer terms of the four-term block and the two inner terms. Its product is
+
+\[\frac{(U^2-9)(U^2-1)}{16}=4v^2(v^2-1)=4v\,(v-1)v(v+1).\]
+
+The multiplier \(4v\) contributes only primes already in the earlier block. Every prime dividing \(v\) occurs there, and one of three consecutive integers is even. This proves the radical equality. The choices \(n_1=v-2\), \(k_1=3\), \(n_2=(U-5)/2\), \(k_2=4\) give the stated ratio. From \(U^2=8v^2+1\) we have \(U<3v\) and \(U/v\to\sqrt8\). The separation inequality therefore fails for infinitely many distinct pairs, even if one allows finitely many exceptions. \(\square\)
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}\begin{tabular}{r l l l r}\hline
+\(j\) & \((U_j,v_j)\) & Earlier block & Later block & Ratio \\
+\hline
+3 & \((99,35)\) & \(34,35,36\) & \(48,49,50,51\) & \(140\) \\
+4 & \((577,204)\) & \(203,204,205\) & \(287,288,289,290\) & \(816\) \\
+5 & \((3363,1189)\) & \(1188,1189,1190\) & \(1680,1681,1682,1683\) & \(4756\) \\
+\hline\end{tabular}\end{center}
+
+The construction also gives a lower bound for Lebowitz-Lockard's counting function \(F_{3,4}(X)\), which counts pairs whose later starting value is at most \(X\). Put \(\eta=3+\sqrt8\). Taking conjugates gives \(U_j=(\eta^j+\eta^{-j})/2\), so the later block starts at \(\eta^j/4+O(1)\). Consequently this family alone contributes \((\log X)/(\log\eta)+O(1)\) distinct pairs as \(X\to\infty\). \hyperlink{ref2}{[2]}
+
+\subsection*{Can the four-term block be trimmed to three?}
+
+At \(j=3\), dropping \(48\) preserves all five primes. For every \(j\ge4\), \textbf{each endpoint has a prime divisor greater than three}. Such a prime divides no other term of the block, so dropping either endpoint loses it.
+
+To see this, the recurrence above gives \(v_h\equiv h\pmod2\). Advancing by two steps multiplies \(U_h+v_h\sqrt8\) by \(17+6\sqrt8\), so \((U_{h+2},v_{h+2})\equiv-(U_h,v_h)\pmod3\). Thus \(U_h\) is coprime to \(6\) for even \(h\), and \(v_h\) is coprime to \(6\) for odd \(h\).
+
+For \(j=2m\ge4\), the endpoints are \(U_m^2-2\) and \(U_m^2+1\), since \(U_{2m}=2U_m^2-1\). Neither is divisible by three. The first is odd and greater than one. The second is \(2\pmod8\) and greater than two. For \(j=2m+1\ge5\), multiplication of the powers with exponents \(m+1\) and \(\pm m\) gives \((U_j-3)/2=8v_mv_{m+1}\) and \((U_j+3)/2=U_mU_{m+1}\). Among \(m,m+1\), the odd index \(h\ge3\) contributes \(v_h>1\) coprime to \(6\) to the first product, and the even index \(h\ge2\) contributes \(U_h>1\) coprime to \(6\) to the second. This proves the endpoint claim. The historical priority of the Pell family has not been established.
+
+\subsection*{Results for the catalog's length order}
+
+For any fixed lengths \(k,\ell\ge2\) and every \(\varepsilon>0\), the number of equal-radical pairs with starts \(1\le x<y\le X\) is \(O_{k,\ell,\varepsilon}(X^{2/3+\varepsilon})\). This gives the power saving sought in the discussion at the end of the 2025 preprint. The estimate counts all admissible pairs in the catalog's order, including those on any exceptional curves. \hyperref[sec:count]{Counting proof} \,\textperiodcentered\, \hyperlink{ref2}{[2]}
+
+For fixed \(k_1\ge k_2\ge3\), every fixed affine conic and every fixed polynomial graph contains only finitely many catalog pairs. Assuming Vojta's conjecture with multiplicity truncated at one, all but finitely many such pairs lie on finitely many algebraic curves. A higher-degree rational curve can still survive this reduction, and the global finiteness question remains open. \hyperref[sec:conics]{Geometric proof}
+
+\bigskip
+\section{A power-saving counting bound}\label{sec:count}
+
+For positive integers \(m\) and \(h\), put \(B_h(m)=m(m+1)\cdots(m+h-1)\). Write \(\operatorname{rad}(n)\) for the product of the distinct primes dividing \(n\). Let \(F_{k,\ell}(X)\) count the pairs \(1\le x<y\le X\) with \(\operatorname{rad} B_k(x)=\operatorname{rad} B_\ell(y)\). Overlapping blocks are allowed. This is the counting function in Lebowitz-Lockard's 2025 preprint. Theorem 5 there gives an upper bound \(X^{1+o(1)}\), and the author raises the question of a bound \(O(X^{1-\delta})\) for some \(\delta>0\). \hyperlink{ref2}{[2]}
+
+\textbf{Theorem.} For every fixed \(k,\ell\ge2\) and every \(\varepsilon>0\),
+\[
+F_{k,\ell}(X)\ll_{k,\ell,\varepsilon} X^{2/3+\varepsilon}.
+\]
+In particular the bound applies to the disjoint pairs in Erdős problem 931. The proof bounds the number of pairs at each scale. It permits an infinite sequence of increasingly sparse examples. \hyperlink{ref4}{[4]}
+
+\subsection*{Two estimates for the prime factors}
+
+\textbf{Partners of one fixed block.} If one start is fixed, the number of possible partners up to \(X\) is \(X^{o(1)}\), uniformly for starts up to \(X\). In fact the common radical \(R\) satisfies \(R\le (X+\max(k,\ell))^{\max(k,\ell)}\). If \(s\) distinct primes divide \(R\), then \(s!\le R\), whence \(s=O_{k,\ell}(\log X/\log\log X)\). Every prime in the partner's first term divides \(R\). For any fixed \(\eta>0\), the number of possible first terms is at most
+\[
+X^\eta\prod_{p\mid R}(1-p^{-\eta})^{-1}
+\le X^\eta(1-2^{-\eta})^{-s}=X^{\eta+o(1)}.
+\]
+Since \(\eta\) is arbitrary this proves the estimate. We use it in both directions.
+
+\textbf{Large repeated prime powers.} Define \(E_h(u)=B_h(u)/\operatorname{rad} B_h(u)\). For \(U\ge2\), \(1\le T\le U\), and every \(\eta>0\),
+\[
+\#\{1\le u\le 2U:E_h(u)>T\}
+\ll_{h,\eta} U^\eta\bigl(U/T+T^2\bigr). \tag{1}
+\]
+To prove this, write \(d_i=(u+i)/\operatorname{rad}(u+i)\), \(0\le i<h\). The ratio \(E_h(u)/\prod_i d_i\) is bounded by a constant \(C_h\) because a prime dividing two block terms divides their nonzero difference, which is less than \(h\). Put \(L=T/C_h\). Bounded \(L\) gives (1) directly, so suppose \(L\ge2\).
+
+If some prime \(p>L\) divides \(d_i\), then \(p^2\mid u+i\). Summing \((2U+h)/p^2\) over \(p>L\) and the \(h\) positions gives \(O_h(U/L)\) possibilities. In the remaining case, \(E_h(u)>T\) implies \(\prod_i d_i>L\) and all prime factors are at most \(L\). Multiply these factors one at a time until their product first reaches \(L\), retaining their positions. This gives divisors \(a_i\mid d_i\) with \(L\le A=\prod_i a_i\le L^2\).
+
+Set \(m_i=a_i\operatorname{rad}(a_i)\), so that \(m_i\mid u+i\). For any compatible tuple, \(\gcd(m_i,m_j)\mid j-i\) for \(i<j\). Checking prime exponents gives
+\[
+\operatorname{lcm}(m_0,\ldots,m_{h-1})
+\ \ge\ \frac{\prod_i m_i}{\prod_{i<j}\gcd(m_i,m_j)}
+\ \gg_h\ \prod_i m_i .
+\]
+The Chinese remainder theorem consequently bounds the number of \(u\) per tuple by \(O_h(U/\prod_i m_i+1)\). The number of ordered tuples with \(A\le L^2\) is \(O_h(L^2(1+\log L)^{h-1})\), by summing over the first \(h-1\) entries and bounding the last by \(L^2/\prod_{i<h-1}a_i\). For \(0<\eta<1\), the sum of the reciprocal products is at most
+\[
+\sum_{\prod a_i\ge L}\frac1{\prod_i a_i\operatorname{rad}(a_i)}
+\le L^{-1+\eta}
+\left(\sum_{a\ge1}\frac{a^{-\eta}}{\operatorname{rad}(a)}\right)^h .
+\]
+The last series converges. Its Euler factor at \(p\) is \(1+p^{-1-\eta}/(1-p^{-\eta})\). These estimates prove (1), after choosing the intermediate exponents small enough to absorb powers of \(\log U\).
+
+\subsection*{When the later block is longer}
+
+Suppose \(k<\ell\) and \(Y\le y<2Y\). Equal radicals and \(x<y\) imply
+\[
+E_\ell(y)\ge B_\ell(y)/B_k(x)\gg_{k,\ell}Y^{\ell-k}.
+\]
+For large \(Y\) this exceeds \(Y^{1/3}\). Applying (1) at that threshold leaves \(O(Y^{2/3+\eta})\) choices for \(y\), each with \(Y^{o(1)}\) partners. Summing over intervals with \(Y\) a power of two proves the theorem in this case.
+
+\subsection*{When the lengths are equal}
+
+Write \(h=k=\ell\) and \(T=X^{1/3}\). By (1) and the partner estimate, pairs with either \(E_h(x)>T\) or \(E_h(y)>T\) contribute \(O_{h,\varepsilon}(X^{2/3+\varepsilon})\). For every remaining pair the product ratio equals \(a/b=E_h(x)/E_h(y)<1\) in lowest terms, with \(a,b\le T\).
+
+For \(u=2x+h-1\), \(v=2y+h-1\), put
+\[
+H(u)=\prod_{i=0}^{h-1}(u+2i-h+1)=2^h B_h(x).
+\]
+The shifts sum to zero. The coefficient of \(u^{h-2}\) is \(-\tfrac12\sum_{i=0}^{h-1}(2i-h+1)^2<0\). It follows that \(H(u)^{1/h}=u+O_h(1/u)\) for our positive arguments, and \(H(u)^{1/h}\asymp_h u\). For \(\theta=(a/b)^{1/h}\), the ratio identity gives \(u\asymp_h\theta v\) and
+\[
+|u/v-\theta|\ll_h 1/(\theta v^2).
+\]
+When \(V\le v<2V\), distinct fractions \(u/v\) are separated by at least \(1/(4V^2)\). Only \(O_h(1+\theta^{-1})\) slopes occur on this scale. On a fixed reduced slope \(s/t\), write \(u=sw,\ v=tw\). The polynomial \(bH(sw)-aH(tw)\) has at most \(h\) zeros. If it vanished identically, its coefficients of degrees \(h\) and \(h-2\) would force \(s=t\) and \(a=b\). This contradicts \(x<y\).
+
+There are \(O_h(\log(2X))\) scales. Summing the per-ratio bound uses \(\sum_{1\le a<b\le T}(b/a)^{1/h}\ll_h T^2\), since \(1/h<1\). The contribution is \(O_h(T^2\log(2X))\), as required.
+
+\subsection*{When the earlier block is longer}
+
+Suppose \(k>\ell\). Restrict the starts to \(K\le x<2K\), \(Y\le y<2Y\), with \(K,Y\) powers of two and \(K\le Y\). Write \(N=Y^{2/3}\). If \(K\le N\), the partner estimate bounds the number of pairs by \(O(NY^{o(1)})\). Otherwise put \(A=K/N\) and \(B=Y/N\). Discarding starts with \(E_k(x)>A\) or \(E_\ell(y)>B\) costs \(O_{k,\ell,\eta}(Y^{2/3+\eta+o(1)})\) pairs by (1), since \(K/A=Y/B=N\) and \(A^2,B^2\le N\).
+
+For the remaining pairs the reduced ratio \(a/b=B_k(x)/B_\ell(y)=E_k(x)/E_\ell(y)\) has \(a\le A,\ b\le B\), and \(a/b\asymp_{k,\ell}R=K^k/Y^\ell\). The number of available ratios is at most
+\[
+O_{k,\ell}\!\left(\min(B^2R,A^2/R)\right).
+\]
+Indeed, for each \(b\) there are at most \(O(Rb)\) positive integers \(a\), and for each \(a\) at most \(O(a/R)\) positive integers \(b\). As functions of \(K\), the two bounds vary as \(K^k\) and \(K^{2-k}\), respectively. Since \(k\ge3\), their minimum is at most their common value at \(K=Y^{(\ell-1)/(k-1)}\). This gives
+\[
+\#\{\text{ratios}\}\ll_{k,\ell}Y^{(\ell-1)/(k-1)-1/3}. \tag{2}
+\]
+
+For each ratio, the pairs lie on the curve \(b B_k(x)-a B_\ell(y)=0\). Put \(g=\gcd(k,\ell)\) and give \(x,y\) weights \(\ell/g,k/g\). The terms of greatest weight are \(b x^k-a y^\ell\). Over \(\mathbb C\) this factors into \(g\) distinct binomials \(x^{k/g}-c_j y^{\ell/g}\) up to a constant. Each binomial is irreducible because the two exponents are coprime. Indeed, in the Laurent polynomial ring a unimodular monomial change of variables sends \(x^{k/g}y^{-\ell/g}-c_j\) to \(z-c_j\), and the original binomial has no monomial factor. The highest-weight forms multiply under factorization. The highest-weight form of every nonconstant factor thus contains a nonempty product of those binomials, with a pure \(x\) term of degree at least \(k/g\). Every component has ordinary degree at least \(k/g\).
+
+Pila's lattice-point theorem for an absolutely irreducible plane curve of degree \(d\ge2\) bounds its integer points in a square of side \(2Y\) by \(O_{d,\eta}(Y^{1/d+\eta})\), uniformly in its coefficients. A complex component distinct from its conjugate contributes only \(O_{k,\ell}(1)\) real points by Bézout. Hence a ratio contributes \(O_{k,\ell,\eta}(Y^{g/k+\eta})\) pairs. \hyperlink{ref6}{[6]}
+
+Combining this with (2) gives an exponent at most \(2/3+\eta\), since \(g\mid k-\ell\) implies \(g/k\le(k-\ell)/(k-1)\). There are \(O((1+\log X)^2)\) pairs of scales. Taking each intermediate \(\eta\) sufficiently small in terms of the stated \(\varepsilon\) completes the proof. \(\square\)
+
+The theorem gives a power saving over the cited 2025 estimate. The optimal exponent and the historical priority of this bound remain undetermined.
+
+\bigskip
+\section{Finiteness on polynomial graphs and conics}\label{sec:conics}
+
+Fix integers \(k_1\ge k_2\ge3\). Put
+\[
+F(x)=\prod_{i=1}^{k_1}(x+i),\qquad
+G(y)=\prod_{j=1}^{k_2}(y+j).
+\]
+Call a pair of integers with \(x\ge0\) admissible if
+\[
+y\ge x+k_1,\qquad \operatorname{rad}F(x)=\operatorname{rad}G(y).
+\]
+Here \(\operatorname{rad}(n)\) is the product of the distinct prime divisors of \(n\). Problem 931 asks whether there are finitely many admissible pairs for each choice of \(k_1,k_2\). \hyperlink{ref7}{[7]} \,\textperiodcentered\, \hyperlink{ref3}{[3]}
+
+\textbf{Theorem.} Each fixed affine plane curve of degree at most two contains only finitely many admissible pairs. Each fixed graph \(y=P(x)\) or \(x=P(y)\), for any \(P\in\mathbb Q[X]\), also contains only finitely many. The result applies to each curve separately. Finiteness in the whole plane remains open.
+
+The boundary \(x=0\) gives the fixed support of \(F(0)=k_1!\). The consecutive integers \(y+1,y+2\) then have all their prime factors in this fixed set. The \(S\)-unit equation for their difference has finitely many solutions, by Siegel on \(\mathbb P^1\setminus\{0,1,\infty\}\). Thus the remainder can take \(x\ge1\). \hyperlink{ref8}{[8]}
+
+\subsection{Which places of a curve can an admissible point approach?}
+
+Write \(V=\{-k_1,\ldots,-1\}\), \(H=\{-k_2,\ldots,-1\}\). On the smooth projective normalization \(\widetilde C\) of a geometrically irreducible curve defined over \(\mathbb Q\), regard its nonconstant coordinates \(x,y\) as morphisms to \(\mathbb P^1\). Let \(I\) be the union of their poles. Outside \(I\) put \(E=x^{-1}(V)\), \(D=y^{-1}(H)\), and take these as sets of distinct geometric points. If \(C\) has infinitely many admissible points, all but finitely many are smooth, hence lift to \(\widetilde C(\mathbb Q)\). We claim
+\[
+|I|+|E\mathbin{\triangle}D|\le 2. \tag{1}
+\]
+
+Pass to a number field \(K\) over which the finitely many marked points and their images are rational. Enlarge a finite set \(S\) of places to include the archimedean places, primes of bad reduction of the curve or the coordinate maps, and primes at which distinct marked points or distinct designated values coalesce. Such an \(S\) exists by spreading out the smooth projective curve, the two morphisms and the marked sections. In particular, at each \(T\in E\setminus D\) the finite value \(y(T)\) reduces outside \(H\) for every place outside \(S\). Include the analogous exclusions for \(x(T)\) at \(T\in D\setminus E\).
+
+An admissible lift cannot reduce to a pole at \(\mathfrak p\notin S\) because its two coordinates are rational integers. Suppose it reduces to \(T\in E\setminus D\). Its \(x\)-coordinate then reduces to some \(v\in V\), so the rational prime \(p\) below \(\mathfrak p\) divides \(F(x)\). The equality of radicals gives \(p\mid G(y)\). Thus \(y\) reduces to a member of \(H\) at \(\mathfrak p\), contradicting the prescribed reduction of \(y(T)\). The same reasoning interchanging \(x,y\) excludes \(D\setminus E\). A prime at which both coordinates hit marked values is allowed. The argument excludes it only from reductions to the specified unmatched points on the normalization.
+
+The lifts are consequently \(S\)-integral on the complement of \(I\cup(E\triangle D)\). By Siegel's theorem, a curve with at least three geometric points removed from its smooth projective completion has finitely many \(S\)-integral points. This proves (1). \hyperlink{ref8}{[8]}
+
+In the special case \(y=P(x)\), the same reduction is visible directly over \(\mathbb Q\). For each distinct irreducible factor \(A\) of \(F\) whose roots are absent from \(G(P(X))\), clear denominators in the second polynomial. The resultant of \(A\) with that polynomial is a fixed nonzero integer after integral scaling. A prime of \(A(x)\) at an admissible integer \(x\) divides that resultant, up to the finitely many denominator primes. Apply the same argument to every factor exclusive to \(G(P(X))\). Over a splitting field, outside finitely many additional primes, this excludes reductions to each unmatched root. Together with the pole at infinity two distinct unmatched roots would contradict Siegel. In particular, conjugate unmatched roots count separately in (1).
+
+\subsection{A polynomial cannot pull back a consecutive block to nearly another block}
+
+\textbf{Lemma.} Let \(V_0,H_0\) be finite intervals of consecutive integers, with \(|H_0|=h\ge3\). If \(P\in\mathbb Q[X]\) has degree \(d\ge2\), then \(W=P^{-1}(H_0)\), taken in \(\mathbb C\) without multiplicity, satisfies
+\[
+|V_0\mathbin{\triangle} W|\ge2.
+\]
+
+Suppose the difference has size at most one. A nonintegral member of \(W\) would be the only member of \(W\setminus V_0\), so Galois invariance makes it a rational number \(z\). Write \(b\) for its multiplicity in its fibre. The monic polynomials for different fibres differ only in their constant terms. Newton's identities therefore give identical power sums of orders \(1,\ldots,d-1\), with multiplicity, in each fibre. The other members of this fibre and every member of every other fibre are integers. Hence \(bz^{d-1}\) is an integer. If \(q\ge2\) is the reduced denominator, then \(q^{d-1}\mid b\), impossible for \(d\ge3\) since \(2^{d-1}>d\ge b\). When \(d=2\), it forces \(b=2\), making \(z\) the vertex. The vertex value must be at one end of \(H_0\) since the other fibres have real roots. The distances from \(z\) to preimages of the nearest two other levels have ratio \(\sqrt2\). These distances are nonzero rational numbers, a contradiction. Thus every member of \(W\) is integral.
+
+Let \(r=hd-|W|\), the sum of each root's multiplicity minus one over these fibres. These multiplicities contribute \(r\) zeros of \(P'\), counted with multiplicity, so \(r\le d-1\). There are at least \(|W|-2\) pairs \(u,u+1\) in \(W\cap V_0\). If \(W\) is missing one point of \(V_0\), the remaining points form at most two runs. If \(W\) has one additional point, the whole of \(V_0\) remains. This also gives the bound under exact equality.
+
+For each such pair the intermediate value theorem gives
+\[
+\Delta P(u)=P(u+1)-P(u)\in\{-1,0,1\}.
+\]
+A larger jump in either direction would cross an intermediate level of \(H_0\) at a nonintegral member of \(W\). Every zero difference gives by Rolle's theorem a critical point in \((u,u+1)\), away from \(W\). These intervals are disjoint. At most \(d-1-r\) differences are zero, so at least
+\[
+(hd-r-2)-(d-1-r)=(h-1)d-1\ge2d-1
+\]
+differences are \(1\) or \(-1\). Each of the two equations \(\Delta P=\pm1\) has at most \(d-1\) roots, since \(\Delta P\) has degree \(d-1\). This proves the lemma.
+
+For \(y=P(x)\) of degree at least two, (1) and the lemma are incompatible. For \(x=P(y)\) of degree at least two, positive \(y\) sufficiently large gives either \(P(y)<0\) or \(P(y)>y\), which violates admissibility.
+
+Consider a line with both coordinates nonconstant. If infinitely many admissible points lie on it then its slope and intercept are rational. Write \(y=ax+b\). The required positive unbounded branch gives \(a>0\). Equation (1) gives \(|V\triangle W|\le1\) for \(W=(H-b)/a\). Since \(|V|=k_1\ge k_2=|W|\), it follows that \(W\subseteq V\) and \(k_1-k_2\le1\). The common difference of the ordered elements of \(W\) is a positive integer. A difference of at least two would give span \(2(k_2-1)>k_1-1\), so \(a=1\). The only possibilities are \(b=0\) or \(b=1\), which violate \(y\ge x+k_1\). A horizontal line bounds \(x\). On a vertical line with \(x\) fixed, the prime support is fixed, so \(y+1\) and \(y+2\) are units outside a fixed finite set of primes. The \(S\)-unit equation with their difference equal to one has finitely many solutions, also by Siegel on \(\mathbb P^1\setminus\{0,1,\infty\}\).
+
+\subsection{Conics with two places at infinity}
+
+For a conic containing infinitely many admissible points it suffices to consider a smooth geometrically irreducible projective conic defined over \(\mathbb Q\). Indeed a reducible conic is a union of lines, and a line through two rational points is defined over \(\mathbb Q\). Any geometrically irreducible curve of degree two containing infinitely many rational points is itself defined over \(\mathbb Q\), as follows either by projective interpolation or by Bézout applied to its field conjugates. A smooth conic with a rational point has normalization \(\mathbb P^1\).
+
+If either coordinate projection has degree one, the other coordinate is a rational function \(R(t)\in\mathbb Q(t)\) of the first. Write \(R=P+Q\) with \(P\in\mathbb Q[t]\) and \(Q\) proper. At an unbounded sequence of integral inputs with \(R(t)\) integral, a fixed integer multiple of \(Q(t)\) is integral and tends to zero. This forces \(Q=0\) since a nonzero rational function has only finitely many zeros. Section 3.2 covers the resulting polynomial graph in either orientation.
+
+Assume both projections have degree two. If the line at infinity meets the conic in two distinct points, these must both be real. An unbounded real branch has a real limit point at infinity and complex conjugation preserves the two-point set. Both coordinates have simple poles at both points. Indeed the denominator in the projective expressions \(x=X/Z\), \(y=Y/Z\) has simple zeros there, and cancellation in either coordinate would lower its degree.
+
+Use a real projective parameter \(u\) taking the two poles to \(0,\infty\). There are real constants with \(abcd\ne0\) such that
+\[
+x=A+au+b/u,\qquad y=B+cu+d/u.
+\]
+Equation (1) gives the exact equality \(E=D\). This is a finite nonempty subset of \(\mathbb C^\times\). The two fibre involutions \(u\mapsto b/(au)\) and \(u\mapsto d/(cu)\) preserve it, so their composition multiplies it by a root of unity. The multiplier \(bc/(ad)\) is real, hence is \(1\) or \(-1\). For \(bc=ad\) the two coordinate functions are affinely dependent. For \(bc=-ad\) they satisfy
+\[
+(x-A)^2-L(y-B)^2=4ab,\qquad L=(a/c)^2>0.
+\]
+The first involution fixes \(x\) and sends \(y\) to \(2B-y\). The second fixes \(y\) and sends \(x\) to \(2A-x\). The exact equality of the fibres implies \(2B-H=H\) and \(2A-V=V\). Thus \(A,B\) are their respective block midpoints. Moreover
+\[
+\{(v-A)^2:v\in V\}=L\{(h-B)^2:h\in H\}+4ab.
+\]
+The span of such a square set for \(k\) successive integers is \(R(k)=\lfloor(k-1)^2/4\rfloor\), strictly increasing for \(k\ge2\). The equality gives \(L=R(k_1)/R(k_2)\). With \(k_1=k_2\) the square sets are identical, whence \(L=1\) and \(4ab=0\), impossible. With \(k_1>k_2\) it gives \(L>1\). On an unbounded positive branch the conic equation gives \(x/y\to\sqrt L>1\), contrary to the required order.
+
+\subsection{Conics with one place at infinity}
+
+With both projections of degree two and a single place at infinity, the coordinates on the normalization are quadratic polynomials \(f(u),g(u)\). Their fibre involutions are reflections. If their centres agree the quadratics are affinely dependent. Otherwise normalize the parameter by an affine change to make these involutions \(R(u)=-u\) and \(S(u)=1-u\).
+
+The sets \(E=f^{-1}(V)\), \(D=g^{-1}(H)\) are finite, nonempty, invariant under \(R,S\) respectively, and satisfy \(|E\triangle D|\le1\) by (1). If they are equal their common set is invariant under the nonzero translation \(S\circ R\), which is impossible. Up to interchanging the coordinates and renormalizing the two reflections, write \(D=E\cup\{z\}\). For any complex \(u\), invariance of the two indicator functions gives
+\[
+\mathbf1_E(u+1)-\mathbf1_E(u)
+=\mathbf1_{\{-z\}}(u)-\mathbf1_{\{z-1\}}(u).
+\]
+The jumps are distinct, since otherwise the nonempty finite set \(E\) would be translation invariant. On each coset of \(\mathbb Z\) the left side sums to zero by finite support. The two jumps must therefore lie on the same coset. On every other coset the indicator is zero. On that one coset it rises once and falls once. Hence \(E\) is a full finite arithmetic progression with step one.
+
+Translate the parameter so that \(E\) becomes a consecutive integer interval. The corresponding quadratic takes integer values on all of \(E\), and its entire inverse image of its designated output block equals \(E\). There are at least three distinct input points since the output block has at least three levels. Interpolating three of them shows that the translated quadratic has rational coefficients. This contradicts the lemma of Section 3.2. The same proof applies after the coordinate interchange because each output block has at least three levels.
+
+This exhausts the possibilities for a fixed conic and proves the theorem. \(\square\)
+
+\subsection{A conditional reduction to higher-degree rational curves}
+
+Assume Vojta's conjecture with counting truncated at multiplicity one for rational points on \(X=\mathbb P^1\times\mathbb P^1\). Take the reduced divisor \(\mathcal D\) consisting of the vertical fibres at \(V\cup\{\infty\}\) and the horizontal fibres at \(H\cup\{\infty\}\). This divisor has simple normal crossings, and \(K_X+\mathcal D\) has bidegree \((k_1-1,k_2-1)\). Take \(S=\{\infty\}\) and the ample line bundle \(\mathcal O(1,1)\). For every \(\epsilon>0\) the conjecture then gives, outside a proper closed subset and finitely many further points,
+\[
+(k_1-1)\log x+(k_2-1)\log y
+\le N^{(1)}_S(\mathcal D,(x,y))+\epsilon(\log x+\log y)+O(1)
+\]
+at positive integral \(x,y\). \hyperlink{ref9}{[9]}
+
+For such points a finite prime contributes once exactly when it divides \(F(x)G(y)\), even when it divides both factors. Thus the counting function is \(\log\operatorname{rad}(F(x)G(y))+O(1)\). At an admissible point this equals \(\log\operatorname{rad} F(x)+O(1)\le k_1\log x+O(1)\), with constants allowed to depend on the fixed block sizes. Substituting gives
+\[
+(k_2-1-\epsilon)\log y\le(1+\epsilon)\log x+O(1).
+\]
+Since \(y\ge x\) and \(k_2\ge3\), any fixed \(0<\epsilon<1/2\) bounds \(y\) outside that proper closed subset.
+
+Consequently the conjecture places all but finitely many admissible pairs on a finite union of curves. A curve carrying infinitely many such points must have genus zero by Siegel, and its poles and unmatched marked preimages must satisfy (1). Sections 3.2--3.4 exclude conics and polynomial graphs. Proving finiteness on the remaining higher-degree rational curves would complete this conditional route.
+
+
+\section*{Sources}\begin{enumerate}
+\item\hypertarget{ref1}{}\href{https://users.renyi.hu/~p_erdos/1976-39.pdf#page=5}{P. Erd\H{o}s, Problems and results on number theoretic properties of consecutive integers and related questions (1976), p.~29, display (10).}
+\item\hypertarget{ref2}{}\href{https://arxiv.org/html/2507.09899v1#S4}{N. Lebowitz-Lockard, On pairs of consecutive sequences with the same radicals (2025), Theorem~5 and Conjecture~11.}
+\item\hypertarget{ref3}{}\href{https://erdosproblems.ai/wiki/problems/diophantine_problems/E0931}{Erd\H{o}s Problems AI, problem 931, status and formulation.}
+\item\hypertarget{ref4}{}\href{https://conjectures.io/problems/erdos931-erdos-931}{Conjectures.io, Erd\H{o}s problem 931, current target.}
+\item\hypertarget{ref5}{}\href{https://users.renyi.hu/~p_erdos/1980-11.pdf}{P. Erd\H{o}s, How many pairs of products of consecutive integers have the same prime factors? (1980), pp.~391--392.}
+\item\hypertarget{ref6}{}\href{https://people.maths.ox.ac.uk/pila/alcurves.pdf}{J. Pila, Density of integer points on plane algebraic curves, theorem on p.~1.}
+\item\hypertarget{ref7}{}\href{https://www.erdosproblems.com/latex/931}{T. F. Bloom, Erd\H{o}s problem 931, current formulation.}
+\item\hypertarget{ref8}{}\href{https://arxiv.org/abs/0907.2097}{P. Alvanos, Yu. Bilu and D. Poulakis, Characterizing algebraic curves with infinitely many integral points (2009).}
+\item\hypertarget{ref9}{}\href{https://math.berkeley.edu/~vojta/cime/cime.pdf#page=77}{P. Vojta, Diophantine Approximation and Nevanlinna Theory, Definition~22.4 and Conjecture~22.5(b), p.~189.}
+\end{enumerate}\end{document}

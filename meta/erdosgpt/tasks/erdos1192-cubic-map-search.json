@@ -1,0 +1,307 @@
+{
+  "full_solution": false,
+  "map": "(x+y+z,x^2+a*y^2+c*z^2,x^3+b*y^3+d*z^3) modulo p",
+  "scope": "All nonzero a,b,c,d at each listed prime, up to swapping the last two curves. Finite data do not establish a uniform construction or nonexistence theorem.",
+  "results": [
+    {
+      "prime": 5,
+      "coefficient_trials_up_to_exchanging_second_and_third_curves": 136,
+      "max_image": 95,
+      "ambient_size": 125,
+      "max_coverage_fraction": 0.76,
+      "min_energy": 197,
+      "max_image_ties": 3,
+      "max_image_examples": [
+        {
+          "coefficients": [
+            2,
+            4,
+            3,
+            4
+          ],
+          "energy": 245,
+          "fiber_histogram": {
+            "0": 30,
+            "1": 80,
+            "2": 10,
+            "5": 5
+          }
+        },
+        {
+          "coefficients": [
+            2,
+            4,
+            4,
+            1
+          ],
+          "energy": 245,
+          "fiber_histogram": {
+            "0": 30,
+            "1": 80,
+            "2": 10,
+            "5": 5
+          }
+        },
+        {
+          "coefficients": [
+            3,
+            4,
+            4,
+            1
+          ],
+          "energy": 245,
+          "fiber_histogram": {
+            "0": 30,
+            "1": 80,
+            "2": 10,
+            "5": 5
+          }
+        }
+      ],
+      "seconds": 0.0020465999841690063
+    },
+    {
+      "prime": 7,
+      "coefficient_trials_up_to_exchanging_second_and_third_curves": 666,
+      "max_image": 316,
+      "ambient_size": 343,
+      "max_coverage_fraction": 0.9212827988338192,
+      "min_energy": 427,
+      "max_image_ties": 1,
+      "max_image_examples": [
+        {
+          "coefficients": [
+            2,
+            4,
+            4,
+            2
+          ],
+          "energy": 427,
+          "fiber_histogram": {
+            "0": 27,
+            "1": 294,
+            "2": 21,
+            "7": 1
+          }
+        }
+      ],
+      "seconds": 0.005917000002227724
+    },
+    {
+      "prime": 11,
+      "coefficient_trials_up_to_exchanging_second_and_third_curves": 5050,
+      "max_image": 1001,
+      "ambient_size": 1331,
+      "max_coverage_fraction": 0.7520661157024794,
+      "min_energy": 2141,
+      "max_image_ties": 12,
+      "max_image_examples": [
+        {
+          "coefficients": [
+            2,
+            4,
+            7,
+            5
+          ],
+          "energy": 2211,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 781,
+            "2": 110,
+            "3": 110
+          }
+        },
+        {
+          "coefficients": [
+            2,
+            4,
+            10,
+            1
+          ],
+          "energy": 2981,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 770,
+            "2": 220,
+            "11": 11
+          }
+        },
+        {
+          "coefficients": [
+            3,
+            9,
+            5,
+            3
+          ],
+          "energy": 2211,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 781,
+            "2": 110,
+            "3": 110
+          }
+        },
+        {
+          "coefficients": [
+            3,
+            9,
+            10,
+            1
+          ],
+          "energy": 2981,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 770,
+            "2": 220,
+            "11": 11
+          }
+        },
+        {
+          "coefficients": [
+            4,
+            5,
+            7,
+            5
+          ],
+          "energy": 2981,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 770,
+            "2": 220,
+            "11": 11
+          }
+        },
+        {
+          "coefficients": [
+            4,
+            5,
+            9,
+            4
+          ],
+          "energy": 2211,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 781,
+            "2": 110,
+            "3": 110
+          }
+        },
+        {
+          "coefficients": [
+            5,
+            3,
+            6,
+            3
+          ],
+          "energy": 2981,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 770,
+            "2": 220,
+            "11": 11
+          }
+        },
+        {
+          "coefficients": [
+            5,
+            3,
+            8,
+            9
+          ],
+          "energy": 2211,
+          "fiber_histogram": {
+            "0": 330,
+            "1": 781,
+            "2": 110,
+            "3": 110
+          }
+        }
+      ],
+      "seconds": 0.07451489998493344
+    },
+    {
+      "prime": 13,
+      "coefficient_trials_up_to_exchanging_second_and_third_curves": 10440,
+      "max_image": 1639,
+      "ambient_size": 2197,
+      "max_coverage_fraction": 0.7460172963131543,
+      "min_energy": 3445,
+      "max_image_ties": 1,
+      "max_image_examples": [
+        {
+          "coefficients": [
+            3,
+            9,
+            9,
+            3
+          ],
+          "energy": 3445,
+          "fiber_histogram": {
+            "0": 558,
+            "1": 1092,
+            "2": 546,
+            "13": 1
+          }
+        }
+      ],
+      "seconds": 0.23482610000064597
+    },
+    {
+      "prime": 17,
+      "coefficient_trials_up_to_exchanging_second_and_third_curves": 32896,
+      "max_image": 3689,
+      "ambient_size": 4913,
+      "max_coverage_fraction": 0.7508650519031141,
+      "min_energy": 8177,
+      "max_image_ties": 3,
+      "max_image_examples": [
+        {
+          "coefficients": [
+            3,
+            9,
+            7,
+            15
+          ],
+          "energy": 8177,
+          "fiber_histogram": {
+            "0": 1224,
+            "1": 2737,
+            "2": 816,
+            "4": 136
+          }
+        },
+        {
+          "coefficients": [
+            5,
+            8,
+            15,
+            4
+          ],
+          "energy": 8177,
+          "fiber_histogram": {
+            "0": 1224,
+            "1": 2737,
+            "2": 816,
+            "4": 136
+          }
+        },
+        {
+          "coefficients": [
+            6,
+            2,
+            8,
+            13
+          ],
+          "energy": 8177,
+          "fiber_histogram": {
+            "0": 1224,
+            "1": 2737,
+            "2": 816,
+            "4": 136
+          }
+        }
+      ],
+      "seconds": 1.160884199955035
+    }
+  ]
+}

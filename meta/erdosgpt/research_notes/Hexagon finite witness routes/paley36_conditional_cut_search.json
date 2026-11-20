@@ -1,0 +1,3394 @@
+[
+  {
+    "source": "Gamma(Paley-II(17))",
+    "graph6_sha256": "4c1c0d613a531524714ae5725fa2f9720fd4aebda8c2ba64ba613a964bec4b3f",
+    "all_srg_pairs_checked": 840456,
+    "isometry_order": 4,
+    "transpose_invariance": true,
+    "orbit_count": 178,
+    "weight": 36,
+    "clique_free_bound": 8,
+    "rounds": [
+      {
+        "attempt": 0,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          2,
+          6,
+          7,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          648,
+          667,
+          669,
+          670,
+          671,
+          674,
+          675,
+          676,
+          678,
+          1208,
+          1212,
+          1213,
+          1217,
+          1219,
+          1220,
+          1221,
+          1222,
+          1223
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 1,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          28,
+          34,
+          170,
+          174,
+          185,
+          498,
+          595,
+          700,
+          851,
+          940,
+          1084,
+          1093
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 2,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 29,
+        "conditional_certificate": {
+          "witness": [
+            282,
+            296,
+            317,
+            407,
+            422,
+            444,
+            457,
+            666,
+            703,
+            912,
+            947,
+            962,
+            1052,
+            1073,
+            1087,
+            1110
+          ],
+          "blockers": [
+            19,
+            259,
+            684,
+            925
+          ],
+          "required_orbits": [
+            7,
+            110,
+            125,
+            131,
+            137,
+            175
+          ],
+          "margin": 24
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 3,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          4,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          15,
+          18,
+          19,
+          22,
+          24,
+          25,
+          26,
+          29,
+          30,
+          31,
+          33,
+          36,
+          37,
+          38,
+          39,
+          41,
+          45,
+          46,
+          50,
+          52,
+          53,
+          56,
+          57,
+          59,
+          63,
+          64,
+          68,
+          70,
+          71
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 4,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            240,
+            259,
+            296,
+            407,
+            444,
+            499,
+            573,
+            740,
+            851,
+            870,
+            1129,
+            1184,
+            1203,
+            1295
+          ],
+          "blockers": [
+            0,
+            166,
+            703,
+            796
+          ],
+          "required_orbits": [
+            0,
+            96,
+            110,
+            137,
+            142
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 5,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          79,
+          81,
+          177,
+          188,
+          276,
+          310,
+          410,
+          449,
+          754,
+          800,
+          871
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 6,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            129,
+            222,
+            351,
+            388,
+            481,
+            555,
+            610,
+            759,
+            888,
+            981,
+            1018,
+            1147,
+            1221,
+            1240
+          ],
+          "blockers": [
+            55,
+            148,
+            685,
+            814
+          ],
+          "required_orbits": [
+            18,
+            70,
+            85,
+            168
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 7,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          19,
+          122,
+          127,
+          336,
+          444,
+          556,
+          595,
+          649,
+          660,
+          687,
+          700,
+          925,
+          1033
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 8,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          0,
+          173,
+          246,
+          251,
+          274,
+          319,
+          666,
+          799,
+          875,
+          913,
+          951
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 9,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          157,
+          164,
+          166,
+          292,
+          300,
+          306,
+          445,
+          481,
+          684,
+          685,
+          703
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 10,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          0,
+          293,
+          515,
+          525,
+          640,
+          703,
+          921,
+          974,
+          998,
+          1072,
+          1229,
+          1254
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 11,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            55,
+            129,
+            259,
+            296,
+            317,
+            388,
+            407,
+            422,
+            444,
+            457,
+            610,
+            685,
+            912,
+            962,
+            981,
+            1018,
+            1052,
+            1073,
+            1087,
+            1110,
+            1240
+          ],
+          "blockers": [
+            37,
+            282,
+            351,
+            759,
+            925,
+            947
+          ],
+          "required_orbits": [
+            12,
+            18,
+            70,
+            110,
+            125,
+            175
+          ],
+          "margin": 34
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 12,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          0,
+          2,
+          13,
+          151,
+          155,
+          158,
+          573,
+          813,
+          815,
+          822,
+          1203,
+          1280,
+          1291,
+          1295
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 13,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          0,
+          140,
+          254,
+          293,
+          395,
+          515,
+          624,
+          703,
+          729,
+          844,
+          998,
+          1072
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 14,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          4,
+          10,
+          13,
+          85,
+          257,
+          261,
+          462,
+          584,
+          592,
+          674,
+          931,
+          1092
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 15,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          14,
+          33,
+          124,
+          128,
+          213,
+          347,
+          750,
+          935,
+          1067,
+          1162,
+          1178,
+          1276
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 16,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          37,
+          38,
+          45,
+          52,
+          218,
+          635,
+          640,
+          644,
+          666,
+          668,
+          1265,
+          1270,
+          1274
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 17,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            222,
+            249,
+            481,
+            490,
+            555,
+            571,
+            648,
+            805,
+            868,
+            888,
+            1131,
+            1147,
+            1194,
+            1221
+          ],
+          "blockers": [
+            18,
+            148,
+            168,
+            814
+          ],
+          "required_orbits": [
+            6,
+            85,
+            98,
+            168
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 18,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          37,
+          193,
+          208,
+          230,
+          633,
+          666,
+          820,
+          986,
+          1005,
+          1137,
+          1226,
+          1248
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 19,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            194,
+            282,
+            317,
+            422,
+            457,
+            509,
+            614,
+            912,
+            947,
+            1000,
+            1035,
+            1052,
+            1087,
+            1245
+          ],
+          "blockers": [
+            55,
+            89,
+            685,
+            790
+          ],
+          "required_orbits": [
+            18,
+            37,
+            125,
+            167
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 20,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          198,
+          200,
+          201,
+          202,
+          203,
+          211,
+          212,
+          213,
+          215,
+          433,
+          437,
+          438,
+          439,
+          440,
+          441,
+          442,
+          443,
+          448,
+          1092,
+          1099,
+          1104,
+          1105,
+          1106,
+          1107,
+          1108,
+          1109,
+          1114
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 21,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 15,
+        "verified_source_independent_set": [
+          127,
+          144,
+          159,
+          199,
+          216,
+          252,
+          343,
+          379,
+          396,
+          468,
+          540,
+          667,
+          720,
+          811,
+          955,
+          1099,
+          1152,
+          1207,
+          1224,
+          1260
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 22,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          1,
+          19,
+          55,
+          90,
+          126,
+          198,
+          342,
+          378,
+          522,
+          594,
+          630,
+          702,
+          811,
+          883,
+          919,
+          955,
+          1063,
+          1099,
+          1135,
+          1207
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 23,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            240,
+            259,
+            296,
+            299,
+            404,
+            407,
+            439,
+            444,
+            499,
+            573,
+            666,
+            870,
+            1129,
+            1203
+          ],
+          "blockers": [
+            37,
+            166,
+            264,
+            796
+          ],
+          "required_orbits": [
+            12,
+            96,
+            110,
+            112,
+            131
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 24,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          37,
+          53,
+          87,
+          181,
+          221,
+          257,
+          261,
+          462,
+          584,
+          666,
+          746,
+          1092
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 25,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          66,
+          164,
+          317,
+          373,
+          416,
+          543,
+          579,
+          703,
+          912,
+          973
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 26,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 15,
+        "verified_source_independent_set": [
+          0,
+          72,
+          108,
+          253,
+          289,
+          299,
+          324,
+          360,
+          397,
+          433,
+          469,
+          541,
+          739,
+          775,
+          991,
+          1027
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 27,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          0,
+          7,
+          29,
+          31,
+          344,
+          543,
+          562,
+          785,
+          877,
+          889,
+          970,
+          1245
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 28,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          1,
+          310,
+          461,
+          463,
+          564,
+          565,
+          667,
+          871,
+          1084,
+          1088,
+          1090,
+          1120,
+          1199
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 29,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          81,
+          143,
+          276,
+          310,
+          583,
+          742,
+          800,
+          871,
+          1052,
+          1139,
+          1176,
+          1223
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 30,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          3,
+          29,
+          538,
+          605,
+          614,
+          639,
+          761,
+          780,
+          994,
+          1010,
+          1150,
+          1216
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 31,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          89,
+          156,
+          225,
+          258,
+          512,
+          573,
+          580,
+          592,
+          703,
+          1203
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 32,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 13,
+        "verified_source_independent_set": [
+          0,
+          1,
+          18,
+          648,
+          755,
+          998,
+          1007,
+          1180,
+          1254,
+          1256,
+          1258,
+          1294
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 33,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 30,
+        "conditional_certificate": {
+          "witness": [
+            1,
+            36,
+            222,
+            238,
+            481,
+            501,
+            555,
+            564,
+            667,
+            685,
+            702,
+            798,
+            879,
+            888,
+            1120,
+            1147,
+            1201,
+            1221
+          ],
+          "blockers": [
+            55,
+            148,
+            175,
+            814
+          ],
+          "required_orbits": [
+            1,
+            18,
+            85,
+            105,
+            132,
+            168
+          ],
+          "margin": 28
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 34,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            88,
+            190,
+            277,
+            314,
+            365,
+            425,
+            462,
+            513,
+            578,
+            615,
+            791,
+            907,
+            944,
+            1004,
+            1031,
+            1055,
+            1092,
+            1179,
+            1244,
+            1281
+          ],
+          "blockers": [
+            19,
+            125,
+            338,
+            684,
+            754,
+            856
+          ],
+          "required_orbits": [
+            7,
+            36,
+            120,
+            155
+          ],
+          "margin": 32
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 35,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 15,
+        "verified_source_independent_set": [
+          20,
+          23,
+          28,
+          32,
+          40,
+          42,
+          43,
+          44,
+          49,
+          51,
+          229,
+          702,
+          708,
+          713,
+          714,
+          715
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 36,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          19,
+          37,
+          91,
+          127,
+          163,
+          199,
+          235,
+          271,
+          307,
+          343,
+          379,
+          415,
+          451,
+          487,
+          523,
+          559,
+          595,
+          631,
+          649,
+          703,
+          721,
+          757,
+          793,
+          829,
+          865,
+          901,
+          937,
+          973,
+          1009,
+          1045,
+          1081,
+          1117,
+          1153,
+          1189,
+          1225,
+          1261
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 37,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            74,
+            185,
+            351,
+            388,
+            518,
+            610,
+            629,
+            814,
+            888,
+            981,
+            1018,
+            1147,
+            1221,
+            1240
+          ],
+          "blockers": [
+            37,
+            129,
+            666,
+            759
+          ],
+          "required_orbits": [
+            12,
+            23,
+            70,
+            131,
+            168
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 38,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          37,
+          45,
+          109,
+          147,
+          149,
+          368,
+          435,
+          573,
+          625,
+          666,
+          1039,
+          1203
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 39,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          120,
+          264,
+          300,
+          444,
+          462,
+          670,
+          706,
+          994,
+          1092,
+          1138,
+          1210,
+          1221
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 40,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 29,
+        "conditional_certificate": {
+          "witness": [
+            296,
+            318,
+            407,
+            421,
+            444,
+            461,
+            649,
+            667,
+            702,
+            911,
+            943,
+            962,
+            1056,
+            1073,
+            1088,
+            1110
+          ],
+          "blockers": [
+            54,
+            259,
+            278,
+            925
+          ],
+          "required_orbits": [
+            17,
+            110,
+            121,
+            132,
+            175
+          ],
+          "margin": 24
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 41,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            111,
+            240,
+            333,
+            370,
+            499,
+            573,
+            592,
+            870,
+            925,
+            962,
+            1073,
+            1110,
+            1129,
+            1203
+          ],
+          "blockers": [
+            0,
+            166,
+            666,
+            796
+          ],
+          "required_orbits": [
+            0,
+            56,
+            96,
+            131,
+            175
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 42,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 14,
+        "verified_source_independent_set": [
+          1,
+          168,
+          281,
+          285,
+          312,
+          498,
+          569,
+          667,
+          804,
+          906,
+          940,
+          948,
+          1127,
+          1194
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 43,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 29,
+        "conditional_certificate": {
+          "witness": [
+            1,
+            36,
+            203,
+            296,
+            407,
+            444,
+            536,
+            647,
+            684,
+            722,
+            833,
+            888,
+            1147,
+            1166,
+            1221,
+            1277
+          ],
+          "blockers": [
+            19,
+            92,
+            259,
+            814
+          ],
+          "required_orbits": [
+            1,
+            7,
+            40,
+            110,
+            168
+          ],
+          "margin": 24
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 44,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          83,
+          84,
+          93,
+          191,
+          269,
+          302,
+          305,
+          319,
+          532,
+          875,
+          977,
+          1000,
+          1241
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 45,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          360,
+          576,
+          684,
+          685,
+          702,
+          805,
+          818,
+          962,
+          1146
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 46,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          684,
+          685,
+          686,
+          696,
+          698,
+          702,
+          704,
+          713,
+          714,
+          716,
+          867,
+          871,
+          873,
+          883,
+          885,
+          888,
+          889,
+          891,
+          897,
+          1217
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 47,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          19,
+          33,
+          81,
+          149,
+          156,
+          444,
+          507,
+          508,
+          649,
+          663,
+          751,
+          1177,
+          1221
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 48,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            77,
+            86,
+            203,
+            506,
+            521,
+            536,
+            617,
+            626,
+            647,
+            684,
+            722,
+            743,
+            752,
+            833,
+            1166,
+            1172,
+            1187,
+            1277,
+            1283,
+            1292
+          ],
+          "blockers": [
+            19,
+            92,
+            182,
+            197,
+            848,
+            863
+          ],
+          "required_orbits": [
+            7,
+            26,
+            40,
+            145
+          ],
+          "margin": 32
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 49,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            185,
+            352,
+            387,
+            518,
+            597,
+            629,
+            648,
+            772,
+            851,
+            982,
+            1017,
+            1184,
+            1227,
+            1295
+          ],
+          "blockers": [
+            18,
+            74,
+            142,
+            740
+          ],
+          "required_orbits": [
+            6,
+            23,
+            83,
+            142
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 50,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          76,
+          88,
+          170,
+          241,
+          282,
+          473,
+          510,
+          557,
+          747,
+          906,
+          940
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 51,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 18,
+        "verified_source_independent_set": [
+          0,
+          169,
+          245,
+          283,
+          321,
+          666,
+          803,
+          876,
+          881,
+          904,
+          949
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 52,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          38,
+          119,
+          223,
+          304,
+          341,
+          592,
+          614,
+          647,
+          666,
+          1206,
+          1277
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 53,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            89,
+            194,
+            203,
+            509,
+            536,
+            614,
+            647,
+            755,
+            833,
+            860,
+            1166,
+            1175,
+            1277,
+            1280
+          ],
+          "blockers": [
+            37,
+            92,
+            703,
+            722
+          ],
+          "required_orbits": [
+            12,
+            37,
+            40,
+            137,
+            156
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 54,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          22,
+          58,
+          126,
+          134,
+          170,
+          546,
+          553,
+          763,
+          767,
+          1210,
+          1212,
+          1219
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 55,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          180,
+          612,
+          684,
+          685,
+          702,
+          814,
+          820,
+          1075,
+          1102
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 56,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            240,
+            299,
+            404,
+            439,
+            499,
+            573,
+            703,
+            870,
+            930,
+            965,
+            1070,
+            1105,
+            1129,
+            1203
+          ],
+          "blockers": [
+            0,
+            166,
+            264,
+            796
+          ],
+          "required_orbits": [
+            0,
+            96,
+            112,
+            137,
+            177
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 57,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          0,
+          104,
+          136,
+          143,
+          200,
+          345,
+          703,
+          725,
+          765,
+          838,
+          845,
+          988
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 58,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            222,
+            249,
+            481,
+            490,
+            555,
+            571,
+            649,
+            805,
+            868,
+            888,
+            1131,
+            1147,
+            1194,
+            1221
+          ],
+          "blockers": [
+            54,
+            148,
+            168,
+            814
+          ],
+          "required_orbits": [
+            17,
+            85,
+            98,
+            168
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 59,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            54,
+            55,
+            259,
+            296,
+            407,
+            444,
+            648,
+            649,
+            684,
+            685,
+            814,
+            888,
+            1147,
+            1221
+          ],
+          "blockers": [
+            0,
+            18,
+            19,
+            666
+          ],
+          "required_orbits": [
+            0,
+            6,
+            7,
+            17,
+            18,
+            110,
+            131,
+            168
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 60,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            111,
+            333,
+            351,
+            370,
+            388,
+            592,
+            610,
+            814,
+            888,
+            981,
+            1018,
+            1147,
+            1221,
+            1240
+          ],
+          "blockers": [
+            37,
+            129,
+            703,
+            759
+          ],
+          "required_orbits": [
+            12,
+            56,
+            70,
+            137,
+            168
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 61,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          7,
+          11,
+          14,
+          147,
+          149,
+          156,
+          541,
+          549,
+          573,
+          612,
+          614,
+          625,
+          629,
+          1203,
+          1222
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 62,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          7,
+          43,
+          330,
+          436,
+          439,
+          444,
+          573,
+          1203,
+          1212,
+          1221
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 63,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          88,
+          170,
+          241,
+          328,
+          395,
+          745,
+          854,
+          906,
+          940,
+          1076,
+          1115,
+          1122
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 64,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 13,
+        "verified_source_independent_set": [
+          1,
+          28,
+          62,
+          66,
+          498,
+          569,
+          694,
+          940,
+          1036,
+          1093
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 65,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 7,
+        "clique_free_lower_bound": 29,
+        "conditional_certificate": {
+          "witness": [
+            166,
+            222,
+            240,
+            481,
+            499,
+            555,
+            573,
+            796,
+            870,
+            888,
+            925,
+            962,
+            1073,
+            1110,
+            1129,
+            1147,
+            1203,
+            1221
+          ],
+          "blockers": [
+            54,
+            148,
+            649,
+            814
+          ],
+          "required_orbits": [
+            17,
+            85,
+            96,
+            168,
+            175
+          ],
+          "margin": 28
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 66,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          0,
+          3,
+          14,
+          192,
+          266,
+          434,
+          449,
+          462,
+          703,
+          1092,
+          1112
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 67,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            89,
+            194,
+            317,
+            422,
+            457,
+            509,
+            614,
+            790,
+            947,
+            1000,
+            1035,
+            1052,
+            1087,
+            1245
+          ],
+          "blockers": [
+            37,
+            282,
+            666,
+            912
+          ],
+          "required_orbits": [
+            12,
+            37,
+            125,
+            131,
+            167
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 68,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            117,
+            118,
+            351,
+            363,
+            376,
+            388,
+            585,
+            586,
+            610,
+            649,
+            759,
+            783,
+            784,
+            981,
+            1018,
+            1029,
+            1042,
+            1240,
+            1251,
+            1252
+          ],
+          "blockers": [
+            54,
+            129,
+            327,
+            340,
+            993,
+            1006
+          ],
+          "required_orbits": [
+            17,
+            61,
+            70,
+            162
+          ],
+          "margin": 32
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 69,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          131,
+          219,
+          226,
+          246,
+          328,
+          337,
+          359,
+          550,
+          589,
+          730,
+          913,
+          1168,
+          1175
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 70,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          120,
+          124,
+          268,
+          298,
+          335,
+          347,
+          611,
+          723,
+          755,
+          1162
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 71,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            296,
+            313,
+            407,
+            426,
+            444,
+            458,
+            648,
+            908,
+            948,
+            962,
+            1051,
+            1073,
+            1091,
+            1110
+          ],
+          "blockers": [
+            18,
+            259,
+            281,
+            925
+          ],
+          "required_orbits": [
+            6,
+            110,
+            124,
+            175
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 72,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            148,
+            222,
+            229,
+            314,
+            425,
+            462,
+            474,
+            481,
+            544,
+            555,
+            703,
+            944,
+            1055,
+            1092
+          ],
+          "blockers": [
+            37,
+            159,
+            277,
+            907
+          ],
+          "required_orbits": [
+            12,
+            85,
+            91,
+            120,
+            137
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 73,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 14,
+        "verified_source_independent_set": [
+          37,
+          120,
+          283,
+          298,
+          299,
+          323,
+          335,
+          803,
+          876,
+          1219
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 74,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          56,
+          174,
+          242,
+          403,
+          747,
+          781,
+          915,
+          942,
+          963,
+          1037,
+          1114
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 75,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 15,
+        "verified_source_independent_set": [
+          1,
+          6,
+          7,
+          12,
+          15,
+          670,
+          673,
+          674,
+          677,
+          678,
+          679,
+          686,
+          689,
+          693,
+          701,
+          1105
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 76,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          72,
+          152,
+          167,
+          219,
+          223,
+          240,
+          248,
+          259,
+          684,
+          685,
+          689,
+          703,
+          710
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 77,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 13,
+        "verified_source_independent_set": [
+          18,
+          75,
+          76,
+          113,
+          115,
+          189,
+          334,
+          362,
+          648,
+          666,
+          667
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 78,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          67,
+          103,
+          372,
+          399,
+          462,
+          480,
+          481,
+          666,
+          691,
+          727,
+          864,
+          907
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 79,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            124,
+            247,
+            334,
+            369,
+            492,
+            562,
+            579,
+            755,
+            860,
+            877,
+            1122,
+            1175,
+            1192,
+            1280
+          ],
+          "blockers": [
+            37,
+            177,
+            666,
+            807
+          ],
+          "required_orbits": [
+            12,
+            66,
+            107,
+            131,
+            156
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 80,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          1,
+          54,
+          90,
+          126,
+          145,
+          198,
+          217,
+          253,
+          289,
+          342,
+          378,
+          397,
+          433,
+          469,
+          522,
+          541,
+          594,
+          630,
+          649,
+          702,
+          721,
+          757,
+          810,
+          829,
+          882,
+          918,
+          954,
+          973,
+          1009,
+          1062,
+          1098,
+          1134,
+          1153,
+          1206,
+          1225,
+          1261
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 81,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          152,
+          159,
+          325,
+          333,
+          377,
+          513,
+          557,
+          573,
+          1042,
+          1105,
+          1110,
+          1203
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 82,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 14,
+        "verified_source_independent_set": [
+          254,
+          258,
+          292,
+          293,
+          515,
+          525,
+          624,
+          638,
+          640,
+          685,
+          697,
+          703
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 83,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          223,
+          231,
+          232,
+          236,
+          245,
+          401,
+          407,
+          408,
+          409,
+          417,
+          436,
+          440,
+          441,
+          462,
+          464,
+          684,
+          685,
+          694,
+          703,
+          719
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 84,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          148,
+          154,
+          156,
+          157,
+          160,
+          162,
+          167,
+          169,
+          179,
+          470,
+          471,
+          479,
+          483,
+          492,
+          494,
+          495,
+          499,
+          500,
+          684,
+          685,
+          689,
+          691,
+          701,
+          703,
+          712,
+          714,
+          718
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 85,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          0,
+          162,
+          234,
+          270,
+          306,
+          414,
+          450,
+          486,
+          558,
+          666,
+          685,
+          720,
+          756,
+          793,
+          828,
+          865,
+          901,
+          937,
+          972,
+          1008,
+          1045,
+          1081,
+          1117,
+          1152,
+          1189,
+          1224,
+          1260
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 86,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          81,
+          115,
+          285,
+          297,
+          312,
+          371,
+          448,
+          686,
+          804,
+          872,
+          1069
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 87,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          19,
+          63,
+          64,
+          126,
+          594,
+          651,
+          664,
+          684,
+          973,
+          1009
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 88,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 29,
+        "conditional_certificate": {
+          "witness": [
+            89,
+            92,
+            194,
+            203,
+            259,
+            296,
+            407,
+            444,
+            509,
+            536,
+            614,
+            647,
+            666,
+            703,
+            722,
+            833,
+            1166,
+            1184,
+            1277,
+            1295
+          ],
+          "blockers": [
+            18,
+            37,
+            648,
+            740,
+            851
+          ],
+          "required_orbits": [
+            6,
+            12,
+            37,
+            40,
+            110,
+            131,
+            137,
+            142
+          ],
+          "margin": 32
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 89,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 26,
+        "conditional_certificate": {
+          "witness": [
+            166,
+            222,
+            240,
+            481,
+            499,
+            555,
+            573,
+            747,
+            796,
+            870,
+            925,
+            962,
+            1043,
+            1110,
+            1129,
+            1173,
+            1203,
+            1288
+          ],
+          "blockers": [
+            54,
+            148,
+            649,
+            788,
+            862,
+            992,
+            1073
+          ],
+          "required_orbits": [
+            17,
+            85,
+            96,
+            149,
+            175
+          ],
+          "margin": 28
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 90,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          85,
+          87,
+          100,
+          161,
+          201,
+          221,
+          233,
+          245,
+          517,
+          949,
+          989,
+          1238,
+          1245
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 91,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            296,
+            313,
+            407,
+            426,
+            444,
+            458,
+            649,
+            908,
+            948,
+            962,
+            1051,
+            1073,
+            1091,
+            1110
+          ],
+          "blockers": [
+            54,
+            259,
+            281,
+            925
+          ],
+          "required_orbits": [
+            17,
+            110,
+            124,
+            175
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 92,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          58,
+          148,
+          178,
+          194,
+          230,
+          482,
+          526,
+          562,
+          666,
+          688,
+          806,
+          808,
+          1098,
+          1192
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 93,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 30,
+        "conditional_certificate": {
+          "witness": [
+            0,
+            37,
+            177,
+            222,
+            247,
+            481,
+            492,
+            555,
+            562,
+            666,
+            703,
+            807,
+            877,
+            888,
+            1122,
+            1147,
+            1192,
+            1221
+          ],
+          "blockers": [
+            19,
+            148,
+            684,
+            814
+          ],
+          "required_orbits": [
+            0,
+            7,
+            12,
+            85,
+            107,
+            131,
+            137,
+            168
+          ],
+          "margin": 28
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 94,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            296,
+            313,
+            407,
+            426,
+            444,
+            458,
+            685,
+            908,
+            948,
+            962,
+            1051,
+            1073,
+            1091,
+            1110
+          ],
+          "blockers": [
+            55,
+            259,
+            281,
+            925
+          ],
+          "required_orbits": [
+            18,
+            110,
+            124,
+            175
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 95,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            54,
+            55,
+            148,
+            222,
+            481,
+            555,
+            648,
+            649,
+            684,
+            685,
+            925,
+            962,
+            1073,
+            1110
+          ],
+          "blockers": [
+            0,
+            18,
+            19,
+            703
+          ],
+          "required_orbits": [
+            0,
+            6,
+            7,
+            17,
+            18,
+            85,
+            137,
+            175
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 96,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 30,
+        "conditional_certificate": {
+          "witness": [
+            0,
+            37,
+            282,
+            317,
+            334,
+            369,
+            422,
+            457,
+            579,
+            666,
+            703,
+            860,
+            912,
+            947,
+            1052,
+            1087,
+            1175,
+            1280
+          ],
+          "blockers": [
+            18,
+            124,
+            648,
+            755
+          ],
+          "required_orbits": [
+            0,
+            6,
+            12,
+            66,
+            125,
+            131,
+            137,
+            156
+          ],
+          "margin": 28
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 97,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          50,
+          61,
+          131,
+          205,
+          334,
+          359,
+          730,
+          887,
+          1168,
+          1183,
+          1208,
+          1282
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 98,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 29,
+        "conditional_certificate": {
+          "witness": [
+            0,
+            37,
+            129,
+            351,
+            370,
+            388,
+            592,
+            610,
+            759,
+            790,
+            925,
+            962,
+            981,
+            1000,
+            1018,
+            1035,
+            1073,
+            1110,
+            1240,
+            1245
+          ],
+          "blockers": [
+            55,
+            111,
+            333,
+            685,
+            703
+          ],
+          "required_orbits": [
+            0,
+            12,
+            18,
+            56,
+            70,
+            137,
+            167,
+            175
+          ],
+          "margin": 32
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 99,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 11,
+        "verified_source_independent_set": [
+          16,
+          124,
+          160,
+          232,
+          412,
+          484,
+          520,
+          592,
+          610,
+          628,
+          667,
+          703,
+          775,
+          811,
+          883,
+          1063,
+          1135,
+          1171,
+          1240,
+          1279
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 100,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          88,
+          121,
+          174,
+          232,
+          242,
+          364,
+          549,
+          650,
+          915,
+          942,
+          1138
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 101,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "conditional_certificate": {
+          "witness": [
+            54,
+            55,
+            259,
+            296,
+            407,
+            444,
+            648,
+            649,
+            684,
+            685,
+            814,
+            888,
+            1147,
+            1221
+          ],
+          "blockers": [
+            18,
+            19,
+            37,
+            666
+          ],
+          "required_orbits": [
+            6,
+            7,
+            12,
+            17,
+            18,
+            110,
+            131,
+            168
+          ],
+          "margin": 20
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 102,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          2,
+          125,
+          182,
+          376,
+          485,
+          592,
+          614,
+          647,
+          681,
+          861,
+          1221,
+          1277
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 103,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          37,
+          99,
+          143,
+          214,
+          345,
+          539,
+          603,
+          635,
+          666,
+          765,
+          845,
+          1229
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 104,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          684,
+          685,
+          694,
+          699,
+          700,
+          702,
+          708,
+          712,
+          717,
+          718,
+          960,
+          1082,
+          1084,
+          1085,
+          1099,
+          1100,
+          1102,
+          1103,
+          1106,
+          1110
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 105,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          20,
+          285,
+          312,
+          472,
+          754,
+          787,
+          804,
+          872,
+          898,
+          1030,
+          1215
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 106,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 18,
+        "verified_source_independent_set": [
+          0,
+          356,
+          471,
+          582,
+          596,
+          703,
+          812,
+          838,
+          859,
+          896,
+          1263,
+          1293
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 107,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          1,
+          9,
+          40,
+          55,
+          66,
+          220,
+          546,
+          565,
+          1024,
+          1233
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 108,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 10,
+        "verified_source_independent_set": [
+          152,
+          224,
+          296,
+          325,
+          361,
+          440,
+          443,
+          666,
+          684,
+          685,
+          919,
+          1099
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 109,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          17,
+          358,
+          523,
+          599,
+          604,
+          667,
+          673,
+          674,
+          703,
+          975,
+          1233
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 110,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 29,
+        "conditional_certificate": {
+          "witness": [
+            282,
+            296,
+            317,
+            407,
+            422,
+            444,
+            457,
+            666,
+            703,
+            912,
+            947,
+            962,
+            1052,
+            1073,
+            1087,
+            1110
+          ],
+          "blockers": [
+            18,
+            259,
+            648,
+            925
+          ],
+          "required_orbits": [
+            6,
+            110,
+            125,
+            131,
+            137,
+            175
+          ],
+          "margin": 24
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 111,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 11,
+        "verified_source_independent_set": [
+          18,
+          73,
+          83,
+          150,
+          181,
+          222,
+          505,
+          648,
+          738,
+          818,
+          962
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 112,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 11,
+        "verified_source_independent_set": [
+          0,
+          55,
+          180,
+          289,
+          397,
+          685,
+          711,
+          775,
+          925,
+          961,
+          1069,
+          1243,
+          1256
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 113,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 7,
+        "clique_free_lower_bound": 30,
+        "conditional_certificate": {
+          "witness": [
+            222,
+            259,
+            277,
+            296,
+            314,
+            407,
+            425,
+            444,
+            462,
+            481,
+            555,
+            666,
+            703,
+            851,
+            907,
+            944,
+            1055,
+            1092,
+            1184,
+            1295
+          ],
+          "blockers": [
+            18,
+            148,
+            648,
+            740
+          ],
+          "required_orbits": [
+            6,
+            85,
+            110,
+            120,
+            131,
+            137,
+            142
+          ],
+          "margin": 32
+        },
+        "action": "Added a verified conditional clique-free witness constraint."
+      },
+      {
+        "attempt": 114,
+        "selection_status": 1,
+        "selection_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+      }
+    ],
+    "candidate": null,
+    "scope": "One symmetry-restricted family, with arbitrary one-or-two positive weights.",
+    "conclusion": "No primal returned; read the scoped solver status.",
+    "seconds": 90.01318070001435
+  }
+]

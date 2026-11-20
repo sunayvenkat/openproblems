@@ -9,7 +9,7 @@
 ### Cited Findings
 
 - An independent GitHub-connector check of the path's latest commit returns 8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23, dated 10 October 2026. Its tree contains the target PDF as blob c2c73046708d64d06456cfe486b1144d6f5f2ec7, size 194024 bytes. This verifies metadata, not a fresh PDF-byte retrieval or publication status. — [Pinned commit](https://github.com/JENW1N/complete-math-solutions/commit/8b9db1d8c0ded5398d5e4e4bbdf8f2ec14ce5c23), [verified tree](https://api.github.com/repos/JENW1N/complete-math-solutions/git/trees/202a6635c10b6990d9857a682089498016e595d3?recursive=1).
-- The cached complete source defines rational projective height by local maximum norms; for a primitive integer vector it equals the largest absolute coordinate. Proposition 7.4 fixes the rational coefficient vector and its length, permits a separate integer \(N\), and bounds a nonzero mixed form below by \(CtH^{-\epsilon}\), with \(t\le\min(1,u_i)\). The preceding one-form theorem and finite-hyperplane induction are present in the cached text. — [Cached source, notation and §§7.1–7.2](<../../../../meta/theorem-transfer-survey/erdos1062-fork-free-density.pdf.txt>).
+- The cached complete source defines rational projective height by local maximum norms; for a primitive integer vector it equals the largest absolute coordinate. Proposition 7.4 fixes the rational coefficient vector and its length, permits a separate integer \(N\), and bounds a nonzero mixed form below by \(CtH^{-\epsilon}\), with \(t\le\min(1,u_i)\). The preceding one-form theorem and finite-hyperplane induction are present in the cached text. — [Cached source, notation and §§7.1–7.2](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf).
 - The supplied and independent checkers pass under Python 3.14. The independent checker imports no companion code and uses integer coordinates, extended Euclid and literal continued-fraction evaluation. — [Supplied checker](seed_arithmetic_check.py), [independent checker](seed_arithmetic_audit_check.py).
 
 ### Inferences
@@ -98,7 +98,7 @@ No positive constant uniform in dimension can hold on this family. Its coefficie
 
 ### Takeaway
 
-**PASS.** The separated-loop measure has the claimed interval exponent, and the naive-height algebraic root count yields a summable exceptional set for each degree. Almost every supported slope is transcendental with the stated bounded-degree approximation exponents. This is an abstract existence result. — [SA3](seed_arithmetic.md), [accepted full-state loop audit](<../boundary-return-mechanisms/cf_state_audit.md>).
+**PASS.** The separated-loop measure has the claimed interval exponent, and the naive-height algebraic root count yields a summable exceptional set for each degree. Almost every supported slope is transcendental with the stated bounded-degree approximation exponents. This is an abstract existence result. — [SA3](seed_arithmetic.md), [accepted full-state loop audit](../boundary-return-mechanisms/cf_state_audit.md).
 
 ### Cited Findings
 
@@ -107,7 +107,7 @@ No positive constant uniform in dimension can hold on this family. Its coefficie
   F_A(x)=(x+3)/(3x+10),\qquad F_B(x)=(7x+24)/(9x+31).
   \]
   Both determinants are one. Their derivative bounds are \(1/1600\le F'\le1/100\), and their image gap is exactly \(188/403\). — [Independent branch certificate](seed_arithmetic_audit_check.py).
-- The earlier independent audit establishes full-state preservation for every concatenation of \(33\) and \(1323\), after the prefix through \(12/19\). This is a named dependency, not a consequence inferred from the IFS geometry alone. — [CR5 audit](<../boundary-return-mechanisms/cf_state_audit.md>).
+- The earlier independent audit establishes full-state preservation for every concatenation of \(33\) and \(1323\), after the prefix through \(12/19\). This is a named dependency, not a consequence inferred from the IFS geometry alone. — [CR5 audit](../boundary-return-mechanisms/cf_state_audit.md).
 
 ### Inferences
 

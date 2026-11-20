@@ -1,0 +1,115 @@
+{
+  "status": "PASS; three hand-picked diagnostics, no full theorem",
+  "cases": {
+    "cube": {
+      "vertices": 8,
+      "edges": 12,
+      "a": 2,
+      "Z_coefficients": {
+        "0": 1,
+        "2": 12,
+        "4": 54,
+        "6": 124,
+        "8": 81
+      },
+      "marked_coefficients": {
+        "4": {
+          "4": 12,
+          "6": 48,
+          "8": 48
+        },
+        "6": {
+          "6": 32,
+          "8": 24
+        },
+        "8": {
+          "8": 12
+        }
+      },
+      "mu_at_t_1": {
+        "4": "27/68",
+        "6": "7/34",
+        "8": "3/68"
+      },
+      "capped_total_at_t_1": "11/17",
+      "mu_at_infinity": {
+        "4": "16/27",
+        "6": "8/27",
+        "8": "4/27"
+      },
+      "capped_total_at_infinity": "17/18"
+    },
+    "K2_6": {
+      "vertices": 8,
+      "edges": 12,
+      "a": 2,
+      "Z_coefficients": {
+        "0": 1,
+        "2": 12,
+        "4": 60
+      },
+      "marked_coefficients": {
+        "4": {
+          "4": 30
+        }
+      },
+      "mu_at_t_1": {
+        "4": "30/73"
+      },
+      "capped_total_at_t_1": "30/73",
+      "mu_at_infinity": {
+        "4": "1/2"
+      },
+      "capped_total_at_infinity": "1/2"
+    },
+    "triangular_6_minus_one": {
+      "vertices": 12,
+      "edges": 20,
+      "a": 2,
+      "Z_coefficients": {
+        "0": 1,
+        "2": 20,
+        "4": 180,
+        "6": 803,
+        "8": 1396,
+        "10": 428,
+        "12": 1
+      },
+      "marked_coefficients": {
+        "4": {
+          "4": 50,
+          "6": 352,
+          "8": 694,
+          "10": 224
+        },
+        "6": {
+          "6": 126,
+          "8": 362,
+          "10": 124
+        },
+        "8": {
+          "8": 130,
+          "10": 56
+        },
+        "10": {
+          "10": 14
+        }
+      },
+      "mu_at_t_1": {
+        "4": "440/943",
+        "6": "204/943",
+        "8": "62/943",
+        "10": "14/2829"
+      },
+      "capped_total_at_t_1": "52/69",
+      "mu_at_infinity": {
+        "4": "0",
+        "6": "0",
+        "8": "0",
+        "10": "0"
+      },
+      "capped_total_at_infinity": "0"
+    }
+  },
+  "independent_K2_2_permutation_count": 9
+}

@@ -1,6 +1,6 @@
 Prove Erdős #168(ii): the limiting maximum density c of subsets of {1,…,N} avoiding every complete triple {n,2n,3n} is irrational.
 
-First read ../PROGRESS.md All paths below are relative to that workspace.
+First read C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/ERDOS168_PROGRESS.md. All paths below are relative to that workspace.
 
 WORKING FOUNDATION
 Part (i) is provisionally complete; final rigor/novelty review is deferred. Use its results without unnecessarily repeating that work, but flag suspected dependency errors.

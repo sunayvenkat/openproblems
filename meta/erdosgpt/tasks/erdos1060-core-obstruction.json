@@ -1,0 +1,114 @@
+{
+  "full_solution": false,
+  "refuted_statement": "auxiliary B(n) little-o bound",
+  "exact_witness_checks": [
+    {
+      "primes": [
+        3
+      ],
+      "target": 117,
+      "counted_witnesses": 2,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 9,
+      "normalized_log_lower_bound": 0.22716469018391228
+    },
+    {
+      "primes": [
+        3,
+        5
+      ],
+      "target": 90675,
+      "counted_witnesses": 4,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 225,
+      "normalized_log_lower_bound": 0.2957092337041012
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "target": 253255275,
+      "counted_witnesses": 8,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 11025,
+      "normalized_log_lower_bound": 0.3183857873482236
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "target": 4075637140575,
+      "counted_witnesses": 16,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 1334025,
+      "normalized_log_lower_bound": 0.3216543339402439
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "target": 126047229846563025,
+      "counted_witnesses": 32,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 225450225,
+      "normalized_log_lower_bound": 0.32330159808239833
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "target": 11183288373676611267075,
+      "counted_witnesses": 64,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 65155115025,
+      "normalized_log_lower_bound": 0.32171587318265393
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19
+      ],
+      "target": 1538160666203854790284762575,
+      "counted_witnesses": 128,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 23520996524025,
+      "normalized_log_lower_bound": 0.3206328555881563
+    },
+    {
+      "primes": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23
+      ],
+      "target": 449968906809277068785533589402775,
+      "counted_witnesses": 256,
+      "witnesses_with_possible_squarefree_completion": 1,
+      "known_preimage": 12442607161209225,
+      "normalized_log_lower_bound": 0.31860710323406877
+    }
+  ]
+}

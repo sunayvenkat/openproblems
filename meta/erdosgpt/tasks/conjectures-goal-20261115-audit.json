@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-recurrence.json",
+  "previous_turn_classification": "Progress: the monic-quadratic numerator exclusion and six finite modular certificates were established, while the full problem remained open.",
+  "this_turn_classification": "Progress in validation: a fresh-context adversarial reviewer checked the mathematical claims and independently enumerated the finite transitions. No new global theorem or counterexample was obtained.",
+  "review": {
+    "reviewer": "/root/recurrence_review",
+    "context": "Fresh context, same model, adversarial instruction to find substantive defects; no surrounding research history supplied.",
+    "artifacts": [
+      "tasks/conjectures-goal-20261115-recurrence.json",
+      "tasks/erdos243-polynomial-obstructions.py",
+      "tasks/erdos243-polynomial-obstructions.json"
+    ],
+    "finding": "No substantive defect found in the stated auxiliary exclusions, proof, checker, or saved certificates after thorough examination.",
+    "independent_check": "The reviewer used a separate JavaScript enumeration of a,D,D' modulo each saved prime. Every genuine nonzero-D transition was included, and every saved allowed edge decreased the certificate rank. Counts matched 208 states and 190 transitions. The Python script was not rerun by the reviewer.",
+    "scope_boundary": "Exact eventual polynomial numerator values permit fixed-divisor normalization and recurring modular phases. The chosen primes and contradictions depend on those prescribed values. Slow variation alone supplies neither periodicity nor those modular patterns. The two coupled-orbit identities hold generally, but they do not close this gap.",
+    "reconciliation": "No actionable flaw was reported. The reviewer confirmed that the artifact expressly retains the full Erdős 243 obligation, rather than claiming an unsupported global extrapolation. The review cycle stopped after this review.",
+    "limits": "This is a fresh-context AI review, not a human expert review, refereed acceptance, Lean build, or originality audit. An additional model review was skipped in this autonomous continuation."
+  },
+  "global_route_checks": {
+    "243": {
+      "source": "https://www.researchgate.net/publication/413940355_Prime-Support_Rigidity_and_Primitive_Pseudo-Greedy_Dynamics_Partial_Progress_on_Erdos_Problem_243",
+      "finding": "Bado's stated LCM-redundancy argument forces density-one primitive indices and gives a compensated negative-mass criterion. It explicitly leaves primitive dynamics unresolved. Neither the source nor this continuation proves that arbitrary vanishing relative errors eventually vanish.",
+      "local_primary_comparison": "The bounded-negative-part and CRT arguments in research_notes/Hexagon finite witness routes/cook-243-primary.tex retain an absolute bound or a weighted crossing hypothesis. The quadratic growth limit alone does not supply either hypothesis."
+    },
+    "25": {
+      "tracker": "https://erdosproblems.ai/wiki/problems/integer_sequences/E0025",
+      "research": "https://erdosproblems.ai/wiki/research/erdos_25/compression_and_blocks",
+      "finding": "The existing multi-residue counterexample to 486 cannot be used as a singleton-modulus counterexample. Its repeated endpoints rely on different residues at the same modulus. Keeping one per modulus loses the required harmonic mass. Infinite refinements also need uniform control at the original activation threshold; no such transfer was established here.",
+      "scope": "This is a source comparison and rejected transfer, not a new density theorem or counterexample."
+    },
+    "467_and_689": {
+      "467_tracker": "https://erdosproblems.ai/wiki/problems/integer_sequences/E0467",
+      "689_tracker": "https://erdosproblems.ai/wiki/problems/integer_sequences/E0689",
+      "finding": "The original 467 statement chooses the residue classes and a partition into two covers; it does not demand splitting every fixed assignment. The pending two-fold coverage claims for 689 do not provide such a partition. Two-fold coverage of an abstract incidence hypergraph alone does not imply a two-coloring of its vertices that hits every edge in both colors. No valid transfer or full proof was obtained."
+    }
+  },
+  "remaining_full_objective": "Find a catalog target with verified unresolved status and produce an actually complete proof or counterexample. For 243 specifically, exclude every nonabsorbed rational orbit with relative errors tending to zero, or construct and prove one infinite counterexample. The auxiliary exclusions and their audit do not satisfy that objective.",
+  "live_processes_or_agents": false,
+  "external_messages_or_submissions": false,
+  "lean_build_or_human_peer_review": false
+}

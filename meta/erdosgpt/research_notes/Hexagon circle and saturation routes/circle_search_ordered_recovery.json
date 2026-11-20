@@ -1,0 +1,104 @@
+{
+  "selfchecks": [
+    {
+      "kind": "ordered",
+      "selected_eigenvector_rayleigh_gradient_max_error": 2.4584778657299466e-12,
+      "constraint_jacobian_max_error": 2.6636115535438876e-10,
+      "exact_saved_matrix_comparison_error": 2.7755575615628914e-17,
+      "initial_eigenvalues": [
+        -0.12029284772836929,
+        -0.03875618278919516,
+        -0.03762417323629276,
+        -0.012309476787191164
+      ],
+      "top_eigenvalue_gap": 0.025314696449101594,
+      "repeated_eigenvalue_uses_selected_rayleigh_subgradient": false,
+      "initial_minimum_constraint": 0.009055873895167682
+    }
+  ],
+  "fixed_starts": [
+    "ordered"
+  ],
+  "cases": [
+    {
+      "kind": "ordered",
+      "optimizer_status": 4,
+      "optimizer_success": false,
+      "optimizer_message": "Inequality constraints incompatible",
+      "iterations": 46,
+      "endpoint_objective": 0.0,
+      "endpoint_minimum_constraint": -0.000225,
+      "best_feasible_objective": -6.162016869077101e-05,
+      "best_coordinates": [
+        0.24065809409864072,
+        0.25911473718855527,
+        0.23273780891512155,
+        0.7120417613432887,
+        1.0844964084127393,
+        0.6170973604705182,
+        0.7007989604700049,
+        10.05237653201811,
+        0.959999999999744,
+        0.96
+      ],
+      "best_minimum_constraint": -8.157989134216764e-10,
+      "best_supported_eigenvalues": [
+        -0.056083450642118886,
+        -0.0020132969063104424,
+        -0.0018018371184210032,
+        -6.162016869077101e-05
+      ],
+      "best_eigenvector": [
+        [
+          -0.0003792777690703674,
+          0.0
+        ],
+        [
+          -0.010194948721235539,
+          1.7002203562865752e-18
+        ],
+        [
+          -0.03743010528950479,
+          -1.4644383857025168e-17
+        ],
+        [
+          -0.9992471698168386,
+          -2.642792526790387e-16
+        ]
+      ],
+      "all_twentyfour_support_values": [
+        -6.024532888177081e-22,
+        -4.1559530873270854e-20,
+        -0.03796991385084786,
+        -0.0016418864829406549,
+        -0.05138392289663247,
+        -0.015055895528725249,
+        -2.820195326376117e-20,
+        -1.7535600985385497e-20,
+        -0.0015200655735529884,
+        -6.0792788390413036e-05,
+        -0.0020067282070914106,
+        -0.0005474554219288355,
+        -0.04155636617121703,
+        -0.0017843168109821386,
+        -0.00510651789392216,
+        -0.00020322311643189723,
+        -1.95073283645193,
+        -1.9856015910346752,
+        -0.056108367029077164,
+        -0.016336317668842262,
+        -0.006731172339536116,
+        -0.0018278775620458533,
+        -1.9518708282640056,
+        -1.9867395828467505
+      ],
+      "elapsed_seconds": 0.22439099999610335
+    }
+  ],
+  "overall_optimization_cap_seconds": 70,
+  "iterations_per_case": 250,
+  "elapsed_seconds": 0.22590979997767136,
+  "scope": "Local constrained curvature search only; floating positivity is not a counterexample",
+  "normalization_cutoff": 1e-12,
+  "original_abort_record": "circle_search_results_initial.json"
+}

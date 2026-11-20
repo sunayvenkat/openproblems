@@ -1,0 +1,116 @@
+{
+  "full_solution": false,
+  "elapsed_seconds": 2.5506610000156797,
+  "fixed_unitary_numerator": [
+    [
+      1,
+      4,
+      4,
+      4
+    ],
+    [
+      -4,
+      1,
+      4,
+      -4
+    ],
+    [
+      -4,
+      -4,
+      1,
+      4
+    ],
+    [
+      -4,
+      4,
+      -4,
+      1
+    ]
+  ],
+  "fixed_unitary_denominator": 7,
+  "compound_facet_value": "2559/2401",
+  "sufficient_max_error": "79/2657",
+  "deterministic_fits": [
+    {
+      "seed": 0,
+      "nfev": 319,
+      "l2_residual": 0.8660254037868703,
+      "max_residual": 0.5166750960177822
+    },
+    {
+      "seed": 1,
+      "nfev": 3000,
+      "l2_residual": 1.3229169769291833,
+      "max_residual": 0.7500258402394517
+    },
+    {
+      "seed": 2,
+      "nfev": 3000,
+      "l2_residual": 1.4595888200631062,
+      "max_residual": 0.5457014199217523
+    },
+    {
+      "seed": 3,
+      "nfev": 3000,
+      "l2_residual": 1.4597620969515974,
+      "max_residual": 0.5461545956068656
+    },
+    {
+      "seed": 4,
+      "nfev": 3000,
+      "l2_residual": 1.3279793639199484,
+      "max_residual": 0.7519429823720054
+    },
+    {
+      "seed": 5,
+      "nfev": 3000,
+      "l2_residual": 1.3279734680894189,
+      "max_residual": 0.751999870222391
+    }
+  ],
+  "best_max_residual": 0.39574827072776664,
+  "best_a": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.30685629514939844,
+      0.4977410212714355
+    ],
+    [
+      -0.18703551865006526,
+      0.020708478846215315
+    ]
+  ],
+  "best_b": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -0.03489762143687884,
+      -0.15656937917245037
+    ],
+    [
+      0.23302863347338967,
+      0.31160252769174085
+    ],
+    [
+      -0.22668788165680298,
+      -0.13175128974936176
+    ]
+  ],
+  "best_zeta": [
+    7.243389628536104,
+    -0.9892762810928022
+  ],
+  "best_offset": -0.6313510849321552,
+  "observed_scalar_separation": -0.23685505504476712,
+  "candidate_requires_exact_verification": false,
+  "limitations": "Fixed unitary, six deterministic seeds, finite optimization; no nonexistence claim."
+}

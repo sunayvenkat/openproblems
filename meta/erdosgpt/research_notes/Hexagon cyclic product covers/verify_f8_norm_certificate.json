@@ -1,0 +1,392 @@
+{
+  "verified": true,
+  "full_solution": false,
+  "self_checks_passed": true,
+  "implementation": "independent sparse exponent sets, strict AST, forward row elimination; no producer imports",
+  "input_sha256": {
+    "f8_global_norm_relations.json": "412561cff1d88a0d1a8043f8c23ba2028726f4fd7203a23fee33e3cf26f2d7f0",
+    "f8_translate_relations.json": "fadf402d98bfbba6080fff1bc8ec9c80843199923e7be7c2694e44c8d7bed2a0"
+  },
+  "translated_polynomials_checked": 126,
+  "base_input_charts": 18,
+  "reconstructed_chart_descriptors": 252,
+  "pole_groups": 49,
+  "monomials_through_degree10": 286,
+  "local_identities_verified": 1113,
+  "local_bases_independent_and_complete": true,
+  "group_ranks": [
+    {
+      "group": 0,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 1,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 2,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 3,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 4,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 5,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 6,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 7,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 8,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 9,
+      "columns": 146,
+      "rank": 122,
+      "nullity": 24,
+      "saved_basis_rank": 24
+    },
+    {
+      "group": 10,
+      "columns": 146,
+      "rank": 122,
+      "nullity": 24,
+      "saved_basis_rank": 24
+    },
+    {
+      "group": 11,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 12,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 13,
+      "columns": 146,
+      "rank": 122,
+      "nullity": 24,
+      "saved_basis_rank": 24
+    },
+    {
+      "group": 14,
+      "columns": 146,
+      "rank": 122,
+      "nullity": 24,
+      "saved_basis_rank": 24
+    },
+    {
+      "group": 15,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 16,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 17,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 18,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 19,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 20,
+      "columns": 146,
+      "rank": 122,
+      "nullity": 24,
+      "saved_basis_rank": 24
+    },
+    {
+      "group": 21,
+      "columns": 146,
+      "rank": 122,
+      "nullity": 24,
+      "saved_basis_rank": 24
+    },
+    {
+      "group": 22,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 23,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 24,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 25,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 26,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 27,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 28,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 29,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 30,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 31,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 32,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 33,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 34,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 35,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 36,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 37,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 38,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 39,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 40,
+      "columns": 146,
+      "rank": 122,
+      "nullity": 24,
+      "saved_basis_rank": 24
+    },
+    {
+      "group": 41,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 42,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 43,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 44,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 45,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    },
+    {
+      "group": 46,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 47,
+      "columns": 144,
+      "rank": 122,
+      "nullity": 22,
+      "saved_basis_rank": 22
+    },
+    {
+      "group": 48,
+      "columns": 146,
+      "rank": 123,
+      "nullity": 23,
+      "saved_basis_rank": 23
+    }
+  ],
+  "global_duals": [
+    {
+      "m_parity": 0,
+      "local_residual_pairings": 1113,
+      "H_monomial_pairings": 20,
+      "all_H_degree_bound": 3,
+      "norm_square_pairing": 0,
+      "global_columns": 1134,
+      "span_rank": 20,
+      "with_target_rank": 21,
+      "negative_dual_verified": true
+    },
+    {
+      "m_parity": 1,
+      "local_residual_pairings": 1113,
+      "H_monomial_pairings": 20,
+      "all_H_degree_bound": 3,
+      "norm_square_pairing": 1,
+      "global_columns": 1134,
+      "span_rank": 20,
+      "with_target_rank": 21,
+      "negative_dual_verified": true
+    }
+  ],
+  "limitations": [
+    "The eighteen source base charts are inputs, not re-derived from parametrizations.",
+    "No independent proof of normality, filtered degree/descent, Artin-Schreier geometry, Lang-Weil, or coverage.",
+    "No conclusion resolving the all-order Erdos1192 conjecture."
+  ],
+  "elapsed_seconds": 0.43389440001919866
+}

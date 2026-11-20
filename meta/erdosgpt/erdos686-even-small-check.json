@@ -1,0 +1,38 @@
+{
+  "scope": "Exact finite checks; universal fixed-length conclusions also use the analytic bounds in the companion TeX note.",
+  "self_checks_passed": true,
+  "results": [
+    {
+      "q": 4,
+      "k": 6,
+      "center_cutoff_exclusive": 400,
+      "pairs_checked": 18915,
+      "independent_original_variable_checks": 197,
+      "witnesses": []
+    },
+    {
+      "q": 4,
+      "k": 8,
+      "center_cutoff_exclusive": 200,
+      "pairs_checked": 4278,
+      "independent_original_variable_checks": 96,
+      "witnesses": []
+    },
+    {
+      "q": 25,
+      "k": 6,
+      "center_cutoff_exclusive": 400,
+      "pairs_checked": 78800,
+      "independent_original_variable_checks": 197,
+      "witnesses": []
+    },
+    {
+      "q": 25,
+      "k": 8,
+      "center_cutoff_exclusive": 200,
+      "pairs_checked": 19200,
+      "independent_original_variable_checks": 96,
+      "witnesses": []
+    }
+  ]
+}

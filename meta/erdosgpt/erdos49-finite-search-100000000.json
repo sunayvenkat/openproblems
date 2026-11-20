@@ -1,0 +1,9 @@
+{
+  "limit": 100000000,
+  "witness": null,
+  "strict_lis": 5761455,
+  "prime_count": 5761455,
+  "seconds": 10.421,
+  "checks": "Totients compared to independent gcd counts through 100; strict patience sorting compared to quadratic dynamic programming through 100.",
+  "scope": "Exact integer finite search only. No universal proof; a witness would require reconstructing the actual increasing sequence."
+}

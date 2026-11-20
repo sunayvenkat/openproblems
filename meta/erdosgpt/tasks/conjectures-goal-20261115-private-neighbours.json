@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-reciprocal-curves.json",
+  "previous_goal_turn_classification": "Progress: reciprocal curves have a valid all-r energy bound, but the tempting four-sign cubic cover failed exact checks. No full solution.",
+  "this_goal_turn_classification": "Progress: a new necessary private-neighbour condition excluded all four-vertex extensions of741 Exoo-derived37-vertex seeds and one different circulant-derived seed. A second exact enumeration verified completeness. No unrestricted151 result or full catalog solution.",
+  "erdos151": {
+    "catalog": "https://conjectures.io/problems/erdos151-erdos-151",
+    "tracker": "https://erdosproblems.ai/problems/151",
+    "current_tracker_observation": "Open; no claim settles this problem. The tracker page was successfully read this turn. The direct catalog refresh failed access, while the saved catalog still contains the target at the same slug.",
+    "full_target": "For every graph G of order n, beta(G)=n-tau(G)>=H(n), where tau hits every nontrivial maximal clique and H is the triangle-free independence guarantee.",
+    "concrete_counterexample_goal": "At n=41 it would suffice to produce beta(G)<=9. No such graph was found.",
+    "ramsey_input": "Angeltveit, Theorem1.1, arXiv2401.00392v2: R(3,10)<=41, hence H(41)>=10. Its statement and proof structure were read; the source's large census was not independently rerun.",
+    "ramsey_source": "https://arxiv.org/html/2401.00392v2",
+    "new_necessary_condition": "If H is induced triangle-free with alpha(H)=a and beta(G)<=a, then D_v={old u:vu is a maximal2-clique of G} is independent in H and hits every maximum independent set of H. For adjacent new vertices v,w their D sets are disjoint. A triangle among new vertices therefore requires three disjoint independent transversals.",
+    "triangle_free_partition_bridge": "If old and new induced graphs are both triangle-free, color within-part edges red and between-part edges blue, then add all G-maximal edges to red. Red remains triangle-free and hits every nontrivial maximal clique in an edge. Therefore alpha(red)<=beta(G). At order41 the Ramsey input excludes beta<=9.",
+    "exoo_seed": {
+      "source": "https://cs.indstate.edu/ge/SmallRamsey/r3.10.39",
+      "file": "tasks/erdos151-exoo39-matrix.txt",
+      "local_transcription_sha256": "0efc627f51a2f230972e7abb8b23ab23d47ec81e0bf4cb8c7a5c47532707a6fb",
+      "properties": "The0-colour graph is triangle-free, has39 vertices and167 edges, alpha9, and5217 maximal independent sets,4511 of maximum size9.",
+      "edge_diagnostics": "160 edges have explicit independent10-set witnesses after deletion; seven edges are noncritical. This is not a classification of arbitrary supergraphs.",
+      "source_access": "Author's web page exposed all39 matrix rows. Direct shell download failed DNS; the recorded hash belongs to the local transcription."
+    },
+    "exact_exoo_family_exclusion": "All741 induced37-vertex seeds obtained by deleting a pair from this Exoo39 graph have no three disjoint independent transversals of their maximum independent9-sets. Thus no arbitrary four-vertex extension of any of these seeds can have beta<=9.",
+    "exact_checker": "tasks/erdos151-private-neighbours.py",
+    "exact_results": "tasks/erdos151-private-neighbours.json",
+    "calibrations": "208 unlabeled nonempty graphs of order<=6 were independently compared with literal subset enumeration, including profile completeness and triple-disjointness.",
+    "independent_verifier": "tasks/verify-erdos151-private-neighbours.py",
+    "independent_results": "tasks/erdos151-private-verification.json",
+    "independent_verification": "All741 cases passed. The verifier enumerated2505902 maximal independent sets by Bron--Kerbosch and1942528 relevant subsets, verifying that every independent transversal contains a recorded minimal profile. It directly checks profile independence, hitting and minimality, and absence of disjoint triples. No floating-point infeasibility certificate is used.",
+    "circulant_family": "A separate complete enumeration up to multiplier equivalence checked258 triangle-free circulant38 profiles of degree<=9. Exactly one representative had alpha9: steps +/-1,+/-3,+/-5,+/-12,19. Its37-vertex deletion seed has435 maximum independent9-sets and four minimal private profiles, all containing5,12,26,33. It also fails the necessary condition. No new Ramsey record is claimed.",
+    "circulant_checker": "tasks/erdos151-circulant-extension.py",
+    "circulant_results": "tasks/erdos151-circulant-extension.json",
+    "circulant_verification": "The independent verifier checked3438 maximal independent sets and512 relevant subsets for profile completeness.",
+    "notes": "research_notes/Hexagon finite witness routes/srgs_other.md",
+    "scope": "Only these induced-seed extension families are excluded. No unrestricted41-vertex search, all-Ramsey-seed census, full151 proof, or actual counterexample is claimed."
+  },
+  "source_screening": {
+    "erdos_rogers_2026": "Morris--Sahasrabudhe--Verstraete, arXiv2607.16118v1, proves fixed-s order sqrt(n log n), but its construction constants do not give the comparison with H(n) needed for151. No full transfer.",
+    "erdos1056": "Tracker remains open; the literature already contains finite witnesses through k=14 and infinitely many tetrad primes. No fresh bounded scan was run and no all-k result was obtained.",
+    "erdos873": "Older workspace notes already prove exact equivalence with a uniform short-interval divisor conjecture. That conjecture remains the missing input; the reformulation is not a new solution this turn.",
+    "erdos1095": "Known density estimates and the exp(c log^2 k) lower bound do not give the required exp(c k/log k) bound. No new theorem."
+  },
+  "originality_claim": false,
+  "independent_expert_review_or_formal_build": false,
+  "external_messages_or_submissions": false,
+  "live_processes_or_agents": false,
+  "remaining_objective": "A complete verified solution or counterexample to a genuinely unsolved catalog target. The original goal remains unfulfilled."
+}

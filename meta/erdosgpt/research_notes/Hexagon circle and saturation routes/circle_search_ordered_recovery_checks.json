@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "kind": "ordered",
+      "selected_eigenvector_rayleigh_gradient_max_error": 2.4584778657299466e-12,
+      "constraint_jacobian_max_error": 2.6636115535438876e-10,
+      "exact_saved_matrix_comparison_error": 2.7755575615628914e-17,
+      "initial_eigenvalues": [
+        -0.12029284772836929,
+        -0.03875618278919516,
+        -0.03762417323629276,
+        -0.012309476787191164
+      ],
+      "top_eigenvalue_gap": 0.025314696449101594,
+      "repeated_eigenvalue_uses_selected_rayleigh_subgradient": false,
+      "initial_minimum_constraint": 0.009055873895167682
+    }
+  ],
+  "zero_anchor_rejected_trial_finite": true,
+  "active_floor_piecewise_derivatives_checked": true,
+  "normalization_cutoff": 1e-12,
+  "tolerated_feasible_anchor_lower_bound": 5.06205001e-08,
+  "tolerated_feasible_scale_lower_bound": 1.0332866314125405e-08
+}

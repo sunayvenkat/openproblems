@@ -1,0 +1,56 @@
+{
+  "scope": "All supports omitting exactly four primes from each initial pool of 65 through 69 primes",
+  "seconds": 4.338963270187378,
+  "results": [
+    {
+      "pool_count": 65,
+      "support_count": 61,
+      "largest_prime": 313,
+      "enumerated": 677040,
+      "mass_above_two": 54200,
+      "minus_squares": 0,
+      "both_squares": 0,
+      "witness": null
+    },
+    {
+      "pool_count": 66,
+      "support_count": 62,
+      "largest_prime": 317,
+      "enumerated": 720720,
+      "mass_above_two": 99642,
+      "minus_squares": 0,
+      "both_squares": 0,
+      "witness": null
+    },
+    {
+      "pool_count": 67,
+      "support_count": 63,
+      "largest_prime": 331,
+      "enumerated": 766480,
+      "mass_above_two": 151028,
+      "minus_squares": 0,
+      "both_squares": 0,
+      "witness": null
+    },
+    {
+      "pool_count": 68,
+      "support_count": 64,
+      "largest_prime": 337,
+      "enumerated": 814385,
+      "mass_above_two": 205747,
+      "minus_squares": 0,
+      "both_squares": 0,
+      "witness": null
+    },
+    {
+      "pool_count": 69,
+      "support_count": 65,
+      "largest_prime": 347,
+      "enumerated": 864501,
+      "mass_above_two": 261290,
+      "minus_squares": 0,
+      "both_squares": 0,
+      "witness": null
+    }
+  ]
+}

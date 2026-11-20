@@ -61,3 +61,18 @@ By Kummer, ν_q(C(2n,n)) is the number of carries when adding n + n in base q. F
 ## Scope note
 
 This repository holds only the Erdős #396 work. Full-text copies of third-party papers and third-party repositories that were used during research are **not** included (copyright); they are listed in [REFERENCES.md](REFERENCES.md).
+
+## ErdosGPT progress mapped 2026-11-19
+
+Existing E1/E2 proofs are retained. New cyclotomic smooth-block and theorem-transfer audits do not supply all required small-prime valuations and do not settle the general-k target.
+
+These are workspace results and source-audit outcomes. Status dates and attribution in the linked notes govern; this import is not a new mathematical or live catalogue review. Read accompanying reviews before using a draft claim.
+
+### Files
+
+- [binomial.md](../meta/erdosgpt/research_notes/Hexagon%20series%20and%20covering%20transfers/binomial.md)
+- [cyclotomic396.md](../meta/erdosgpt/research_notes/Hexagon%20series%20and%20covering%20transfers/cyclotomic396.md)
+
+Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0396). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
+
+See the [import and verification record](../meta/erdosgpt/README.md) for execution instructions, provenance and limits.

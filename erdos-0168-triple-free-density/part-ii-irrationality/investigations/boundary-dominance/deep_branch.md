@@ -6,12 +6,12 @@ Research derivation, 7 November 2026. This proves that a positive critical owner
 
 ### Takeaway
 
-Let a critical set have least horizontal root \(x=2^A\) and least vertical root \(y=3^B\), with \(A/2<B<2A\). Put \(r=(2A-B)/3\), \(s=(2B-A)/3\), and \(z=2^{2r}3^{2s}\). Then \(z\le2t/9\) is impossible. Combined with the previously derived vertical-strip dichotomy, this forces \(y>t/3\). [Earlier two-cone derivation](<../global-boundary-proof/vertical_critical.md>).
+Let a critical set have least horizontal root \(x=2^A\) and least vertical root \(y=3^B\), with \(A/2<B<2A\). Put \(r=(2A-B)/3\), \(s=(2B-A)/3\), and \(z=2^{2r}3^{2s}\). Then \(z\le2t/9\) is impossible. Combined with the previously derived vertical-strip dichotomy, this forces \(y>t/3\). [Earlier two-cone derivation](../global-boundary-proof/vertical_critical.md).
 
 ### Cited Findings
 
-- For a critical \(U\), a minimum vertex cover \(W\) of \(B(U)\) has the essential-cover property and the strict inequality \(|N_W(S)|\ge|S|+1\), where \(N_W(S)\) means all owners of available edges incident with \(S\subset W\). [Independent audit](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>).
-- The same strict inequality and essentiality hold for an inclusion-minimal maximum-deficiency set, even when its deficiency exceeds one. [Canonical repair proof](<../global-boundary-proof/canonical_phase.md>).
+- For a critical \(U\), a minimum vertex cover \(W\) of \(B(U)\) has the essential-cover property and the strict inequality \(|N_W(S)|\ge|S|+1\), where \(N_W(S)\) means all owners of available edges incident with \(S\subset W\). [Independent audit](../global-boundary-proof/combinatorial_and_coefficient_audit.md).
+- The same strict inequality and essentiality hold for an inclusion-minimal maximum-deficiency set, even when its deficiency exceeds one. [Canonical repair proof](../global-boundary-proof/canonical_phase.md).
 
 ### Inferences
 
@@ -58,7 +58,7 @@ The complete endpoint owner lists are:
 l:\ l/2,\ 2l/3,\ 3l;\qquad
 r':\ r'/3,\ 3r'/2,\ 2r'.
 \]
-They are derived and audited in [the incidence audit](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>). All counts below use these full lists, not only uniquely covered edges.
+They are derived and audited in [the incidence audit](../global-boundary-proof/combinatorial_and_coefficient_audit.md). All counts below use these full lists, not only uniquely covered edges.
 
 ### Inferences
 
@@ -154,7 +154,7 @@ Every critical set with genuinely incomparable least axis roots has its vertical
 
 ### Cited Findings
 
-The previously proved vertical-strip dichotomy says that, for \(r\ge1\), either \(z\le2t/9\), or \(y>t/3\) and \(r\in\{1,2\}\). The high cases \(r=2\) and the remaining \(r=1\) window were derived with explicit qualifications in [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>).
+The previously proved vertical-strip dichotomy says that, for \(r\ge1\), either \(z\le2t/9\), or \(y>t/3\) and \(r\in\{1,2\}\). The high cases \(r=2\) and the remaining \(r=1\) window were derived with explicit qualifications in [vertical_critical.md](../global-boundary-proof/vertical_critical.md).
 
 ### Inferences
 

@@ -12,8 +12,8 @@ Yes, for U avoiding the vertical axis. Full membership in Q is essential: nonsmo
 
 ### Cited Findings
 
-- The assertions and residual arcs being audited are in [boundary.md](boundary.md). The underlying owned edges and finite domain are in [the original matching reduction](../../early-attacks/open-conjecture-transfer-search/168_grid.md).
-- The independent source for the allowed hole normalization is [hole_filling.md](../../early-attacks/open-proof-gap-attacks/hole_filling.md). Its maximal-cardinality choice is distinct from inclusion-minimal positive criticality.
+- The assertions and residual arcs being audited are in [boundary.md](boundary.md). The underlying owned edges and finite domain are in [the original matching reduction](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
+- The independent source for the allowed hole normalization is [hole_filling.md](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md). Its maximal-cardinality choice is distinct from inclusion-minimal positive criticality.
 
 ### Inferences
 
@@ -71,7 +71,7 @@ Yes. The replacement inequality is valid even with truncated faces, and the expl
 
 ### Cited Findings
 
-- The abstract boundary matching and Euler relation are proved in [hole_filling.md](../../early-attacks/open-proof-gap-attacks/hole_filling.md). Their truncated-domain extension and charge are stated in [boundary.md](boundary.md).
+- The abstract boundary matching and Euler relation are proved in [hole_filling.md](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md). Their truncated-domain extension and charge are stated in [boundary.md](boundary.md).
 
 ### Inferences
 

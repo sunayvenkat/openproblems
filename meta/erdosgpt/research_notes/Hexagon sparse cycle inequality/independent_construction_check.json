@@ -1,0 +1,63 @@
+{
+  "status": "PASS; review diagnostics only; full target unresolved",
+  "spectrum_records": [
+    {
+      "base": "three_leaf_star",
+      "copies": 1,
+      "order": 4,
+      "edges": 3,
+      "cycle_lengths": [],
+      "harmonic_mass": "0"
+    },
+    {
+      "base": "three_leaf_star",
+      "copies": 2,
+      "order": 5,
+      "edges": 6,
+      "cycle_lengths": [
+        4
+      ],
+      "harmonic_mass": "1/4"
+    },
+    {
+      "base": "three_leaf_star",
+      "copies": 3,
+      "order": 6,
+      "edges": 9,
+      "cycle_lengths": [
+        4,
+        6
+      ],
+      "harmonic_mass": "5/12"
+    },
+    {
+      "base": "three_leaf_star",
+      "copies": 4,
+      "order": 7,
+      "edges": 12,
+      "cycle_lengths": [
+        4,
+        6
+      ],
+      "harmonic_mass": "5/12"
+    },
+    {
+      "base": "K3_3",
+      "copies": 2,
+      "order": 9,
+      "edges": 18,
+      "cycle_lengths": [
+        4,
+        6
+      ],
+      "harmonic_mass": "5/12"
+    }
+  ],
+  "petersen": {
+    "vertices": 10,
+    "edges": 15,
+    "three_connected": true,
+    "independent_terminal_triples": 30,
+    "all_pairs_have_S_avoiding_length_2_path": true
+  }
+}

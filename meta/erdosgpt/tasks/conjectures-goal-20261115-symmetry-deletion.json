@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-second-moment.json",
+  "previous_goal_turn_classification": "Progress: the exact second-moment bound was verified and superseded the unresolved seven-double degree-cap search.",
+  "this_goal_turn_classification": "Progress in targeted construction and proof-route validation. New symmetry models and checked rejection constraints were executed; a proposed universal deletion reduction was decisively refuted. No complete catalog solution was found.",
+  "target": {
+    "problem": "151",
+    "catalog": "https://conjectures.io/problems/erdos151-erdos-151",
+    "tracker": "https://erdosproblems.ai/problems?page=7",
+    "full_objective": "Prove beta(G)>=H(|V(G)|) for every finite graph, or produce one verified finite counterexample. Restricted families and proof-route counterexamples do not complete this target."
+  },
+  "symplectic_search": {
+    "code": "research_notes/Hexagon finite witness routes/select_srg_symmetry_profiles.py",
+    "results": "research_notes/Hexagon finite witness routes/srg_symmetry_profiles.json",
+    "verification": "Directly checked graph automorphisms, complete orbit partitions and every row of the orbit quotient. Restrictions on weights, including transpose invariance when used, were explicit.",
+    "outcomes": "Seven models: five solver-reported infeasibilities, without separate exact certificates; two45-second timeouts with no primal candidate. No unrestricted exclusion."
+  },
+  "paley_search": {
+    "code": "research_notes/Hexagon finite witness routes/select_paley36_profile.py",
+    "graph6_sha256": "4c1c0d613a531524714ae5725fa2f9720fd4aebda8c2ba64ba613a964bec4b3f",
+    "graph_verification": "Paley-II(17) conference and Hadamard identities checked exactly; all840456 unordered graph pairs including diagonal checked for parameters(1296,595,274,272). Order-four scaling and transpose quotient checked directly. A different labeled hash does not establish nonisomorphism to the other source.",
+    "initial_results": "research_notes/Hexagon finite witness routes/paley36_profiles.json",
+    "initial_outcome": "Weight68 and36 necessary-condition candidates returned, but checked clique-free sets of weight36 and24 rejected them.",
+    "first_cut_run": "research_notes/Hexagon finite witness routes/paley36_cut_search.json",
+    "conditional_run": "research_notes/Hexagon finite witness routes/paley36_conditional_cut_search.json",
+    "conditional_outcome": "Weight36/cap8:115 calls including terminal no-primal timeout;90.0131807 cumulative seconds;77 independent-set and37 conditional clique-free constraints; no full candidate. Search remains incomplete.",
+    "constraint_proof": "A clique-free witness remains clique-free if its vertices and one present outside blocker for each of its internal nontrivial maximal cliques stay present. The recorded big-M implication enforces its weight bound only under that support condition; otherwise it relaxes to at least twice the witness cardinality.",
+    "constraint_validation": "108 exhaustive weighted triangle/diamond controls passed. All114 saved constraints were audited again from a graph reconstructed using quadratic-residue membership; all independent sets and blocker families passed exact checks."
+  },
+  "deletion_bridge": {
+    "checker": "tasks/erdos151-deletion-bridge.py",
+    "certificate": "tasks/erdos151-deletion-bridge.json",
+    "false_proposed_lemma": "Every graph containing a triangle has a triangle edge e with beta(G-e)<=beta(G).",
+    "exact_counterexample": "The12-vertex icosahedron has beta6; every edge deletion gives beta7. All30 deletion witnesses and exact values checked.",
+    "counting_proof": "There are20 triangle facets and every vertex link is C5. For a triangle transversal of size t, every outside vertex forces a triangle with exactly two transversal vertices. Thus f2>=12-t, and5t=20+f2+2f3>=32-t, forcing t>=6. A six-vertex clique-free witness proves equality.",
+    "connected_repair_also_false": "Attaching C5 to the icosahedron by one bridge gives a connected17-vertex graph with beta8<17/2, but every triangle-edge deletion has beta9. Component clique families remain maximal, and explicit witnesses achieve the bounds.",
+    "validation_correction": "A node-renumbering error in an initial connected-extension checker was caught by its assertion. The construction was corrected to preserve the original labels and the induced component edge set; all final checks passed.",
+    "scope": "These refute a proposed proof bridge only. Neither graph is a counterexample to151, and no full-problem claim is made."
+  },
+  "notes": "research_notes/Hexagon finite witness routes/srgs_other.md",
+  "new_independent_expert_review_or_formal_build": false,
+  "live_processes_or_agents": false,
+  "external_messages_or_submissions": false,
+  "originality_claim": false,
+  "remaining_objective": "Produce and verify a complete proof or counterexample for a genuinely unsolved catalog problem. The original user objective remains unachieved."
+}

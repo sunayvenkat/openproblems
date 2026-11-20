@@ -1,0 +1,29 @@
+{
+  "status": "PASS; independent example checks, not a target solution",
+  "heisenberg": {
+    "order": 125,
+    "generator_orders": [
+      5,
+      5
+    ],
+    "ab_order": 5,
+    "edges": 250,
+    "alternating_10_cycles": 25,
+    "edge_partition": true,
+    "generator_5_cycles": 25,
+    "a_edge_partition": true,
+    "after_four_insertions": {
+      "vertices": 129,
+      "edges": 254
+    },
+    "guaranteed_unchanged_per_collection": 21,
+    "distinct_length_mass_lower_bound": "3/10"
+  },
+  "abelian_Z5_squared": {
+    "vertices": 25,
+    "edges": 50,
+    "square_representations": 25,
+    "representations_per_edge": 2,
+    "unchanged_representations_lower_bound": 17
+  }
+}

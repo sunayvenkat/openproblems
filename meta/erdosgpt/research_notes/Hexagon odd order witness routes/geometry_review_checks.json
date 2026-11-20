@@ -1,0 +1,39 @@
+{
+  "status": "PASS_independent_certificate_review",
+  "scope": "Existing center/incidence certificates and one saved Jacobian; no new search",
+  "inversion_certificate": {
+    "triples": 455,
+    "collinear": 45,
+    "noncollinear_triples_covered": 410,
+    "distinct_centers": 163,
+    "dispositions": {
+      "pinned_palette_exceeds_seven": 135,
+      "fully_checked": 18,
+      "pole_at_source_point": 9,
+      "w_zero_similarity_limit": 1
+    },
+    "survivor_global_distance_range": [
+      49,
+      67
+    ],
+    "survivor_collinear_triple_range": [
+      12,
+      30
+    ]
+  },
+  "jacobian_certificate": {
+    "symbolic_equations": 120,
+    "matrix_shape": [
+      120,
+      39
+    ],
+    "null_pairings": 480,
+    "nullvector_independence_determinant": "-2",
+    "independent_35_minor_determinant": "-396718580736",
+    "rank_lower_bound": 35,
+    "rank_upper_bound": 35,
+    "nullity": 4,
+    "determinant_method": "SymPy domain Gaussian elimination, no imported author helpers"
+  },
+  "limits": "Source inversion orbit and local similarity rigidity only; Erd\u0151s1082(i) unresolved"
+}

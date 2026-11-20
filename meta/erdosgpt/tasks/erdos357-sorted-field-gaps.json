@@ -1,0 +1,254 @@
+{
+  "full_solution": false,
+  "scope": "Finite test of sorting the gaps of a quadratic finite-field Sidon construction. No infinite family or universal result.",
+  "results": [
+    {
+      "p": 5,
+      "full_length_unique_consecutive_sums": true,
+      "witness": {
+        "q": 1,
+        "b": 0,
+        "gaps": [
+          12,
+          15,
+          16,
+          18
+        ]
+      }
+    },
+    {
+      "p": 7,
+      "full_length_unique_consecutive_sums": true,
+      "witness": {
+        "q": 1,
+        "b": 0,
+        "gaps": [
+          18,
+          19,
+          21,
+          22,
+          23,
+          24
+        ]
+      }
+    },
+    {
+      "p": 11,
+      "full_length_unique_consecutive_sums": true,
+      "witness": {
+        "q": 1,
+        "b": 0,
+        "gaps": [
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ]
+      }
+    },
+    {
+      "p": 13,
+      "full_length_unique_consecutive_sums": true,
+      "witness": {
+        "q": 1,
+        "b": 1,
+        "gaps": [
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      }
+    },
+    {
+      "p": 17,
+      "full_length_unique_consecutive_sums": true,
+      "witness": {
+        "q": 1,
+        "b": 0,
+        "gaps": [
+          38,
+          43,
+          44,
+          45,
+          46,
+          48,
+          49,
+          51,
+          52,
+          53,
+          54,
+          56,
+          57,
+          58,
+          59,
+          64
+        ]
+      }
+    },
+    {
+      "p": 19,
+      "full_length_unique_consecutive_sums": true,
+      "witness": {
+        "q": 3,
+        "b": 1,
+        "gaps": [
+          47,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          67
+        ]
+      }
+    },
+    {
+      "p": 23,
+      "full_length_unique_consecutive_sums": true,
+      "witness": {
+        "q": 9,
+        "b": 8,
+        "gaps": [
+          50,
+          52,
+          58,
+          59,
+          60,
+          61,
+          62,
+          64,
+          66,
+          67,
+          69,
+          70,
+          71,
+          72,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          86,
+          88
+        ]
+      }
+    },
+    {
+      "p": 29,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 31,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 37,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 41,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 43,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 47,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 53,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 59,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 61,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 67,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 71,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 73,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 79,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 83,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 89,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 97,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 101,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    },
+    {
+      "p": 103,
+      "full_length_unique_consecutive_sums": false,
+      "witness": null
+    }
+  ]
+}

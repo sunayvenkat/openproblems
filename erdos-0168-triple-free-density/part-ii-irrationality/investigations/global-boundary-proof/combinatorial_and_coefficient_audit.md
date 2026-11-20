@@ -6,12 +6,12 @@ Audit completed 7 November 2026. The current authoritative versions of `multiroo
 
 ### Takeaway
 
-Yes. The strict owner-neighborhood inequality, the predecessor cone, and the three successive strip counts are valid. They classify every inclusion-minimal positive-deficiency set avoiding the vertical axis as an isolated horizontal root or the stated three-label patch; connectedness and hole-freeness are unnecessary. [Audited argument](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
+Yes. The strict owner-neighborhood inequality, the predecessor cone, and the three successive strip counts are valid. They classify every inclusion-minimal positive-deficiency set avoiding the vertical axis as an isolated horizontal root or the stated three-label patch; connectedness and hole-freeness are unnecessary. [Audited argument](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
 
 ### Cited Findings
 
-- The finite board is \(D_t=\{2^a3^b\le t:a,b\ge0\}\), with color \(a-b\pmod3\); the corner matching reduction and the construction indicators are defined in [168_grid.md](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>).
-- The proof under review uses inclusion-minimal positive deficiency and a minimum bipartite vertex cover. It does not assume the stronger-looking but unproved claim that different horizontal roots supply disjoint augmenting paths. [multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
+- The finite board is \(D_t=\{2^a3^b\le t:a,b\ge0\}\), with color \(a-b\pmod3\); the corner matching reduction and the construction indicators are defined in [168_grid.md](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
+- The proof under review uses inclusion-minimal positive deficiency and a minimum bipartite vertex cover. It does not assume the stronger-looking but unproved claim that different horizontal roots supply disjoint augmenting paths. [multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
 
 ### Inferences
 
@@ -188,18 +188,18 @@ The two left vertices cover every edge, and \(E(x),N(6x)\) give a matching of si
 
 ### Gaps
 
-No gap was found in this classification. Its proof uses \(a\ge1\) essentially when it makes \(E(u)\) available in the predecessor argument; it establishes no classification for vertical-touching critical sets. It is independent of the conjectural global formula (C), and it does not justify removing the vertical-axis hypothesis. [Scope of the audited statement](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
+No gap was found in this classification. Its proof uses \(a\ge1\) essentially when it makes \(E(u)\) available in the predecessor argument; it establishes no classification for vertical-touching critical sets. It is independent of the conjectural global formula (C), and it does not justify removing the vertical-axis hypothesis. [Scope of the audited statement](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
 
 ## Does the classification give the stated bound for arbitrary sets and covers?
 
 ### Takeaway
 
-Yes: for \(t\ge3\), every \(U\subset C_j(D_t)\) avoiding the vertical axis satisfies \(d(U)\le I_j(t)+P_j(t)\). The prescribed-phase cover lower bound follows, but the small patch rooted at \(x=2\) makes a claimed constrained equality false in that one window. The audited note already preserves that exception. [multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
+Yes: for \(t\ge3\), every \(U\subset C_j(D_t)\) avoiding the vertical axis satisfies \(d(U)\le I_j(t)+P_j(t)\). The prescribed-phase cover lower bound follows, but the small patch rooted at \(x=2\) makes a claimed constrained equality false in that one window. The audited note already preserves that exception. [multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
 
 ### Cited Findings
 
-- The isolate interval is \(2t/3<x\le t\), and the patch interval is \(4t/27<x\le t/6\) for pure powers \(x=2^A\), \(A\ge1\). The indicators record the color of this root. [Construction definitions](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>).
-- The current note limits its global conclusion to covers containing a complete vertical color phase and explicitly leaves the existence of a global minimum of that form unproved. [Audited cover consequence](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
+- The isolate interval is \(2t/3<x\le t\), and the patch interval is \(4t/27<x\le t/6\) for pure powers \(x=2^A\), \(A\ge1\). The indicators record the color of this root. [Construction definitions](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
+- The current note limits its global conclusion to covers containing a complete vertical color phase and explicitly leaves the existence of a global minimum of that form unproved. [Audited cover consequence](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
 
 ### Inferences
 
@@ -227,13 +227,13 @@ Finally, the \(t=18\) example is valid. Its five corner roots are \(1,2,3,4,6\).
 
 ### Gaps
 
-The audit does not establish that **some** global minimum contains a complete vertical color phase. That statement, or a comparison controlling vertical-touching critical sets against another adjusted color class, remains the exact additional combinatorial obligation needed to pass from (A5) to the global formula. Neither the classification nor (A5) assumes (C). Any later arithmetic use of (C) remains conditional until this obligation is proved. [Remaining obligation in multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
+The audit does not establish that **some** global minimum contains a complete vertical color phase. That statement, or a comparison controlling vertical-touching critical sets against another adjusted color class, remains the exact additional combinatorial obligation needed to pass from (A5) to the global formula. Neither the classification nor (A5) assumes (C). Any later arithmetic use of (C) remains conditional until this obligation is proved. [Remaining obligation in multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
 
 ## Is the Subspace-Theorem bound uniform in the coefficient size?
 
 ### Takeaway
 
-Yes. Both the pure and mixed inductions are valid, with constants independent of \(B\). For a fixed number \(m\) of terms, replacing S-units by integer multiples of size at most \(B\) yields precisely the asserted loss \(B^{-m-\epsilon}\), with signs and zero coefficients handled as stated. [Audited extension](<../../early-attacks/augmentation-and-return-attacks/coefficient_extension.md>).
+Yes. Both the pure and mixed inductions are valid, with constants independent of \(B\). For a fixed number \(m\) of terms, replacing S-units by integer multiples of size at most \(B\) yields precisely the asserted loss \(B^{-m-\epsilon}\), with signs and zero coefficients handled as stated. [Audited extension](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/coefficient_extension.md).
 
 ### Cited Findings
 
@@ -248,7 +248,7 @@ This is the exact input used below; it requires S-integers, not S-units. The sou
 
 ### Inferences
 
-The following reconstructs the argument of [coefficient_extension.md](<../../early-attacks/augmentation-and-return-attacks/coefficient_extension.md>) from that input. Fix the finite prime set \(S\), dimension \(m\), rational coefficients \(d_i\), and exponent \(\epsilon>0\). These are fixed throughout; \(B,N,x_i,t\) may vary.
+The following reconstructs the argument of [coefficient_extension.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/coefficient_extension.md) from that input. Fix the finite prime set \(S\), dimension \(m\), rational coefficients \(d_i\), and exponent \(\epsilon>0\). These are fixed throughout; \(B,N,x_i,t\) may vary.
 
 #### Heights and admissible coordinates
 
@@ -344,4 +344,4 @@ For nonempty admissible coordinates, \(A_S(x_i)\ge1\) already forces \(\delta\ge
 
 ### Gaps
 
-No gap was found in the uniform coefficient estimate. A standalone statement of the integer-coefficient corollary should explicitly repeat \(B\ge1\), as done above; the main theorem already imposes it. The estimate is a consequence of the cited established Subspace Theorem, not conditional on (C), and its constants remain qualitative and ineffective in this argument. The number of coordinates, prime set, rational coefficient vector, and exponent must remain fixed. It does not establish a bounded-term return representation, an exponential saving, or nonvanishing for either Erdős target; these are separate application obligations. No global boundary proof or Lean formalization was attempted in this audit round. [Scope of the coefficient extension](<../../early-attacks/augmentation-and-return-attacks/coefficient_extension.md>).
+No gap was found in the uniform coefficient estimate. A standalone statement of the integer-coefficient corollary should explicitly repeat \(B\ge1\), as done above; the main theorem already imposes it. The estimate is a consequence of the cited established Subspace Theorem, not conditional on (C), and its constants remain qualitative and ineffective in this argument. The number of coordinates, prime set, rational coefficient vector, and exponent must remain fixed. It does not establish a bounded-term return representation, an exponential saving, or nonvanishing for either Erdős target; these are separate application obligations. No global boundary proof or Lean formalization was attempted in this audit round. [Scope of the coefficient extension](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/coefficient_extension.md).

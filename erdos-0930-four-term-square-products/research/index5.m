@@ -1,0 +1,31 @@
+// Exact genus-two descent and finite checks for the index-five exclusion.
+SetSeed(20261118);
+Q := Rationals();
+Qx<x> := PolynomialRing(Q);
+f := x^5 - 20*x^3 + 80*x + 80;
+assert IsIrreducible(f);
+C := HyperellipticCurve(f);
+H, classmap := TwoCoverDescent(C : Bound := -1, PrimeBound := 60);
+A<theta> := Domain(classmap);
+assert H eq {classmap(A!1)};
+assert classmap(4-theta) eq classmap(A!1);
+assert classmap(-4-theta) eq classmap(A!1);
+print "The computed Selmer set is the singleton square class 1";
+K<h> := NumberField(x^5-2);
+gamma := 2*h+h^4;
+assert Evaluate(f,-gamma) eq 0;
+assert (h^2+h^3)^2 eq 4+gamma;
+assert (h^2-h^3)^2 eq -4+gamma;
+print "The root in the pure quintic field and the two known points agree";
+
+l := Q!1148698/10^6; r := Q!1148699/10^6;
+a := Q!2236067/10^6; b := Q!2236068/10^6;
+assert l^5 lt 2 and 2 lt r^5 and a^2 lt 5 and 5 lt b^2;
+L := 2*l+l^4; R := 2*r+r^4;
+assert 13+Q!1/20 lt L*(1+a) and R*(1+b) lt 13+Q!1/10;
+assert -5+Q!1/200 lt R*(1-b) and L*(1-a) lt -5+Q!1/100;
+assert -25+Q!7/10 lt -6*R and -6*L lt -25+Q!4/5;
+print "The three mixed-sign limits are more than 1/200 from every integer";
+exceptions := [u : u in [2..99999] | IsSquare(64*u^5-80*u^3+20*u+5)];
+assert #exceptions eq 0;
+print "No square for 2 <= u < 100000";

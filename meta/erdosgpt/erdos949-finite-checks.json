@@ -1,0 +1,12 @@
+{
+  "sum_free_sets_checked": 356,
+  "greedy_sets_checked": 1186,
+  "midpoint_overlap_identities_checked": 2118,
+  "integer_ground": [
+    -6,
+    6
+  ],
+  "zero_excluded": true,
+  "result": "All finite identity checks passed.",
+  "scope": "Sanity checks only; finite-additive measure arguments, Erd\u0151s\u2013Dushnik\u2013Miller, cardinal arguments and the unrestricted conjecture are not computationally verified."
+}

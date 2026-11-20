@@ -10,9 +10,9 @@ Yes. Restricted maximality gives exactly the essentiality and strict expansion n
 
 ### Cited Findings
 
-- The statements being audited are P1–P3 and their preparatory claims in [canonical_audit_and_collision.md](<../boundary-dominance/canonical_audit_and_collision.md>).
-- The established unconditional input is the general axis-avoiding critical classification and its all-subset consequence. It was proved in [multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>) and independently reconstructed in [combinatorial_and_coefficient_audit.md](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>) and [independent_audit.md](<../global-boundary-proof/independent_audit.md>). It does not assume (C).
-- The original two-cone deductions and their complete independent audit, including the deep-branch exclusion, are in [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>) and [vertical_audit_and_transfer.md](<../boundary-dominance/vertical_audit_and_transfer.md>).
+- The statements being audited are P1–P3 and their preparatory claims in [canonical_audit_and_collision.md](../boundary-dominance/canonical_audit_and_collision.md).
+- The established unconditional input is the general axis-avoiding critical classification and its all-subset consequence. It was proved in [multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md) and independently reconstructed in [combinatorial_and_coefficient_audit.md](../global-boundary-proof/combinatorial_and_coefficient_audit.md) and [independent_audit.md](../global-boundary-proof/independent_audit.md). It does not assume (C).
+- The original two-cone deductions and their complete independent audit, including the deep-branch exclusion, are in [vertical_critical.md](../global-boundary-proof/vertical_critical.md) and [vertical_audit_and_transfer.md](../boundary-dominance/vertical_audit_and_transfer.md).
 
 ### Inferences
 
@@ -145,8 +145,8 @@ Yes, for every \(t\ge18\): \(\tau(t)\ge Q(t)-1\). If equality with the construct
 
 ### Cited Findings
 
-- The source P3 proves the inactive-patch version and identifies the precise compatibility gap for active patches. [Source P3](<../boundary-dominance/canonical_audit_and_collision.md>).
-- The two-cone chains and deep exclusion needed below have full independent derivations in [vertical_audit_and_transfer.md](<../boundary-dominance/vertical_audit_and_transfer.md>). Their dependence is only on the cone inclusion, essentiality and (5), so the following application to restricted maximizers is legitimate.
+- The source P3 proves the inactive-patch version and identifies the precise compatibility gap for active patches. [Source P3](../boundary-dominance/canonical_audit_and_collision.md).
+- The two-cone chains and deep exclusion needed below have full independent derivations in [vertical_audit_and_transfer.md](../boundary-dominance/vertical_audit_and_transfer.md). Their dependence is only on the cone inclusion, essentiality and (5), so the following application to restricted maximizers is legitimate.
 
 ### Inferences
 
@@ -239,8 +239,8 @@ The new repair limits the remaining r=1 high family to s≤3. All surviving inco
 
 ### Cited Findings
 
-- The previously audited high-case reductions are V9–V10 of [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>), with their full independent reconstruction in [vertical_audit_and_transfer.md](<../boundary-dominance/vertical_audit_and_transfer.md>). The required cap argument is restated below to make the global assembly reviewable.
-- The exact endpoint table in this section was checked with integer and rational arithmetic by [prefix_phase_checks.py](<prefix_phase_checks.py>); the [saved certificate](<prefix_phase_checks.json>) records K, I, P and adjusted counts separately. It checks only the listed intervals, not a prefix sweep.
+- The previously audited high-case reductions are V9–V10 of [vertical_critical.md](../global-boundary-proof/vertical_critical.md), with their full independent reconstruction in [vertical_audit_and_transfer.md](../boundary-dominance/vertical_audit_and_transfer.md). The required cap argument is restated below to make the global assembly reviewable.
+- The exact endpoint table in this section was checked with integer and rational arithmetic by [prefix_phase_checks.py](prefix_phase_checks.py); the [saved certificate](prefix_phase_checks.json) records K, I, P and adjusted counts separately. It checks only the listed intervals, not a prefix sweep.
 
 ### Inferences
 

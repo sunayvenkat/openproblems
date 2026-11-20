@@ -1,0 +1,233 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref,geometry}
+\geometry{margin=1in}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\newcommand{\cc}{\mathfrak c}
+\newcommand{\RR}{\mathbb R}
+\title{Ramsey and invariant-mean reductions for Erd\H{o}s 949}
+\author{Research notes for independent verification; no priority claim}
+\date{13 November 2026}
+\begin{document}
+\maketitle
+\noindent\textbf{Status: partial only.} The unrestricted problem remains
+unresolved here. The propositions below prove sufficient conditions and
+necessary properties of a hypothetical counterexample. They are not a
+complete solution or an independence result.
+
+Let $S\subset\RR$ be sum-free: $(S+S)\cap S=\varnothing$.
+Then $0\notin S$ and $(S-S)\cap S=\varnothing$.
+The problem asks for $A\subset\RR\setminus S$, $|A|=\cc$, with
+$(A+A)\cap S=\varnothing$, including repeated summands.
+For $h\ne0$ put
+\[
+ r_S(h)=|\{x:x,x+h\in S\}|,
+ \qquad R_S=\{h\in\RR:r_S(h)=\cc\},
+\]
+where in the definition of $R_S$ we also set $r_S(0)=|S|$.
+
+\paragraph{Classical inputs.}
+We use the Erd\H{o}s--Dushnik--Miller theorem in its graph form:
+every infinite graph on $\kappa$ vertices has either an independent set
+of size $\kappa$ or a countably infinite clique. A modern statement is
+in A.~Banerjee, \emph{On Erd\H{o}s--Dushnik--Miller theorem without AC},
+\href{https://arxiv.org/abs/2211.05665}{arXiv:2211.05665}, introduction.
+No new proof of this input is claimed. The measure arguments below use
+only finite additivity and this graph theorem; they do not require Roth's
+theorem.
+
+\begin{proposition}[The difference graph and the sum obstruction]
+The graph on $\RR$ joining distinct $x,y$ when $x-y\in S\cup(-S)$
+has no $K_4$. Consequently some $B$ of size $\cc$ satisfies
+$(B-B)\cap S=\varnothing$.
+This alone does not give the required sum avoidance, even when
+$B\cap S=(2B)\cap S=\varnothing$.
+\end{proposition}
+\begin{proof}
+If four vertices formed a clique, orient each edge $x\to y$ when
+$y-x\in S$, choosing either permitted orientation if both are possible.
+Every four-vertex tournament has a transitive triangle: a vertex has
+two outgoing or two incoming edges, and their mutual edge completes one.
+In such a triangle the three forward differences are $u,v,u+v\in S$,
+a contradiction. Apply Erd\H{o}s--Dushnik--Miller.
+
+For the obstruction, take a $\mathbb Q$-linearly independent set
+$B=\{b_i:i<\cc\}\subset\RR$ and
+$S=\{b_i+b_j:i<j<\cc\}$. Every element of $S$ has total coefficient
+two in this independent family, whereas a sum of two elements has total
+coefficient four. Thus $S$ is sum-free. Independence also gives
+$B\cap S=(2B)\cap S=\varnothing$, and in fact
+$q(B-B)\cap S=\varnothing$ for every rational $q$.
+Nevertheless every pair of distinct elements of $B$ sums into $S$.
+This is an obstruction to the proposed inference, not a counterexample
+to the original problem: for this $S$, $A=3B$ works.
+\end{proof}
+
+\begin{proposition}[A rich self-intersection solves the problem]\label{intersection}
+If $s\in S$ and $r_S(2s)=\cc$, the problem has a positive answer.
+\end{proposition}
+\begin{proof}
+Let $T=S\cap(S+2s)$ and $A=T-s$.
+If $t-s\in S$ then $(t-s)+s=t\in S$, impossible. Also
+\[
+ (t-s)+(u-s)=t+(u-2s)\notin S\quad(t,u\in T),
+\]
+since both summands on the right belong to $S$. This includes $t=u$.
+Translation preserves cardinality.
+\end{proof}
+
+\begin{proposition}[Uniformly small difference multiplicities]\label{thin}
+Suppose $|S|=\cc$ and some infinite cardinal $\lambda<\cc$ satisfies
+$r_S(h)\le\lambda$ for every $h\ne0$. Then the problem has a positive
+answer. No regularity assumption on $\cc$ is needed.
+\end{proposition}
+\begin{proof}
+Choose distinct $s_1,s_2\in S$. At most $\lambda$ values $t\in S$
+can satisfy both $2t-s_1\in S$ and $2t-s_2\in S$: these two images
+differ by the fixed nonzero value $s_1-s_2$. Hence for at least one
+$s\in\{s_1,s_2\}$ the set
+$T=\{t\in S:2t-s\notin S\}$ has size $\cc$.
+At most $\lambda$ of its elements satisfy $t-s/2\in S$, by the
+difference bound at $s/2\ne0$. Remove them and put $V=T-s/2$.
+Then $|V|=\cc$, $V\cap S=\varnothing$, and $(2V)\cap S=\varnothing$.
+
+For $v=t-s/2\in V$, a neighbor $u-s/2\in V$ whose sum with $v$
+belongs to $S$ has $u\in S\cap(S+s-t)$.
+Here $t\ne s$, since $s$ did not belong to $T$.
+Thus the bad-sum graph on $V$ has degree at most $\lambda$.
+A transfinite greedy construction gives an independent set of size
+$\cc$: before stage $\alpha<\cc$, at most
+$|\alpha|\lambda+|\alpha|<\cc$ vertices have been excluded.
+Its diagonals were already handled in defining $V$.
+\end{proof}
+
+\begin{proposition}[A restriction when the continuum is regular]\label{regular}
+If $\cc$ is regular and $|R_S|<\cc$, the problem has a positive answer.
+Thus a counterexample with regular continuum would need $\cc$ many
+different shifts having continuum-sized self-intersections.
+\end{proposition}
+\begin{proof}
+The case $|S|<\cc$ is handled directly by transfinite greedy selection:
+at stage $\alpha<\cc$ exclude $S$, $S/2$, the previous vertices, and
+all their translates $S-a$. Their union has size less than $\cc$.
+Assume therefore $|S|=\cc$.
+Choose distinct $s_1,s_2\in S\setminus 2R_S$ with
+$s_1-s_2\notin R_S$, possible because $|R_S|<\cc$.
+The same two-base argument as above gives a base $s$ and $\cc$ many
+$t\in S$ with $2t-s\notin S$.
+Remove the fewer than $\cc$ elements with $t-s/2\in S$, using
+$s/2\notin R_S$. Also remove $t\in s-R_S$.
+The resulting $V=\{t-s/2\}$ has size $\cc$, avoids $S$ and $S/2$,
+and each bad-sum degree is $r_S(s-t)<\cc$.
+Regularity makes the union of fewer than $\cc$ such neighborhoods have
+size less than $\cc$, so the greedy construction applies.
+\end{proof}
+
+\begin{proposition}[Dyadic saturation required by a counterexample]\label{dyadic}
+Suppose the problem has a negative answer for $S$. For every $h\in\RR$,
+\[
+ E_h=\{x:x,x+h\in S,\ x+h/2\notin S\}
+ \quad\hbox{has cardinality less than }\cc.
+\]
+If $r_S(h)=\cc$, there is $X$ of size $\cc$ such that
+\[
+ X+qh\subset S\quad
+ \hbox{for every dyadic }q\in[0,1].
+\]
+\end{proposition}
+\begin{proof}
+If $|E_h|=\cc$, the set $A=E_h+h/2$ avoids $S$, and
+\[
+ (x+h/2)+(y+h/2)=x+(y+h)\notin S
+\]
+for $x,y\in E_h$. This would solve the problem, including its diagonals.
+
+Start with $T=\{x:x,x+h\in S\}$, of size $\cc$, and remove
+\[
+ \bigcup_{n\ge0}\ \bigcup_{0\le j<2^n}
+ \left(E_{h/2^n}-\frac{jh}{2^n}\right).
+\]
+This is a countable union of sets of size less than $\cc$.
+K\H{o}nig's theorem gives $\operatorname{cf}(\cc)>\aleph_0$, so the
+union still has size less than $\cc$. The remaining set $X$ has size
+$\cc$. Induction over $n$ fills every midpoint between neighboring
+level-$n$ grid points, proving the assertion.
+\end{proof}
+
+\begin{proposition}[A uniform-measure overlap criterion]\label{overlap}
+Let $H\subset\RR$ be an additive subgroup of size $\cc$, and put
+$B=S\cap H$. Suppose a finitely additive probability measure $\nu$ on
+all subsets of $H$ satisfies $\nu(B)=1$ and gives measure zero to every
+set of size less than $\cc$. If
+\[
+ D=\{t\in H:\nu(B\cap(B-t))>0\}
+ \quad\hbox{has size }\cc,
+\]
+then the problem has a positive answer. Translation invariance of
+$\nu$ is not assumed.
+\end{proposition}
+\begin{proof}
+Suppose the conclusion fails. Proposition~\ref{dyadic} gives
+$|E_h|<\cc$ for every $h$. Set $F_t=B\cap(B-t)$.
+Since $\operatorname{cf}(\cc)>\aleph_0$, some $D'\subset D$ of size
+$\cc$ has $\nu(F_t)\ge\epsilon>0$ uniformly.
+On $D'$ join distinct $t,u$ when $\nu(F_t\cap F_u)=0$.
+A clique of size $m>1/\epsilon$ would give $m$ events pairwise
+disjoint modulo null sets, whose union has measure at least
+$m\epsilon>1$. Thus the graph has bounded clique number, and
+Erd\H{o}s--Dushnik--Miller gives an independent $T$ of size $\cc$.
+
+For $t\in T$, choose $x\in F_t\setminus E_t$; the removed set has
+measure zero after intersection with $H$. Then
+$x,x+t,x+t/2\in S$, so $t/2\in S-S$.
+For distinct $t,u\in T$, the positive-measure set $F_t\cap F_u$
+has a point $x$ outside $E_{u-t}-t$. Its endpoints $x+t,x+u$ lie
+in $S$, so $x+(t+u)/2\in S$. Since $x\in S$ as well,
+$(t+u)/2\in S-S$. No invariance of $\nu$ is used: every translate
+of $E_h$ still has size less than $\cc$, hence is null on $H$.
+For equal indices the required sum is $t$, which belongs to $B-B$
+because $F_t\ne\varnothing$.
+Consequently $A=T/2$ has size $\cc$, and both $A$ and $A+A$ lie
+in $S-S\subset\RR\setminus S$, a contradiction.
+\end{proof}
+
+\begin{proposition}[The positive invariant-mean case]\label{mean}
+Let $H\subset\RR$ be an additive subgroup of size $\cc$.
+Suppose a translation-invariant finitely additive probability measure
+$\mu$ on all subsets of $H$ satisfies $\mu(S\cap H)>0$.
+Then the problem has a positive answer.
+\end{proposition}
+\begin{proof}
+Every $X\subset H$ of size less than $\cc$ has $\mu(X)=0$.
+Indeed, for any positive integer $m$ one can greedily choose $m$
+pairwise disjoint translates of $X$: finitely many translates of
+$X-X$ have size less than $\cc$, so cannot forbid all choices in $H$.
+Finite additivity and invariance give $m\mu(X)\le1$ for every $m$.
+
+Write $B=S\cap H$ and $\delta=\mu(B)>0$. Choose a maximal finite
+family $B-t_1,\ldots,B-t_r$ whose pairwise intersections have measure
+zero. Greedy selection must stop because $r\delta\le1$.
+For every $t\in H$, maximality gives
+$\mu((B-t)\cap(B-t_i))>0$ for some $i$.
+By invariance, $t-t_i$ belongs to
+\[
+ D=\{h\in H:\mu(B\cap(B-h))>0\}.
+\]
+Thus $H=\bigcup_{i=1}^r(t_i+D)$, so $|D|=\cc$.
+The probability measure $\nu(X)=\mu(X\cap B)/\delta$ is zero on
+sets of size less than $\cc$, has $\nu(B)=1$, and has the same
+positive-overlap set $D$. Proposition~\ref{overlap} applies.
+\end{proof}
+
+\paragraph{What is missing.}
+An arbitrary sum-free set need not satisfy the positive-mean or uniform
+thinness hypotheses. Nor is it proved that a uniform probability measure
+concentrated on an arbitrary such set can have $\cc$ positive-overlap
+shifts as required in Proposition~\ref{overlap}. No argument here excludes
+a set with many rich differences and the dyadic saturation of
+Proposition~\ref{dyadic}.
+Regularity of the continuum is not assumed for the problem itself;
+Proposition~\ref{regular} is explicitly conditional on it.
+In particular the invariant-mean argument is not a substitute for a
+measurability assumption and does not prove the unrestricted conjecture.
+\end{document}

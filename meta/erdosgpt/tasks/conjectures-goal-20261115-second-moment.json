@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-remaining-cases.json",
+  "previous_goal_turn_classification": "No progress toward a complete proof: the previous turn rechecked sources and approaches already represented in the workspace. No full candidate resulted.",
+  "this_goal_turn_classification": "Progress in eliminating an unresolved search profile: a complete exact second-moment argument strengthens the necessary doubled-vertex threshold from seven to nine, and the full source SRG parameters were verified. A new bounded search returned no candidate. The overall goal is still unmet.",
+  "151": {
+    "tracker": "https://erdosproblems.ai/problems?page=7",
+    "catalog": "https://conjectures.io/problems/erdos151-erdos-151",
+    "status": "The full clique-transversal problem remains open.",
+    "proof_note": "research_notes/Hexagon finite witness routes/srgs_other.md",
+    "exact_check": "research_notes/Hexagon finite witness routes/srg1296_second_moment_check.json",
+    "new_search_result": "research_notes/Hexagon finite witness routes/srg1296_nine_double_attempt.json",
+    "source_parameters": [1296, 595, 274, 272],
+    "matrix_identity": "A^2 = 2A + 323I + 272J",
+    "weight_profile": "w in {0,1,2}^1296, total weight 68; t entries equal two, support size 68-t; Q=sum(w_v^2)=68+2t",
+    "hypothesis_excluded": "Every selected vertex has weighted degree at most twelve, for t<=8.",
+    "proof": [
+      "Put b=Aw and T=w^T A w. The assumed degree cap gives T<=816. Regularity gives sum(b)=40460, and the matrix identity gives sum(b^2)=2T+323(68+2t)+272*68^2.",
+      "For every integer b_v, (b_v-32)(b_v-33)>=0. At a selected vertex, 0<=b_v<=12, so the product is at least420.",
+      "Therefore420(68-t)<=sum((b_v-32)(b_v-33))=2T+18368+646t<=20000+646t.",
+      "This implies8560<=1066t, hence t>=9. Contradiction margins for t=7 and t=8 are1098 and32 respectively.",
+      "An open neighbourhood is clique-free, so any candidate with beta_w<=12 must satisfy this degree cap. The argument therefore rules out t<=8 for that sufficient counterexample test."
+    ],
+    "scope_limit": "This is not a solution of151 and does not exclude all possible refutations by these profiles under stronger information about H(68). The current Ramsey bounds used in the route only place H(68) between13 and14; the tested sufficient target is beta_w<=12.",
+    "verification": "Reconstructed source, reproduced graph6 SHA-256 ea647de0a9ac4ea7d0b27b5b55fc9ecd4e90eccd3d51ff1d4c1a2ccc39f884c2, and checked all840456 unordered pairs including diagonal by exact integer bit counts. Checked the integer supporting inequality for every possible degree0..68 and all profile arithmetic t=0..34.",
+    "nine_double_search": "One fixed-start, 90-second MILP feasibility attempt for support59 and nine doubles. Terminal time-limit status, no primal candidate. UNKNOWN; no infeasibility or clique-free upper bound was certified.",
+    "originality": "New refinement within this workspace. No priority, independent review, or formal-proof claim."
+  },
+  "1209_averaging_obstruction": {
+    "catalog": "https://conjectures.io/problems/erdos1209-erdos-1209-parts-iii-d",
+    "tracker": "https://erdosproblems.ai/problems/1209",
+    "status": "Open; no exact shift for the prescribed sequence was obtained.",
+    "construction": "Let p_j be the (j+1)st prime, Q_k=product_(j=0..k) p_j^2, and r_k the CRT residue r_k=-j mod p_j^2. For k>=6 let a_k=2^(2^k) and b_k=a_k+((r_k-a_k) mod Q_k). Set the finite initial prefix b_k=k+1 for k<6.",
+    "proof": "Bertrand gives p_j<=2^(j+1), hence Q_k<=2^((k+1)(k+2))<=a_k for k>=6. Thus a_k<=b_k<a_k+Q_k<=2a_k, b_k is strictly increasing, and b_k/a_k tends to one. Indeed the additive error is a_k^(o(1)). Every fixed nonnegative shift j has p_j^2 dividing b_k+j for all k>=max(6,j), so it is eventually nonsquarefree. Each individual set of squarefree shifts nevertheless has natural density6/pi^2.",
+    "implication": "Positive density separately at each index, or the double-exponential growth asymptotic alone, cannot establish one fixed integer with infinitely many squarefree shifts. This is an auxiliary route obstruction, not a counterexample for the exact a_k and not completion of1209.",
+    "verification": "Exact CRT construction checked at indices6..18 for all controlled shifts, with brute-force CRT controls at indices0..2. No numerical inference about infinitely many values of the exact original sequence."
+  },
+  "269": "No applicable multi-floor value theorem was found. The known two-prime argument and previously recorded fixed-base/carry obstructions were not treated as new progress.",
+  "live_processes_or_agents": false,
+  "external_messages_or_submissions": false,
+  "new_independent_review_or_lean_build": false,
+  "remaining_objective": "Produce and verify a complete proof or counterexample for a genuinely unsolved catalog problem. No partial exclusion or bounded computation counts as achieving it."
+}

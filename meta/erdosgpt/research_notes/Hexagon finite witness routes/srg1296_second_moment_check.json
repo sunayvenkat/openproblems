@@ -1,0 +1,223 @@
+{
+  "date": "2026-11-15",
+  "source_order": 1296,
+  "source_degree": 595,
+  "graph6_sha256": "ea647de0a9ac4ea7d0b27b5b55fc9ecd4e90eccd3d51ff1d4c1a2ccc39f884c2",
+  "common_neighbour_pair_checks_including_diagonal": 840456,
+  "full_srg_check": true,
+  "seconds": 0.3465776000521146,
+  "scope": "An exact necessary degree-cap obstruction for the weight-68 1/2-weight profile; not a full solution of 151.",
+  "doubled_vertex_lower_bound_for_degree_cap_12": 9,
+  "results": [
+    {
+      "doubled": 0,
+      "support": 68,
+      "lower_minus_upper": 8560,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 1,
+      "support": 67,
+      "lower_minus_upper": 7494,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 2,
+      "support": 66,
+      "lower_minus_upper": 6428,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 3,
+      "support": 65,
+      "lower_minus_upper": 5362,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 4,
+      "support": 64,
+      "lower_minus_upper": 4296,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 5,
+      "support": 63,
+      "lower_minus_upper": 3230,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 6,
+      "support": 62,
+      "lower_minus_upper": 2164,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 7,
+      "support": 61,
+      "lower_minus_upper": 1098,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 8,
+      "support": 60,
+      "lower_minus_upper": 32,
+      "degree_cap_impossible": true
+    },
+    {
+      "doubled": 9,
+      "support": 59,
+      "lower_minus_upper": -1034,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 10,
+      "support": 58,
+      "lower_minus_upper": -2100,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 11,
+      "support": 57,
+      "lower_minus_upper": -3166,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 12,
+      "support": 56,
+      "lower_minus_upper": -4232,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 13,
+      "support": 55,
+      "lower_minus_upper": -5298,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 14,
+      "support": 54,
+      "lower_minus_upper": -6364,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 15,
+      "support": 53,
+      "lower_minus_upper": -7430,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 16,
+      "support": 52,
+      "lower_minus_upper": -8496,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 17,
+      "support": 51,
+      "lower_minus_upper": -9562,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 18,
+      "support": 50,
+      "lower_minus_upper": -10628,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 19,
+      "support": 49,
+      "lower_minus_upper": -11694,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 20,
+      "support": 48,
+      "lower_minus_upper": -12760,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 21,
+      "support": 47,
+      "lower_minus_upper": -13826,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 22,
+      "support": 46,
+      "lower_minus_upper": -14892,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 23,
+      "support": 45,
+      "lower_minus_upper": -15958,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 24,
+      "support": 44,
+      "lower_minus_upper": -17024,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 25,
+      "support": 43,
+      "lower_minus_upper": -18090,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 26,
+      "support": 42,
+      "lower_minus_upper": -19156,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 27,
+      "support": 41,
+      "lower_minus_upper": -20222,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 28,
+      "support": 40,
+      "lower_minus_upper": -21288,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 29,
+      "support": 39,
+      "lower_minus_upper": -22354,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 30,
+      "support": 38,
+      "lower_minus_upper": -23420,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 31,
+      "support": 37,
+      "lower_minus_upper": -24486,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 32,
+      "support": 36,
+      "lower_minus_upper": -25552,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 33,
+      "support": 35,
+      "lower_minus_upper": -26618,
+      "degree_cap_impossible": false
+    },
+    {
+      "doubled": 34,
+      "support": 34,
+      "lower_minus_upper": -27684,
+      "degree_cap_impossible": false
+    }
+  ]
+}

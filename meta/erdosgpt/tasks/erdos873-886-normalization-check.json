@@ -1,0 +1,126 @@
+{
+  "full_solution": false,
+  "lemma": "A narrow divisor cluster can be scaled to a cluster just above the square root of a new modulus.",
+  "input": "Distinct divisors in [Y,Y+H], integers N,Y,H>0, with 8H<=Y.",
+  "formula": {
+    "T": "ceil(N/(Y*H))",
+    "q": "floor(T*Y^2/N)-1",
+    "M": "T*N*q"
+  },
+  "bounds": [
+    "Every T*d divides M.",
+    "sqrt(M)<T*Y.",
+    "M>=3*(T*Y)^2/4.",
+    "T*(Y+H)-sqrt(M)<4*(H/Y)*sqrt(M).",
+    "M<4*N^2."
+  ],
+  "exact_integer_checks": 10519,
+  "examples": [
+    {
+      "N": 72,
+      "divisors": [
+        8,
+        9
+      ],
+      "T": 9,
+      "q": 7,
+      "M": 4536,
+      "scaled_divisors": [
+        72,
+        81
+      ]
+    },
+    {
+      "N": 90,
+      "divisors": [
+        9,
+        10
+      ],
+      "T": 10,
+      "q": 8,
+      "M": 7200,
+      "scaled_divisors": [
+        90,
+        100
+      ]
+    },
+    {
+      "N": 110,
+      "divisors": [
+        10,
+        11
+      ],
+      "T": 11,
+      "q": 9,
+      "M": 10890,
+      "scaled_divisors": [
+        110,
+        121
+      ]
+    },
+    {
+      "N": 132,
+      "divisors": [
+        11,
+        12
+      ],
+      "T": 12,
+      "q": 10,
+      "M": 15840,
+      "scaled_divisors": [
+        132,
+        144
+      ]
+    },
+    {
+      "N": 144,
+      "divisors": [
+        8,
+        9
+      ],
+      "T": 18,
+      "q": 7,
+      "M": 18144,
+      "scaled_divisors": [
+        144,
+        162
+      ]
+    },
+    {
+      "N": 144,
+      "divisors": [
+        16,
+        18
+      ],
+      "T": 5,
+      "q": 7,
+      "M": 5040,
+      "scaled_divisors": [
+        80,
+        90
+      ]
+    }
+  ],
+  "limitations": "Finite tests check the algebraic normalization only. They do not prove either open conjecture, universal validity of the full equivalence, novelty, or external acceptance.",
+  "square_normalization": {
+    "clusters_checked": 4068,
+    "formula": "S=N*Y; M=S^2; D_i=N*d_i",
+    "all_assertions_passed": true
+  },
+  "replication_check": {
+    "N": "10034043124145040",
+    "cluster": [
+      100170072,
+      100180080,
+      100190090
+    ],
+    "J": 2501,
+    "X": "25095141853486745041",
+    "finite_F_by_k": {
+      "1": 7503,
+      "2": 7502,
+      "3": 7501
+    },
+    "all_assertions_passed": true
+  }
+}

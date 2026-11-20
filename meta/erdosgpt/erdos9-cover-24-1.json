@@ -1,0 +1,54 @@
+{
+  "period": 24,
+  "powers": 1,
+  "factorization": {
+    "3": 2,
+    "5": 1,
+    "7": 1,
+    "13": 1,
+    "17": 1,
+    "241": 1
+  },
+  "orders": {
+    "3": 2,
+    "5": 4,
+    "7": 3,
+    "13": 12,
+    "17": 8,
+    "241": 24
+  },
+  "pairs": 24,
+  "choices": 53,
+  "solver_status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "verified_cover": [
+    [
+      3,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      13,
+      8
+    ],
+    [
+      17,
+      8
+    ],
+    [
+      241,
+      128
+    ]
+  ],
+  "seconds": 0.013178586959838867,
+  "scope": "All prime divisors of 2^period-1 offered, one residue per prime. No conclusion outside this finite search; infeasibility is not independently certified.",
+  "residue": 1330207,
+  "modulus": 11184810
+}

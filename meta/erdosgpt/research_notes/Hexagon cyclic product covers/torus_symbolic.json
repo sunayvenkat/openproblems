@@ -1,0 +1,19 @@
+{
+  "proposed_cubic_verified": true,
+  "characteristic_two_quadratic_verified": true,
+  "quadratic_coefficients": [
+    "z1*z2",
+    "z0 + z1*(m2*(z2 + 1) + z1) + z2*(m1*(z2 + 1) + z0)",
+    "m0*(z2 + 1) + (m1*(z2 + 1) + z0)*(m2*(z2 + 1) + z1)"
+  ],
+  "scaled_trace_chart": {
+    "B1": "z0 + z2",
+    "B2": "z0*z2 + z1**2 + z2**2",
+    "C1": "z1 + z2",
+    "C2": "z1*(z0 + z2)",
+    "N0": "z0**3*z1 + z0*z1**3 + z0*z1**2*z2 + z0*z1*z2**2 + z1**4 + z1**3*z2 + z1**2*z2**2"
+  },
+  "berlekamp_cubic_invariant_verified": true,
+  "order_four_Frobenius_cubic_stage_verified": true,
+  "order_four_cubic": "yy**3*z0*z3**2 + yy**3*z1*z2*z3 + yy**2*z0*z2*z3 + yy**2*z1**2*z3 + yy**2*z1**2 + yy**2*z1*z2**2 + yy**2*z2*z3**2 + yy**2*z2*z3 + yy**2*z3**3 + yy**2*z3**2 + yy*z0*z1*z3 + yy*z1**2*z2 + yy*z1*z3**2 + yy*z1*z3 + yy*z2**2*z3 + yy*z2**2 + z0**2 + z0*z1*z2 + z1*z2*z3 + z1*z2 + z2**2*z3 + z2**2 + z3**2 + 1"
+}

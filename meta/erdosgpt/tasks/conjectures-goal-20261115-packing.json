@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active; no complete solution or counterexample found",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-tail.json",
+  "previous_goal_turn_classification": "progress: exact finite certificates were obtained and the already solved #354(i) was excluded; the universal goal remained incomplete",
+  "current_round_scope": "An attempted exact finite counterexample route for #617 was made concrete and excluded by an exact local feasibility check. No counterexample search was launched after the exclusion, and no new full theorem is claimed.",
+  "124": {
+    "assessment": "Reexamined whether the exact finite interval certificate must occur uniformly. No proof of its existence for arbitrary cutoff and arbitrary permitted base tuple was obtained. No further finite cutoff runs were made.",
+    "remaining_obstruction": "Bounded gaps, eventual surplus of coin sums, and gcd one do not by themselves supply the required consecutive seed. The already-known incomplete sequence 2^n+1 warns against that inference. The original positive-cutoff question remains open."
+  },
+  "617": {
+    "catalog": "https://conjectures.io/problems/erdos617-erdos-617",
+    "tracker": "https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617",
+    "status_checked": "The universal problem is open. Cases r=3,4 are refereed; r=5,...,11 have partial proof claims with their stated review limitations. A genuine exact counterexample at any r would settle the universal question negatively.",
+    "candidate": "For r=5, take an 11-vertex core formed by replacing the five vertices of C5 by cliques of sizes 4,1,4,1,1 and joining adjacent cliques completely. Add three disjoint K5 components. This graph F has 26 vertices, 59 edges, and independence number 5. Five edge-disjoint copies of F in K26 would give a counterexample after arbitrary coloring of leftover edges.",
+    "exact_exclusion": {
+      "result": "tasks/erdos617-core-packing-exclusion.json",
+      "reason": "The four vertices in the first size-four clique, its two neighboring singleton cliques, give six vertices on which F has 14 of the 15 possible edges. In a proposed five-color packing all four other colors need an edge on these six vertices, while only one unoccupied edge remains. Thus this packing is impossible.",
+      "parameter_version": "For any r>=3, the C5 clique blowup with cluster sizes (r-1,1,r-1,1,1) contains K_(r+1) minus an edge. Such a color subgraph cannot occur in a balanced r-coloring, since its r+1 vertices have only one edge available for the other r-1 colors.",
+      "self_check": "Constructed the graph with exact integer vertex labels, checked its 29 core edges and 59 total edges, checked every independent triple in the core is forbidden and that an independent pair exists, and checked all 15 pairs of the explicit six-vertex obstruction. The command exited0."
+    },
+    "source_comparison": {
+      "research_index": "https://erdosproblems.ai/wiki/research/erdos_617",
+      "local_bound_record": "https://erdosproblems.ai/wiki/research/erdos_617/independent/growing_local_independence_range",
+      "finding": "The existing hereditary density cap gives the same type of necessary exclusion: each r+1-set has at most binom(r,2)+1 edges in any one color. The general 2r+1-vertex local independence bound also excludes an independence-two core of this size. These are already recorded restrictions, not new claimed progress toward an all-r proof.",
+      "next_filter": "Any proposed color-graph packing must pass all local simultaneous-color density caps, as well as its independence bound. Checking only total edge count and global independence is insufficient."
+    }
+  },
+  "continuation": [
+    "No complete new solution was found. Do not count the concrete template's independence number as a counterexample; its copies cannot be edge-disjoint in the required coloring.",
+    "Avoid repeating regular balanced-color templates, near-full C5 clique blowups, or independence-two exceptional cores. Their local obstructions are already explicit.",
+    "The unresolved #124 uniform certificate step and #1192 finite cyclic construction remain as in the previous records."
+  ],
+  "processes": "All launched commands are terminal with exit_code0. There is no live search or process handle.",
+  "external_messages_or_submissions": false,
+  "lean_build_or_independent_review": false
+}

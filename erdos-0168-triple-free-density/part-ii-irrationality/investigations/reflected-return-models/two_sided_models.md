@@ -10,7 +10,7 @@ The two axis states differ by explicit three-periodic block shifts. They are not
 
 ### Cited Findings
 
-- The model uses positive-index one-sided floors, opposite reciprocal convention, initial states A0=B0=1, and the four separate low-column rules. The admissible interval is 3/5<p/q<2/3. — [Audited definitions](../global-boundary-proof/independent_audit.md), [scalar construction](../../early-attacks/augmentation-and-return-attacks/returns.md).
+- The model uses positive-index one-sided floors, opposite reciprocal convention, initial states A0=B0=1, and the four separate low-column rules. The admissible interval is 3/5<p/q<2/3. — [Audited definitions](../global-boundary-proof/independent_audit.md), [scalar construction](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md).
 - The two centers are K_L=(1−omega)/3 and K_R=(2+omega)/3. Their assignment to sigma depends on p+q modulo three. — [Exact center calculation](../infinite-return-construction/skew_denominator.md).
 - A new narrowly targeted certificate checks both floor sides, their axis differences and all indicated correction differences for p/q=5/8. It independently reconstructs the saved correct-side rational values for both 5/8 and 53/84 and verifies the full numerator's binomial divisibility. — [Exact certificate](two_sided_models_check.py).
 
@@ -204,7 +204,7 @@ The naive mean and difference do not provide a denominator reduction of the requ
 ### Cited Findings
 
 - The correct side matches a<q+q',b<p+p'. Its full denominator is D=27(2^(3q)−1)(3^(3p)−1), and its cleared error is at most486(1+o(1))*2^(5q−q'). — [Rectangular bound and integer discreteness](../infinite-return-construction/skew_denominator.md).
-- Exact full-model reductions, including all low-column rules and the origin exception, give the following nominal/reduced ratios. The main side is plus for5/8 and minus for53/84. — [New two-side certificate](two_sided_models_check.py), independently matched to [saved correct-side values](../../early-attacks/augmentation-and-return-attacks/returns_check.json).
+- Exact full-model reductions, including all low-column rules and the origin exception, give the following nominal/reduced ratios. The main side is plus for5/8 and minus for53/84. — [New two-side certificate](two_sided_models_check.py), independently matched to [saved correct-side values](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns_check.json).
 
 | p/q | D/den(Z+) | D/den(Z−) | D/den((Z++Z−)/2) | D/den(Z+−Z−) |
 |---|---:|---:|---:|---:|

@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-private-neighbours.json",
+  "this_goal_turn_classification": "Progress: exact witnesses and independent checks exclude all circulant graphs at orders23,28,36,41. This is not an unrestricted151 theorem or a full catalog solution.",
+  "erdos151": {
+    "catalog": "https://conjectures.io/problems/erdos151-erdos-151",
+    "tracker": "https://erdosproblems.ai/problems/151",
+    "fresh_tracker_observation": "Open; no claim settles the problem. The tracker also records an unverified partial claim for all graphs through39 vertices. Direct catalog target refresh failed access; the saved catalog still contains151.",
+    "target": "beta(G)=n-tau(G)>=H(n), with tau meeting all nontrivial maximal cliques.",
+    "new_exact_family_exclusion": "Every undirected circulant graph of order23,28,36 or41 satisfies151. Higher degrees are excluded by beta>=Delta; lower degrees all have explicit clique-free sets matching independently checked triangle-free H(n) upper-bound examples.",
+    "orders_and_witness_sizes": [[23,7],[28,8],[36,9],[41,10]],
+    "raw_connection_sets": 11232,
+    "multiplier_classes": 1316,
+    "witness_subsets_independently_inspected": 8640512,
+    "all_checks_passed": true,
+    "searches": ["tasks/erdos151-circulant36.py", "tasks/erdos151-circulant-jumps.py"],
+    "records": ["tasks/erdos151-circulant36.json", "tasks/erdos151-circulant-jumps.json"],
+    "independent_verifiers": ["tasks/verify-erdos151-circulant36.py", "tasks/verify-erdos151-circulant-jumps.py"],
+    "verification_records": ["tasks/erdos151-circulant36-verification.json", "tasks/erdos151-circulant-jumps-verification.json"],
+    "H_upper_bound_examples": "Triangle-free circulants23 and28 have independence7 and8; an induced36-subgraph of the earlier circulant38 has independence9; a three-vertex path gadget on that38-seed gives41 vertices with independence10. A separate Bron--Kerbosch implementation verifies all upper bounds, agreeing with earlier NetworkX counts.",
+    "notes": "research_notes/Hexagon finite witness routes/srgs_other.md",
+    "not_new_this_turn": "The edge-Ramsey, five-colouring and degree filters were already proved in older workspace notes. They were rediscovered during screening but not counted as new. The proper source for the degree6 discussion is Bikov1604.03716: its maximum-degree census bounds only cover small orders; no universal degree6 exclusion follows.",
+    "remaining": "Noncirculant graphs and every other order. No actual graph with beta<H(n) was found."
+  },
+  "other_screening": {
+    "949": "Tracker freshly read: full arbitrary sum-free-real-set case remains open; measurable, Baire, small-cardinality and Sidon cases are already known. A red-clique transform works if B+B is contained in S including diagonal, but the general Ramsey theorem only supplies a countable red clique, not continuum size. No full proof or counterexample.",
+    "295": "Tracker wiki freshly read: unrestricted excess divergence remains open; bounded-denominator and exponential-tail consequences are already reported as partial claims. Near-harmonic and prime-divisibility reasoning still permits a bounded number of huge denominators. A proposed logarithmic approximation route does not control its Euler--Maclaurin correction at the necessary height and accuracy. No theorem claimed.",
+    "951": "Fresh tracker/wiki reading distinguishes finite-x counterexamples already known from the eventual inequality, still open. No asymptotic construction was obtained.",
+    "168": "Older workspace already contains extensive boundary/phase/arithmetic investigations and an explicit retraction of a false full-proof synthesis. The problem was not restarted, and no old conditional result was counted as new.",
+    "accepted_targets_excluded": "Conjectures pages for graceful degree4-degree3 trees, graceful three-degree3 trees, and degree<=4 polynomial minimal graphs show approved formal results8October2026. They are not fresh unsolved targets.",
+    "additional_screening": "1101,779,770,1072,1073,893,517,1056,885,65 and various catalog families were screened without obtaining a complete route. Existing finite results and known proofs were not claimed as breakthroughs."
+  },
+  "independent_expert_review_or_formal_build": false,
+  "originality_claim": false,
+  "external_messages_or_submissions": false,
+  "live_processes_or_agents": false,
+  "remaining_objective": "A complete verified solution or counterexample to a genuinely unsolved catalog target. The user goal remains unfulfilled."
+}

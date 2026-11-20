@@ -1,8 +1,8 @@
 # Integration review of the cheap-clearer investigation
 
-Reviewed 2026-11-09. Source: [notes.md](<notes.md>) and its eight scripts. The [manifest](<SOURCE_MANIFEST.json>) identifies all nine new source files, preserved unchanged. The 28 files in the previous integration manifest are also unchanged.
+Reviewed 2026-11-09. Source: [notes.md](notes.md) and its eight scripts. The [manifest](SOURCE_MANIFEST.json) identifies all nine new source files, preserved unchanged. The 28 files in the previous integration manifest are also unchanged.
 
-Part (ii) remains unproved. The useful new theorem is a conditional modular obstruction to rationality. The negative searches do not establish a universal denominator-cost lower bound. The complete mathematical roadmap is [ERDOS168_PROGRESS.md](<../../PROGRESS.md>); remaining proof tasks with finish conditions are in [tasks/todo.md](<../../todo.md>).
+Part (ii) remains unproved. The useful new theorem is a conditional modular obstruction to rationality. The negative searches do not establish a universal denominator-cost lower bound. The complete mathematical roadmap is [ERDOS168_PROGRESS.md](../../PROGRESS.md); remaining proof tasks with finish conditions are in [tasks/todo.md](../../todo.md).
 
 ## Conditional divisibility route: accepted within the working framework
 

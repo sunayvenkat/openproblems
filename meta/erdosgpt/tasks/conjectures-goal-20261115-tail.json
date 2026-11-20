@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active; no complete solution or counterexample found",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-pruning.json",
+  "previous_goal_turn_classification": "progress: a pruning obstruction was proved and checked; the full goal remained unachieved",
+  "current_round_classification": "progress: authoritative status checks exclude an already solved candidate, and exact finite certificates settle two more individual cutoff instances of #124. These partial instances do not fulfill the user's full-solution requirement.",
+  "status_audit": {
+    "354_part_i": {
+      "catalog": "https://conjectures.io/problems/erdos354-erdos-354-parts-i",
+      "tracker": "https://erdosproblems.ai/wiki/problems/additive_bases/E0354",
+      "finding": "Already solved. The catalog says approved 15 September 2026, Lean passed, review approved, reward paid; the tracker records the full base-2 question answered yes on its rebuild and kernel replay of the accepted proof.",
+      "next_action": "Exclude this target. Its statement may be useful background, but reproducing it cannot fulfill the goal of a new full solution."
+    },
+    "124_nonzero_cutoff": {
+      "catalog": "https://conjectures.io/problems/erdos124-erdos124-ne-zero",
+      "tracker": "https://erdosproblems.ai/wiki/problems/diophantine_problems/E0124",
+      "finding": "Still open in the corrected reciprocal-sum formulation. The zero-cutoff proof and the recorded k=1 cases do not imply every positive cutoff. Fan's mixed-power theorem imposes extra partition hypotheses.",
+      "source_examined": "https://arxiv.org/html/2607.14071v5",
+      "transfer_limit": "Fan's general local-growth criterion and the accepted base-2 two-ray proof were examined; no argument covering every tuple and cutoff was obtained. Do not silently drop the extra partition or local-growth hypotheses."
+    },
+    "65_part_ii": {
+      "catalog": "https://conjectures.io/problems/erdos65-erdos-65-parts-ii",
+      "tracker": "https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0065",
+      "finding": "The target fixes both order and edge count. The known average-degree counterexample is not a counterexample to this target. Earlier local structured-core searches were read, not repeated."
+    },
+    "151": {
+      "tracker": "https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0151",
+      "finding": "Still open; a pending claim covers n<=39. The prior local five-color/spanner filters and degree bound were reread. No new unfiltered graph walk was launched.",
+      "remaining_finite_route": "A genuine graph G with beta(G)=n-tau(G)<H(n) would suffice. The existing 67-vertex weighted-core route remains unconstructed; do not mistake the triangle-free seeds or their five-colorable expansions for candidates."
+    }
+  },
+  "exact_124_instances": {
+    "scope": "The single tuple D={3,4,5}, with powers d^j for j>=k and every labelled coin usable at most once. No novelty or independent-review claim is made.",
+    "certificates": [
+      {
+        "cutoff": 1,
+        "exact_threshold": 80,
+        "prefix_sum": 3236,
+        "next_coin": 2187,
+        "source": "tasks/erdos124-tail-certificates.json",
+        "note": "This cutoff is already among the published cases."
+      },
+      {
+        "cutoff": 2,
+        "exact_threshold": 77614,
+        "prefix_sum": 4277851,
+        "next_coin": 1953125,
+        "source": "tasks/erdos124-tail-certificates.json"
+      },
+      {
+        "cutoff": 3,
+        "exact_threshold": 4330732,
+        "prefix_sum": 215083657,
+        "next_coin": 129140163,
+        "source": "tasks/erdos124-cutoff3-certificate.json"
+      }
+    ],
+    "finite_to_infinite_certificate_lemma": {
+      "setting": "For fixed bases D and cutoff k, let sigma=sum_d 1/(d-1)>1 and C=sum_d d^k/(d-1). Let a finite initial multiset of the sorted powers have total sum S, with next coin x0. Suppose its subset sums contain every integer in [T,S-T], this interval is nonempty, and (sigma-1)*x0-C>=2T-1.",
+      "conclusion": "All integers n>=T are sums of distinct labelled tail powers. If x0>=T and T-1 was not representable by the prefix, T is the exact completeness threshold.",
+      "proof": [
+        "For any future coin value x, let d^m be the first power of base d at least x, with m>=k. Coins of that base strictly below x have sum (d^m-d^k)/(d-1)>=(x-d^k)/(d-1). Summing gives S_previous>=sigma*x-C. Earlier equal-valued coins, if any, only increase S_previous.",
+        "Since x>=x0, S_previous-x>=(sigma-1)*x-C>=2T-1. The previously covered interval [T,S_previous-T] and its translate by x therefore overlap or are adjacent, and their union covers [T,S_previous+x-T].",
+        "Induct over all remaining coins. The interval's right endpoint tends to infinity, so all n>=T are represented.",
+        "When x0>=T, every remaining coin is greater than T-1 and cannot create a new representation of T-1. If it was missing in the prefix, it remains missing, proving exactness."
+      ],
+      "threshold_detection": "The finite subset-sum set is symmetric under n -> S-n. The last missing value at or below floor(S/2), plus one, is T; consequently [T,S-T] is covered. Each saved certificate checks this interval directly with integer bit operations.",
+      "specialization": "For D={3,4,5}, sigma=13/12 and C=(6*3^k+4*4^k+3*5^k)/12. The saved prefixes satisfy the stated inequality using exact rational arithmetic."
+    },
+    "script": "tasks/erdos124-tail-certificates.py",
+    "verification": "The subset-sum routine was compared with independent direct subset enumeration on three small multisets, including a repeated coin. Every saved certificate recomputes its prefix, checks the entire central interval, checks T-1 missing, and checks the exact propagation inequality. Both commands exited0.",
+    "uncertified_cases": "The initial finite run for k=4,5,6 up to coin size 2^25 found no certificate. This is not an incompleteness result. The initial k=3 run was likewise inconclusive; extending the same calculation yielded its saved certificate.",
+    "missing_full_step": "No uniform argument proving such a certificate exists for every cutoff and every permitted D. The sigma=1 boundary is also outside this particular propagation inequality. Individual cutoff certificates do not resolve the listed problem."
+  },
+  "continuation": [
+    "Keep #354(i) on the solved exclusion list even though the old catalog snapshot has no status field value for it.",
+    "For #124, the exact propagation lemma is available, but new work must prove a universal construction or provide a genuine counterexample; extending a few more finite cutoff calculations alone is not completion.",
+    "The earlier #1192 finite cyclic construction remains missing; its finite-to-infinite equivalence and fixed-prime pruning obstruction remain in the previous records.",
+    "No candidate examined this round has a complete new solution."
+  ],
+  "processes": "Every process launched this round is terminal with exit_code0; no running handle remains.",
+  "external_messages_or_submissions": false,
+  "lean_build_or_independent_review": false
+}

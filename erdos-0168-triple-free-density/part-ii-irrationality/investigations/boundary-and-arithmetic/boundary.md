@@ -10,8 +10,8 @@ An inclusion-minimal positive-deficiency set avoiding the vertical axis has defi
 
 ### Cited Findings
 
-- The matching objective is `d(U)=|U|-nu(B(U))`, where U is contained in one color `j=a-b mod3`. Its north-parent baseline matches every label with b>=1. [Established matching reduction](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>)
-- A maximum-deficiency set can be normalized into disjoint simply connected positive components, each meeting b=0. [Proved hole normalization](<../../early-attacks/open-proof-gap-attacks/hole_filling.md>)
+- The matching objective is `d(U)=|U|-nu(B(U))`, where U is contained in one color `j=a-b mod3`. Its north-parent baseline matches every label with b>=1. [Established matching reduction](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md)
+- A maximum-deficiency set can be normalized into disjoint simply connected positive components, each meeting b=0. [Proved hole normalization](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md)
 
 ### Inferences
 
@@ -64,8 +64,8 @@ For U avoiding the vertical axis, the north-parent baseline is maximum if and on
 
 ### Cited Findings
 
-- The bipartition has left color j+1 and right color j+2. The N baseline and its residual arcs are established in [the earlier matching analysis](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>).
-- The finite examples at t=18 and t=486 rule out, respectively, requiring one matching edge per label and rounding the unrestricted fractional optimum. Their exact certificates remain valid and are not used as replacements for the argument below. [Counterexamples and exact verifier](<../../early-attacks/open-proof-gap-attacks/cover.md>)
+- The bipartition has left color j+1 and right color j+2. The N baseline and its residual arcs are established in [the earlier matching analysis](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
+- The finite examples at t=18 and t=486 rule out, respectively, requiring one matching edge per label and rounding the unrestricted fractional optimum. Their exact certificates remain valid and are not used as replacements for the argument below. [Counterexamples and exact verifier](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/cover.md)
 
 ### Inferences
 
@@ -163,8 +163,8 @@ The hole-filling argument extends to truncated boundary regions with an explicit
 
 ### Cited Findings
 
-- The full-region proof establishes `I+B/2=2m+1-h` and the abstract perfect matching of complementary boundary edges. [Global hole-filling proof](<../../early-attacks/open-proof-gap-attacks/hole_filling.md>)
-- Three narrowly targeted MILP checks sought an improvement over a winning color while retaining at least one vertex of its known patch and fixing the vertical-axis vertices of that color in the cover. At t=1536,3072,24576, the solver reported infeasibility. These are numerical reports, not exact infeasibility certificates. [Targeted checker](<test_alternative_patch.py>), [Results](<alternative_patch_results.json>)
+- The full-region proof establishes `I+B/2=2m+1-h` and the abstract perfect matching of complementary boundary edges. [Global hole-filling proof](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md)
+- Three narrowly targeted MILP checks sought an improvement over a winning color while retaining at least one vertex of its known patch and fixing the vertical-axis vertices of that color in the cover. At t=1536,3072,24576, the solver reported infeasibility. These are numerical reports, not exact infeasibility certificates. [Targeted checker](test_alternative_patch.py), [Results](alternative_patch_results.json)
 
 ### Inferences
 

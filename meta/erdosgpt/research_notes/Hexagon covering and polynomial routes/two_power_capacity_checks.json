@@ -1,0 +1,225 @@
+{
+  "full_solution": false,
+  "verified": true,
+  "method": "Uniform-pair plus uniform-diagonal capacity; no solver/search rerun.",
+  "small_prime_residue_self_checks": 158,
+  "prime_factorization_product_verified": true,
+  "palette": [
+    {
+      "prime": 3,
+      "prime_by_trial_division": true,
+      "order": 2,
+      "loop_coset_pair_count": 1,
+      "largest_off_H_pair_count": 2,
+      "weighted_capacity": "3/4"
+    },
+    {
+      "prime": 5,
+      "prime_by_trial_division": true,
+      "order": 4,
+      "loop_coset_pair_count": 3,
+      "largest_off_H_pair_count": 4,
+      "weighted_capacity": "7/16"
+    },
+    {
+      "prime": 17,
+      "prime_by_trial_division": true,
+      "order": 8,
+      "loop_coset_pair_count": 3,
+      "largest_off_H_pair_count": 8,
+      "weighted_capacity": "11/64"
+    },
+    {
+      "prime": 257,
+      "prime_by_trial_division": true,
+      "order": 16,
+      "loop_coset_pair_count": 3,
+      "largest_off_H_pair_count": 16,
+      "weighted_capacity": "19/256"
+    },
+    {
+      "prime": 641,
+      "prime_by_trial_division": true,
+      "order": 64,
+      "loop_coset_pair_count": 9,
+      "largest_off_H_pair_count": 64,
+      "weighted_capacity": "73/4096"
+    },
+    {
+      "prime": 65537,
+      "prime_by_trial_division": true,
+      "order": 32,
+      "loop_coset_pair_count": 3,
+      "largest_off_H_pair_count": 32,
+      "weighted_capacity": "35/1024"
+    },
+    {
+      "prime": 274177,
+      "prime_by_trial_division": true,
+      "order": 128,
+      "loop_coset_pair_count": 3,
+      "largest_off_H_pair_count": 128,
+      "weighted_capacity": "131/16384"
+    },
+    {
+      "prime": 6700417,
+      "prime_by_trial_division": true,
+      "order": 64,
+      "loop_coset_pair_count": 3,
+      "largest_off_H_pair_count": 64,
+      "weighted_capacity": "67/4096"
+    },
+    {
+      "prime": 67280421310721,
+      "prime_by_trial_division": true,
+      "order": 128,
+      "loop_coset_pair_count": 3,
+      "largest_off_H_pair_count": 128,
+      "weighted_capacity": "131/16384"
+    }
+  ],
+  "diagonal_capacity_sum": "65/64",
+  "weighted_capacity_sum": "12435/8192",
+  "required_for_full_cover": "at least 2",
+  "strict_deficit": "3949/8192",
+  "rational_weight_refinements": {
+    "all_prime_orders_dividing_128": {
+      "prime_count": 9,
+      "diagonal_weight": "1/3",
+      "uniform_pair_weight": "2/3",
+      "exact_minimum_capacity": "23/32",
+      "rigorous_palette_exclusion": true,
+      "breakpoint_count": 10,
+      "all_breakpoints": [
+        {
+          "weight": "0",
+          "capacity": "65/64"
+        },
+        {
+          "weight": "1/5",
+          "capacity": "13/16"
+        },
+        {
+          "weight": "1/3",
+          "capacity": "23/32"
+        },
+        {
+          "weight": "5/13",
+          "capacity": "75/104"
+        },
+        {
+          "weight": "13/29",
+          "capacity": "171/232"
+        },
+        {
+          "weight": "55/119",
+          "capacity": "1413/1904"
+        },
+        {
+          "weight": "29/61",
+          "capacity": "5835/7808"
+        },
+        {
+          "weight": "61/125",
+          "capacity": "753/1000"
+        },
+        {
+          "weight": "125/253",
+          "capacity": "765/1012"
+        },
+        {
+          "weight": "1",
+          "capacity": "65/64"
+        }
+      ]
+    },
+    "all_odd_primes_at_most_61": {
+      "prime_count": 17,
+      "diagonal_weight": "1/3",
+      "uniform_pair_weight": "2/3",
+      "exact_minimum_capacity": "3820731834542369/2708108779050675",
+      "rigorous_palette_exclusion": false,
+      "breakpoint_count": 19,
+      "all_breakpoints": [
+        {
+          "weight": "0",
+          "capacity": "524934167969/304055551800"
+        },
+        {
+          "weight": "1/61",
+          "capacity": "524934167969/309123144330"
+        },
+        {
+          "weight": "1/59",
+          "capacity": "1049874160757/618595777800"
+        },
+        {
+          "weight": "1/53",
+          "capacity": "15223770134609/8987180444550"
+        },
+        {
+          "weight": "1/37",
+          "capacity": "593883221050291/353439241004850"
+        },
+        {
+          "weight": "1/29",
+          "capacity": "891156095272844/534252752329725"
+        },
+        {
+          "weight": "1/24",
+          "capacity": "12482724652795291/7535607037358400"
+        },
+        {
+          "weight": "1/19",
+          "capacity": "12496688999541641/7622824711401900"
+        },
+        {
+          "weight": "1/13",
+          "capacity": "12539951477630471/7823425361701950"
+        },
+        {
+          "weight": "1/12",
+          "capacity": "25112618881959397/15756269259931200"
+        },
+        {
+          "weight": "1/11",
+          "capacity": "25163814561618703/15887571503763960"
+        },
+        {
+          "weight": "1/6",
+          "capacity": "5174279901217421/3466379237184864"
+        },
+        {
+          "weight": "1/5",
+          "capacity": "13184812223268671/9027029263502250"
+        },
+        {
+          "weight": "1/4",
+          "capacity": "6875225080684453/4814415607201200"
+        },
+        {
+          "weight": "1/3",
+          "capacity": "3820731834542369/2708108779050675"
+        },
+        {
+          "weight": "11/31",
+          "capacity": "7961605538239846/5596758143371395"
+        },
+        {
+          "weight": "5/13",
+          "capacity": "67642871086942091/46940552170211700"
+        },
+        {
+          "weight": "11/25",
+          "capacity": "21910720918062061/14738006960820000"
+        },
+        {
+          "weight": "1",
+          "capacity": "161815963/80120040"
+        }
+      ]
+    }
+  },
+  "scope": "No residue assignment using primes with ord_q(2) dividing 128 is a full pair cover. Other palettes and Erdos9 remain unresolved.",
+  "elapsed_seconds": 0.09902839997084811
+}

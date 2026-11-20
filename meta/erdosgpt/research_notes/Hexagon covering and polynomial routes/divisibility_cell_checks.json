@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "r": 3,
+      "J": 8,
+      "modulus": 2,
+      "cells": 14,
+      "hyperedges": 1217,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "cardinality": 4,
+      "density": "4/16",
+      "target": "1/4",
+      "strict_improvement": false,
+      "verified_selected_cells": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "known_top_count": 4,
+      "solver_upper_bound": 4.0,
+      "elapsed_seconds": 0.036695699964184314
+    },
+    {
+      "r": 3,
+      "J": 12,
+      "modulus": 3,
+      "cells": 33,
+      "hyperedges": 32672,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "cardinality": 9,
+      "density": "9/36",
+      "target": "1/4",
+      "strict_improvement": false,
+      "verified_selected_cells": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "known_top_count": 9,
+      "solver_upper_bound": 9.0,
+      "elapsed_seconds": 1.0096533000469208
+    },
+    {
+      "r": 4,
+      "J": 10,
+      "modulus": 2,
+      "cells": 18,
+      "hyperedges": 10765,
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "cardinality": 4,
+      "density": "4/20",
+      "target": "1/5",
+      "strict_improvement": false,
+      "verified_selected_cells": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "known_top_count": 4,
+      "solver_upper_bound": 4.0,
+      "elapsed_seconds": 0.4517494000028819
+    }
+  ],
+  "exact_profile_verification": true
+}

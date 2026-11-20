@@ -1,0 +1,6 @@
+Base parity 0, primes through 997: 4096 survivors.
+Through p=4663: 8 balancing bases, 0 other bases.
+Balancing bases: [6, 204, 6930, 235416, 7997214, 271669860, 9228778026, 313506783024].
+Base parity 1, primes through 997: 22183 survivors.
+Through p=8297: 7 balancing bases, 0 other bases.
+Balancing bases: [35, 1189, 40391, 1372105, 46611179, 1583407981, 53789260175].

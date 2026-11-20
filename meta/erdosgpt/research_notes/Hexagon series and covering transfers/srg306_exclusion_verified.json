@@ -1,0 +1,44 @@
+{
+  "source_graph_sha256": "68139471b37b8747c0387b6564949da70243b689eaff7b0c40394fe0621666f4",
+  "cross_edges": 7500,
+  "cross_triangles": 10000,
+  "cross_K4_free_checked": true,
+  "both_colors_triangle_free_checked": true,
+  "structural_conditions_checked": true,
+  "direct_independent_spanner_checks": [
+    {
+      "name": "full source",
+      "vertices": 306,
+      "edges": 8415,
+      "red_edges": 3795,
+      "maximal_clique_size_counts": {
+        "3": 10000,
+        "6": 61
+      }
+    },
+    {
+      "name": "61 main vertices and all6 special vertices",
+      "vertices": 67,
+      "edges": 506,
+      "red_edges": 314,
+      "maximal_clique_size_counts": {
+        "2": 291,
+        "6": 13,
+        "3": 10
+      }
+    },
+    {
+      "name": "independent twin expansion of a23-vertex induced example",
+      "vertices": 24,
+      "edges": 80,
+      "red_edges": 46,
+      "maximal_clique_size_counts": {
+        "2": 42,
+        "6": 3,
+        "3": 1
+      }
+    }
+  ],
+  "conclusion": "All induced subgraphs and independent-twin blow-ups of this exact SRG306 admit a triangle-free clique-hitting spanner.",
+  "scope": "A complete source-family exclusion, not a resolution of Erdos151."
+}

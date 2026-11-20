@@ -1,0 +1,231 @@
+{
+  "full_solution": false,
+  "scope": "Actual threefold sums of the union of the three root-of-unity curves; FFT integer rounding verified and first missing targets checked directly. Finite profiles only.",
+  "results": [
+    {
+      "prime": 7,
+      "omega": 2,
+      "holes": 0,
+      "nonzero_first_coordinate_holes": 0,
+      "missing_targets": [],
+      "energy_over_p_cubed": 478.865889212828
+    },
+    {
+      "prime": 13,
+      "omega": 3,
+      "holes": 0,
+      "nonzero_first_coordinate_holes": 0,
+      "missing_targets": [],
+      "energy_over_p_cubed": 671.4324078288575
+    },
+    {
+      "prime": 19,
+      "omega": 7,
+      "holes": 66,
+      "nonzero_first_coordinate_holes": 54,
+      "missing_targets": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "energy_over_p_cubed": 701.819069835253
+    },
+    {
+      "prime": 31,
+      "omega": 5,
+      "holes": 90,
+      "nonzero_first_coordinate_holes": 90,
+      "missing_targets": [
+        [
+          1,
+          2,
+          29
+        ],
+        [
+          1,
+          10,
+          12
+        ]
+      ],
+      "energy_over_p_cubed": 766.8020878788896
+    },
+    {
+      "prime": 37,
+      "omega": 10,
+      "holes": 552,
+      "nonzero_first_coordinate_holes": 540,
+      "missing_targets": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ],
+      "energy_over_p_cubed": 852.8829684322745
+    },
+    {
+      "prime": 43,
+      "omega": 6,
+      "holes": 1407,
+      "nonzero_first_coordinate_holes": 1386,
+      "missing_targets": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ],
+      "energy_over_p_cubed": 836.826254292075
+    },
+    {
+      "prime": 61,
+      "omega": 13,
+      "holes": 1800,
+      "nonzero_first_coordinate_holes": 1800,
+      "missing_targets": [
+        [
+          1,
+          4,
+          11
+        ],
+        [
+          1,
+          4,
+          22
+        ]
+      ],
+      "energy_over_p_cubed": 825.3048537102225
+    },
+    {
+      "prime": 67,
+      "omega": 29,
+      "holes": 2574,
+      "nonzero_first_coordinate_holes": 2574,
+      "missing_targets": [
+        [
+          1,
+          1,
+          9
+        ],
+        [
+          1,
+          8,
+          13
+        ]
+      ],
+      "energy_over_p_cubed": 821.3112949398696
+    },
+    {
+      "prime": 73,
+      "omega": 8,
+      "holes": 4368,
+      "nonzero_first_coordinate_holes": 4320,
+      "missing_targets": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "energy_over_p_cubed": 847.4947701514329
+    },
+    {
+      "prime": 97,
+      "omega": 35,
+      "holes": 7776,
+      "nonzero_first_coordinate_holes": 7488,
+      "missing_targets": [
+        [
+          0,
+          5,
+          5
+        ],
+        [
+          0,
+          5,
+          14
+        ]
+      ],
+      "energy_over_p_cubed": 844.7425277180326
+    },
+    {
+      "prime": 103,
+      "omega": 46,
+      "holes": 11934,
+      "nonzero_first_coordinate_holes": 11628,
+      "missing_targets": [
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          1,
+          27
+        ]
+      ],
+      "energy_over_p_cubed": 860.9048417399771
+    },
+    {
+      "prime": 109,
+      "omega": 45,
+      "holes": 13680,
+      "nonzero_first_coordinate_holes": 13608,
+      "missing_targets": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "energy_over_p_cubed": 851.7056228084467
+    },
+    {
+      "prime": 127,
+      "omega": 19,
+      "holes": 23856,
+      "nonzero_first_coordinate_holes": 23436,
+      "missing_targets": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "energy_over_p_cubed": 866.8942072844776
+    }
+  ]
+}

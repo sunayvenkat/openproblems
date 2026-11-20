@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "order": 23,
+      "connection_sets": 232,
+      "classes": 22,
+      "witness_size": 7,
+      "subsets_inspected": 29696
+    },
+    {
+      "order": 28,
+      "connection_sets": 756,
+      "classes": 162,
+      "witness_size": 8,
+      "subsets_inspected": 193536
+    },
+    {
+      "order": 41,
+      "connection_sets": 6196,
+      "classes": 314,
+      "witness_size": 10,
+      "subsets_inspected": 6344704
+    }
+  ],
+  "triangle_free_upper_bound_examples": [
+    {
+      "order": 23,
+      "alpha": 7,
+      "maximal_independent_sets": 161
+    },
+    {
+      "order": 28,
+      "alpha": 8,
+      "maximal_independent_sets": 392
+    },
+    {
+      "order": 38,
+      "alpha": 9,
+      "maximal_independent_sets": 4294
+    },
+    {
+      "order": 36,
+      "alpha": 9,
+      "maximal_independent_sets": 2630
+    },
+    {
+      "order": 41,
+      "alpha": 10,
+      "maximal_independent_sets": 6228
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Four finite circulant families excluded; full151 remains open."
+}

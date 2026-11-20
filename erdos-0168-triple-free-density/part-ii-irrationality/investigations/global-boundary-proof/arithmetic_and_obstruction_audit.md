@@ -12,8 +12,8 @@ Yes. The absolute-convergence argument, finite-quotient recurrence lemma, separa
 
 ### Cited Findings
 
-- The definitions and proofs audited are Section 2, items 1–5 of [lcm.md](<../../early-attacks/augmentation-and-return-attacks/lcm.md>), including its equations (1)–(7).
-- The return-scale application in that note invokes [coefficient_extension.md](<../../early-attacks/augmentation-and-return-attacks/coefficient_extension.md>), audited separately below.
+- The definitions and proofs audited are Section 2, items 1–5 of [lcm.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/lcm.md), including its equations (1)–(7).
+- The return-scale application in that note invokes [coefficient_extension.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/coefficient_extension.md), audited separately below.
 
 ### Inferences
 
@@ -96,7 +96,7 @@ Yes, under \(B\ge1\) and the stated fixed-data hypotheses. The actual cited one-
 ### Cited Findings
 
 - I fetched the primary statement of [Luca–Ouaknine–Worrell, *Transcendence of Hecke–Mahler Series*, Theorem 1 and its preceding height definition](https://arxiv.org/html/2412.07908v2#S2.Thmtheorem1) on 7 November 2026. Its dimension, S-integer, distinguished-coordinate, projective-height, and finite-union-of-subspaces hypotheses match the application.
-- The derived statements audited are (P), (M), the integer-coefficient corollary (3), and the external-height formulation in [coefficient_extension.md](<../../early-attacks/augmentation-and-return-attacks/coefficient_extension.md>). These extensions are deductions in the note, not assertions that the primary source states those exact corollaries.
+- The derived statements audited are (P), (M), the integer-coefficient corollary (3), and the external-height formulation in [coefficient_extension.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/coefficient_extension.md). These extensions are deductions in the note, not assertions that the primary source states those exact corollaries.
 
 ### Inferences
 
@@ -193,8 +193,8 @@ Connectivity, both axis contacts, and an outer contact do not prohibit three col
 
 ### Cited Findings
 
-- The original single-board search is preserved in [phase_spanning_check.py](<../../early-attacks/augmentation-and-return-attacks/phase_spanning_check.py>) and [its numerical search record](<../../early-attacks/augmentation-and-return-attacks/phase_spanning_check.json>). Its optimization status is not needed as a mathematical certificate.
-- The stronger exact witness, with 27 added and 1 optionally removed, is verified by the dependency-free [verify_phase_witness.py](<../../early-attacks/augmentation-and-return-attacks/verify_phase_witness.py>), with explicit data in [verify_phase_witness.json](<../../early-attacks/augmentation-and-return-attacks/verify_phase_witness.json>).
+- The original single-board search is preserved in [phase_spanning_check.py](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/phase_spanning_check.py) and [its numerical search record](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/phase_spanning_check.json). Its optimization status is not needed as a mathematical certificate.
+- The stronger exact witness, with 27 added and 1 optionally removed, is verified by the dependency-free [verify_phase_witness.py](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/verify_phase_witness.py), with explicit data in [verify_phase_witness.json](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/verify_phase_witness.json).
 - In this audit I loaded that verifier with a non-main module name, called its certificate function on both stored cases, and compared the results exactly with the saved JSON. Every assertion passed. This did not rerun the MILP or write to the earlier folder.
 
 ### Inferences

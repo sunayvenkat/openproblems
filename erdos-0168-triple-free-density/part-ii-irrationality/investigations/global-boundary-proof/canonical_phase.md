@@ -17,8 +17,8 @@ The strict owner-neighborhood inequality and essential-cover property extend fro
 
 ### Cited Findings
 
-- The coloring, graph \(B(U)\), and equality between the finite cover problem and maximum deficiency are established in [168_grid.md](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>).
-- The earlier essential-cover and deletion inequalities were formulated for critical deficiency-one sets in [boundary.md](<../boundary-and-arithmetic/boundary.md>) and [multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>). The extension below is proved directly; it does not assume that full-cover optimality restricts to an arbitrary critical subset.
+- The coloring, graph \(B(U)\), and equality between the finite cover problem and maximum deficiency are established in [168_grid.md](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
+- The earlier essential-cover and deletion inequalities were formulated for critical deficiency-one sets in [boundary.md](../boundary-and-arithmetic/boundary.md) and [multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md). The extension below is proved directly; it does not assume that full-cover optimality restricts to an arbitrary critical subset.
 
 ### Inferences
 
@@ -117,8 +117,8 @@ No. At \(t=54\), an arbitrary preferred-color canonical cover is unique and stil
 
 ### Cited Findings
 
-- Both fixed-board claims were checked with the existing integer matching routine and exact diagonal dynamic program, reused by [canonical_phase_check.py](<canonical_phase_check.py>). The exhaustive 64-subset result and rank witness are saved in [canonical_phase_check.json](<canonical_phase_check.json>).
-- The separate earlier \(t=729\) obstruction shows that mere connected spanning is insufficient; its precise negative-deficiency scope is consolidated in [arithmetic_and_obstruction_audit.md](<arithmetic_and_obstruction_audit.md>).
+- Both fixed-board claims were checked with the existing integer matching routine and exact diagonal dynamic program, reused by [canonical_phase_check.py](canonical_phase_check.py). The exhaustive 64-subset result and rank witness are saved in [canonical_phase_check.json](canonical_phase_check.json).
+- The separate earlier \(t=729\) obstruction shows that mere connected spanning is insufficient; its precise negative-deficiency scope is consolidated in [arithmetic_and_obstruction_audit.md](arithmetic_and_obstruction_audit.md).
 
 ### Inferences
 
@@ -197,7 +197,7 @@ Thus \(r\) is not submodular and \(d\) is not supermodular. A general union/inte
 
 #### One bounded check of a winning-phase restriction
 
-The targeted check [phase_fill_check.py](<phase_fill_check.py>) examines only \(t=1536\), \(j=2\). Here the three color classes have size 15, the known patch has root 256 and color two, and \(d(C_2)=0\). Every one of the 16,383 nonempty subsets of \(C_2\setminus\{256\}\) has nonpositive deficiency. The output is in [phase_fill_check.json](<phase_fill_check.json>).
+The targeted check [phase_fill_check.py](phase_fill_check.py) examines only \(t=1536\), \(j=2\). Here the three color classes have size 15, the known patch has root 256 and color two, and \(d(C_2)=0\). Every one of the 16,383 nonempty subsets of \(C_2\setminus\{256\}\) has nonpositive deficiency. The output is in [phase_fill_check.json](phase_fill_check.json).
 
 This is finite evidence only. It does not classify vertical-touching critical sets containing 256, establish a full-class filling theorem, or imply any uniform winning-phase statement. No further board or parameter sweep was run.
 
@@ -213,8 +213,8 @@ Canonicality yields a planar forest with \(D_j\) components. It can be chosen so
 
 ### Cited Findings
 
-- The owner lists and north-parent matching are specified in [boundary.md](<../boundary-and-arithmetic/boundary.md>).
-- Same-color face adjacency and the planar triangular lattice of owners are established in [hole_filling.md](<../../early-attacks/open-proof-gap-attacks/hole_filling.md>). The proof below does not combine maximal-cardinality hole normalization with minimum-cardinality canonicality.
+- The owner lists and north-parent matching are specified in [boundary.md](../boundary-and-arithmetic/boundary.md).
+- Same-color face adjacency and the planar triangular lattice of owners are established in [hole_filling.md](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/hole_filling.md). The proof below does not combine maximal-cardinality hole normalization with minimum-cardinality canonicality.
 - The strict expansion used here is equation (4), proved in this note. The finite forest selection lemma is proved below rather than invoked without its hypotheses.
 
 ### Inferences

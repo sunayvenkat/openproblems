@@ -1,0 +1,213 @@
+{
+  "scope": "Exact minimal-independent-transversal enumeration for selected induced37-vertex seeds; not an unrestricted graph search.",
+  "results": [
+    {
+      "deleted_pair": [
+        35,
+        36
+      ],
+      "I9": 1644,
+      "minimal_private_neighbourhoods": 4,
+      "search_nodes": 129949,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.044823599979281425,
+      "minimal_masks": [
+        420906827778,
+        17458857040,
+        154629375056,
+        412853731328
+      ]
+    },
+    {
+      "deleted_pair": [
+        35,
+        37
+      ],
+      "I9": 1709,
+      "minimal_private_neighbourhoods": 8,
+      "search_nodes": 128683,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.048024099960457534,
+      "minimal_masks": [
+        73019179049,
+        352187351042,
+        4383048196,
+        4383055876,
+        4383571972,
+        73035956264,
+        4383588352,
+        344134254592
+      ]
+    },
+    {
+      "deleted_pair": [
+        35,
+        38
+      ],
+      "I9": 1854,
+      "minimal_private_neighbourhoods": 5,
+      "search_nodes": 130220,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.045825999986846,
+      "minimal_masks": [
+        214748397570,
+        5505296,
+        215822401536,
+        214749446144,
+        206695301120
+      ]
+    },
+    {
+      "deleted_pair": [
+        20,
+        35
+      ],
+      "I9": 1898,
+      "minimal_private_neighbourhoods": 3,
+      "search_nodes": 135621,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.04392470000311732,
+      "minimal_masks": [
+        279259390468,
+        489626304512,
+        481573208064
+      ]
+    },
+    {
+      "deleted_pair": [
+        14,
+        35
+      ],
+      "I9": 1906,
+      "minimal_private_neighbourhoods": 3,
+      "search_nodes": 132899,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.04382259998237714,
+      "minimal_masks": [
+        489626304514,
+        1344545936,
+        481573208064
+      ]
+    },
+    {
+      "deleted_pair": [
+        19,
+        20
+      ],
+      "I9": 1942,
+      "minimal_private_neighbourhoods": 2,
+      "search_nodes": 137658,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.04363039997406304,
+      "minimal_masks": [
+        279258866180,
+        8724448400
+      ]
+    },
+    {
+      "deleted_pair": [
+        22,
+        35
+      ],
+      "I9": 2026,
+      "minimal_private_neighbourhoods": 1,
+      "search_nodes": 137431,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.054440700041595846,
+      "minimal_masks": [
+        412316860416
+      ]
+    },
+    {
+      "deleted_pair": [
+        3,
+        35
+      ],
+      "I9": 2037,
+      "minimal_private_neighbourhoods": 3,
+      "search_nodes": 134502,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.04577009996864945,
+      "minimal_masks": [
+        489626304514,
+        2686722580,
+        481573208064
+      ]
+    },
+    {
+      "deleted_pair": [
+        20,
+        32
+      ],
+      "I9": 2055,
+      "minimal_private_neighbourhoods": 2,
+      "search_nodes": 141276,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.046072900004219264,
+      "minimal_masks": [
+        274964423172,
+        148713507088
+      ]
+    },
+    {
+      "deleted_pair": [
+        27,
+        35
+      ],
+      "I9": 2065,
+      "minimal_private_neighbourhoods": 3,
+      "search_nodes": 134983,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.04339579999214038,
+      "minimal_masks": [
+        1411916034,
+        489626304514,
+        481573208064
+      ]
+    },
+    {
+      "deleted_pair": [
+        0,
+        35
+      ],
+      "I9": 2072,
+      "minimal_private_neighbourhoods": 3,
+      "search_nodes": 135269,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.04438139998819679,
+      "minimal_masks": [
+        8665465938,
+        489626304514,
+        481573208064
+      ]
+    },
+    {
+      "deleted_pair": [
+        5,
+        35
+      ],
+      "I9": 2073,
+      "minimal_private_neighbourhoods": 3,
+      "search_nodes": 134944,
+      "three_disjoint": false,
+      "triple": null,
+      "seconds": 0.04530310002155602,
+      "minimal_masks": [
+        489626304514,
+        17718973008,
+        481573208064
+      ]
+    }
+  ]
+}

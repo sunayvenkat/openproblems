@@ -6,13 +6,13 @@ Research round, 7 November 2026. The canonical repair, connected-neighborhood fo
 
 ### Takeaway
 
-Yes. The exact repair inequality handles doubly covered corners correctly, and the elementary forest induction is valid. The forest must be interpreted as an indexed multigraph forest, so selecting the same pair twice is a parallel-edge cycle. Its components are not independent deficiency components. [Audited source](<../global-boundary-proof/canonical_phase.md>).
+Yes. The exact repair inequality handles doubly covered corners correctly, and the elementary forest induction is valid. The forest must be interpreted as an indexed multigraph forest, so selecting the same pair twice is a parallel-edge cycle. Its components are not independent deficiency components. [Audited source](../global-boundary-proof/canonical_phase.md).
 
 ### Cited Findings
 
-- The authoritative proof is [canonical_phase.md](<../global-boundary-proof/canonical_phase.md>).
-- Its finite counterexamples and bounded winning-phase check are supplied by [canonical_phase_check.py](<../global-boundary-proof/canonical_phase_check.py>), [its output](<../global-boundary-proof/canonical_phase_check.json>), [phase_fill_check.py](<../global-boundary-proof/phase_fill_check.py>), and [its output](<../global-boundary-proof/phase_fill_check.json>). These source files were read. The 64-subset calculation at \(t=54\) was independently repeated in memory, without writing to the earlier folder.
-- The owner lists and axis-avoiding theorem used below were independently audited in [combinatorial_and_coefficient_audit.md](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>).
+- The authoritative proof is [canonical_phase.md](../global-boundary-proof/canonical_phase.md).
+- Its finite counterexamples and bounded winning-phase check are supplied by [canonical_phase_check.py](../global-boundary-proof/canonical_phase_check.py), [its output](../global-boundary-proof/canonical_phase_check.json), [phase_fill_check.py](../global-boundary-proof/phase_fill_check.py), and [its output](../global-boundary-proof/phase_fill_check.json). These source files were read. The 64-subset calculation at \(t=54\) was independently repeated in memory, without writing to the earlier folder.
+- The owner lists and axis-avoiding theorem used below were independently audited in [combinatorial_and_coefficient_audit.md](../global-boundary-proof/combinatorial_and_coefficient_audit.md).
 
 ### Inferences
 
@@ -76,12 +76,12 @@ No gap was found in the canonical repair, forest selection, rooted refinement, o
 
 ### Takeaway
 
-Yes. The three partial matchings can each be extended while preserving every already matched owner. Their union has a valid componentwise unmatched-count identity, but does not split a defect-\(D\) component into \(D\) disjoint tripods. [Representation under audit](<../global-boundary-proof/vertical_critical.md>).
+Yes. The three partial matchings can each be extended while preserving every already matched owner. Their union has a valid componentwise unmatched-count identity, but does not split a defect-\(D\) component into \(D\) disjoint tripods. [Representation under audit](../global-boundary-proof/vertical_critical.md).
 
 ### Cited Findings
 
-- The graph \(H\), three matching constructions, and claimed limitations are stated in the final section of [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>).
-- The axis-avoiding classification says that deleting the unique exceptional root removes every possible positive axis-avoiding critical subset. [Independent combinatorial audit](<../global-boundary-proof/combinatorial_and_coefficient_audit.md>).
+- The graph \(H\), three matching constructions, and claimed limitations are stated in the final section of [vertical_critical.md](../global-boundary-proof/vertical_critical.md).
+- The axis-avoiding classification says that deleting the unique exceptional root removes every possible positive axis-avoiding critical subset. [Independent combinatorial audit](../global-boundary-proof/combinatorial_and_coefficient_audit.md).
 
 ### Inferences
 
@@ -109,8 +109,8 @@ The incomparable deep branch is now excluded by a separate exact strip count. Fo
 
 ### Cited Findings
 
-- The full deep-branch proof, with explicit owner overlaps and cutoffs, is saved in [deep_branch.md](<deep_branch.md>). It uses strict owner expansion and applies to arbitrary-deficiency canonical sets having the stated two-cone hypotheses.
-- The predecessor cones, root coordinates, high-branch dichotomy, and their origin and degenerate qualifications were established in [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>). The derivations below identify which arguments extend to aggregate maximizers rather than silently treating every maximizer as critical.
+- The full deep-branch proof, with explicit owner overlaps and cutoffs, is saved in [deep_branch.md](deep_branch.md). It uses strict owner expansion and applies to arbitrary-deficiency canonical sets having the stated two-cone hypotheses.
+- The predecessor cones, root coordinates, high-branch dichotomy, and their origin and degenerate qualifications were established in [vertical_critical.md](../global-boundary-proof/vertical_critical.md). The derivations below identify which arguments extend to aggregate maximizers rather than silently treating every maximizer as critical.
 
 ### Inferences
 

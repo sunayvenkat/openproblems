@@ -12,7 +12,7 @@ Yes. At d=2^a3^b, after rotating by the color of d, the color discrepancy is the
 
 ### Cited Findings
 
-- W(t)=Σ_{2^i3^j≤t}ω^(i+2j), with ω³=1 and ω≠1, records the three color counts. The earlier work established horizontal and vertical strip recurrences but did not state the separated smooth-cutoff identity below. — [Earlier arithmetic notes](../../early-attacks/open-conjecture-transfer-search/168_irrationality.md)
+- W(t)=Σ_{2^i3^j≤t}ω^(i+2j), with ω³=1 and ω≠1, records the three color counts. The earlier work established horizontal and vertical strip recurrences but did not state the separated smooth-cutoff identity below. — [Earlier arithmetic notes](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_irrationality.md)
 - Direct color enumeration checks the new identity at all120 saved smooth prefixes. The associated cone rule is checked against54 certified finite optima with b≥4. — [Verifier](arithmetic_check.mjs), [results](arithmetic_check.json)
 
 ### Inferences
@@ -73,8 +73,8 @@ Conditional on (C), the birth digit at2^a3^b is membership of A_a in a translate
 
 ### Cited Findings
 
-- (C) asserts τ(t)=min_j(K_j(t)−e_j(t)); its optimality is not yet proved. The isolated and patch boundary locations have three-exponents0,1, or3. — [Candidate and patch definitions](../../early-attacks/open-conjecture-transfer-search/168_irrationality.md), [finite grid note](../../early-attacks/open-conjecture-transfer-search/168_grid.md)
-- The tests use previously certified τ-values, not candidate-generated optima. — [Exact finite dataset](../../early-attacks/open-conjecture-transfer-search/168_exact_diagonal_results.json), [new checks](arithmetic_check.json)
+- (C) asserts τ(t)=min_j(K_j(t)−e_j(t)); its optimality is not yet proved. The isolated and patch boundary locations have three-exponents0,1, or3. — [Candidate and patch definitions](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_irrationality.md), [finite grid note](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md)
+- The tests use previously certified τ-values, not candidate-generated optima. — [Exact finite dataset](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_exact_diagonal_results.json), [new checks](arithmetic_check.json)
 
 ### Inferences
 
@@ -137,8 +137,8 @@ It gives an exact base-8 series for a concrete planar cocycle, but not finitely 
 
 ### Cited Findings
 
-- KK obtains two geometric series whose coefficients are fixed step functions of a circle rotation; return differences then have finitely many spaced event families. Its fixed-dimensional arithmetic theorem is not a theorem about arbitrary cone codings of unbounded planar cocycles. — [KK, §§5–7](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [saved source](../Erdos%20theorem%20transfer%20investigation/erdos1062-fork-free-density.pdf.txt)
-- The earlier exact return identity already supplies an exponential height bound, but not the bounded number of terms, extra exponential tail saving, or nonvanishing needed for that theorem. — [Prior weighted-return proof](../../early-attacks/open-proof-gap-attacks/weighted.md)
+- KK obtains two geometric series whose coefficients are fixed step functions of a circle rotation; return differences then have finitely many spaced event families. Its fixed-dimensional arithmetic theorem is not a theorem about arbitrary cone codings of unbounded planar cocycles. — [KK, §§5–7](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [saved source](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf)
+- The earlier exact return identity already supplies an exponential height bound, but not the bounded number of terms, extra exponential tail saving, or nonvanishing needed for that theorem. — [Prior weighted-return proof](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/weighted.md)
 
 ### Inferences
 

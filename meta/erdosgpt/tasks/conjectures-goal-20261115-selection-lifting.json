@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-15",
+  "checked_at_utc": "2026-11-15 14:57:28 UTC",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-symmetry-deletion.json",
+  "this_goal_turn_classification": "Source correction and focused proof-route validation only. No complete catalog solution, and no originality claim.",
+  "erdos789": {
+    "catalog": "https://conjectures.io/problems/erdos789-erdos-789-variants-sq",
+    "tracker": "https://erdosproblems.ai/wiki/problems/additive_combinatorics/E0789",
+    "exact_objective": "Prove h(n)=Theta(sqrt(n)) for equal-subset-sum cardinality separation, or refute that order. Subsets have distinct summands and are nonempty.",
+    "status": "Tracker says open; the missing square-root lower bound remains open.",
+    "source_correction": "The initial screening missed a September 2026 Korsky claim. Its near-square-root lower bound is already in a third-party formal-conjectures fork; reproducing the modular/Cramer argument is not new and does not complete the square-root target.",
+    "claim": "https://erdosproblems.ai/wiki/problems/additive_combinatorics/E0789/claims/2026_09_12_korsky",
+    "claimed_lower_bound": "h(n) >> sqrt(n log log n / log n)",
+    "formal_source": "https://github.com/mo271/formal-conjectures/blob/57a0dc60e2cc245b69870647d122fb851f72d8e4/FormalConjectures/ErdosProblems/789.lean",
+    "main_source": "https://github.com/google-deepmind/formal-conjectures/blob/e04cc601840dd7a37f89b821a67f3a9e3c38d9c3/FormalConjectures/ErdosProblems/789.lean",
+    "source_access": "Both pinned files were read using the GitHub connector. The 1000-line fork was inspected for its small-image and valuation arguments; no Lean build was performed.",
+    "known_argument": "A largest signed-admissible subset D, k=|D|+1, represents all nonzero input elements as {-1,0,1}-combinations of D. Cramer's rule gives images bounded by k^(2k+2), nonzero for at least half the input, preserving signed relations with at most k terms. For every prime p>k, each normalized nonzero residue class on each valuation level has at most k-1 inputs. Summing resulting valuation lower bounds over primes gives the near-square-root estimate.",
+    "unresolved_gap": "The small-image height and prime-sum inequality retain logarithmic loss. No valid uniform refinement or counterfamily was found.",
+    "rejected_shortcuts": [
+      "A prime near sqrt(n) and a populated nonzero residue class suffice only conditionally; gcd normalization does not ensure many units.",
+      "P-adic valuation groups cannot generally be combined when balanced lower-level relations can carry into later levels.",
+      "Translation and arbitrary coordinate-gap compression do not preserve admissibility.",
+      "The recent exp(O(sqrt(N))) counting theorem for admissible subsets of [1,N] is a different problem and does not supply the arbitrary-set lower bound.",
+      "Tensoring a finite obstruction is not valid without an upper bound on admissible subsets of the tensor product; affine hyperplane slices defeat the naive multiplicative bound."
+    ]
+  },
+  "erdos624": {
+    "catalog": "https://conjectures.io/problems/erdos624-erdos-624",
+    "tracker": "https://erdosproblems.ai/problems/624",
+    "verified_status": "Open; no claim settles the problem.",
+    "objective": "Prove H(n)-log_2(n) tends to infinity, for arbitrary colourings of subsets with every H(n)-set seeing all n colours.",
+    "routes_examined": "Polychromatic Boolean-interval hypergraphs, mixed-rank Turan covers, and zero-fixing zero-error dispersers.",
+    "result": "No proof of a growing loss and no constant-loss counterconstruction.",
+    "caution": "The live/catalog map is unrestricted; the 1968 source has f(A) outside A. Do not transfer the original lower conjecture by silently adding that hypothesis.",
+    "literature_warning": "An unbounded improvement over the counting bound for all uniform Turan covers cannot simply be assumed. Pikhurko (2024) disproved de Caen's growing-loss conjecture for fixed excess rank, and the general de Caen bound provides only a constant factor for rank near half the target size.",
+    "primary_source": "https://arxiv.org/html/2406.07443v2",
+    "no_new_general_covering_theorem": true
+  },
+  "erdos1192": {
+    "catalog": "https://conjectures.io/problems/erdos1192-erdos-1192",
+    "previous_full_target_status": "Still unachieved; r=2 known, arbitrary r>=3 unresolved in the sources already checked.",
+    "cubic_curve_attempt": {
+      "curves": "C1(t)=(t,t^2,t^3), C2(u)=(u,-u^2,u^3), Ca(v)=(v,a v^2,(1+3a^2)v^3/4).",
+      "elimination": "Their sum (x,y,z) forces 3x(a^2-1)v^3+6(x^2-a y)v^2+4(z-x^3)v+x^4+3y^2-4xz=0.",
+      "verification": "The elimination identity was checked symbolically in SymPy by substitution of all three curve parameters.",
+      "scope": "The cubic cover and the quadratic specialisations a=+-1 do not automatically complement one another.",
+      "pattern_counterexample": "Over F7, (0,1,2) belongs to none of 2C1+C2, 2C2+C1, or C1+C2+Ca with a=2. Exact direct enumeration checked these three patterns. The FULL union of the three curves DOES cover F7^3; do not confuse the restricted pattern failure with a full-union failure.",
+      "full_union_checks": "For a=2, the full three-curve union has 10 missing triples over F11, including (1,7,10). Further tested primes 13,17,19,23,29,31,37,41,43 also have holes. These finite checks do not rule out all larger primes or all other curve choices."
+    },
+    "fixed_prime_polynomial_obstruction": {
+      "checker": "tasks/erdos1192-fixed-prime-obstruction.py",
+      "results": "tasks/erdos1192-fixed-prime-obstruction.json",
+      "theorem": "For an injective integer-polynomial curve C:Z/N -> (Z/N)^r with N=p^(r*m), its ordered r-sum energy is at least N^r * p^(m*(r-1)*(r-2)/2).",
+      "proof": "The tuples whose r parameters are all equal modulo p^m number R=p^(m*(r^2-r+1)). For each of p^m residue centres, the polynomial expansion modulo N uses only r-1 Hasse-derivative vectors, whose coefficients have at most p^((r-j)*m) possibilities for j=1,...,r-1. The restricted tuples therefore have at most I=p^(m*(1+r*(r-1)/2)) sum values. Cauchy gives E>=R^2/I, equal to the stated bound.",
+      "scalar_encoding": "Canonical base-N coordinate encoding loses at most a factor r^r because a given residue sum has at most r^r coordinate carry vectors. Thus scalar energy is at least N^r*p^(m*(r-1)*(r-2)/2)/r^r; for r=3 this is N^(10/3)/27.",
+      "conclusion": "For fixed p and r>=3, this modular polynomial-lifting route cannot have uniform O(N^r) energy. Adding finitely many curves cannot remove a subset's existing collisions.",
+      "exact_checks": "Complete ordered-sum enumerations passed for (p,r,m)=(2,3,1),(3,3,1),(2,3,2),(2,4,1), including the scalar carry bound. The largest enumeration has 262144 tuples.",
+      "limits": "This is a restricted construction obstruction, not a disproof of1192. It does not exclude rough curves, growing primes, other finite modular constructions, or arbitrary infinite bases. The elementary proof has not received independent expert or formal review."
+    }
+  },
+  "catalog_refresh": {
+    "erdos94": "https://conjectures.io/problems/erdos94-erdos-94-variants-regular-ngon now says solved/documentation pending, with a reviewed proof submitted five days earlier. Do not pursue or claim it as a new unsolved target.",
+    "erdos933": "Catalog still has no full submission; only the known divisibility-criterion contribution. It was screened but no new theorem was obtained."
+  },
+  "external_messages_or_submissions": false,
+  "live_processes_or_agents": false,
+  "independent_expert_review_or_formal_build": false,
+  "remaining_objective": "Find and verify a complete proof or counterexample for a genuinely unsolved catalog target. The user's objective remains unfulfilled."
+}

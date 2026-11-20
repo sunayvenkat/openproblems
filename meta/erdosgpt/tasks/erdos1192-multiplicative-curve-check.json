@@ -1,0 +1,70 @@
+{
+  "full_solution": false,
+  "scope": "finite controls for the multiplicative curve and its plus/minus translates",
+  "checks": [
+    {
+      "p": 7,
+      "nu": 2,
+      "curve_size": 6,
+      "max_ordered_product_representations": 9,
+      "two_translate_size": 12,
+      "two_translate_product_image_size": 106,
+      "ambient_nonzero_size": 342,
+      "bad_constant_coefficients": [
+        2,
+        5
+      ],
+      "certified_holes": 98
+    },
+    {
+      "p": 13,
+      "nu": 2,
+      "curve_size": 12,
+      "max_ordered_product_representations": 12,
+      "two_translate_size": 24,
+      "two_translate_product_image_size": 656,
+      "ambient_nonzero_size": 2196,
+      "bad_constant_coefficients": [
+        6,
+        7
+      ],
+      "certified_holes": 338
+    },
+    {
+      "p": 19,
+      "nu": 2,
+      "curve_size": 18,
+      "max_ordered_product_representations": 12,
+      "two_translate_size": 36,
+      "two_translate_product_image_size": 2002,
+      "ambient_nonzero_size": 6858,
+      "bad_constant_coefficients": [
+        2,
+        7,
+        12,
+        17
+      ],
+      "certified_holes": 1444
+    },
+    {
+      "p": 31,
+      "nu": 3,
+      "curve_size": 30,
+      "max_ordered_product_representations": 12,
+      "two_translate_size": 60,
+      "two_translate_product_image_size": 8636,
+      "ambient_nonzero_size": 29790,
+      "bad_constant_coefficients": [
+        7,
+        11,
+        12,
+        14,
+        17,
+        19,
+        20,
+        24
+      ],
+      "certified_holes": 7688
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-audit.json",
+  "target": 1192,
+  "status_verification": {
+    "catalog": "https://conjectures.io/problems/erdos1192-erdos-1192",
+    "tracker": "https://erdosproblems.ai/wiki/problems/additive_bases/E1192",
+    "finding": "The catalog asks for every r >= 2. The tracker records order two as solved by Ruzsa and r >= 3 as open."
+  },
+  "this_turn_classification": "An exact rational complementary cover was obtained for an order-three quartic inverse chart. No separated additive realization, uniform-energy basis, or full listed-problem solution was obtained.",
+  "new_artifacts": [
+    "tasks/erdos1192-quartic-complement.py",
+    "tasks/erdos1192-quartic-complement.json",
+    "research_notes/Hexagon additive matrix constructions/finite_higher_curves.md"
+  ],
+  "quartic_chart": {
+    "weights": [1, 2, -3],
+    "domain": "Finite fields of characteristic > 5; target first coordinate x nonzero.",
+    "inverse": "-12 d^4 + 8 x d^3 + 12 x^2 d^2 + E = 0, E = x^4 - 36 x z + 27 y^2.",
+    "complement": "For any nonsquare nu, if the quartic has no field root then E = -3 (nu*t^2 - 10*x^2/9)^2 (nu*t^2 - x^2/9)/(nu*t^2) for some nonzero field t.",
+    "proof": "A rootless quartic is squarefree and has Frobenius type (4) or (2,2). Both types exchange complementary pairs of roots. The pair-sum difference h has trace zero, hence h=sqrt(nu)*t. Elementary symmetric coefficient identities determine the pair-products and yield the rational formula. h=0 contradicts e3=0 because characteristic > 5 and x != 0.",
+    "validation": "Exact symbolic reconstruction, factorization, derivative and discriminant identities; all nine derangements of four roots; exact image coverage of 1050 targets at 22 primes 7..97.",
+    "missing_step": "The rational complementary map is not expressed as a sum of three independently parametrized one-dimensional summand sets with E_3=O(p^3). Rationality alone does not provide additive separation."
+  },
+  "homogeneous_cubic_check": {
+    "finding": "For every fixed lambda with lambda^2 != 1, the normalized finite critical-point cubic is irreducible over k(y), even for algebraically closed constant k in characteristic zero or >3.",
+    "proof": "A rational root must be a polynomial of degree at most one. Substituting a+b*y forces b=lambda/(lambda^2-1) and a=-(3lambda^2-1)/(2lambda^2(lambda^2-1)); the remaining y coefficient is -(lambda^2-1)/lambda^3. Lambda=0 is excluded separately by the leading coefficient. Exact symbolic identities checked.",
+    "scope": "This rejects a rational critical-point refinement of the earlier homogeneous family, not general cubic or rational-curve constructions."
+  },
+  "source_search": "A fresh search did not locate an all-orders square-mean basis theorem. This is not proof that no such source exists. No external theorem was used to claim the missing additive realization.",
+  "remaining_full_objective": "Produce an actually complete proof or counterexample for a verified-unsolved catalog target. In the 1192 route, full uniform-energy coverage is still missing, and an order-three construction alone would not settle all orders.",
+  "live_processes_or_agents": false,
+  "external_messages_or_submissions": false,
+  "lean_build_or_independent_review": false,
+  "priority_or_originality_claim": false
+}

@@ -1,0 +1,10 @@
+{
+  "arbitrarily_large_boundary_pattern_proof_checked_examples": 10,
+  "boundary_gaps": [
+    1,
+    2
+  ],
+  "toy_record_gap_examples": 100,
+  "toy_asymptotic": "L_m=m^2+O(m)",
+  "scope": "Elementary Sidon family and abstract record sequence only; no optimality claim and no155 solution."
+}

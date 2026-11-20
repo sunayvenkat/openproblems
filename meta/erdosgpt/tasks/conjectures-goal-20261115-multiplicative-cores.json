@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-selection-lifting.json",
+  "previous_goal_turn_classification": "Progress: corrected the source frontier for789, checked its existing near-square-root argument, verified a restricted fixed-prime polynomial obstruction for1192, and recorded exact controls.",
+  "this_goal_turn_classification": "Progress in proof-route validation: an asymptotic counterfamily disproves a proposed auxiliary1060 lemma; a Weil-character argument excludes a previously untested1192 multiplicative construction with any bounded number of translates. Neither is a full catalog solution.",
+  "erdos1060": {
+    "catalog": "https://conjectures.io/problems/erdos1060-erdos-1060-parts-ii",
+    "tracker": "https://erdosproblems.ai/problems/1060",
+    "verified_status": "Open; no claim settles this problem.",
+    "complete_target": "Bound the actual fibre f(n)=#{k:k*sigma(k)=n} by a fixed power of log(n), or refute that statement by an asymptotic counterfamily.",
+    "invalid_auxiliary_route": "Section6, equation(6.2), of https://www.erdosproblemaday.com/report/1060 proposes bounding B(n)=#{powerful P|n:P*sigma(P)|n} by exp(o(log n/log log n)). This proposed sufficient lemma is false.",
+    "counterfamily": "Let p_1,...,p_t be the first t odd primes and N_t=product_i p_i^2*(p_i^2+p_i+1). Every subset S gives a distinct powerful P_S=product_{i in S}p_i^2 with P_S*sigma(P_S)|N_t. Thus B(N_t)>=2^t.",
+    "asymptotic": "The prime number theorem gives log N_t=(4+o(1))*t*log t. Hence liminf_t log B(N_t)*log log N_t/log N_t >= log(2)/4 > 0, contradicting the proposed little-o bound, even at odd targets.",
+    "exact_completion_caution": "Among these chosen subset cores, only the full subset can have a squarefree completion: N_t/h(P_S) is odd, while h(s)=s*sigma(s) is even for every squarefree s>1. Other powerful cores may exist. No claim f(N_t)=1, let alone a full1060 disproof, is made.",
+    "checker": "tasks/erdos1060-core-obstruction.py",
+    "results": "tasks/erdos1060-core-obstruction.json",
+    "verification": "Eight exact cases for the first1..8 odd primes, checking all510 subset-core witnesses by definition-level divisor-sum enumeration. All passed, including N_2=90675 and its four counted witnesses.",
+    "attribution_caution": "The false lemma is an unproved proposal in the separate AI working report, not a theorem in Scott Duke Kominers's primary paper.",
+    "primary_paper_read": "https://scottkom.com/assets/articles/Kominers_ksigmak.pdf",
+    "next_boundary": "A proof must constrain the actual completed cores, not merely the large divisibility majorant B(n)."
+  },
+  "erdos1192": {
+    "complete_target": "For every fixed r>=2, construct an asymptotic r-basis of nonnegative integers with sum_{n<=x}f_r(n)^2=O_r(x), or refute this for some r. No construction or counterexample is in hand.",
+    "newly_resolved_proposal": "C_a={lambda*(theta+a*lambda):lambda in F_p^*} in F_(p^r)^*, for theta of degree r.",
+    "representation_bound": "Valid: P=product lambda_i and F(T)=P*product(T+a lambda_i)=P*M(T)+Z(T) give a^r*P^2-M(0)*P-Z(0)=0. At most two P and at most r! orders for each yield at most2r! representations, hence energy O_r(p^r).",
+    "redundancy": "C_a=a^(-1)C_1 under mu=a*lambda.",
+    "all_scale_covering_exclusion": "For each fixed r and L, no union of L arbitrary multiplicative translates beta_i C_1 covers F_(p^r)^* by r-fold products once the odd prime p is sufficiently large depending only on r,L. The theta and multipliers may depend on p.",
+    "proof": "Let Gamma be distinct products of r multipliers, s<=L^r, and ell constant-coefficient extraction. Any represented Z must have M(0)^2+4*ell(gamma^(-1)Z) square or zero for some gamma. These linear forms are nonzero and distinct. Avoid at most s(s+1)/2 hyperplanes to choose W with all their values nonzero and distinct. On Z=tW the discriminants are linear polynomials with distinct roots and a common nonzero square constant. Expanding the product of (1-chi(D_gamma))/2 and applying Weil bounds yields at least p/2^s-(s/2)*sqrt(p)-s simultaneous nonsquare targets. This is positive for large p and t=0 is not one of them.",
+    "named_input": "Multiplicative Weil bound, Theorem5 in Bayer--Meszaros--Ronyai--Szabo, Subgraphs of the projective norm graph, Appendix5.1.1, printed p.35.",
+    "source": "https://page.mi.fu-berlin.de/szabo/PDF/SubgraphsPNG.pdf",
+    "proof_notes": "research_notes/Hexagon additive matrix constructions/finite_higher_curves.md",
+    "updated_round_state": "research_notes/Hexagon additive matrix constructions/ROUND_STATE.md",
+    "finite_controls": "tasks/erdos1192-multiplicative-curve-check.json",
+    "checks": "Exact complete triple-product enumeration in cubic fields at p=7,13,19,31 verified the P quadratic and maxima9,12,12,12. For C union(-C), all98,338,1444,7688 targets excluded by the character test were absent from full triple-product images.",
+    "scope": "This excludes only bounded multiplicative translates of the specified curve. It is not an impossibility theorem for all finite curves, cyclic bases or arbitrary infinite bases.",
+    "source_access_caution": "The direct Ruzsa1990 PDF URL returned404. Konyagin--Lev's primary survey was read for the exact order-two background; no new full audit of Ruzsa's original paper is claimed."
+  },
+  "catalog_refresh": {
+    "erdos944": {
+      "result": "https://conjectures.io/results/e7afff2c-bb07-4fa8-92b6-67a530aaad70",
+      "observed": "Certified16September2026; Lean passed, review approved, reward paid. The result explicitly covers all k>=4 and all r>=1. Do not claim a new solution of944 despite stale open text elsewhere."
+    },
+    "erdos1062_part_ii": {
+      "page": "https://conjectures.io/problems/erdos1062-erdos-1062-parts-ii",
+      "observed": "Approved22September2026; the existence and irrationality of the density are recorded as proved. Do not select as unsolved."
+    },
+    "erdos373": {
+      "tracker": "https://erdosproblems.ai/problems/373",
+      "observed": "Open, conditional abc results only; no claim settles the problem. Screened, no new result. Known computational/Diophantine bounds make a small repeat search inappropriate."
+    }
+  },
+  "independent_expert_review_or_formal_build": false,
+  "originality_claim": false,
+  "external_messages_or_submissions": false,
+  "live_processes_or_agents": false,
+  "remaining_objective": "A complete verified solution or counterexample to a genuinely unsolved catalog target. The original objective remains unfulfilled."
+}

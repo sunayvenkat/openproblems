@@ -1,0 +1,40 @@
+{
+  "prefix_exhaustions": [
+    {
+      "q": 2,
+      "depth": 4,
+      "hole_sets": 65536,
+      "max_caught_outside_minus_holes": 0,
+      "equalities": 15131
+    },
+    {
+      "q": 3,
+      "depth": 2,
+      "hole_sets": 512,
+      "max_caught_outside_minus_holes": 0,
+      "equalities": 76
+    },
+    {
+      "q": 4,
+      "depth": 2,
+      "hole_sets": 65536,
+      "max_caught_outside_minus_holes": 0,
+      "equalities": 2599
+    }
+  ],
+  "guarded_scale_encoding": {
+    "N": 4,
+    "m": 4,
+    "L": 2,
+    "H": 8,
+    "centers": 12,
+    "independent_prescriptions": 120,
+    "scale_bits_assigned": [
+      30
+    ],
+    "eta_with_tail_exact": "13830453051630694742482047285566341097823219136291715698884541646176257/883423532389192164791648750371459257913741948437809479060803100646309888",
+    "eta_with_tail_float": 0.015655518043793393,
+    "all_earlier_own_later_and_tail_word_checks": "PASS"
+  },
+  "scope": "Finite controls only; no full Erd\u0151s120 solution or universality claim."
+}

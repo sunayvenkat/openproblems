@@ -1,0 +1,12 @@
+{
+  "cubic_chart": "t**3*x*(3*lam**2 - 3) + t**2*(-6*lam*y + 6*x**2) + t*(-4*x**3 + 4*z) + x**4 - 4*x*z + 3*y**2",
+  "lambda_two_chart": "9*t**3*x + 6*t**2*x**2 - 12*t**2*y - 4*t*x**3 + 4*t*z + x**4 - 4*x*z + 3*y**2",
+  "lambda_two_discriminant": "-9*(451*x**10 - 1184*x**8*y - 3592*x**7*z + 3938*x**6*y**2 + 6112*x**5*y*z - 5088*x**4*y**3 + 4784*x**4*z**2 - 11224*x**3*y**2*z + 5643*x**2*y**4 - 3200*x**2*y*z**2 + 5664*x*y**3*z + 256*x*z**3 - 2304*y**5 - 256*y**2*z**2)",
+  "lambda_two_discriminant_total_degree": 10,
+  "lambda_two_discriminant_degree_in_z": 3,
+  "gcd_discriminant_with_z_derivative": "1",
+  "signed_pair_pole_value": "3*(2*x**2 - y)**2",
+  "triangular_quartic_coefficient": "3*c**2 - 4*f + 1",
+  "triangular_cubic_coefficient": "6*b*c - 4*e + 4*f*x - 4*x",
+  "scope": "Symbolic inverse-chart and square-class obstruction only; no coverage theorem."
+}

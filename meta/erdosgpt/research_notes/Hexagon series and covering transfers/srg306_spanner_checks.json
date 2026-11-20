@@ -1,0 +1,275 @@
+{
+  "source": "https://hexagonmath.org/2610.00194v1",
+  "graph_sha256": "68139471b37b8747c0387b6564949da70243b689eaff7b0c40394fe0621666f4",
+  "full_source_maximal_clique_size_counts": {
+    "3": 10000,
+    "6": 61
+  },
+  "representative_checks": [
+    {
+      "name": "all five attached classes plus all six special points",
+      "vertices": 256,
+      "edges": 5765,
+      "red_edges": 2551,
+      "maximal_cliques": 5051,
+      "triangle_free_and_hits_all_maximal_cliques_checked": true
+    },
+    {
+      "name": "first67 vertices of the same five-class set",
+      "vertices": 67,
+      "edges": 467,
+      "red_edges": 301,
+      "maximal_cliques": 305,
+      "triangle_free_and_hits_all_maximal_cliques_checked": true
+    },
+    {
+      "name": "one full K5 fiber per class plus all special points",
+      "vertices": 36,
+      "edges": 180,
+      "cross_maximal_triangle_class_types": [],
+      "verified_spanner_partitions": [
+        {
+          "left": [
+            0,
+            1,
+            2
+          ],
+          "right": [
+            3,
+            4,
+            5
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            1,
+            3
+          ],
+          "right": [
+            2,
+            4,
+            5
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            1,
+            4
+          ],
+          "right": [
+            2,
+            3,
+            5
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            1,
+            5
+          ],
+          "right": [
+            2,
+            3,
+            4
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            2,
+            3
+          ],
+          "right": [
+            1,
+            4,
+            5
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            2,
+            4
+          ],
+          "right": [
+            1,
+            3,
+            5
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            2,
+            5
+          ],
+          "right": [
+            1,
+            3,
+            4
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            3,
+            4
+          ],
+          "right": [
+            1,
+            2,
+            5
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            3,
+            5
+          ],
+          "right": [
+            1,
+            2,
+            4
+          ],
+          "red_edges": 82
+        },
+        {
+          "left": [
+            0,
+            4,
+            5
+          ],
+          "right": [
+            1,
+            2,
+            3
+          ],
+          "red_edges": 82
+        }
+      ],
+      "scope": "No partition found would mean this sufficient pattern is unknown, not a counterexample."
+    },
+    {
+      "name": "full306 source graph",
+      "vertices": 306,
+      "edges": 8415,
+      "cross_maximal_triangle_class_types": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "verified_spanner_partitions": [],
+      "scope": "No partition found would mean this sufficient pattern is unknown, not a counterexample."
+    }
+  ],
+  "scope": "Exact sufficient-condition checks only. No universal source exclusion or 151 counterexample."
+}

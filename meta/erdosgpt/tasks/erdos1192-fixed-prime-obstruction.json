@@ -1,0 +1,54 @@
+{
+  "full_solution": false,
+  "scope": "fixed-prime integer-polynomial curves only",
+  "exact_checks": [
+    {
+      "p": 2,
+      "r": 3,
+      "m": 1,
+      "N": 8,
+      "lower_bound": 1024,
+      "group_energy": 6656,
+      "scalar_energy": 3860,
+      "restricted_tuples": 128,
+      "restricted_image_size": 8,
+      "image_bound": 16
+    },
+    {
+      "p": 3,
+      "r": 3,
+      "m": 1,
+      "N": 27,
+      "lower_bound": 59049,
+      "group_energy": 505197,
+      "scalar_energy": 207969,
+      "restricted_tuples": 2187,
+      "restricted_image_size": 72,
+      "image_bound": 81
+    },
+    {
+      "p": 2,
+      "r": 3,
+      "m": 2,
+      "N": 64,
+      "lower_bound": 1048576,
+      "group_energy": 15597568,
+      "scalar_energy": 5844940,
+      "restricted_tuples": 16384,
+      "restricted_image_size": 128,
+      "image_bound": 256
+    },
+    {
+      "p": 2,
+      "r": 4,
+      "m": 1,
+      "N": 16,
+      "lower_bound": 524288,
+      "group_energy": 13500416,
+      "scalar_energy": 4350544,
+      "restricted_tuples": 8192,
+      "restricted_image_size": 32,
+      "image_bound": 128
+    }
+  ]
+}

@@ -4,13 +4,13 @@ Updated 2026-11-09. The user requested integration of Claude's new work and a gr
 
 ## Current position
 
-Part (i) is working-complete. Part (ii), irrationality of the density c, is unproved. The authoritative mathematical record is [ERDOS168_PROGRESS.md](<PROGRESS.md>). Final comprehensive rigor and novelty review is deferred until a complete proof is assembled.
+Part (i) is working-complete. Part (ii), irrationality of the density c, is unproved. The authoritative mathematical record is [ERDOS168_PROGRESS.md](PROGRESS.md). Final comprehensive rigor and novelty review is deferred until a complete proof is assembled.
 
-The latest input is the nine-file [cheap-clearer investigation](<investigations/cheap-clearer-search/notes.md>). Its useful new result is a conditional denominator-divisibility route. Its negative searches and raw colour recurrences do not establish a universal lower bound on scalar denominators.
+The latest input is the nine-file [cheap-clearer investigation](investigations/cheap-clearer-search/notes.md). Its useful new result is a conditional denominator-divisibility route. Its negative searches and raw colour recurrences do not establish a universal lower bound on scalar denominators.
 
 ## Task list and dependencies
 
-The single checklist target is [tasks/todo.md](<todo.md>). It contains remaining tasks, exact finish conditions and dependencies. Completed inputs are listed separately and should be reused.
+The single checklist target is [tasks/todo.md](todo.md). It contains remaining tasks, exact finish conditions and dependencies. Completed inputs are listed separately and should be reused.
 
 Complete ONE route, then its shared final checks:
 

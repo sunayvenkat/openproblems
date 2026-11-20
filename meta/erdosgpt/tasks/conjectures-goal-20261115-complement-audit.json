@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-complement.json",
+  "previous_turn_classification": "Progress: an exact rational complementary covering identity was obtained and checked, while its separated additive realization remained missing.",
+  "this_turn_classification": "Progress in route selection and validation: an exact realization of the complementary cover was excluded in the specified triangular cubic class, and a fresh-context reviewer checked both that exclusion and the preceding auxiliary proofs. No full listed problem was resolved.",
+  "review": {
+    "reviewer": "/root/quartic_review",
+    "context": "Fresh context, same model, adversarial instructions to find mathematical defects; no surrounding research history supplied.",
+    "finding": "No substantive defect found in the universal finite-field complement, homogeneous critical-point exclusion, or scoped pole-divisor argument.",
+    "reconciliation": "Two precision repairs were adopted: geometric infinity points are considered over the algebraic closure of K, and the K(z)-extension is defined only when the third sum is nonconstant. The exact K(z)-cover scope is retained.",
+    "validation_limit": "The reviewer did not rerun the saved numerical checker. This is an AI mathematics review, not a human expert review, formal verification, or originality audit.",
+    "cross_model": "Skipped and announced because this is an autonomous continuation; no external model CLI was invoked."
+  },
+  "pole_divisor_obstruction": {
+    "field": "Algebraically closed characteristic-zero constants k; K=k(x,y).",
+    "curve_class": "Three curves (L_i(t),Q_i(t),P_i(t)) with degrees (1,2,<=3), on the assumption that their generic first-two-coordinate fiber compactifies to a smooth conic.",
+    "argument": "The third sum has pole divisor <=3 times the degree-two infinity section: either two poles each <=3, or one pole <=6. The complementary rational function has two poles of orders 4 and 2. A degree-<=6 source cover cannot contain the degree-six complementary extension unless they are isomorphic, contradicting the pole partitions.",
+    "scope": "Excludes this exact K(z)-cover or a function-field factorization through it. Does not exclude other covers whose finite-field images contain the needed targets, arbitrary target-coordinate transformations, nontriangular images, higher-degree/rational curves, or arbitrary finite sets."
+  },
+  "source_comparison": {
+    "sources": [
+      "https://erdosproblems.ai/wiki/theory/additive_bases/L208_two_parabola_maximal_sidon",
+      "https://erdosproblems.ai/wiki/theory/additive_bases/L209_singer_level_maximal_sidon"
+    ],
+    "finding": "Their cubic-root-size maximal Sidon sets contain a p-point component inside a subgroup or plane of size O(p^2). Cauchy--Schwarz gives E_3 >= c p^4, ruling out a direct O(p^3) energy transfer. This is a source comparison, not a new solution of either 156 or 1192."
+  },
+  "remaining_full_objective": "Find a verified-unsolved catalog problem and produce a complete proof or counterexample. In the current 1192 route the complementary separated realization and all-orders construction remain missing.",
+  "live_processes_or_agents": false,
+  "external_messages_or_submissions": false,
+  "human_review_or_lean_build": false,
+  "priority_or_originality_claim": false
+}

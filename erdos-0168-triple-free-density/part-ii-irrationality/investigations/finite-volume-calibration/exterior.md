@@ -4,7 +4,7 @@
 
 ### Takeaway
 
-**Yes, at the level of actual real returns.** Green-coordinate boxes have exact four-corner cone formulas; their outside masses are positive for every radius and decay faster than any coefficient growth allowed by the audited state-height budget. A shell version also has an actual fixed-row witness. None of these formulas supplies a target-affine arithmetic relation. — [Accepted positive occupation construction](<../numerator-and-residuals/occupation_audit.md>), [audited quantitative height bound](<../occupation-arithmetic-bridge/height_audit.md>).
+**Yes, at the level of actual real returns.** Green-coordinate boxes have exact four-corner cone formulas; their outside masses are positive for every radius and decay faster than any coefficient growth allowed by the audited state-height budget. A shell version also has an actual fixed-row witness. None of these formulas supplies a target-affine arithmetic relation. — [Accepted positive occupation construction](../numerator-and-residuals/occupation_audit.md), [audited quantitative height bound](../occupation-arithmetic-bridge/height_audit.md).
 
 ### Cited Findings
 
@@ -13,13 +13,13 @@
   D_\omega D_{\omega^2}Q_H(t)=\nu^H(-t),\qquad
   Q_H=Q_{\rm full}-L,\qquad Z=2-3Q_{\rm full}(0).
   \]
-  The low rows in \(L\) are infinite horizontally. The basic high-row Green stencil is archival. — [Complete occupation/normalization audit](<../numerator-and-residuals/occupation_audit.md>), [archival H12–H13](<../hybrid-arithmetic-closure/hybrid_compression.md>).
+  The low rows in \(L\) are infinite horizontally. The basic high-row Green stencil is archival. — [Complete occupation/normalization audit](../numerator-and-residuals/occupation_audit.md), [archival H12–H13](../hybrid-arithmetic-closure/hybrid_compression.md).
 - For the actual high state \(\zeta_{a,b}\), the accepted fixed effective constants \(C>0\), \(0<\kappa=K/(K+1)<1\) give
   \[
   \max(|x|,|y|)\le C(a+b+1)^\kappa,\qquad \zeta_{a,b}=x+y\omega .
   \]
-  Actual \(\zeta_{3n,4}\) is unbounded. — [Height theorem](<../occupation-arithmetic-bridge/height_audit.md>), [precise actual-support proof](<../numerator-and-residuals/occupation_audit.md>).
-- The exact checker verifies the finite formulas, complete-tail algebra, actual step bounds, and occupied sign witnesses below. It reuses the accepted actual-axis definitions rather than claiming to reprove the global finite optimum. — [Exact checker](<exterior_check.py>).
+  Actual \(\zeta_{3n,4}\) is unbounded. — [Height theorem](../occupation-arithmetic-bridge/height_audit.md), [precise actual-support proof](../numerator-and-residuals/occupation_audit.md).
+- The exact checker verifies the finite formulas, complete-tail algebra, actual step bounds, and occupied sign witnesses below. It reuses the accepted actual-axis definitions rather than claiming to reprove the global finite optimum. — [Exact checker](exterior_check.py).
 
 ### Inferences
 
@@ -123,7 +123,7 @@ The full shell return
 =\nu^H\{R<\rho\le R+3\}
 \tag{EX8}
 \]
-is positive for every nonnegative integer \(R\), has the same upper bound EX4, and is an exact combination of eight complete cone values. Its first-crossing witness contributes \(3^{-4}8^{-n}>0\). A sparse proper subset of that shell has no automatic witness. The checker reproduces the first sampled crossings \(R=0,a=3,z=(0,-1)\) and \(R=1,a=96,z=(1,-1)\); the infinite statement rests on bounded steps and actual unboundedness. — [Accepted actual-axis increment and support formulas](<../numerator-and-residuals/occupation_audit.md>), [exact finite shell check](<exterior_check.py>).
+is positive for every nonnegative integer \(R\), has the same upper bound EX4, and is an exact combination of eight complete cone values. Its first-crossing witness contributes \(3^{-4}8^{-n}>0\). A sparse proper subset of that shell has no automatic witness. The checker reproduces the first sampled crossings \(R=0,a=3,z=(0,-1)\) and \(R=1,a=96,z=(1,-1)\); the infinite statement rests on bounded steps and actual unboundedness. — [Accepted actual-axis increment and support formulas](../numerator-and-residuals/occupation_audit.md), [exact finite shell check](exterior_check.py).
 
 ### Gaps
 
@@ -144,8 +144,8 @@ is positive for every nonnegative integer \(R\), has the same upper bound EX4, a
   \mathcal L=216I-27U_A-8U_B+U_AU_B,
   \qquad \mathcal L1=182,
   \]
-  with \(U_A,U_B\) the actual three-step pullbacks. Its pairing has the exact finite sources stated in ET5–ET8. The displayed zero-bulk resolvent is not already a nonzero-target calibration. — [Complete transport audit](<../occupation-arithmetic-bridge/transport_audit.md>).
-- Physical high-state displacements obey Green-radius bounds \(3\) horizontally, \(5\) vertically, and \(8\) jointly. The vertical bound includes the difference of the two bounded isolate/patch corrections. — [Actual increment and high correction formulas](<../occupation-arithmetic-bridge/exact_transport.md>), [exact sampled checks](<exterior_check.py>).
+  with \(U_A,U_B\) the actual three-step pullbacks. Its pairing has the exact finite sources stated in ET5–ET8. The displayed zero-bulk resolvent is not already a nonzero-target calibration. — [Complete transport audit](../occupation-arithmetic-bridge/transport_audit.md).
+- Physical high-state displacements obey Green-radius bounds \(3\) horizontally, \(5\) vertically, and \(8\) jointly. The vertical bound includes the difference of the two bounded isolate/patch corrections. — [Actual increment and high correction formulas](../occupation-arithmetic-bridge/exact_transport.md), [exact sampled checks](exterior_check.py).
 
 ### Inferences
 
@@ -209,8 +209,8 @@ Thus EX9–EX11 provide a concrete bounded noncompact boundary condition, not a 
 
 ### Cited Findings
 
-- The state Green operator is \(D_\omega D_{\omega^2}\), and the actual measure is positive. Its high/low distinction and normalization are accepted inputs. — [Occupation audit](<../numerator-and-residuals/occupation_audit.md>).
-- The checker uses exact original accepted axes and phase corrections. It verifies compact row/column cancellation, actual occupied sign witnesses, four-corner box telescoping, eight-corner shells, and all high/low outer Boolean bounds. — [Reproducible checker](<exterior_check.py>).
+- The state Green operator is \(D_\omega D_{\omega^2}\), and the actual measure is positive. Its high/low distinction and normalization are accepted inputs. — [Occupation audit](../numerator-and-residuals/occupation_audit.md).
+- The checker uses exact original accepted axes and phase corrections. It verifies compact row/column cancellation, actual occupied sign witnesses, four-corner box telescoping, eight-corner shells, and all high/low outer Boolean bounds. — [Reproducible checker](exterior_check.py).
 
 ### Inferences
 
@@ -245,7 +245,7 @@ Exact actual states give
 | \((a,b)=(12,8)\) | \(-2-2\omega\) | \(-1\) |
 | \((a,b)=(22,35)\) | \(-1+\omega\) | \(+1\) |
 
-Both states have positive occupation, at least their displayed original weights. Thus this particular exterior is neither pointwise nonnegative nor pointwise nonpositive even on the **actual** support. The first actual Green-radius exit from radius one has total index eight; the fixed-row path has a different first crossing, as expected. — [Exact witness and geometry checker](<exterior_check.py>).
+Both states have positive occupation, at least their displayed original weights. Thus this particular exterior is neither pointwise nonnegative nor pointwise nonpositive even on the **actual** support. The first actual Green-radius exit from radius one has total index eight; the fixed-row path has a different first crossing, as expected. — [Exact witness and geometry checker](exterior_check.py).
 
 This does not determine the sign of the integrated \(e_1\), prove both signs on actual support for every radius, or refute a corrected full-state/phase scheme. The role of the example is to break the unproved pointwise-positivity shortcut.
 

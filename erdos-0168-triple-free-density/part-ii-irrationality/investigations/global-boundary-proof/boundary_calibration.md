@@ -10,8 +10,8 @@ Yes, in a precise directional sense. For each fixed color, either type of change
 
 ### Cited Findings
 
-* The scalar energy identity and exact-cover rigidity were already proved in [168_cover_review.md](<../../early-attacks/open-conjecture-transfer-search/168_cover_review.md>); they are not new conclusions of this round.
-* The patched candidate is a proved construction upper bound, while the new axis-avoiding classification gives a fixed-vertical-phase lower bound. [Candidate definition](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>), [classification](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>), [independent audit](<independent_audit.md>).
+* The scalar energy identity and exact-cover rigidity were already proved in [168_cover_review.md](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_cover_review.md); they are not new conclusions of this round.
+* The patched candidate is a proved construction upper bound, while the new axis-avoiding classification gives a fixed-vertical-phase lower bound. [Candidate definition](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md), [classification](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md), [independent audit](independent_audit.md).
 
 ### Inferences
 
@@ -96,9 +96,9 @@ No. They give an exact new certificate at \(t=486\), where the ordinary fraction
 
 ### Cited Findings
 
-* The previous unrestricted fractional obstruction at \(t=486\) has integer optimum 11 and fractional optimum \(2468/249\). A simpler fractional point of weight 10 was also saved. [Earlier exact obstruction](<../../early-attacks/open-proof-gap-attacks/cover.md>).
-* This round's single small-cap test, exact primal/dual certificate, and local binary verification are [calibration_486.py](<calibration_486.py>) and [calibration_486.json](<calibration_486.json>).
-* The one adversarial large-cap test and exact rational feasible point are [calibration_cap_probe.py](<calibration_cap_probe.py>) and [calibration_cap_probe.json](<calibration_cap_probe.json>). A separate [optimizer-free verifier](<verify_calibration_certificates.py>) checks the certificates using only integers and rational numbers.
+* The previous unrestricted fractional obstruction at \(t=486\) has integer optimum 11 and fractional optimum \(2468/249\). A simpler fractional point of weight 10 was also saved. [Earlier exact obstruction](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/cover.md).
+* This round's single small-cap test, exact primal/dual certificate, and local binary verification are [calibration_486.py](calibration_486.py) and [calibration_486.json](calibration_486.json).
+* The one adversarial large-cap test and exact rational feasible point are [calibration_cap_probe.py](calibration_cap_probe.py) and [calibration_cap_probe.json](calibration_cap_probe.json). A separate [optimizer-free verifier](verify_calibration_certificates.py) checks the certificates using only integers and rational numbers.
 
 ### Inferences
 
@@ -168,8 +168,8 @@ There are exact vector-valued boundary identities and a six-shell transfer that 
 
 ### Cited Findings
 
-* The growing-width diagonal DP was already available, and remains an exact algorithm rather than a proof of the patched formula. [Original exact DP](<../../early-attacks/open-conjecture-transfer-search/exact_168_diagonal.py>).
-* The distinction between an arbitrary optimal cover and a specially chosen representative is essential in the [independent audit](<independent_audit.md>). No simultaneous canonical properties are assumed in the deductions below.
+* The growing-width diagonal DP was already available, and remains an exact algorithm rather than a proof of the patched formula. [Original exact DP](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/exact_168_diagonal.py).
+* The distinction between an arbitrary optimal cover and a specially chosen representative is essential in the [independent audit](independent_audit.md). No simultaneous canonical properties are assumed in the deductions below.
 
 ### Inferences
 

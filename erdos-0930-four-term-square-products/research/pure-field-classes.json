@@ -1,0 +1,57 @@
+{
+  "description": "Selected fields used for Pell index calculations. The LMFDB marks any GRH dependence in its used_grh field.",
+  "fields": [
+    {
+      "p": 11,
+      "polynomial": "x^11-2",
+      "class_number": 1,
+      "used_grh": false,
+      "source": "https://www.lmfdb.org/NumberField/11.1.292159150705664.1"
+    },
+    {
+      "p": 13,
+      "polynomial": "x^13-2",
+      "class_number": 1,
+      "used_grh": false,
+      "source": "odd-index-classes.m",
+      "verification": "Magma ClassGroup with its unconditional default"
+    },
+    {
+      "p": 17,
+      "polynomial": "x^17-2",
+      "class_number": 1,
+      "used_grh": false,
+      "source": "https://www.lmfdb.org/NumberField/17.1.54214017802982966177103872.1"
+    },
+    {
+      "p": 19,
+      "polynomial": "x^19-2",
+      "class_number": 1,
+      "used_grh": true,
+      "source": "https://www.lmfdb.org/api/nf_fields/?label=19.1.518630842213417245507316350976.1&_fields=label,coeffs,class_number,used_grh&_format=json",
+      "id": 18659314,
+      "independent_certificate": "class19.md"
+    },
+    {
+      "p": 23,
+      "polynomial": "x^23-2",
+      "class_number": 1,
+      "used_grh": false,
+      "source": "class23.md"
+    },
+    {
+      "p": 29,
+      "polynomial": "x^29-2",
+      "class_number": 1,
+      "used_grh": false,
+      "source": "class29-31.md"
+    },
+    {
+      "p": 31,
+      "polynomial": "x^31-2",
+      "class_number": 1,
+      "used_grh": false,
+      "source": "class29-31.md"
+    }
+  ]
+}

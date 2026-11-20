@@ -1,6 +1,6 @@
 Prove Erdős #168(ii) through ACTUAL INFINITE SUPPLY AND UNBOUNDED MODEL DENOMINATORS ON THE SAME FAMILY. The target c is the limiting maximum density of subsets of {1,…,N} avoiding every complete triple {n,2n,3n}.
 
-Work in the original workspace. Read ERDOS168_PROGRESS.md; reports/Erdos 168 colour tripling barrier.md together with research_notes/Erdos 168 colour tripling barrier/codex_review.md; research_notes/Erdos 168 numerator and residuals/numerator.md (NN1–NN3); and research_notes/Erdos 168 correlated return arithmetic/state_supply.md.
+Work in C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT. Read ERDOS168_PROGRESS.md; reports/Erdos 168 colour tripling barrier.md together with research_notes/Erdos 168 colour tripling barrier/codex_review.md; research_notes/Erdos 168 numerator and residuals/numerator.md (NN1–NN3); and research_notes/Erdos 168 correlated return arithmetic/state_supply.md.
 
 WORKING RESULTS
 Part (i) is provisionally complete; final comprehensive rigor/novelty review is deferred. Use the established inputs, flag dependency errors, and focus on the two missing infinite theorems.

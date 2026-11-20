@@ -1,0 +1,15 @@
+{
+  "source": "Hexagon2610.00194v2, Gamma(symplectic36)",
+  "graph6_sha256": "ea647de0a9ac4ea7d0b27b5b55fc9ecd4e90eccd3d51ff1d4c1a2ccc39f884c2",
+  "source_order": 1296,
+  "source_degree": 595,
+  "selected_vertices": 61,
+  "doubled_vertices": 7,
+  "selection_time_limit_seconds": 45,
+  "selection_solver_status": 1,
+  "selection_solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "selection_seconds": 47.384262400039006,
+  "selection_scope": "One fixed weight profile, with valid degree and row/column clique-free necessary conditions. Not the full151 conjecture.",
+  "candidate": null,
+  "conclusion": "No profile returned; timeout is not an infeasibility proof."
+}

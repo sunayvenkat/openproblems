@@ -1,6 +1,6 @@
 Resolve the remaining irrationality claim in Erdős #168: the limiting maximum density c of subsets of {1,…,N} containing no complete triple {n,2n,3n} is irrational. Choose whichever mathematical approach seems most promising, including a new one. The existing routes are opportunities, not prescribed instructions.
 
-Work in the original workspace. Start with ERDOS168_PROGRESS.md and research_notes/Erdos 168 actual supply and denominators/codex_review.md; follow their references as useful. Part (i) is provisionally complete; final comprehensive rigor/novelty review is deferred. Use the working results while flagging dependency errors.
+Work in C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT. Start with ERDOS168_PROGRESS.md and research_notes/Erdos 168 actual supply and denominators/codex_review.md; follow their references as useful. Part (i) is provisionally complete; final comprehensive rigor/novelty review is deferred. Use the working results while flagging dependency errors.
 
 WHAT IS AVAILABLE
 The finite covering problem and true birth array η have working proofs:

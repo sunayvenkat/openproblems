@@ -1,0 +1,165 @@
+{
+  "scope": "Exact auxiliary covering identity only; the rational chart has no certified separated three-summand realization or energy bound.",
+  "quartic": "-12*d**4 + 8*d**3*x + 12*d**2*x**2 + x**4 - 36*x*z + 27*y**2",
+  "quartic_discriminant": "-8957952*(x**4 - 36*x*z + 27*y**2)*(x**4 - 16*x*z + 12*y**2)*(x**4 - 4*x*z + 3*y**2)",
+  "complementary_constant": "(-3*h + x)*(3*h + x)*(-9*h**2 + 10*x**2)**2/(243*h**2)",
+  "prime_checks": [
+    {
+      "p": 7,
+      "nonsquare": 3,
+      "polynomial_image": 7,
+      "rational_image": 3,
+      "union": 7
+    },
+    {
+      "p": 11,
+      "nonsquare": 2,
+      "polynomial_image": 8,
+      "rational_image": 5,
+      "union": 11
+    },
+    {
+      "p": 13,
+      "nonsquare": 2,
+      "polynomial_image": 8,
+      "rational_image": 6,
+      "union": 13
+    },
+    {
+      "p": 17,
+      "nonsquare": 3,
+      "polynomial_image": 13,
+      "rational_image": 6,
+      "union": 17
+    },
+    {
+      "p": 19,
+      "nonsquare": 2,
+      "polynomial_image": 14,
+      "rational_image": 7,
+      "union": 19
+    },
+    {
+      "p": 23,
+      "nonsquare": 5,
+      "polynomial_image": 17,
+      "rational_image": 9,
+      "union": 23
+    },
+    {
+      "p": 29,
+      "nonsquare": 2,
+      "polynomial_image": 20,
+      "rational_image": 12,
+      "union": 29
+    },
+    {
+      "p": 31,
+      "nonsquare": 3,
+      "polynomial_image": 19,
+      "rational_image": 13,
+      "union": 31
+    },
+    {
+      "p": 37,
+      "nonsquare": 2,
+      "polynomial_image": 23,
+      "rational_image": 15,
+      "union": 37
+    },
+    {
+      "p": 41,
+      "nonsquare": 3,
+      "polynomial_image": 24,
+      "rational_image": 17,
+      "union": 41
+    },
+    {
+      "p": 43,
+      "nonsquare": 2,
+      "polynomial_image": 27,
+      "rational_image": 16,
+      "union": 43
+    },
+    {
+      "p": 47,
+      "nonsquare": 5,
+      "polynomial_image": 30,
+      "rational_image": 20,
+      "union": 47
+    },
+    {
+      "p": 53,
+      "nonsquare": 2,
+      "polynomial_image": 32,
+      "rational_image": 22,
+      "union": 53
+    },
+    {
+      "p": 59,
+      "nonsquare": 2,
+      "polynomial_image": 38,
+      "rational_image": 23,
+      "union": 59
+    },
+    {
+      "p": 61,
+      "nonsquare": 2,
+      "polynomial_image": 42,
+      "rational_image": 22,
+      "union": 61
+    },
+    {
+      "p": 67,
+      "nonsquare": 2,
+      "polynomial_image": 42,
+      "rational_image": 25,
+      "union": 67
+    },
+    {
+      "p": 71,
+      "nonsquare": 7,
+      "polynomial_image": 45,
+      "rational_image": 27,
+      "union": 71
+    },
+    {
+      "p": 73,
+      "nonsquare": 5,
+      "polynomial_image": 45,
+      "rational_image": 30,
+      "union": 73
+    },
+    {
+      "p": 79,
+      "nonsquare": 3,
+      "polynomial_image": 51,
+      "rational_image": 29,
+      "union": 79
+    },
+    {
+      "p": 83,
+      "nonsquare": 2,
+      "polynomial_image": 52,
+      "rational_image": 31,
+      "union": 83
+    },
+    {
+      "p": 89,
+      "nonsquare": 3,
+      "polynomial_image": 58,
+      "rational_image": 31,
+      "union": 89
+    },
+    {
+      "p": 97,
+      "nonsquare": 5,
+      "polynomial_image": 62,
+      "rational_image": 37,
+      "union": 97
+    }
+  ],
+  "derangement_checks": 9,
+  "full_solution": false,
+  "independently_reviewed": false
+}

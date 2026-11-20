@@ -1,0 +1,56 @@
+{
+  "scope": "Necessary private-neighbour condition for the unique degree9 triangle-free38-vertex circulant with alpha9, after deleting one vertex.",
+  "steps": [
+    1,
+    3,
+    5,
+    12,
+    19
+  ],
+  "deleted": 0,
+  "alpha": 9,
+  "maximum_independent_sets": 435,
+  "minimal_transversals": [
+    [
+      1,
+      3,
+      5,
+      12,
+      19,
+      26,
+      33
+    ],
+    [
+      1,
+      3,
+      5,
+      12,
+      26,
+      33,
+      35,
+      37
+    ],
+    [
+      3,
+      5,
+      12,
+      19,
+      26,
+      33,
+      35
+    ],
+    [
+      5,
+      12,
+      19,
+      26,
+      33,
+      35,
+      37
+    ]
+  ],
+  "three_disjoint": false,
+  "triple": null,
+  "search_nodes": 98234,
+  "seconds": 0.025499199982732534
+}

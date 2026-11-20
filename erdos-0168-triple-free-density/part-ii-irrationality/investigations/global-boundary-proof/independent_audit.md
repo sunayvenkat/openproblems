@@ -12,8 +12,8 @@ Yes. The strict expansion inequality for owners, the predecessor cone, and all t
 
 ### Cited Findings
 
-* The audited definitions, criticality argument, four formal columns, classification, and constrained-cover corollary are in [multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
-* The board and original corner-cover reduction are in [168_grid.md](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>). The present proof is checked directly below rather than inferred from the earlier single-root result in [boundary.md](<../boundary-and-arithmetic/boundary.md>).
+* The audited definitions, criticality argument, four formal columns, classification, and constrained-cover corollary are in [multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
+* The board and original corner-cover reduction are in [168_grid.md](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md). The present proof is checked directly below rather than inferred from the earlier single-root result in [boundary.md](../boundary-and-arithmetic/boundary.md).
 
 ### Inferences
 
@@ -145,8 +145,8 @@ The double identity, both infinite side sums, the mixed bound, and the low-colum
 
 ### Cited Findings
 
-* The audited equations (1)–(11), model, and claimed finite checks are in [returns.md](<../../early-attacks/augmentation-and-return-attacks/returns.md>), [returns_check.py](<../../early-attacks/augmentation-and-return-attacks/returns_check.py>), and [returns_check.json](<../../early-attacks/augmentation-and-return-attacks/returns_check.json>).
-* The state separation and original correction vector are in [arithmetic.md](<../boundary-and-arithmetic/arithmetic.md>). The unconditional normalization \(Z=9c-6\) and coefficient range are in [weighted.md](<../../early-attacks/open-proof-gap-attacks/weighted.md>).
+* The audited equations (1)–(11), model, and claimed finite checks are in [returns.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md), [returns_check.py](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns_check.py), and [returns_check.json](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns_check.json).
+* The state separation and original correction vector are in [arithmetic.md](../boundary-and-arithmetic/arithmetic.md). The unconditional normalization \(Z=9c-6\) and coefficient range are in [weighted.md](../../../../meta/erdosgpt/research_notes/Erdos%20open%20proof%20gap%20attacks/weighted.md).
 
 ### Inferences
 
@@ -250,8 +250,8 @@ Yes, with the two scope corrections above. Consecutive convergents give the stat
 
 ### Cited Findings
 
-* The precise fixed-dimensional lower bound and its required nonzero hypothesis are Proposition 7.4 of the [primary KK manuscript](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf). I read Proposition 7.4, Corollary 6.5, and §7.3 in the [saved primary text](<../../../../meta/theorem-transfer-survey/erdos1062-fork-free-density.pdf.txt>). The source supplies nonvanishing separately in its own application.
-* The audited matching-window, four-unit form, resonance qualifications, and finite skew observation are in [returns.md](<../../early-attacks/augmentation-and-return-attacks/returns.md>). This audit does not review its author's separate coefficient extension.
+* The precise fixed-dimensional lower bound and its required nonzero hypothesis are Proposition 7.4 of the [primary KK manuscript](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf). I read Proposition 7.4, Corollary 6.5, and §7.3 in the [saved primary text](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf). The source supplies nonvanishing separately in its own application.
+* The audited matching-window, four-unit form, resonance qualifications, and finite skew observation are in [returns.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md). This audit does not review its author's separate coefficient extension.
 
 ### Inferences
 

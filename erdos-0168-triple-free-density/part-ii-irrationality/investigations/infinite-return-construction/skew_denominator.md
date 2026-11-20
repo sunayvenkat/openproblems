@@ -8,10 +8,10 @@ Yes, for every high-column digit of every admissible nonresonant rational model.
 
 ### Cited Findings
 
-- The global finite formula (C) is now established in the workspace; older references to its conditional status are superseded by the [final report](<../prefix-and-phase-audit/REPORT.md>).
-- The separated Eisenstein-coordinate state and its cone test come from [arithmetic.md](<../boundary-and-arithmetic/arithmetic.md>); the one-sided rational model, correction tests, and low-column rules are in [returns.md](<../../early-attacks/augmentation-and-return-attacks/returns.md>).
-- The admissible range is **3/5 < p/q < 2/3**, not the broader range in the original checker. See the [independent audit](<../global-boundary-proof/independent_audit.md>).
-- A new narrow [certificate](<skew_denominator_check.py>) checks the two affine partitions, all three saved models' centers, and the low-column counterexamples. It passes under Python 3.14; the proof below is general and does not depend on finite verification.
+- The global finite formula (C) is now established in the workspace; older references to its conditional status are superseded by the [final report](../prefix-and-phase-audit/REPORT.md).
+- The separated Eisenstein-coordinate state and its cone test come from [arithmetic.md](../boundary-and-arithmetic/arithmetic.md); the one-sided rational model, correction tests, and low-column rules are in [returns.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md).
+- The admissible range is **3/5 < p/q < 2/3**, not the broader range in the original checker. See the [independent audit](../global-boundary-proof/independent_audit.md).
+- A new narrow [certificate](skew_denominator_check.py) checks the two affine partitions, all three saved models' centers, and the low-column counterexamples. It passes under Python 3.14; the proof below is general and does not depend on finite verification.
 
 ### Inferences
 
@@ -153,8 +153,8 @@ The skew partition does not force cancellation of a single scalar denominator fa
 
 ### Cited Findings
 
-- The exact saved rational values and nominal denominators are in [returns_check.json](<../../early-attacks/augmentation-and-return-attacks/returns_check.json>); their original construction is in [returns_check.py](<../../early-attacks/augmentation-and-return-attacks/returns_check.py>).
-- Exact Fraction reduction of those saved values yields nominal/reduced-denominator ratios 702, 3510, and 6 for 5/8, 12/19, and 53/84. The [new certificate](<skew_denominator_check.py>) checks these identities without recomputing density decimals.
+- The exact saved rational values and nominal denominators are in [returns_check.json](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns_check.json); their original construction is in [returns_check.py](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns_check.py).
+- Exact Fraction reduction of those saved values yields nominal/reduced-denominator ratios 702, 3510, and 6 for 5/8, 12/19, and 53/84. The [new certificate](skew_denominator_check.py) checks these identities without recomputing density decimals.
 
 ### Inferences
 
@@ -214,8 +214,8 @@ The full matching rectangle improves the elementary error bound by removing its 
 
 ### Cited Findings
 
-- Consecutive-convergent matching, D=27(2^(3q)-1)(3^(3p)-1), integrality of N=D Z~, and the four-unit form are proved and audited in [returns.md](<../../early-attacks/augmentation-and-return-attacks/returns.md>) and the [independent audit](<../global-boundary-proof/independent_audit.md>).
-- The relevant nonzero S-unit lower bound is KK Proposition 7.4; its primary manuscript is [available here](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), with a [saved text](<../../../../meta/theorem-transfer-survey/erdos1062-fork-free-density.pdf.txt>). The earlier audit reconstructs this application and its separate nonvanishing obligation.
+- Consecutive-convergent matching, D=27(2^(3q)-1)(3^(3p)-1), integrality of N=D Z~, and the four-unit form are proved and audited in [returns.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md) and the [independent audit](../global-boundary-proof/independent_audit.md).
+- The relevant nonzero S-unit lower bound is KK Proposition 7.4; its primary manuscript is [available here](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), with a [saved text](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf). The earlier audit reconstructs this application and its separate nonvanishing obligation.
 
 ### Inferences
 

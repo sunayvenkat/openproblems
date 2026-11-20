@@ -2,7 +2,7 @@
 
 Updated 2026-11-09. Part (ii) remains unproved. Complete ONE route below, then the shared final checks. The routes are alternatives, not a list of cumulative requirements. A direct proof of a route's endpoint may replace its suggested sublemmas.
 
-Use [the roadmap](<PROGRESS.md>) for definitions and accepted dependencies, and [the research plan](<plan.md>) for the route map. For an LLM handoff, assign one task ID and request its precise lemma, proof and dependencies. An exact counterexample to that lemma is useful progress; a finite supporting scan does not complete an infinite task.
+Use [the roadmap](PROGRESS.md) for definitions and accepted dependencies, and [the research plan](plan.md) for the route map. For an LLM handoff, assign one task ID and request its precise lemma, proof and dependencies. An exact counterexample to that lemma is useful progress; a finite supporting scan does not complete an infinite task.
 
 ## Available inputs — do not re-prove during ordinary gap work
 
@@ -35,7 +35,7 @@ Tasks marked **research** isolate unproved mathematics, sometimes a major open i
 
 ## Route A — adequate supply in a known nonvanishing class
 
-Source: [scalar supply note](<investigations/scalar-supply-barrier/supply_barrier.md>) and the roadmap's exact L_E, L_* and L_B statements.
+Source: [scalar supply note](investigations/scalar-supply-barrier/supply_barrier.md) and the roadmap's exact L_E, L_* and L_B statements.
 
 - [ ] **A1 — Prove actual adequate nonresonant supply. [research]** Show that K={n:sigma_n!=0, a_(n+1)>=5} is infinite. Done when a theorem specific to the actual alpha supplies arbitrarily large such n. Transcendence, generic Gauss-map statistics and the finite 125-index prefix do not complete this task. Dependencies: working continued-fraction identities only. A direct proof of A2 already includes A1.
 
@@ -57,7 +57,7 @@ Use this branch only if it makes actual supply easier. Do not redo the six alrea
 
 ## Route M — modular obstruction to a rational target denominator
 
-Source: [cheap-clearer note, Section 8](<investigations/cheap-clearer-search/notes.md>), [Single-Clearer Obstruction note](<investigations/tail-gcd-obstruction/notes.md>), and `verify_single_clearer_obstruction.py`. Use the correct convergent initialization ($p_0=0, q_0=1, p_1=1, q_1=1$).
+Source: [cheap-clearer note, Section 8](investigations/cheap-clearer-search/notes.md), [Single-Clearer Obstruction note](investigations/tail-gcd-obstruction/notes.md), and `verify_single_clearer_obstruction.py`. Use the correct convergent initialization ($p_0=0, q_0=1, p_1=1, q_1=1$).
 
 Under hypothetical rationality $Z=A/B$, Lemma 8.1 proves that $B \mid D_n$ for every sufficiently late adequate nonresonant convergent $n \in K = \{n : \sigma_n \ne 0, a_{n+1} \ge 5\}$. The Single-Clearer Divisibility Obstruction (Theorem 1, 2026-11-10) proves that for the fixed integer modulus $M_B = 2 \cdot 3 \cdot 7 \cdot 13 \prod_{\ell \mid B,\ \ell\notin\{2,3,7,13\}} m_2(\ell) m_3(\ell)$, any convergent $n \in K$ beyond $N_0(B)$ with $\gcd(p_n, M_B) = \gcd(q_n, M_B) = 1$ forces $\gcd(B, D_n) \le 4914$, contradicting $B \ge 2^{150990}$. This eliminates cross-factors by evaluating divisibility at a single clearer.
 
@@ -99,9 +99,9 @@ These are different from Route A's resonant MEDIANTS. Complete rational cone mod
 
 H1–H2 are now working-complete from Antigravity's written definitions and full-tail proof; see the half-cleared series integration review. The supplied numerical script is a consistency check, not an exact infinite-tail certificate. H3 remains the research gap.
 
-- [x] **H1 — Define the complete horizontal hybrid. [technical]** (Completed 2026-11-09, see [notes.md](<investigations/half-cleared-vertical-series/notes.md>)). Complete definition of W_n = sum_{b>=0} G_n(b) 3^{-b} - (2^L - 1) with L = 3q_n, where G_n(b) = sum_{a=0}^{L-1} (1 - 3 eta'_{a,b}) 2^{L-a} in Z, retaining all low rows b=0,1,2,3, true vertical walk B_b and events E_b, L-periodic horizontal model A'_a, and the exact Z = 3 - 3M = 2 - 3Q_full(0) normalization with the exceptional birth (0,1) shifted into -(2^L-1).
+- [x] **H1 — Define the complete horizontal hybrid. [technical]** (Completed 2026-11-09, see [notes.md](investigations/half-cleared-vertical-series/notes.md)). Complete definition of W_n = sum_{b>=0} G_n(b) 3^{-b} - (2^L - 1) with L = 3q_n, where G_n(b) = sum_{a=0}^{L-1} (1 - 3 eta'_{a,b}) 2^{L-a} in Z, retaining all low rows b=0,1,2,3, true vertical walk B_b and events E_b, L-periodic horizontal model A'_a, and the exact Z = 3 - 3M = 2 - 3Q_full(0) normalization with the exceptional birth (0,1) shifted into -(2^L-1).
 
-- [x] **H2 — Prove a uniform half-cleared error bound. [technical]** (Completed 2026-11-09, see [notes.md](<investigations/half-cleared-vertical-series/notes.md>)). Proved (2^(3q_n)-1)Z = W_n + E_n with the explicit uniform bound |E_n| <= 9 * 2^{2q_n - q_{n+1}}, using exact agreement A_a = A'_a below the Farey window W = q_n + q_{n+1} and geometric tail summation. Numerically checked, with an uncertified truncated exterior, in verify.py with ratio |E_n|/bound ~ 0.119. On any nonresonant convergent with a_{n+1} >= 2, 2q_n - q_{n+1} <= -q_{n-1} -> -infinity, giving E_n -> 0 exponentially fast. Under rationality Z = A/B, ||B W_n|| <= 9B * 2^{2q_n - q_{n+1}} -> 0.
+- [x] **H2 — Prove a uniform half-cleared error bound. [technical]** (Completed 2026-11-09, see [notes.md](investigations/half-cleared-vertical-series/notes.md)). Proved (2^(3q_n)-1)Z = W_n + E_n with the explicit uniform bound |E_n| <= 9 * 2^{2q_n - q_{n+1}}, using exact agreement A_a = A'_a below the Farey window W = q_n + q_{n+1} and geometric tail summation. Numerically checked, with an uncertified truncated exterior, in verify.py with ratio |E_n|/bound ~ 0.119. On any nonresonant convergent with a_{n+1} >= 2, 2q_n - q_{n+1} <= -q_{n-1} -> -infinity, giving E_n -> 0 exponentially fast. Under rationality Z = A/B, ||B W_n|| <= 9B * 2^{2q_n - q_{n+1}} -> 0.
 
 - [ ] **H3 — Prove arithmetic separation on actual returns. [research]** For every fixed positive integer B, prove there is epsilon_B>0 and an infinite actual nonresonant family with next digit at least two and ||B W_n||>=epsilon_B while E_n->0. Dependencies: H1–H2 and a proof of the actual joint supply. Carries or individual irrational readouts do not establish separation of the complete series.
 
@@ -131,7 +131,7 @@ An alternative occupation bridge can replace O1–O2:
 
 ## Route P — potential and slice hypotheses still to establish
 
-The new claims were reviewed in [codex_review.md](<investigations/potential-theoretic-obstruction/codex_review.md>). No slice transcendence or natural-boundary theorem for the actual array is accepted as proved.
+The new claims were reviewed in [codex_review.md](investigations/potential-theoretic-obstruction/codex_review.md). No slice transcendence or natural-boundary theorem for the actual array is accepted as proved.
 
 - [x] **P1 — Establish the kernel stencil and decaying-function flux lemma. [technical]** The archived stencils and mixed-difference rectangle telescoping give these identities under the stated decay/summability hypotheses. This does not establish the target application; see P5.
 

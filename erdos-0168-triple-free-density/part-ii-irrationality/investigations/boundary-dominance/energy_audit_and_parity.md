@@ -11,9 +11,9 @@ The directional charges, translated cuts, rational LP certificates, and six-shel
 
 ### Cited Findings
 
-- The audited calibration statements are in [boundary_calibration.md](<../global-boundary-proof/boundary_calibration.md>).
-- The saved rational certificates are checked without an optimizer by [verify_calibration_certificates.py](<../global-boundary-proof/verify_calibration_certificates.py>). I reran this verifier read-only and separately checked the small primal's upper bounds.
-- The independently reviewed new strip argument is [deep_branch.md](<deep_branch.md>). Its precise cover, cone, and strict-expansion hypotheses are retained below.
+- The audited calibration statements are in [boundary_calibration.md](../global-boundary-proof/boundary_calibration.md).
+- The saved rational certificates are checked without an optimizer by [verify_calibration_certificates.py](../global-boundary-proof/verify_calibration_certificates.py). I reran this verifier read-only and separately checked the small primal's upper bounds.
+- The independently reviewed new strip argument is [deep_branch.md](deep_branch.md). Its precise cover, cone, and strict-expansion hypotheses are retained below.
 
 ### Inferences
 
@@ -98,8 +98,8 @@ Odd-hit covers form an explicitly parametrized binary code with one free bottom 
 
 ### Cited Findings
 
-- The energy identity and the fact that the ordinary patch has exactly one double-hit corner were established in [168_cover_review.md](<../../early-attacks/open-conjecture-transfer-search/168_cover_review.md>).
-- The only new parity enumeration in this round is [parity_1536.py](<parity_1536.py>) with exact output [parity_1536.json](<parity_1536.json>).
+- The energy identity and the fact that the ordinary patch has exactly one double-hit corner were established in [168_cover_review.md](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_cover_review.md).
+- The only new parity enumeration in this round is [parity_1536.py](parity_1536.py) with exact output [parity_1536.json](parity_1536.json).
 
 ### Inferences
 
@@ -216,7 +216,7 @@ The natural bottom-preserving parity repair can have unbounded cost even for a s
 
 - Sfairopoulos, Causer, Mair, and Garrahan explicitly distinguish Rule 60 from Rule 90 for the Newman–Moore model; their Appendix A treats additional rectangular boundary conditions. It does not give a minimum-field-weight theorem for this logarithmic cap. [Primary paper, introduction and Appendix A](https://arxiv.org/html/2301.02826v3).
 - Sfairopoulos and Garrahan's longitudinal-field Appendix A treats \(3P\times3Q\) **periodic** lattices. Its block argument relies on matching adjacent tiles; it provides no explicit charge for our free boundary. [Primary paper, Appendix A](https://arxiv.org/html/2409.09235v2).
-- The \(t=54\) cover used below is the exact canonical example established in [canonical_phase.md](<../global-boundary-proof/canonical_phase.md>).
+- The \(t=54\) cover used below is the exact canonical example established in [canonical_phase.md](../global-boundary-proof/canonical_phase.md).
 
 ### Inferences
 

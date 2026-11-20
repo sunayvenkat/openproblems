@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "input_sha256": "7e860c89f4bf0d4a88bca7244687c94d8a80571467d63e9d548bb1cb8cd9bd1a",
+  "cube_cases": 24,
+  "cut_cases": 352,
+  "even_cycle_witnesses": 104,
+  "neighbor_pair_certificates": 132,
+  "simple_path_witnesses": 528,
+  "exact_density_completions": 294,
+  "auxiliary_edge_counts": [
+    45,
+    46
+  ],
+  "base_mass_upper": "605453/720720",
+  "completion_mass_lower": "28271/27720",
+  "strict_gap": "129593/720720",
+  "elapsed_seconds": 0.012667000002693385
+}

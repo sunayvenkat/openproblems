@@ -1,6 +1,6 @@
 Your goal is to FULLY SOLVE Erdős #168(ii): prove that the limiting maximum density c of subsets of {1,…,N} containing no complete triple {n,2n,3n} is irrational. Resolve every open statement needed for your chosen proof, then assemble a complete argument. Intermediate lemmas are milestones, not the stopping objective. Choose the most promising checklist task, connected group, or entirely new approach; completing one valid route suffices.
 
-Workspace: the original workspace.
+Workspace: C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT.
 Read ERDOS168_PROGRESS.md, tasks/todo.md and tasks/plan.md. For Antigravity's latest work read research_notes/Erdos 168 half-cleared vertical series/notes.md AND codex_review.md in that folder. Follow the relevant source references. The checklist has 31 remaining tasks; its alternative routes are not cumulative requirements.
 
 WORKING FOUNDATION

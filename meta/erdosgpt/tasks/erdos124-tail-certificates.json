@@ -1,0 +1,104 @@
+{
+  "full_solution": false,
+  "bases": [
+    3,
+    4,
+    5
+  ],
+  "results": [
+    {
+      "cutoff": 1,
+      "certified": true,
+      "exact_threshold": 80,
+      "prefix_coins": [
+        3,
+        4,
+        5,
+        9,
+        16,
+        25,
+        27,
+        64,
+        81,
+        125,
+        243,
+        256,
+        625,
+        729,
+        1024
+      ],
+      "prefix_sum": 3236,
+      "next_coin": 2187,
+      "growth_density": "13/12",
+      "removed_constant": "49/12"
+    },
+    {
+      "cutoff": 2,
+      "certified": true,
+      "exact_threshold": 77614,
+      "prefix_coins": [
+        9,
+        16,
+        25,
+        27,
+        64,
+        81,
+        125,
+        243,
+        256,
+        625,
+        729,
+        1024,
+        2187,
+        3125,
+        4096,
+        6561,
+        15625,
+        16384,
+        19683,
+        59049,
+        65536,
+        78125,
+        177147,
+        262144,
+        390625,
+        531441,
+        1048576,
+        1594323
+      ],
+      "prefix_sum": 4277851,
+      "next_coin": 1953125,
+      "growth_density": "13/12",
+      "removed_constant": "193/12"
+    },
+    {
+      "cutoff": 3,
+      "certified": false,
+      "limit": 33554432,
+      "last_central_threshold": 4330732,
+      "scope": "No certificate in this finite run; not an incompleteness result."
+    },
+    {
+      "cutoff": 4,
+      "certified": false,
+      "limit": 33554432,
+      "last_central_threshold": 28049433,
+      "scope": "No certificate in this finite run; not an incompleteness result."
+    },
+    {
+      "cutoff": 5,
+      "certified": false,
+      "limit": 33554432,
+      "last_central_threshold": 28049385,
+      "scope": "No certificate in this finite run; not an incompleteness result."
+    },
+    {
+      "cutoff": 6,
+      "certified": false,
+      "limit": 33554432,
+      "last_central_threshold": 28047188,
+      "scope": "No certificate in this finite run; not an incompleteness result."
+    }
+  ],
+  "limitation": "Only the six listed cutoffs are tested. No uniform-in-cutoff proof is supplied."
+}

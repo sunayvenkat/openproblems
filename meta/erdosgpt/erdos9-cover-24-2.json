@@ -1,0 +1,27 @@
+{
+  "period": 24,
+  "powers": 2,
+  "factorization": {
+    "3": 2,
+    "5": 1,
+    "7": 1,
+    "13": 1,
+    "17": 1,
+    "241": 1
+  },
+  "orders": {
+    "3": 2,
+    "5": 4,
+    "7": 3,
+    "13": 12,
+    "17": 8,
+    "241": 24
+  },
+  "pairs": 300,
+  "choices": 213,
+  "solver_status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "verified_cover": null,
+  "seconds": 0.0218050479888916,
+  "scope": "All prime divisors of 2^period-1 offered, one residue per prime. No conclusion outside this finite search; infeasibility is not independently certified."
+}

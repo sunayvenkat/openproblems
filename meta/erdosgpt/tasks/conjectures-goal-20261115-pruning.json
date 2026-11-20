@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active; no complete solution or counterexample found",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-cubic.json",
+  "new_result_scope": "A robust exclusion of fixed-prime lifting constructions for #1192. This is not a solution of #1192 and has not received independent review.",
+  "pruned_graph_obstruction": {
+    "notation": "Fix a prime p and integer r>=2. Set q=p^m and G=(Z/qZ)^r. E_r(A) counts ordered equalities a_1+...+a_r=b_1+...+b_r in G.",
+    "hypothesis": "C is a q-point set whose reduction modulo p^k has exactly p^k points, each with p^(m-k) preimages, for every 0<=k<=m. This includes a congruence-preserving one-variable graph with a coordinate bijective at every level, and its congruence-preserving affine changes of coordinates. Let A be any nonempty subset of C, M=|A|, alpha=M/q.",
+    "statement": "For any integer L>=1 such that p^((r-1)L)>=2/alpha, E_r(A)>=(M^(2r)/q^r)*(1+2^(-r)*floor(m/L)). Thus every fixed positive-density pruning retains an energy loss growing linearly in m.",
+    "proof": [
+      "Use unnormalized Fourier coefficients F(chi)=sum_{a in A}chi(a). Let X_k be the characters factoring through reduction modulo p^k and T_k=sum_{chi in X_k}|F(chi)|^2.",
+      "If n_k(v) is the size of a reduction fiber of A modulo p^k, orthogonality gives T_k=p^(rk)*sum_v n_k(v)^2. At most p^k fibers are occupied and every fiber has at most q/p^k points.",
+      "Cauchy-Schwarz and the fiber cap imply M^2*p^((r-1)k)<=T_k<=M*q*p^((r-1)k).",
+      "For each k=jL<=m, the squared Fourier mass in the disjoint band X_k minus X_(k-L) is at least M^2*p^((r-1)k)-M*q*p^((r-1)(k-L)) >= (M^2/2)*p^((r-1)k).",
+      "The band has at most p^(rk) characters. Holder gives sum_band |F|^(2r)>=(M^(2r)/2^r), since the powers of p cancel.",
+      "The trivial character contributes M^(2r). Sum the floor(m/L) disjoint bands and divide by |G|=q^r in the energy formula. This proves the stated inequality."
+    ],
+    "bounded_union_corollary": {
+      "statement": "Fix s. Let C_1,...,C_s have the preceding coarse-fiber property and let B be any subset of their union. If rB=G, then E_r(B)>=s^(-2r)*q^r*(1+2^(-r)*floor(m/L)), where L>=1 is any integer with p^((r-1)L)>=2s. Hence arbitrary deletions from a bounded union cannot produce a full r-basis of uniformly bounded normalized energy.",
+      "proof": "Coverage gives |B|^r>=|G|, hence |B|>=q. Since B is covered by the s intersections B intersect C_i, one intersection has size at least q/s. Apply the subset bound to it with alpha>=1/s, then use monotonicity of energy under inclusion. Overlaps between the C_i do not invalidate the pigeonhole bound.",
+      "limitation": "This concerns fixed p and fixed s as m tends to infinity. It does not exclude curves over growing prime fields, arbitrary cyclic bases, an increasing number of components, or other constructions."
+    },
+    "verification": {
+      "script": "tasks/erdos1192-pruned-lifting-check.py",
+      "result": "tasks/erdos1192-pruned-lifting-check.json",
+      "exact_subset_cases": 658,
+      "exact_conductor_band_checks": 1175,
+      "method": "Exact integer convolution for energies; exact reduction-fiber collision counts for all squared Fourier masses. Exhaustive nonempty subsets when q<=8 and deterministic sampled subsets of random congruence-preserving graphs at larger tested q. Direct product enumeration independently checks the convolution routine on two small cases.",
+      "exit_code": 0,
+      "caveat": "Finite checks are sanity checks of the inequalities, not a replacement for the Fourier proof and not an independent review."
+    }
+  },
+  "other_routes_examined": {
+    "517": {
+      "catalog": "https://conjectures.io/problems/erdos517-erdos-517",
+      "tracker": "https://erdosproblems.ai/wiki/problems/analysis/E0517",
+      "status": "Tracker reread: open. Finite-order functions and the convergent reciprocal-exponent subclass are settled; infinite order with divergent reciprocal-exponent sum remains open.",
+      "primary_source": "https://www.numdam.org/item/10.5802/aif.930.pdf",
+      "assessment": "Read Murai's 1983 construction and its mechanism. Deficiency one is not finite attainment of zero. No modification giving a finitely attained value was found; no counterexample is claimed."
+    },
+    "624": {
+      "catalog": "https://conjectures.io/problems/erdos624-erdos-624",
+      "tracker": "https://erdosproblems.ai/wiki/problems/set_systems/E0624",
+      "status": "Open; the needed additive gap tends to infinity. Counting and known constant-gap deficits do not give this.",
+      "assessment": "Entropy, restriction and covering-design ideas did not yield a complete proof. Do not treat a fixed proportional deficit of the image on a log-sized cube as the requested divergent threshold gap."
+    },
+    "coding_theory_for_1192": {
+      "assessment": "Covering radius alone does not control additive energy. A nonlinear covering code has no automatically additive syndrome map. Standard linear constructions with large affine components also need separate energy analysis. Codes over a fixed alphabet with increasing syndrome dimension do not automatically transfer to cyclic groups with only a constant loss.",
+      "elementary_affine_component_bound": "If B contains D of size M in an affine coset of a subgroup H, then E_r(B)>=M^(2r)/|H|, by Cauchy-Schwarz on rD. In particular, a critical-size component in too small an affine subgroup has excessive energy. No coding-theoretic construction meeting the full requirements was obtained."
+    }
+  },
+  "continuation": [
+    "The finite-to-infinite equivalence in tasks/erdos1192-finite-interface.json remains the main precise target: cyclic r-bases with E_r=O_r(N), uniformly in large dyadic N, for every r>=3.",
+    "Do not retry fixed-prime contraction or repair it merely by pruning a bounded number of congruence-preserving graph components; the new argument excludes that whole repair class.",
+    "No new full solution was found among the additional screened targets. Partial results must not be presented as satisfying the user's goal."
+  ],
+  "processes": "All processes launched this round completed with exit_code0; no running handle remains.",
+  "external_messages_or_submissions": false,
+  "lean_build_or_independent_review": false
+}

@@ -18,9 +18,9 @@ Yes. The exact matching reduction, the classification of every axis-avoiding cri
 
 ### Cited Findings
 
-- The original construction, board definitions, and exact matching reduction are in [168_grid.md](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>); the current complete statement is also at the beginning of [prefix_audit.md](<prefix_audit.md:19>).
-- The classification argument under review is the full three-strip argument in [multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>), including its extension from critical sets to all axis-avoiding sets. I also read the explicit incidence reconstruction in [combinatorial_and_coefficient_audit.md](<../global-boundary-proof/combinatorial_and_coefficient_audit.md:20>).
-- The canonical matching correspondence and deletion inequalities are stated in [canonical_phase.md](<../global-boundary-proof/canonical_phase.md:25>). Their restricted, inclusion-minimal formulation is stated and proved in [prefix_audit.md](<prefix_audit.md:74>).
+- The original construction, board definitions, and exact matching reduction are in [168_grid.md](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md); the current complete statement is also at the beginning of [prefix_audit.md](prefix_audit.md).
+- The classification argument under review is the full three-strip argument in [multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md), including its extension from critical sets to all axis-avoiding sets. I also read the explicit incidence reconstruction in [combinatorial_and_coefficient_audit.md](../global-boundary-proof/combinatorial_and_coefficient_audit.md).
+- The canonical matching correspondence and deletion inequalities are stated in [canonical_phase.md](../global-boundary-proof/canonical_phase.md). Their restricted, inclusion-minimal formulation is stated and proved in [prefix_audit.md](prefix_audit.md).
 
 ### Inferences
 
@@ -148,10 +148,10 @@ Yes. The geometric restrictions extend to inclusion-minimal restricted maximizer
 
 ### Cited Findings
 
-- The original two-cone and chain arguments are in [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>); I also inspected the local reconstruction in [vertical_audit_and_transfer.md](<../boundary-dominance/vertical_audit_and_transfer.md:19>).
-- The deep exclusion is the exact two-strip count in [deep_branch.md](<../boundary-dominance/deep_branch.md:63>).
-- The earlier P1/P2 and collision derivation is in [canonical_audit_and_collision.md](<../boundary-dominance/canonical_audit_and_collision.md>). The current arbitrary-deficiency root-balance proof, prefix repairs, and mandatory-owner table are in [prefix_audit.md](<prefix_audit.md:92>).
-- The common-optimum lemma is proved in [patch_global.md](<patch_global.md>) and restated with the global contradiction in [prefix_audit.md](<prefix_audit.md:198>).
+- The original two-cone and chain arguments are in [vertical_critical.md](../global-boundary-proof/vertical_critical.md); I also inspected the local reconstruction in [vertical_audit_and_transfer.md](../boundary-dominance/vertical_audit_and_transfer.md).
+- The deep exclusion is the exact two-strip count in [deep_branch.md](../boundary-dominance/deep_branch.md).
+- The earlier P1/P2 and collision derivation is in [canonical_audit_and_collision.md](../boundary-dominance/canonical_audit_and_collision.md). The current arbitrary-deficiency root-balance proof, prefix repairs, and mandatory-owner table are in [prefix_audit.md](prefix_audit.md).
+- The common-optimum lemma is proved in [patch_global.md](patch_global.md) and restated with the global contradiction in [prefix_audit.md](prefix_audit.md).
 
 ### Inferences
 
@@ -285,9 +285,9 @@ Yes. The strip cap reduces the incomparable case to the stated high family and t
 
 ### Cited Findings
 
-- The original high-cap and high-window derivation is V9–V10 in [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>), with its required endpoint details reconstructed in [vertical_audit_and_transfer.md](<../boundary-dominance/vertical_audit_and_transfer.md:107>).
-- The new high-prefix argument is H1–H3 in [high_phase.md](<high_phase.md>) and the independent reconstruction in [patch_global.md](<patch_global.md>). The current assembled P4 and finite comparison table are in [prefix_audit.md](<prefix_audit.md:274>).
-- The exact intended endpoint checks are readable in [prefix_phase_checks.py](<prefix_phase_checks.py>). I read it but did not execute its file-writing path; the bounded independent check described below made no file changes.
+- The original high-cap and high-window derivation is V9–V10 in [vertical_critical.md](../global-boundary-proof/vertical_critical.md), with its required endpoint details reconstructed in [vertical_audit_and_transfer.md](../boundary-dominance/vertical_audit_and_transfer.md).
+- The new high-prefix argument is H1–H3 in [high_phase.md](high_phase.md) and the independent reconstruction in [patch_global.md](patch_global.md). The current assembled P4 and finite comparison table are in [prefix_audit.md](prefix_audit.md).
+- The exact intended endpoint checks are readable in [prefix_phase_checks.py](prefix_phase_checks.py). I read it but did not execute its file-writing path; the bounded independent check described below made no file changes.
 
 ### Inferences
 

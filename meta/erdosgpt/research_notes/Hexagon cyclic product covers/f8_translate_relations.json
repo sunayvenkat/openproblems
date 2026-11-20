@@ -1,0 +1,1525 @@
+{
+  "translated_charts": [
+    {
+      "multiplier": 1,
+      "base_chart": 0,
+      "num": "z0*z1*z2 + z0*z2 + z2**3",
+      "den": "z0*z2 + z1**2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 1,
+      "num": "z0**2*z2 + z0*z2**2 + z0*z2 + z1*z2**2",
+      "den": "z0*z1 + z1 + z2**2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 2,
+      "num": "z0**2*z2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1*z2**2 + z2**3",
+      "den": "z0*z1 + z0*z2 + z1**2 + z1"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 3,
+      "num": "z0*z1**2*z2 + z1**2*z2**2 + z1**2*z2 + z1*z2**2 + z1*z2",
+      "den": "z0*z2 + z0 + z1**2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 4,
+      "num": "z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z1**2*z2**2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 5,
+      "num": "z0**2*z1*z2 + z0*z1*z2**2 + z0*z1*z2 + z1**3*z2 + z1**2*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 6,
+      "num": "z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**2 + z1**3*z2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2 + z2**2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 7,
+      "num": "z0**2*z1*z2 + z0**2*z2**2 + z0*z1**2*z2 + z0*z1*z2 + z0*z2**3 + z0*z2**2 + z1**2*z2**2 + z1*z2**3 + z1*z2 + z2**2",
+      "den": "z0*z1 + z0 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 8,
+      "num": "z0*z1*z2**2 + z0*z2**3 + z1**2*z2**2 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**4 + z2**2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 9,
+      "num": "z0**2*z1 + z0*z1*z2 + z0*z1 + z1**2*z2",
+      "den": "z0*z2 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 10,
+      "num": "z0*z1**2 + z0*z1*z2 + z0*z1 + z1**3",
+      "den": "z0*z1 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 11,
+      "num": "z0**2*z1 + z0*z1**2 + z0*z1 + z1**3 + z1**2*z2",
+      "den": "z0*z1 + z0*z2 + z1**2 + z1 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 12,
+      "num": "z0**2*z1**2 + z0**2*z1*z2 + z0*z1**3 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2 + z1**3*z2 + z1**2 + z1*z2**3 + z1*z2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 13,
+      "num": "z0*z1**3 + z0*z1*z2**2 + z1**4 + z1**2*z2**2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0 + z1 + z2**2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 14,
+      "num": "z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z1**3*z2 + z1**2*z2**2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 15,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1**2 + z0*z1 + z0*z2**2 + z0*z2 + z1**2*z2 + z2**3",
+      "den": "z0*z2 + z1**2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 16,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1**3 + z1*z2**2",
+      "den": "z0*z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 1,
+      "base_chart": 17,
+      "num": "z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2 + z1**3 + z1**2*z2 + z1*z2**2 + z2**3",
+      "den": "z0*z1 + z0*z2 + z1**2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 0,
+      "num": "z0*z1*z2 + z1**3 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 1,
+      "num": "z0*z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z2 + z0 + z1**2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 2,
+      "num": "z0*z1**2 + z0*z1*z2 + z1**3 + z1*z2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 3,
+      "num": "z0**2*z1**2 + z0**2*z1*z2 + z0**2*z1 + z0*z1**2 + z0*z1 + z1**2*z2**2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z1**2 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 4,
+      "num": "z0**2*z1**2 + z0**2*z1*z2 + z0**2*z1 + z0*z1**3 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z1**3*z2 + z1**2*z2 + z1*z2**3 + z1*z2",
+      "den": "z0*z2 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 5,
+      "num": "z0**3*z1 + z0**2*z1**2 + z0**2*z1*z2 + z0*z1**2*z2 + z0*z1*z2 + z0*z1 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0*z2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 6,
+      "num": "z0**3*z1 + z0**2*z1 + z0*z1**3 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z1**3*z2 + z1**2*z2**2 + z1**2 + z1*z2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 7,
+      "num": "z0**2*z1**2 + z0**2*z1*z2 + z0*z1**3 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 8,
+      "num": "z0**2*z1**2 + z0**2*z1 + z0*z1**2*z2 + z0*z1**2 + z0*z1 + z1**4 + z1**3*z2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 9,
+      "num": "z0**2*z1 + z0*z1*z2 + z0*z2**2 + z0*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 10,
+      "num": "z0**3 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1*z2**2 + z2**2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 11,
+      "num": "z0**3 + z0**2*z1 + z0*z2 + z1*z2**2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 12,
+      "num": "z0**3*z1 + z0**3*z2 + z0**2*z2 + z0**2 + z0*z1**3 + z0*z1*z2 + z0*z1 + z0*z2**3 + z1**3*z2 + z1*z2**3 + z1*z2**2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 13,
+      "num": "z0**4 + z0**3*z2 + z0**2*z1**2 + z0**2*z1 + z0**2*z2**2 + z0**2 + z0*z1**2*z2 + z0*z1**2 + z0*z1 + z0*z2**3 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**2",
+      "den": "z0*z2 + z0 + z1**2 + z2**2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 14,
+      "num": "z0**3*z1 + z0**2*z1**2 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z1**2*z2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 15,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z2**2 + z0*z2 + z1**3 + z1**2*z2 + z1*z2 + z2**2",
+      "den": "z0**2 + z1**2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 16,
+      "num": "z0**3 + z0*z1**2 + z0*z1*z2 + z0*z2 + z1**2*z2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0*z2 + z1**2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 2,
+      "base_chart": 17,
+      "num": "z0**3 + z0**2*z1 + z0**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1**3 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z2 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 0,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1**3 + z1*z2**2 + z1*z2 + z2**2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 1,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1 + z0*z2 + z1**3 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 2,
+      "num": "z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1*z2**2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 3,
+      "num": "z0**3*z1 + z0**3*z2 + z0**2*z1**2 + z0**2*z1*z2 + z0**2*z1 + z0**2*z2 + z0*z1**3 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1 + z0*z2**3 + z0*z2**2 + z0*z2 + z1**4 + z1**3*z2 + z1**2*z2**2 + z1**2 + z1*z2**3 + z2**2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 4,
+      "num": "z0**3*z1 + z0**3*z2 + z0**2*z1*z2 + z0**2*z2**2 + z0*z1**3 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2 + z1**2*z2 + z1**2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 5,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1**3*z2 + z1**2*z2 + z1**2 + z1*z2**3 + z2**3 + z2**2",
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 6,
+      "num": "z0**2*z1*z2 + z0**2*z2**2 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2**3 + z0*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 7,
+      "num": "z0**2*z1**2 + z0**2*z1*z2 + z0**2*z1 + z0**2*z2 + z0*z1**3 + z0*z1**2*z2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 8,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1**2*z2 + z0*z1**2 + z0*z1 + z0*z2**3 + z0*z2**2 + z0*z2",
+      "den": "z0*z2 + z1**2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 9,
+      "num": "z0**3 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z1**3 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z2**2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 10,
+      "num": "z0**2*z2 + z0**2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z1**3 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 11,
+      "num": "z0**3 + z0**2*z1 + z0**2 + z0*z1 + z0*z2**2 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**2",
+      "den": "z0*z2 + z0 + z1**2 + z2**2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 12,
+      "num": "z0**3*z2 + z0**3 + z0**2*z1 + z0**2*z2**2 + z0**2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 13,
+      "num": "z0**3*z1 + z0**2*z1**2 + z0**2*z1*z2 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**2 + z0*z1 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 14,
+      "num": "z0**3 + z0**2*z1**2 + z0**2*z1*z2 + z0**2*z2 + z0**2 + z0*z1**3 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2",
+      "den": "z0*z2 + z1**2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 15,
+      "num": "z0**2*z1 + z0**2 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 16,
+      "num": "z0**3 + z0**2*z2 + z0**2 + z0*z1*z2 + z0*z2",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 3,
+      "base_chart": 17,
+      "num": "z0**3 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1*z2 + z0*z2**2 + z0*z2",
+      "den": "z0*z2 + z1**2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 0,
+      "num": "z0**3 + z0**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**3",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 1,
+      "num": "z0**2*z2 + z0*z1**2 + z0*z1 + z1**2*z2 + z1*z2 + z2**3",
+      "den": "z0**2 + z1**2 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 2,
+      "num": "z0**3 + z0*z1*z2 + z0*z1 + z0*z2**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 3,
+      "num": "z0**2*z1**2 + z0**2*z1 + z0**2*z2**2 + z0**2*z2 + z0*z1**3 + z0*z1**2 + z0*z1*z2**2 + z0*z1 + z0*z2**2 + z0*z2 + z1**3*z2 + z1**2*z2**2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2 + z2**4 + z2**2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 4,
+      "num": "z0**3*z1 + z0**3*z2 + z0**2*z1 + z0**2*z2 + z0*z1**3 + z0*z1*z2 + z0*z1 + z0*z2**3 + z0*z2**2 + z0*z2 + z1**3*z2 + z1*z2**3 + z1*z2 + z2**2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 5,
+      "num": "z0**2*z1*z2 + z0**2*z2**2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2**3 + z0*z2 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**2",
+      "den": "z0*z1 + z0 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 6,
+      "num": "z0**3*z1 + z0**3*z2 + z0**2*z1**2 + z0**2*z2**2 + z0**2*z2 + z0**2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 7,
+      "num": "z0**3*z2 + z0**2*z1 + z0**2 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2**3 + z0*z2 + z1**2*z2**2 + z1**2*z2 + z1*z2**3 + z1*z2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 8,
+      "num": "z0**4 + z0**3*z1 + z0**2*z1 + z0**2*z2**2 + z0**2*z2 + z0**2 + z0*z1**2 + z0*z1*z2**2 + z0*z1 + z0*z2**2 + z0*z2 + z1**2*z2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0 + z2**2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 9,
+      "num": "z0*z1*z2 + z0*z2**2 + z1**3 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2 + z2**3",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 10,
+      "num": "z0*z1**2 + z0*z1*z2 + z1**2 + z1*z2**2 + z1*z2 + z2**3",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 11,
+      "num": "z0*z1**2 + z0*z2**2 + z1**3 + z1**2*z2 + z1**2 + z1*z2",
+      "den": "z0*z1 + z0 + z1 + z2**2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 12,
+      "num": "z0**3*z1 + z0**3*z2 + z0**2*z1*z2 + z0**2*z2**2 + z0*z1**3 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1**3 + z1**2*z2 + z1**2 + z1*z2",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 13,
+      "num": "z0**2*z1*z2 + z0**2*z1 + z0**2*z2**2 + z0**2*z2 + z0*z1**2 + z0*z1 + z0*z2**2 + z0*z2 + z1**3*z2 + z1**2*z2**2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z1**2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 14,
+      "num": "z0**2*z1*z2 + z0**2*z1 + z0**2*z2**2 + z0**2*z2 + z0*z1**2*z2 + z0*z1*z2 + z0*z1 + z0*z2**3 + z0*z2**2 + z0*z2 + z1**3 + z1**2*z2**2 + z1**2 + z1*z2**3 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 15,
+      "num": "z0**3 + z0**2*z1 + z0**2*z2 + z0*z1 + z1**2*z2 + z1**2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 16,
+      "num": "z0**2*z1 + z0**2*z2 + z0*z1*z2 + z0*z1 + z1**3 + z1**2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 4,
+      "base_chart": 17,
+      "num": "z0**3 + z0*z1*z2 + z0*z1 + z1**3 + z1**2*z2 + z1**2",
+      "den": "z0*z1 + z0 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 0,
+      "num": "z0**3 + z0**2*z2 + z0**2 + z0*z1*z2 + z0*z1",
+      "den": "z0*z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 1,
+      "num": "z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**2 + z0*z1",
+      "den": "z0**2 + z0*z2 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 2,
+      "num": "z0**3 + z0**2*z1 + z0**2 + z0*z1**2 + z0*z1*z2 + z0*z1",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 3,
+      "num": "z0**2*z2 + z0*z1*z2**2 + z0*z2**2 + z0*z2",
+      "den": "z0*z1 + z1 + z2**2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 4,
+      "num": "z0**2*z1*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z2 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 5,
+      "num": "z0**2*z1*z2 + z0**2*z2**2 + z0**2*z2 + z0*z1**2*z2 + z0*z1*z2 + z0*z2**3 + z0*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 6,
+      "num": "z0**3 + z0**2*z1*z2 + z0**2*z1 + z0**2*z2**2 + z0**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**3 + z0*z2**2 + z0*z2",
+      "den": "z0*z1 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 7,
+      "num": "z0**3*z1 + z0**3 + z0**2*z1**2 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2",
+      "den": "z0**2 + z0*z2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 8,
+      "num": "z0**3*z1 + z0**3*z2 + z0**2*z1*z2 + z0**2*z2**2 + z0**2*z2 + z0**2 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 9,
+      "num": "z0*z1*z2 + z0*z2**2 + z0*z2 + z1**2*z2 + z1*z2",
+      "den": "z0*z1 + z0 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 10,
+      "num": "z0**2*z2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1*z2**2 + z1*z2 + z2**3",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 11,
+      "num": "z0**2*z2 + z0*z2 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**3",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 12,
+      "num": "z0**2*z2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1**2*z2**2 + z1*z2**3 + z1*z2**2 + z2**2",
+      "den": "z0*z1 + z0 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 13,
+      "num": "z0**3*z2 + z0**2*z1*z2 + z0**2*z2**2 + z0**2*z2 + z0*z2**3 + z0*z2**2 + z0*z2 + z1*z2**3 + z2**4 + z2**2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 14,
+      "num": "z0**3*z2 + z0**2*z1*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**3 + z0*z2 + z1*z2**2 + z2**2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 15,
+      "num": "z0**3 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**2 + z0*z1 + z0*z2 + z1**2*z2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0 + z2**2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 16,
+      "num": "z0**3 + z0**2*z2 + z0**2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2 + z1**2*z2 + z1*z2**2 + z1*z2 + z2**3",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2"
+    },
+    {
+      "multiplier": 5,
+      "base_chart": 17,
+      "num": "z0**2*z1 + z0**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2 + z1*z2 + z2**3",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z2**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 0,
+      "num": "z0**3 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1**2*z2 + z1**2 + z2**3 + z2**2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 1,
+      "num": "z0**3 + z0**2*z2 + z0*z1 + z0*z2 + z1**3 + z1**2 + z1*z2**2 + z2**2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 2,
+      "num": "z0**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2 + z1**3 + z1**2*z2 + z1**2 + z1*z2**2 + z2**3 + z2**2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 3,
+      "num": "z0**4 + z0**3*z1 + z0**3*z2 + z0**2*z1**2 + z0**2*z2 + z0**2 + z0*z1**3 + z0*z1**2*z2 + z0*z2**2 + z0*z2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 4,
+      "num": "z0**3*z2 + z0**2*z1 + z0**2*z2**2 + z0**2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2 + z1**3 + z1**2*z2 + z1**2 + z1*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z2**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 5,
+      "num": "z0**3*z1 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**3 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1**3*z2 + z1**3 + z1**2*z2**2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 6,
+      "num": "z0**2*z1*z2 + z0**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2 + z1**3*z2 + z1**2*z2**2 + z1*z2**2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0*z1 + z0*z2 + z1**2 + z1"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 7,
+      "num": "z0**3*z2 + z0**2*z1*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**3 + z0*z2**2 + z0*z2 + z1**2*z2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 8,
+      "num": "z0**2*z1*z2 + z0**2*z2 + z0*z2**2 + z0*z2 + z1**3*z2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2 + z2**2",
+      "den": "z0**2 + z1**2 + z1*z2 + z1 + z2**2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 9,
+      "num": "z0**3 + z0*z1*z2 + z0*z1 + z0*z2 + z1**3 + z1**2*z2 + z1**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z1**2 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 10,
+      "num": "z0**3 + z0**2*z1 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2 + z1**3 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 11,
+      "num": "z0**2*z1 + z0*z1**2 + z0*z1 + z0*z2**2 + z0*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z1**2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 12,
+      "num": "z0**2*z1*z2 + z0*z1**2*z2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1**2*z2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 13,
+      "num": "z0**2*z2**2 + z0**2*z2 + z0*z1*z2**2 + z0*z2**3 + z0*z2**2 + z0*z2 + z1**2*z2 + z1*z2**3 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 14,
+      "num": "z0**3*z2 + z0**2*z2 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z2**3 + z0*z2 + z1**2*z2**2 + z1*z2**3 + z1*z2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 15,
+      "num": "z0*z2**2 + z1**2*z2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 16,
+      "num": "z0*z1*z2 + z1*z2 + z2**3 + z2**2",
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 6,
+      "base_chart": 17,
+      "num": "z0*z1*z2 + z0*z2**2 + z1**2*z2 + z1*z2 + z2**2",
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 0,
+      "num": "z0**2*z1 + z0**2*z2 + z0**2 + z0*z1*z2 + z0*z2 + z1**3 + z1**2 + z1*z2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 1,
+      "num": "z0**3 + z0**2*z2 + z0**2 + z0*z1**2 + z0*z2**2 + z0*z2 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 2,
+      "num": "z0**3 + z0**2*z1 + z0**2 + z0*z1**2 + z0*z1*z2 + z0*z2**2 + z0*z2 + z1**3 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 3,
+      "num": "z0**3*z2 + z0**2*z1*z2 + z0**2*z1 + z0**2 + z0*z1**2 + z0*z1",
+      "den": "z0**2 + z0*z2 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 4,
+      "num": "z0**3 + z0**2*z1*z2 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1**2*z2 + z0*z1*z2 + z0*z1",
+      "den": "z0*z1 + z0*z2 + z1**2 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 5,
+      "num": "z0**3*z1 + z0**3*z2 + z0**3 + z0**2*z1**2 + z0**2*z2**2 + z0**2*z2 + z0**2 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 6,
+      "num": "z0**3*z1 + z0**2*z1**2 + z0**2*z1*z2 + z0*z1**2*z2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z1**3 + z1**2*z2 + z1**2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 7,
+      "num": "z0**2*z1 + z0*z1**2*z2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1 + z1**3*z2 + z1**3 + z1**2*z2**2 + z1**2*z2 + z1**2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 8,
+      "num": "z0**3*z1 + z0**2*z1*z2 + z0**2*z1 + z0*z1**3 + z0*z1**2 + z0*z1 + z1**3*z2 + z1**2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 9,
+      "num": "z0**3 + z0**2*z1 + z0**2*z2 + z0**2 + z0*z1*z2 + z0*z1 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z2 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 10,
+      "num": "z0**3 + z0**2*z1 + z0**2 + z0*z1**2 + z0*z1*z2 + z0*z1 + z0*z2",
+      "den": "z0*z1 + z0*z2 + z1**2 + z1"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 11,
+      "num": "z0**2*z2 + z0**2 + z0*z1**2 + z0*z1 + z0*z2**2 + z0*z2",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 12,
+      "num": "z0**2*z1*z2 + z0**2*z1 + z0*z1**2 + z0*z1*z2**2 + z0*z1*z2 + z0*z1",
+      "den": "z0**2 + z0*z2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 13,
+      "num": "z0**2*z1 + z0*z1**3 + z0*z1**2*z2 + z0*z1**2 + z0*z1",
+      "den": "z0*z1 + z0*z2 + z1**2 + z1 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 14,
+      "num": "z0**2*z1**2 + z0**2*z1*z2 + z0*z1**3 + z0*z1**2*z2 + z0*z1*z2 + z0*z1",
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z1 + z2"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 15,
+      "num": "z0**2*z1 + z0*z1 + z1**3 + z1**2*z2 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z1"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 16,
+      "num": "z0*z1*z2 + z0*z1 + z1**3 + z1**2 + z1*z2**2 + z1*z2",
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1"
+    },
+    {
+      "multiplier": 7,
+      "base_chart": 17,
+      "num": "z0**2*z1 + z0*z1*z2 + z0*z1 + z1**2*z2 + z1**2 + z1*z2",
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z1"
+    }
+  ],
+  "pole_groups": [
+    {
+      "den": "z0*z2 + z1**2 + z1 + z2**2",
+      "chart_indices": [
+        0,
+        34,
+        50
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z1 + z2**2",
+      "chart_indices": [
+        1,
+        75
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z1**2 + z1",
+      "chart_indices": [
+        2,
+        96,
+        118
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0*z2 + z0 + z1**2 + z2**2 + z2",
+      "chart_indices": [
+        3,
+        19
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0*z1 + z0 + z2**2 + z2",
+      "chart_indices": [
+        4,
+        71,
+        81
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z2",
+      "chart_indices": [
+        5,
+        102,
+        115
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        6,
+        28,
+        38
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z0 + z1 + z2**2 + z2",
+      "chart_indices": [
+        7,
+        59,
+        84
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1 + z2",
+      "chart_indices": [
+        8,
+        105
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0*z2 + z1**2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        9,
+        22,
+        53
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z1 + z2**2 + z2",
+      "chart_indices": [
+        10,
+        56,
+        78
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z1**2 + z1 + z2",
+      "chart_indices": [
+        11,
+        121
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0*z2 + z0 + z1**2 + z1 + z2**2",
+      "chart_indices": [
+        12,
+        25,
+        41
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z0 + z1 + z2**2",
+      "chart_indices": [
+        13,
+        65
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z0 + z1**2 + z1",
+      "chart_indices": [
+        14,
+        90,
+        124
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0*z2 + z1**2 + z2**2 + z2",
+      "chart_indices": [
+        15,
+        44
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0*z1 + z2**2 + z2",
+      "chart_indices": [
+        16,
+        68,
+        72
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z1**2 + z2",
+      "chart_indices": [
+        17,
+        99,
+        112
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2 + z2",
+      "chart_indices": [
+        18,
+        70,
+        104
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z2",
+      "chart_indices": [
+        20,
+        82,
+        114
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z1**2 + z1*z2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        21,
+        55
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z2 + z1*z2 + z1 + z2",
+      "chart_indices": [
+        23,
+        79,
+        120
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2",
+      "chart_indices": [
+        24,
+        64,
+        92
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z1",
+      "chart_indices": [
+        26,
+        123
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        27,
+        58,
+        107
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z2 + z0 + z1*z2 + z1 + z2",
+      "chart_indices": [
+        29,
+        85
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0 + z1**2 + z1*z2 + z2**2",
+      "chart_indices": [
+        30,
+        61,
+        95
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "den": "z0*z2 + z0 + z1**2 + z2**2",
+      "chart_indices": [
+        31,
+        47
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z2 + z0 + z1*z2",
+      "chart_indices": [
+        32,
+        88,
+        108
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z1**2 + z1*z2 + z1 + z2**2",
+      "chart_indices": [
+        33,
+        98
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z2 + z1*z2 + z1",
+      "chart_indices": [
+        35,
+        76,
+        117
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        36,
+        86,
+        106
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z1 + z2",
+      "chart_indices": [
+        37,
+        57
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z1 + z2**2",
+      "chart_indices": [
+        39,
+        91
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z1",
+      "chart_indices": [
+        40,
+        63,
+        125
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z2**2 + z2",
+      "chart_indices": [
+        42,
+        74,
+        100
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z2",
+      "chart_indices": [
+        43,
+        66,
+        113
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z2**2",
+      "chart_indices": [
+        45,
+        89,
+        94
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2",
+      "chart_indices": [
+        46,
+        60,
+        110
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z1 + z2**2",
+      "chart_indices": [
+        48,
+        77,
+        97
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z1",
+      "chart_indices": [
+        49,
+        119
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0*z2 + z1*z2 + z1 + z2**2 + z2",
+      "chart_indices": [
+        51,
+        80
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z1**2 + z1*z2 + z1 + z2",
+      "chart_indices": [
+        52,
+        54,
+        122
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 7,
+      "nonsquare_residue_masks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "den": "z0*z1 + z0 + z2**2",
+      "chart_indices": [
+        62,
+        87
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z1**2 + z1*z2 + z2**2 + z2",
+      "chart_indices": [
+        67,
+        101
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0 + z1**2 + z1*z2 + z2",
+      "chart_indices": [
+        69,
+        116
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z2 + z1*z2 + z2",
+      "chart_indices": [
+        73,
+        111
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0**2 + z0*z1 + z0*z2 + z0 + z1*z2 + z2**2 + z2",
+      "chart_indices": [
+        83,
+        103
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    },
+    {
+      "den": "z0*z1 + z0*z2 + z0 + z1**2",
+      "chart_indices": [
+        93,
+        109
+      ],
+      "relations": [],
+      "nonempty_residue_masks": 3,
+      "nonsquare_residue_masks": [
+        1,
+        2
+      ]
+    }
+  ]
+}

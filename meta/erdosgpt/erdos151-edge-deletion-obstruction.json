@@ -1,0 +1,619 @@
+{
+  "graph": "Icosahedron from two 5-cycles and two poles",
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "beta": 6,
+  "witness": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "deletions": [
+    {
+      "deleted_edge": [
+        0,
+        1
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        0,
+        2
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        0,
+        3
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        0,
+        4
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        0,
+        5
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "deleted_edge": [
+        1,
+        2
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        1,
+        5
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        1,
+        6
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        1,
+        10
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10
+      ]
+    },
+    {
+      "deleted_edge": [
+        2,
+        3
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        2,
+        6
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "deleted_edge": [
+        2,
+        7
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        3,
+        4
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        3,
+        7
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        3,
+        8
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "deleted_edge": [
+        4,
+        5
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        4,
+        8
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        4,
+        9
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        5,
+        9
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        5,
+        10
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "deleted_edge": [
+        6,
+        7
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        6,
+        10
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "deleted_edge": [
+        6,
+        11
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "deleted_edge": [
+        7,
+        8
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        7,
+        11
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "deleted_edge": [
+        8,
+        9
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "deleted_edge": [
+        8,
+        11
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "deleted_edge": [
+        9,
+        10
+      ],
+      "beta": 7,
+      "witness": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "deleted_edge": [
+        9,
+        11
+      ],
+      "beta": 7,
+      "witness": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "deleted_edge": [
+        10,
+        11
+      ],
+      "beta": 7,
+      "witness": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11
+      ]
+    }
+  ],
+  "proof": "For each graph, enumerate all 2^12 subsets to obtain every maximal clique and the exact maximum clique-free subset size.",
+  "conclusion": "Deleting any triangle edge increases beta from 6 to 7. The proposed monotone edge-elimination lemma is false.",
+  "scope": "Counterexample to an auxiliary proof shortcut only. This does not refute Erd\u0151s 151."
+}

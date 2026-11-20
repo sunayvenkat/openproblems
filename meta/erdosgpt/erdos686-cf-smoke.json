@@ -1,0 +1,107 @@
+{
+  "scope": "Finite continued-fraction candidate search, not exhaustive exclusion.",
+  "max_k": 8,
+  "primitive_denominator_digits": 12,
+  "seconds": 0.1960040999983903,
+  "self_checks_passed": true,
+  "results": [
+    {
+      "q": 4,
+      "k": 2,
+      "candidate_bases": 0,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 4,
+      "k": 3,
+      "candidate_bases": 45,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 4,
+      "k": 4,
+      "candidate_bases": 61,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 4,
+      "k": 5,
+      "candidate_bases": 74,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 4,
+      "k": 6,
+      "candidate_bases": 86,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 4,
+      "k": 7,
+      "candidate_bases": 98,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 4,
+      "k": 8,
+      "candidate_bases": 110,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 25,
+      "k": 2,
+      "candidate_bases": 7,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 25,
+      "k": 3,
+      "candidate_bases": 104,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 25,
+      "k": 4,
+      "candidate_bases": 132,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 25,
+      "k": 5,
+      "candidate_bases": 187,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 25,
+      "k": 6,
+      "candidate_bases": 179,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 25,
+      "k": 7,
+      "candidate_bases": 221,
+      "exact_checks": 0,
+      "witness": null
+    },
+    {
+      "q": 25,
+      "k": 8,
+      "candidate_bases": 305,
+      "exact_checks": 0,
+      "witness": null
+    }
+  ]
+}

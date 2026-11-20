@@ -194,7 +194,7 @@ F_(p,q)=2^(2q)+2^q3^p+3^(2p),
 C=27 F_(5,8)F_(53,84).
 ```
 
-The ratio84/8 exceeds five, so the pair satisfies the geometric spacing bound used for cumulative costs. C has192 bits, whereas the existing53/84 value's reduced denominator has507 bits. Direct exact arithmetic also checks `C*Z_model(53/84)` is not integral. This disproves this specific two-factor repair of the unchanged model. It does not refute a different comparison whose signed corrections alter the value or numerator. It also does not require an assertion that these two CF indices are four apart; the denominator ratio alone is the relevant bound in this check. [Earlier audited value](../../early-attacks/augmentation-and-return-attacks/returns_check.json), [new exact arithmetic](hierarchy_absorption_check.py).
+The ratio84/8 exceeds five, so the pair satisfies the geometric spacing bound used for cumulative costs. C has192 bits, whereas the existing53/84 value's reduced denominator has507 bits. Direct exact arithmetic also checks `C*Z_model(53/84)` is not integral. This disproves this specific two-factor repair of the unchanged model. It does not refute a different comparison whose signed corrections alter the value or numerator. It also does not require an assertion that these two CF indices are four apart; the denominator ratio alone is the relevant bound in this check. [Earlier audited value](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns_check.json), [new exact arithmetic](hierarchy_absorption_check.py).
 
 ### Gaps
 

@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-15",
+  "goal_status": "active",
+  "full_solution": false,
+  "previous_state": "tasks/conjectures-goal-20261115-screening.json",
+  "previous_turn_classification": "No progress: the prior round restated existing boundaries and performed screening without a new mathematical result.",
+  "this_turn_classification": "Progress toward the counterexample search: an exact modular obstruction was constructed, certified, and extended by a hand argument to exclude an entire family of numerator designs. The full objective remains unachieved.",
+  "target": {
+    "number": 243,
+    "catalog": "https://conjectures.io/problems/erdos243-erdos-243",
+    "required_second_site": "https://erdosproblems.ai/problems/243",
+    "status_seen": "Open; no claim settles this problem.",
+    "upstream_reformulation": "https://arxiv.org/html/2504.05933v1",
+    "existing_context": "research_notes/Hexagon finite witness routes/243_dynamics.md"
+  },
+  "coupled_orbit": {
+    "assumptions": "Positive integers C_n,D_n and integer denominators a_n satisfy C_(n+1)=a_n*C_n-D_n and D_(n+1)=a_n*D_n for every sufficiently large index.",
+    "scope_of_new_exclusion": "Such an infinite orbit cannot have C_n=lambda*(n^2+B*n+C) eventually, for any positive rational lambda and integers B,C. It also cannot have C_n=lambda*(3(n+h)^2+3(n+h)+1) for any integer h. This is an auxiliary exclusion, not Erdős 243.",
+    "first_identity": "Whenever C_n=0 modulo p, D_(n-1)^2=-C_(n-1)*C_(n+1) modulo p. Derive it by D_(n-1)=a_(n-1)C_(n-1) mod p and D_n=a_(n-1)D_(n-1), followed by C_(n+1)=-D_n mod p.",
+    "second_identity": "When C_n is nonzero modulo p, C_n*D_(n+1)=D_n*(D_n+C_(n+1)) modulo p. This is the original pair of updates with a_n eliminated."
+  },
+  "monic_quadratic_proof": [
+    "Rescaling is legitimate: if C_n=lambda*P(n) with integer P(n), then D_n/lambda=a_n*P(n)-P(n+1) is an integer. The rescaled sequence obeys the same updates. Divide P and D by the fixed divisor g=gcd(P(n): n in an integer tail). For monic integer quadratics, g=gcd(2,B+1,C), so g is 1 or 2. The normalized numerator has fixed divisor 1.",
+    "Consecutive normalized numerator values cannot share a prime p. If they did, D_n would be divisible by p. Divisibility persists in later D, and the next zero numerator would propagate zero forever. Periodicity of the polynomial values modulo p would then make every numerator value divisible by p, contrary to fixed divisor 1. Equivalently, for any prime for which the normalized polynomial has both a zero and a nonzero residue, every D in an infinite orbit is nonzero modulo p.",
+    "If B is even, translate m=n+B/2 to write P=m^2+K. Its fixed divisor is 1. If K is nonzero, the odd integer 4K+1 is not a unit, so choose an odd prime p dividing it. At m=-1/2 modulo p, both P(m) and P(m+1) vanish, contradicting the preceding paragraph. If K=0, the consecutive values around m=0 modulo 3 are 1,0,1. The first identity would make 2 a square modulo 3, impossible.",
+    "If B is odd, translate m=n+(B-1)/2 to write P=m(m+1)+K. For even K divide by 2. Modulo 2 the resulting four-periodic numerator values are either 0,1,1,0 or 1,0,0,1. Each has consecutive zeros and a nonzero value, so both are impossible. For odd K with |K|>1, an odd prime dividing K gives consecutive zeros at m=-1 and m=0, again impossible.",
+    "For K=1, the three numerator residues at m=1,2,3 modulo 7 are 3,0,6. The first identity would make -18=3 a square modulo 7, impossible.",
+    "For K=-1, use m=5,6,7,8 modulo 11, giving numerator residues 7,8,0,5. Write the first two corresponding denominator residues d_0,d_1. The zero numerator forces d_1^2=-8*5=4, so d_1 is 2 or 9. The previous update gives 7*d_1=d_0*(d_0+8), hence (d_0+4)^2=16+7*d_1. The right side is respectively 8 or 2 modulo 11; both are nonsquares. This excludes the last case and completes the stated monic-quadratic exclusion."
+  ],
+  "extra_quadratic_template": {
+    "template": "P(n)=3n^2+3n+1",
+    "reason_for_testing": "It passes the immediate number-field square test that excludes many quadratic designs, so its later exact updates had to be checked.",
+    "exclusion": "At n=6,7,8,9 modulo 7 the numerator residues are 1,1,0,5. The zero numerator forces the second denominator residue d_1 to satisfy d_1^2=-5=2, hence d_1 is 3 or 4. The preceding update instead gives d_1=d_0*(d_0+1), whose image modulo 7 is {0,2,5,6}. Neither required value occurs. Thus this template is impossible on any infinite tail."
+  },
+  "exact_check": {
+    "script": "tasks/erdos243-polynomial-obstructions.py",
+    "result": "tasks/erdos243-polynomial-obstructions.json",
+    "method": "Finite residue states retain the phase and a nonzero denominator residue. At a zero numerator every nonzero next denominator is allowed, an explicit relaxation. The rank certificate decreases on every allowed edge, which forbids an infinite path. A separate division-free checker enumerates all state transitions and verifies the ranks.",
+    "states_checked": 208,
+    "transitions_checked": 190,
+    "control": "The linear numerator n modulo 7 retains states and is not falsely excluded by this single-prime relaxation.",
+    "command_exit_code": 0
+  },
+  "limits": [
+    "No independent mathematical review or Lean build has been performed for these new arguments. No originality or priority claim is made.",
+    "The coupled numerator of a general rational counterexample can grow subexponentially without being a monic quadratic or any polynomial. The quadratic growth hypothesis does not imply the excluded form.",
+    "A finite survey of k*n*(n+1)-1 for k in two small square-related parameter families found further modular exclusions. Those finite observations are not an all-k theorem and are not used in the stated proof.",
+    "The full task still requires either a global theorem for every permitted rational orbit or a rigorously infinite counterexample. Neither was obtained."
+  ],
+  "live_processes": false,
+  "external_messages_or_submissions": false
+}

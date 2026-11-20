@@ -11,8 +11,8 @@ Yes. The separation and its nine-entry correction table are unconditional. The b
 ### Cited Findings
 
 - The reviewed statements are equations (1)–(4), with the correction table, indicator vector, and small-column qualifications. — [Arithmetic note](arithmetic.md).
-- I reran the supplied checker: 120 separation checks, 54 conditional-cone comparisons against previously certified optima, and 18 strip-recurrence checks all passed; the last saved cutoff is 294912. — [Checker](arithmetic_check.mjs), [original exact-DP dataset](../../early-attacks/open-conjecture-transfer-search/168_exact_diagonal_results.json).
-- The true optimum, candidate construction, and isolated/patch intervals are defined separately in the original grid analysis. — [Finite reduction and candidate](../../early-attacks/open-conjecture-transfer-search/168_grid.md).
+- I reran the supplied checker: 120 separation checks, 54 conditional-cone comparisons against previously certified optima, and 18 strip-recurrence checks all passed; the last saved cutoff is 294912. — [Checker](arithmetic_check.mjs), [original exact-DP dataset](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_exact_diagonal_results.json).
+- The true optimum, candidate construction, and isolated/patch intervals are defined separately in the original grid analysis. — [Finite reduction and candidate](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
 
 ### Inferences
 
@@ -60,8 +60,8 @@ Yes. All cocycle and resummation formulas check, including the breakpoint order,
 ### Cited Findings
 
 - Equations (5)–(11) give the strip recurrence, cocycle, column resummation, and rationality criterion. — [Arithmetic note](arithmetic.md).
-- I read the saved primary manuscript at Proposition 7.4 and §§6.1–6.4, Corollary 6.5, and §7.3. Proposition 7.4 fixes m, the rational vector d, and ε before choosing its constant. Corollary 6.5 supplies m≤404, a finite coefficient set, nonzero exponentially small error, and the height bound used in §7.3. — [Primary source extract](../Erdos%20theorem%20transfer%20investigation/erdos1062-fork-free-density.pdf.txt), [primary manuscript](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf).
-- The density normalization and absolute smooth reciprocal summation underlying the column grouping are established in the earlier arithmetic notes. — [Density reduction](../../early-attacks/open-conjecture-transfer-search/168_irrationality.md).
+- I read the saved primary manuscript at Proposition 7.4 and §§6.1–6.4, Corollary 6.5, and §7.3. Proposition 7.4 fixes m, the rational vector d, and ε before choosing its constant. Corollary 6.5 supplies m≤404, a finite coefficient set, nonzero exponentially small error, and the height bound used in §7.3. — [Primary source extract](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [primary manuscript](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf).
+- The density normalization and absolute smooth reciprocal summation underlying the column grouping are established in the earlier arithmetic notes. — [Density reduction](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_irrationality.md).
 
 ### Inferences
 

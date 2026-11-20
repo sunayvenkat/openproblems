@@ -1,0 +1,7 @@
+{
+  "all_step_sets": 4048,
+  "multiplier_classes": 818,
+  "subsets_inspected": 2072576,
+  "all_witnesses_valid": true,
+  "scope": "Circulant36, degree<=8 only; not a full151 solution."
+}

@@ -1,0 +1,35 @@
+{
+  "prime_bound": 61,
+  "primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61
+  ],
+  "choices": 253,
+  "exponent_period": "240360120",
+  "records": [
+    {
+      "round": 1,
+      "constraints": 2491,
+      "status": 2,
+      "seconds": 0.1090703010559082
+    }
+  ],
+  "last_sample_feasible_assignment": null,
+  "full_cover_verified": false,
+  "scope": "Finite sampled necessary constraints only. A sample-feasible assignment is not a full cover, and numerical infeasibility is not independently certified."
+}

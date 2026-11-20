@@ -1,0 +1,428 @@
+[
+  {
+    "source": "Gamma(Paley-II(17))",
+    "graph6_sha256": "4c1c0d613a531524714ae5725fa2f9720fd4aebda8c2ba64ba613a964bec4b3f",
+    "all_srg_pairs_checked": 840456,
+    "isometry_order": 4,
+    "transpose_invariance": true,
+    "orbit_count": 178,
+    "weight": 68,
+    "clique_free_bound": 12,
+    "rounds": [
+      {
+        "attempt": 0,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 22,
+        "verified_source_independent_set": [
+          0,
+          135,
+          215,
+          344,
+          599,
+          633,
+          703,
+          729,
+          773,
+          844,
+          975,
+          1265
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 1,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 22,
+        "verified_source_independent_set": [
+          214,
+          356,
+          603,
+          635,
+          640,
+          702,
+          703,
+          988,
+          1161,
+          1229,
+          1263,
+          1274
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 2,
+        "selection_status": 1,
+        "selection_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+      }
+    ],
+    "candidate": null,
+    "scope": "One symmetry-restricted family, with arbitrary one-or-two positive weights.",
+    "conclusion": "No primal returned; read the scoped solver status.",
+    "seconds": 24.29976439999882
+  },
+  {
+    "source": "Gamma(Paley-II(17))",
+    "graph6_sha256": "4c1c0d613a531524714ae5725fa2f9720fd4aebda8c2ba64ba613a964bec4b3f",
+    "all_srg_pairs_checked": 840456,
+    "isometry_order": 4,
+    "transpose_invariance": true,
+    "orbit_count": 178,
+    "weight": 36,
+    "clique_free_bound": 8,
+    "rounds": [
+      {
+        "attempt": 0,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          2,
+          6,
+          7,
+          11,
+          13,
+          14,
+          16,
+          17,
+          18,
+          648,
+          667,
+          669,
+          670,
+          671,
+          674,
+          675,
+          676,
+          678,
+          1208,
+          1212,
+          1213,
+          1217,
+          1219,
+          1220,
+          1221,
+          1222,
+          1223
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 1,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          28,
+          34,
+          170,
+          174,
+          185,
+          498,
+          595,
+          700,
+          851,
+          940,
+          1084,
+          1093
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 2,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 29,
+        "action": "Excluded this verified rejected assignment."
+      },
+      {
+        "attempt": 3,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          549,
+          555,
+          557,
+          573,
+          740,
+          743,
+          744,
+          749,
+          1035,
+          1043,
+          1203,
+          1247
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 4,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          42,
+          43,
+          183,
+          230,
+          299,
+          444,
+          573,
+          1203,
+          1295
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 5,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 6,
+        "clique_free_lower_bound": 30,
+        "action": "Excluded this verified rejected assignment."
+      },
+      {
+        "attempt": 6,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 30,
+        "action": "Excluded this verified rejected assignment."
+      },
+      {
+        "attempt": 7,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "action": "Excluded this verified rejected assignment."
+      },
+      {
+        "attempt": 8,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          0,
+          173,
+          246,
+          274,
+          319,
+          703,
+          799,
+          875,
+          913,
+          951
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 9,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          37,
+          78,
+          119,
+          187,
+          304,
+          462,
+          666,
+          789,
+          858,
+          932,
+          1092
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 10,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          0,
+          293,
+          515,
+          525,
+          640,
+          703,
+          921,
+          974,
+          998,
+          1072,
+          1229,
+          1254
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 11,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          37,
+          169,
+          245,
+          283,
+          321,
+          323,
+          703,
+          803,
+          876,
+          904,
+          949
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 12,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          434,
+          441,
+          442,
+          444,
+          462,
+          1092,
+          1172,
+          1179,
+          1180,
+          1184,
+          1187,
+          1279,
+          1281,
+          1289,
+          1293
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 13,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 20,
+        "verified_source_independent_set": [
+          0,
+          140,
+          254,
+          293,
+          395,
+          515,
+          624,
+          703,
+          729,
+          844,
+          998,
+          1072
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 14,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "action": "Excluded this verified rejected assignment."
+      },
+      {
+        "attempt": 15,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 30,
+        "action": "Excluded this verified rejected assignment."
+      },
+      {
+        "attempt": 16,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 12,
+        "verified_source_independent_set": [
+          37,
+          38,
+          45,
+          52,
+          218,
+          635,
+          640,
+          644,
+          666,
+          668,
+          1265,
+          1270,
+          1274
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 17,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 8,
+        "clique_free_lower_bound": 28,
+        "action": "Excluded this verified rejected assignment."
+      },
+      {
+        "attempt": 18,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 9,
+        "verified_source_independent_set": [
+          4,
+          40,
+          188,
+          462,
+          544,
+          555,
+          584,
+          1092,
+          1106,
+          1110
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      },
+      {
+        "attempt": 19,
+        "selection_status": 0,
+        "selection_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "independent_weight": 16,
+        "verified_source_independent_set": [
+          18,
+          36,
+          54,
+          91,
+          127,
+          199,
+          343,
+          379,
+          523,
+          595,
+          631,
+          667,
+          810,
+          882,
+          918,
+          954,
+          1062,
+          1098,
+          1134,
+          1206
+        ],
+        "action": "Added a globally valid independent-set weight constraint."
+      }
+    ],
+    "candidate": null,
+    "scope": "One symmetry-restricted family, with arbitrary one-or-two positive weights.",
+    "conclusion": "Twenty rounds reached; no complete candidate.",
+    "seconds": 14.960321700025816
+  }
+]

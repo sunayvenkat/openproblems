@@ -1,0 +1,1031 @@
+{
+  "scope": "Complete finite coverage checks of A={(t,+/-t^2,+/-1/t):t nonzero} union {0}. Weighted scaling (x,y,z)->(s*x,s^2*y,z/s) preserves A and proves the x=0 and x=1 planes suffice. Independent FFT checks at p=7,13. No all-prime claim.",
+  "rows": [
+    {
+      "p": 13,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 6,
+          "first_hole": [
+            1,
+            0
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 17,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 8,
+          "first_hole": [
+            3,
+            0
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 61,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 73,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 36,
+          "first_hole": [
+            5,
+            0
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            28,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 101,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 400,
+          "first_hole": [
+            1,
+            6
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 19,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 23,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 43,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 47,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 59,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 67,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 71,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 79,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 4,
+          "first_hole": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "p": 83,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 103,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 204,
+          "first_hole": [
+            1,
+            49
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            0,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "p": 107,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 212,
+          "first_hole": [
+            1,
+            43
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 127,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 131,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 139,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 151,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 300,
+          "first_hole": [
+            1,
+            60
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            25,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 163,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 167,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "p": 179,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 356,
+          "first_hole": [
+            1,
+            33
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 0,
+          "first_hole": null
+        }
+      ]
+    },
+    {
+      "p": 191,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 760,
+          "first_hole": [
+            1,
+            27
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            0,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "p": 199,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 396,
+          "first_hole": [
+            1,
+            84
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 4,
+          "first_hole": [
+            72,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "p": 211,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            8,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 223,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 2,
+          "first_hole": [
+            0,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "p": 227,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 452,
+          "first_hole": [
+            1,
+            112
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 8,
+          "first_hole": [
+            0,
+            66
+          ]
+        }
+      ]
+    },
+    {
+      "p": 239,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 476,
+          "first_hole": [
+            1,
+            39
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 8,
+          "first_hole": [
+            0,
+            73
+          ]
+        }
+      ]
+    },
+    {
+      "p": 251,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1500,
+          "first_hole": [
+            1,
+            35
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 14,
+          "first_hole": [
+            0,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "p": 263,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1048,
+          "first_hole": [
+            1,
+            2
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 4,
+          "first_hole": [
+            0,
+            117
+          ]
+        }
+      ]
+    },
+    {
+      "p": 271,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1620,
+          "first_hole": [
+            1,
+            106
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 6,
+          "first_hole": [
+            0,
+            71
+          ]
+        }
+      ]
+    },
+    {
+      "p": 283,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 564,
+          "first_hole": [
+            1,
+            24
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 4,
+          "first_hole": [
+            20,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 307,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 612,
+          "first_hole": [
+            1,
+            116
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 8,
+          "first_hole": [
+            0,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "p": 311,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 620,
+          "first_hole": [
+            1,
+            58
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 18,
+          "first_hole": [
+            0,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "p": 331,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1980,
+          "first_hole": [
+            1,
+            38
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 18,
+          "first_hole": [
+            0,
+            98
+          ]
+        }
+      ]
+    },
+    {
+      "p": 347,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 692,
+          "first_hole": [
+            1,
+            44
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 16,
+          "first_hole": [
+            0,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "p": 359,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 2864,
+          "first_hole": [
+            1,
+            13
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 8,
+          "first_hole": [
+            0,
+            73
+          ]
+        }
+      ]
+    },
+    {
+      "p": 367,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 732,
+          "first_hole": [
+            1,
+            69
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 10,
+          "first_hole": [
+            138,
+            114
+          ]
+        }
+      ]
+    },
+    {
+      "p": 379,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 2268,
+          "first_hole": [
+            1,
+            77
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 20,
+          "first_hole": [
+            0,
+            91
+          ]
+        }
+      ]
+    },
+    {
+      "p": 383,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 2292,
+          "first_hole": [
+            1,
+            50
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 20,
+          "first_hole": [
+            21,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "p": 419,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 2508,
+          "first_hole": [
+            1,
+            43
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 36,
+          "first_hole": [
+            0,
+            185
+          ]
+        }
+      ]
+    },
+    {
+      "p": 431,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 3440,
+          "first_hole": [
+            1,
+            45
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 24,
+          "first_hole": [
+            0,
+            98
+          ]
+        }
+      ]
+    },
+    {
+      "p": 439,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 14,
+          "first_hole": [
+            0,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "p": 443,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1768,
+          "first_hole": [
+            1,
+            27
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 18,
+          "first_hole": [
+            0,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "p": 463,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 18,
+          "first_hole": [
+            0,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "p": 467,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 0,
+          "first_hole": null
+        },
+        {
+          "x": 1,
+          "holes": 20,
+          "first_hole": [
+            0,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "p": 479,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1912,
+          "first_hole": [
+            1,
+            132
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 20,
+          "first_hole": [
+            0,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "p": 487,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 972,
+          "first_hole": [
+            1,
+            98
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 14,
+          "first_hole": [
+            0,
+            226
+          ]
+        }
+      ]
+    },
+    {
+      "p": 491,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1960,
+          "first_hole": [
+            1,
+            109
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 24,
+          "first_hole": [
+            27,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 499,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 1992,
+          "first_hole": [
+            1,
+            48
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 22,
+          "first_hole": [
+            0,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "p": 503,
+      "planes": [
+        {
+          "x": 0,
+          "holes": 4016,
+          "first_hole": [
+            1,
+            83
+          ]
+        },
+        {
+          "x": 1,
+          "holes": 18,
+          "first_hole": [
+            0,
+            21
+          ]
+        }
+      ]
+    }
+  ]
+}

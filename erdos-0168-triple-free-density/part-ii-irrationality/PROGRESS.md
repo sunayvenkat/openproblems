@@ -4,29 +4,29 @@ Updated 2026-11-10. This is the current progress record; older reports remain hi
 
 Part (i) remains provisionally complete as a structural determination; its final comprehensive rigor and novelty review is deferred. The numerical denominator exclusion is conditional on rationality, the working model theorems and the stored large-model evaluation. Part (ii) remains unproved.
 
-Latest Route P review: the archived Green stencils and a flux lemma for genuinely decaying functions are valid. Their application to Q_H(-z) fails the decay hypothesis and reflection shift. Actual slice complexity/nonperiodicity, slice transcendence, nonrationality/natural boundary of the actual bivariate generating function, and the target-value arithmetic bridge are NOT proved by the new files. The verifier tests a driving floor word instead of the actual birth word. [Review](<investigations/potential-theoretic-obstruction/codex_review.md>). Route P is an exploratory alternative, not a completed bypass of the other proof gaps. The new adversarial audit also overstates its conclusions: failed empirical upper-bound margins do not prove actual divergence, and a genuinely independent arithmetic-separation theorem would be a valid approach.
+Latest Route P review: the archived Green stencils and a flux lemma for genuinely decaying functions are valid. Their application to Q_H(-z) fails the decay hypothesis and reflection shift. Actual slice complexity/nonperiodicity, slice transcendence, nonrationality/natural boundary of the actual bivariate generating function, and the target-value arithmetic bridge are NOT proved by the new files. The verifier tests a driving floor word instead of the actual birth word. [Review](investigations/potential-theoretic-obstruction/codex_review.md). Route P is an exploratory alternative, not a completed bypass of the other proof gaps. The new adversarial audit also overstates its conclusions: failed empirical upper-bound margins do not prove actual divergence, and a genuinely independent arithmetic-separation theorem would be a valid approach.
 
-The latest incorporated Claude work is the nine-file [cheap-clearer investigation](<investigations/cheap-clearer-search/notes.md>). It adds a valid conditional modular obstruction to a rational target denominator; its infinite arithmetic supply remains unproved. [The latest integration review](<investigations/cheap-clearer-search/codex_review.md>) records its proof scope, checks and corrected finite statistics. All nine source files, and the 28 source files in the preceding integration, remain unchanged.
+The latest incorporated Claude work is the nine-file [cheap-clearer investigation](investigations/cheap-clearer-search/notes.md). It adds a valid conditional modular obstruction to a rational target denominator; its infinite arithmetic supply remains unproved. [The latest integration review](investigations/cheap-clearer-search/codex_review.md) records its proof scope, checks and corrected finite statistics. All nine source files, and the 28 source files in the preceding integration, remain unchanged.
 
-The [remaining proof checklist](<todo.md>) breaks the open routes into individual lemma targets with finish conditions and dependencies. Complete one route and the final checks; the alternative routes are not cumulative requirements. [The plan](<plan.md>) gives the dependency map.
+The [remaining proof checklist](todo.md) breaks the open routes into individual lemma targets with finish conditions and dependencies. Complete one route and the final checks; the alternative routes are not cumulative requirements. [The plan](plan.md) gives the dependency map.
 
 The main refinement is that, for convergent rational models, unbounded denominators are equivalent to infinitely-often nonvanishing. On an infinite family already covered by the existing nonvanishing theorems, no separate primitive-prime argument is needed. The main missing theorem for that route is actual infinite adequate supply. Larger finite certificates, including a giant partial quotient of Z, do not establish that infinitude.
 
-The latest Antigravity additions are [the half-cleared series notes](<investigations/half-cleared-vertical-series/notes.md>) and verify.py. H1 and H2 are now working-complete: the complete normalized hybrid and the uniform bound |E_n|<=9*2^(2q_n-q_(n+1)) have written proofs. H3 remains open: actual infinite nonresonant next-digit-at-least-two supply is not implied by transcendence, and the modulo-nine decomposition leaves an uncontrolled infinite remainder. [The integration review](<investigations/half-cleared-vertical-series/codex_review.md>) distinguishes the proved identities from those unsupported consequences. Checklist H5 and H6 isolate these remaining subtargets.
+The latest Antigravity additions are [the half-cleared series notes](investigations/half-cleared-vertical-series/notes.md) and verify.py. H1 and H2 are now working-complete: the complete normalized hybrid and the uniform bound |E_n|<=9*2^(2q_n-q_(n+1)) have written proofs. H3 remains open: actual infinite nonresonant next-digit-at-least-two supply is not implied by transcendence, and the modulo-nine decomposition leaves an uncontrolled infinite remainder. [The integration review](investigations/half-cleared-vertical-series/codex_review.md) distinguishes the proved identities from those unsupported consequences. Checklist H5 and H6 isolate these remaining subtargets.
 
-Latest verification (2026-11-10): the new tail-gcd notes and master synthesis do not solve part (ii). Their claimed completion of M2–M7 has been withdrawn from this record. [The review and exact counterexamples](<investigations/tail-gcd-obstruction/codex_review.md>) explain the cross-factor, valuation and infinite-quantifier failures. H1–H2 remain working-complete; actual supply and arithmetic separation remain open.
+Latest verification (2026-11-10): the new tail-gcd notes and master synthesis do not solve part (ii). Their claimed completion of M2–M7 has been withdrawn from this record. [The review and exact counterexamples](investigations/tail-gcd-obstruction/codex_review.md) explain the cross-factor, valuation and infinite-quantifier failures. H1–H2 remain working-complete; actual supply and arithmetic separation remain open.
 
-Current revision review (2026-11-10): the rewritten single-clearer implication is valid conditional on an arbitrarily late adequate index coprime to M_B. A three-clearer pigeonhole lemma is also valid with pairwise coordinate coprimality and explicit exceptional-prime conditions. Neither proves actual infinite supply or visits. M2–M6 remain open as infinite-visit tasks; checklist M8 and M9 isolate the two alternative supply theorems. The single-clearer script loses CF accuracy at n=487; the triple script has interval-verified finite examples through the tested cutoffs, not an all-cutoff theorem. [Updated rigorous review](<investigations/tail-gcd-obstruction/codex_review_update.md>).
+Current revision review (2026-11-10): the rewritten single-clearer implication is valid conditional on an arbitrarily late adequate index coprime to M_B. A three-clearer pigeonhole lemma is also valid with pairwise coordinate coprimality and explicit exceptional-prime conditions. Neither proves actual infinite supply or visits. M2–M6 remain open as infinite-visit tasks; checklist M8 and M9 isolate the two alternative supply theorems. The single-clearer script loses CF accuracy at n=487; the triple script has interval-verified finite examples through the tested cutoffs, not an all-cutoff theorem. [Updated rigorous review](investigations/tail-gcd-obstruction/codex_review_update.md).
 
 ## Incorporated part i files
 
-The files from ../part-i-density-formula have been copied without modification into [the part i snapshot](<../part-i-density-formula/README.md>). The snapshot contains 29 proof, report, code, audit, and output files. Source and destination SHA256 hashes matched for every copied file; [SOURCE_MANIFEST.json](<../part-i-density-formula/SOURCE_MANIFEST.json>) records the exact versions.
+The files from C:/Users/sunay/Erdos/erdos168 have been copied without modification into [the part i snapshot](../part-i-density-formula/README.md). The snapshot contains 29 proof, report, code, audit, and output files. Source and destination SHA256 hashes matched for every copied file; [SOURCE_MANIFEST.json](../part-i-density-formula/SOURCE_MANIFEST.json) records the exact versions.
 
 The main imported results are:
 
-1. A self-contained ordinary proof of the finite minimum-cover formula for every cutoff, in [PROOF.md](<../part-i-density-formula/PROOF.md>).
-2. An explicit rule for all cover increments, the density series, a gauge-integral representation, and an exact numerical enclosure, in [REPORT.md](<../part-i-density-formula/REPORT.md>).
-3. The accompanying [Claude audit](<../part-i-density-formula/audit/AUDIT.md>) and its scripts/output, preserved as evidence rather than substituted for the mathematical argument.
+1. A self-contained ordinary proof of the finite minimum-cover formula for every cutoff, in [PROOF.md](../part-i-density-formula/PROOF.md).
+2. An explicit rule for all cover increments, the density series, a gauge-integral representation, and an exact numerical enclosure, in [REPORT.md](../part-i-density-formula/REPORT.md).
+3. The accompanying [Claude audit](../part-i-density-formula/audit/AUDIT.md) and its scripts/output, preserved as evidence rather than substituted for the mathematical argument.
 
 During the preceding bounded review, the full finite proof was read without finding a substantive gap. Re-execution reproduced the brute-force checks, zero mismatches at 190 smooth cutoffs through 10^7, and the numerical interval of width 1.319190289287 × 10^(-128) at cutoff 10^130. The numerical enclosure remains conditional on the finite formula and increment rule. Those checks are not a final universal proof audit or a novelty review.
 
@@ -232,17 +232,17 @@ The staircase generalization in the source report is computational evidence only
 
 Read the following for exact hypotheses and constructions:
 
-- [Part i source snapshot and integration notes](<../part-i-density-formula/README.md>).
-- [Ordered renewal report](<investigations/arithmetic-renewal/REPORT.md>) and its three audits.
-- [Exact state and phase transport](<investigations/occupation-arithmetic-bridge/exact_transport.md>).
-- [Numerator, fan and occupation results](<investigations/numerator-and-residuals/REPORT.md>).
-- [Scalar signed returns](<investigations/signed-arithmetic-returns/REPORT.md>), with the later numerator/residual report for extended nonvanishing scopes.
-- [Claude's colour-tripling and denominator criterion](<investigations/colour-tripling-barrier/REPORT.md>), with [scope corrections and selected exact checks](<investigations/colour-tripling-barrier/codex_review.md>).
-- [Claude's scalar supply refinement](<investigations/scalar-supply-barrier/supply_barrier.md>) and [actual supply/model results](<investigations/actual-supply-and-denominators/theory.md>), with [the current integration review](<investigations/actual-supply-and-denominators/codex_review.md>) and [exact checker](<investigations/actual-supply-and-denominators/codex_review_check.py>).
-- [Claude's cheap-clearer and modular-divisibility work](<investigations/cheap-clearer-search/notes.md>), with [the latest integration review](<investigations/cheap-clearer-search/codex_review.md>).
-- [Remaining proof checklist](<todo.md>) and [route/dependency plan](<plan.md>).
-- [Final-round carry analysis](<investigations/rationality-rigidity/carries.md>) and [boundary-response analysis](<investigations/rationality-rigidity/boundary.md>).
-- [Part ii research prompt](<prompts/Erdos 168 part ii irrationality.md>).
+- [Part i source snapshot and integration notes](../part-i-density-formula/README.md).
+- [Ordered renewal report](investigations/arithmetic-renewal/REPORT.md) and its three audits.
+- [Exact state and phase transport](investigations/occupation-arithmetic-bridge/exact_transport.md).
+- [Numerator, fan and occupation results](investigations/numerator-and-residuals/REPORT.md).
+- [Scalar signed returns](investigations/signed-arithmetic-returns/REPORT.md), with the later numerator/residual report for extended nonvanishing scopes.
+- [Claude's colour-tripling and denominator criterion](investigations/colour-tripling-barrier/REPORT.md), with [scope corrections and selected exact checks](investigations/colour-tripling-barrier/codex_review.md).
+- [Claude's scalar supply refinement](investigations/scalar-supply-barrier/supply_barrier.md) and [actual supply/model results](investigations/actual-supply-and-denominators/theory.md), with [the current integration review](investigations/actual-supply-and-denominators/codex_review.md) and [exact checker](investigations/actual-supply-and-denominators/codex_review_check.py).
+- [Claude's cheap-clearer and modular-divisibility work](investigations/cheap-clearer-search/notes.md), with [the latest integration review](investigations/cheap-clearer-search/codex_review.md).
+- [Remaining proof checklist](todo.md) and [route/dependency plan](plan.md).
+- [Final-round carry analysis](investigations/rationality-rigidity/carries.md) and [boundary-response analysis](investigations/rationality-rigidity/boundary.md).
+- [Part ii research prompt](prompts/Erdos%20168%20part%20ii%20irrationality.md).
 
 No autonomous proof-search goal is active. The prior goal was cleared by the user; this update incorporates the newly located Claude work and revises the roadmap, without starting another proof-search round.
 

@@ -1,0 +1,57 @@
+{
+  "full_solution": false,
+  "target": "Erdos 873",
+  "scope": "Exact finite checks of the consecutive-factor divisor-block construction, not a universal theorem or counterexample.",
+  "construction": "For fixed d, use all d-fold products of distinct members of m,...,m+2d-1, and take successive m separated by 2d. Each block divides the full 2d-fold product, and blocks occur in increasing disjoint intervals.",
+  "obstruction": "The count exponent obtained by varying m is 1/(2d), while the block length is binomial(2d,d). The exponent tends to zero, so this construction does not refute the full target.",
+  "checks": [
+    {
+      "pool_size": 4,
+      "block_size": 6,
+      "parameter": 10007,
+      "LCM": "10034043124145040",
+      "LCM_upper_bound": "10034043124145040",
+      "lower_count_exponent": "1/4"
+    },
+    {
+      "pool_size": 6,
+      "block_size": 20,
+      "parameter": 10007,
+      "LCM": "1005713466826749746345280",
+      "LCM_upper_bound": "1005713466826749746345280",
+      "lower_count_exponent": "1/6"
+    },
+    {
+      "pool_size": 8,
+      "block_size": 70,
+      "parameter": 10007,
+      "LCM": "100843072358569159534495060440960",
+      "LCM_upper_bound": "100843072358569159534495060440960",
+      "lower_count_exponent": "1/8"
+    },
+    {
+      "pool_size": 10,
+      "block_size": 252,
+      "parameter": 10007,
+      "LCM": "10115592790625438449503487791647203430400",
+      "LCM_upper_bound": "10115592790625438449503487791647203430400",
+      "lower_count_exponent": "1/10"
+    },
+    {
+      "pool_size": 12,
+      "block_size": 924,
+      "parameter": 10007,
+      "LCM": "1015102831910656679791840547959061108284889702400",
+      "LCM_upper_bound": "1015102831910656679791840547959061108284889702400",
+      "lower_count_exponent": "1/12"
+    },
+    {
+      "pool_size": 14,
+      "block_size": 3432,
+      "parameter": 10007,
+      "LCM": "101906559034586950133841193509018369103941225482022912000",
+      "LCM_upper_bound": "101906559034586950133841193509018369103941225482022912000",
+      "lower_count_exponent": "1/14"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "start_limit": 50000,
+  "maximum_length": 64,
+  "records": [
+    {
+      "k": 1,
+      "starts_checked": 50000,
+      "distinct_values": 50000,
+      "duplicate_windows": 0,
+      "largest_equal_value_start_gap": 0
+    },
+    {
+      "k": 2,
+      "starts_checked": 50000,
+      "distinct_values": 50000,
+      "duplicate_windows": 0,
+      "largest_equal_value_start_gap": 0
+    },
+    {
+      "k": 3,
+      "starts_checked": 50000,
+      "distinct_values": 49999,
+      "duplicate_windows": 1,
+      "largest_equal_value_start_gap": 1
+    },
+    {
+      "k": 4,
+      "starts_checked": 50000,
+      "distinct_values": 49999,
+      "duplicate_windows": 1,
+      "largest_equal_value_start_gap": 1
+    },
+    {
+      "k": 5,
+      "starts_checked": 50000,
+      "distinct_values": 49996,
+      "duplicate_windows": 4,
+      "largest_equal_value_start_gap": 1
+    },
+    {
+      "k": 6,
+      "starts_checked": 50000,
+      "distinct_values": 49997,
+      "duplicate_windows": 3,
+      "largest_equal_value_start_gap": 2
+    },
+    {
+      "k": 7,
+      "starts_checked": 50000,
+      "distinct_values": 49993,
+      "duplicate_windows": 7,
+      "largest_equal_value_start_gap": 1
+    },
+    {
+      "k": 8,
+      "starts_checked": 50000,
+      "distinct_values": 49994,
+      "duplicate_windows": 6,
+      "largest_equal_value_start_gap": 2
+    },
+    {
+      "k": 9,
+      "starts_checked": 50000,
+      "distinct_values": 49990,
+      "duplicate_windows": 10,
+      "largest_equal_value_start_gap": 2
+    },
+    {
+      "k": 10,
+      "starts_checked": 50000,
+      "distinct_values": 49988,
+      "duplicate_windows": 12,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 11,
+      "starts_checked": 50000,
+      "distinct_values": 49980,
+      "duplicate_windows": 20,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 12,
+      "starts_checked": 50000,
+      "distinct_values": 49979,
+      "duplicate_windows": 21,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 13,
+      "starts_checked": 50000,
+      "distinct_values": 49971,
+      "duplicate_windows": 29,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 14,
+      "starts_checked": 50000,
+      "distinct_values": 49972,
+      "duplicate_windows": 28,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 15,
+      "starts_checked": 50000,
+      "distinct_values": 49973,
+      "duplicate_windows": 27,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 16,
+      "starts_checked": 50000,
+      "distinct_values": 49974,
+      "duplicate_windows": 26,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 17,
+      "starts_checked": 50000,
+      "distinct_values": 49952,
+      "duplicate_windows": 48,
+      "largest_equal_value_start_gap": 3
+    },
+    {
+      "k": 18,
+      "starts_checked": 50000,
+      "distinct_values": 49954,
+      "duplicate_windows": 46,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 19,
+      "starts_checked": 50000,
+      "distinct_values": 49931,
+      "duplicate_windows": 69,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 20,
+      "starts_checked": 50000,
+      "distinct_values": 49935,
+      "duplicate_windows": 65,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 21,
+      "starts_checked": 50000,
+      "distinct_values": 49935,
+      "duplicate_windows": 65,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 22,
+      "starts_checked": 50000,
+      "distinct_values": 49923,
+      "duplicate_windows": 77,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 23,
+      "starts_checked": 50000,
+      "distinct_values": 49905,
+      "duplicate_windows": 95,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 24,
+      "starts_checked": 50000,
+      "distinct_values": 49902,
+      "duplicate_windows": 98,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 25,
+      "starts_checked": 50000,
+      "distinct_values": 49894,
+      "duplicate_windows": 106,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 26,
+      "starts_checked": 50000,
+      "distinct_values": 49879,
+      "duplicate_windows": 121,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 27,
+      "starts_checked": 50000,
+      "distinct_values": 49880,
+      "duplicate_windows": 120,
+      "largest_equal_value_start_gap": 4
+    },
+    {
+      "k": 28,
+      "starts_checked": 50000,
+      "distinct_values": 49865,
+      "duplicate_windows": 135,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 29,
+      "starts_checked": 50000,
+      "distinct_values": 49830,
+      "duplicate_windows": 170,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 30,
+      "starts_checked": 50000,
+      "distinct_values": 49767,
+      "duplicate_windows": 233,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 31,
+      "starts_checked": 50000,
+      "distinct_values": 49780,
+      "duplicate_windows": 220,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 32,
+      "starts_checked": 50000,
+      "distinct_values": 49785,
+      "duplicate_windows": 215,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 33,
+      "starts_checked": 50000,
+      "distinct_values": 49747,
+      "duplicate_windows": 253,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 34,
+      "starts_checked": 50000,
+      "distinct_values": 49739,
+      "duplicate_windows": 261,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 35,
+      "starts_checked": 50000,
+      "distinct_values": 49752,
+      "duplicate_windows": 248,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 36,
+      "starts_checked": 50000,
+      "distinct_values": 49701,
+      "duplicate_windows": 299,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 37,
+      "starts_checked": 50000,
+      "distinct_values": 49708,
+      "duplicate_windows": 292,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 38,
+      "starts_checked": 50000,
+      "distinct_values": 49677,
+      "duplicate_windows": 323,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 39,
+      "starts_checked": 50000,
+      "distinct_values": 49673,
+      "duplicate_windows": 327,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 40,
+      "starts_checked": 50000,
+      "distinct_values": 49631,
+      "duplicate_windows": 369,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 41,
+      "starts_checked": 50000,
+      "distinct_values": 49645,
+      "duplicate_windows": 355,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 42,
+      "starts_checked": 50000,
+      "distinct_values": 49586,
+      "duplicate_windows": 414,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 43,
+      "starts_checked": 50000,
+      "distinct_values": 49581,
+      "duplicate_windows": 419,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 44,
+      "starts_checked": 50000,
+      "distinct_values": 49512,
+      "duplicate_windows": 488,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 45,
+      "starts_checked": 50000,
+      "distinct_values": 49475,
+      "duplicate_windows": 525,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 46,
+      "starts_checked": 50000,
+      "distinct_values": 49511,
+      "duplicate_windows": 489,
+      "largest_equal_value_start_gap": 5
+    },
+    {
+      "k": 47,
+      "starts_checked": 50000,
+      "distinct_values": 49500,
+      "duplicate_windows": 500,
+      "largest_equal_value_start_gap": 6
+    },
+    {
+      "k": 48,
+      "starts_checked": 50000,
+      "distinct_values": 49404,
+      "duplicate_windows": 596,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 49,
+      "starts_checked": 50000,
+      "distinct_values": 49420,
+      "duplicate_windows": 580,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 50,
+      "starts_checked": 50000,
+      "distinct_values": 49381,
+      "duplicate_windows": 619,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 51,
+      "starts_checked": 50000,
+      "distinct_values": 49364,
+      "duplicate_windows": 636,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 52,
+      "starts_checked": 50000,
+      "distinct_values": 49346,
+      "duplicate_windows": 654,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 53,
+      "starts_checked": 50000,
+      "distinct_values": 49356,
+      "duplicate_windows": 644,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 54,
+      "starts_checked": 50000,
+      "distinct_values": 49290,
+      "duplicate_windows": 710,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 55,
+      "starts_checked": 50000,
+      "distinct_values": 49258,
+      "duplicate_windows": 742,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 56,
+      "starts_checked": 50000,
+      "distinct_values": 49180,
+      "duplicate_windows": 820,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 57,
+      "starts_checked": 50000,
+      "distinct_values": 49260,
+      "duplicate_windows": 740,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 58,
+      "starts_checked": 50000,
+      "distinct_values": 49268,
+      "duplicate_windows": 732,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 59,
+      "starts_checked": 50000,
+      "distinct_values": 49261,
+      "duplicate_windows": 739,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 60,
+      "starts_checked": 50000,
+      "distinct_values": 48965,
+      "duplicate_windows": 1035,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 61,
+      "starts_checked": 50000,
+      "distinct_values": 49171,
+      "duplicate_windows": 829,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 62,
+      "starts_checked": 50000,
+      "distinct_values": 49066,
+      "duplicate_windows": 934,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 63,
+      "starts_checked": 50000,
+      "distinct_values": 48962,
+      "duplicate_windows": 1038,
+      "largest_equal_value_start_gap": 7
+    },
+    {
+      "k": 64,
+      "starts_checked": 50000,
+      "distinct_values": 49085,
+      "duplicate_windows": 915,
+      "largest_equal_value_start_gap": 7
+    }
+  ],
+  "witness": null,
+  "elapsed_seconds": 4.396070000017062,
+  "scope": "Exact finite scan only. No witness does not prove the universal conjecture."
+}

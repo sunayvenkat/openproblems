@@ -6,12 +6,12 @@ Research round, 7 November 2026. This note proves additional restrictions on ver
 
 ### Takeaway
 
-Every positive critical set has a horizontal root. If it also touches the vertical axis and omits the origin, its least roots \(2^A,3^B\) satisfy \(A/2\le B\le2A\). Between these roots, exact forced chains meet at a determined lattice point; an additional strict owner count puts that meeting point either deep inside the board or in a narrow boundary case. [Audited ingredients](<combinatorial_and_coefficient_audit.md>).
+Every positive critical set has a horizontal root. If it also touches the vertical axis and omits the origin, its least roots \(2^A,3^B\) satisfy \(A/2\le B\le2A\). Between these roots, exact forced chains meet at a determined lattice point; an additional strict owner count puts that meeting point either deep inside the board or in a narrow boundary case. [Audited ingredients](combinatorial_and_coefficient_audit.md).
 
 ### Cited Findings
 
-- The owned edges and critical-cover inequality are independently audited in [combinatorial_and_coefficient_audit.md](<combinatorial_and_coefficient_audit.md>). For a critical \(U\), a minimum cover \(W\) of \(B(U)\) has size \(|U|-1\); each selected vertex uniquely covers at least two owners; and every nonempty \(S\subset W\) has at least \(|S|+1\) incident owners.
-- The same audit proves the full axis-avoiding classification and records the precise small-\(x=2\) constrained-cover caveat. It does not establish a vertical-axis normalization. [Audited classification and scope](<combinatorial_and_coefficient_audit.md>).
+- The owned edges and critical-cover inequality are independently audited in [combinatorial_and_coefficient_audit.md](combinatorial_and_coefficient_audit.md). For a critical \(U\), a minimum cover \(W\) of \(B(U)\) has size \(|U|-1\); each selected vertex uniquely covers at least two owners; and every nonempty \(S\subset W\) has at least \(|S|+1\) incident owners.
+- The same audit proves the full axis-avoiding classification and records the precise small-\(x=2\) constrained-cover caveat. It does not establish a vertical-axis normalization. [Audited classification and scope](combinatorial_and_coefficient_audit.md).
 
 ### Inferences
 
@@ -160,12 +160,12 @@ These are restrictions on actual critical sets, not a characterization of all se
 
 ### Takeaway
 
-The high branch of (V8) has several completely determined small cases. Its remaining \(r=1,s\ge2\) branch is real, not an empty artifact: an exact critical set occurs at \(t=576\). These reductions improve the boundary description but do not finish the phase comparison. [Exact certificates](<vertical_critical_check.json>).
+The high branch of (V8) has several completely determined small cases. Its remaining \(r=1,s\ge2\) branch is real, not an empty artifact: an exact critical set occurs at \(t=576\). These reductions improve the boundary description but do not finish the phase comparison. [Exact certificates](vertical_critical_check.json).
 
 ### Cited Findings
 
-- The existing exact integer augmenting-path matcher was reused, without modifying its earlier folder. [Existing matcher](<../boundary-and-arithmetic/dual_check.py>).
-- Six specified critical sets were checked against every proper subset. Each also has an explicit cover and a matching of size one less than its number of owners. The saved checker and JSON provide reproducible certificates. [Checker](<vertical_critical_check.py>); [certificate data](<vertical_critical_check.json>).
+- The existing exact integer augmenting-path matcher was reused, without modifying its earlier folder. [Existing matcher](../boundary-and-arithmetic/dual_check.py).
+- Six specified critical sets were checked against every proper subset. Each also has an explicit cover and a matching of size one less than its number of owners. The saved checker and JSON provide reproducible certificates. [Checker](vertical_critical_check.py); [certificate data](vertical_critical_check.json).
 
 ### Inferences
 
@@ -237,13 +237,13 @@ The finite cases above are paid for, but this is not a proof that arbitrary vert
 
 ### Takeaway
 
-Criticality does not imply forward closure, and a vertical-touching positive set need not retain its deficiency when filled to the full color class. The two-cone chains give some exact collision criteria, but they do not yet rule out three simultaneous critical colors. The global finite optimum remains unproved by this round. [Saved exact checks](<vertical_critical_check.json>).
+Criticality does not imply forward closure, and a vertical-touching positive set need not retain its deficiency when filled to the full color class. The two-cone chains give some exact collision criteria, but they do not yet rule out three simultaneous critical colors. The global finite optimum remains unproved by this round. [Saved exact checks](vertical_critical_check.json).
 
 ### Cited Findings
 
-- The known color-2 patch at \(t=1536\) produces a cover of size 14, with all three color counts equal to 15. [Construction](<../../early-attacks/open-conjecture-transfer-search/168_grid.md>).
-- The stronger shortcuts below were tested on specified small sets or one existing patch board; the only complete critical-subset enumeration was the single board \(t=216\), with 1,277 nonempty masks. [Exact checker](<vertical_critical_check.py>).
-- Connectivity and three boundary contacts alone are already insufficient, as certified at \(t=729\). That earlier witness has negative deficiency and does not decide the stronger criticality-dependent statement. [Spanning-obstruction audit](<arithmetic_and_obstruction_audit.md>).
+- The known color-2 patch at \(t=1536\) produces a cover of size 14, with all three color counts equal to 15. [Construction](../../../../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/168_grid.md).
+- The stronger shortcuts below were tested on specified small sets or one existing patch board; the only complete critical-subset enumeration was the single board \(t=216\), with 1,277 nonempty masks. [Exact checker](vertical_critical_check.py).
+- Connectivity and three boundary contacts alone are already insufficient, as certified at \(t=729\). That earlier witness has negative deficiency and does not decide the stronger criticality-dependent statement. [Spanning-obstruction audit](arithmetic_and_obstruction_audit.md).
 
 ### Inferences
 

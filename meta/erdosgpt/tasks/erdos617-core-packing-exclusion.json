@@ -1,0 +1,76 @@
+{
+  "full_solution": false,
+  "candidate_order": 26,
+  "candidate_edges": 59,
+  "candidate_independence_number": 5,
+  "independence_justification": "The 11-vertex core has independence exactly 2, checked on all triples and pairs; each of the three disjoint K5 components contributes exactly 1.",
+  "packing_excluded": true,
+  "forbidden_six_vertices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    10
+  ],
+  "edges_already_one_color_on_witness": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      10
+    ]
+  ],
+  "exclusion": "Four other colors would need four different edges on this six-set, but only one edge remains. Thus no five edge-disjoint copies can pack into K26.",
+  "scope": "This refutes the proposed template, not Erd\u0151s problem 617."
+}

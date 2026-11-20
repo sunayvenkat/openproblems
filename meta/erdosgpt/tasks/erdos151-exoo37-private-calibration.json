@@ -1,0 +1,44 @@
+[
+  {
+    "colors": 1,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.030950199987273663,
+    "witness": [
+      [
+        29,
+        37,
+        38
+      ]
+    ]
+  },
+  {
+    "colors": 2,
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.05345429998124018,
+    "witness": [
+      [
+        29,
+        37,
+        38
+      ],
+      [
+        4,
+        6,
+        10,
+        16,
+        21,
+        23,
+        28,
+        34
+      ]
+    ]
+  },
+  {
+    "colors": 3,
+    "status": 2,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.029302700015250593
+  }
+]

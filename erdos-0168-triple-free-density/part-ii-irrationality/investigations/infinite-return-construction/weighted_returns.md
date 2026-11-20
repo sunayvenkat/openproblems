@@ -13,7 +13,7 @@ The correct paired response is a discrete Hessian of the minimum, multiplied by 
 ### Cited Findings
 
 - The separated actual state is the sum of the two accumulated axis cocycles plus the residue correction, and the birth is a cone test on that state, with the bounded indicator correction included. The cocycles themselves remain unbounded. — [Exact arithmetic reduction](../boundary-and-arithmetic/arithmetic.md), [independent review](../boundary-and-arithmetic/arithmetic_review.md).
-- The existing double-return formula leaves two infinite weighted side series. Its periodic model uses periods `P=3q,Q=3p` and denominator `27(2^P−1)(3^Q−1)`. — [Exact return and model identities](../../early-attacks/augmentation-and-return-attacks/returns.md).
+- The existing double-return formula leaves two infinite weighted side series. Its periodic model uses periods `P=3q,Q=3p` and denominator `27(2^P−1)(3^Q−1)`. — [Exact return and model identities](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md).
 
 ### Inferences
 
@@ -92,7 +92,7 @@ The exact minimum identities partition the count states into cones, rays, and tr
 
 ### Cited Findings
 
-- The required arithmetic theorem fixes its coefficient vector and number of S-unit coordinates. A new unknown real local-time coefficient cannot be inserted merely because it is well-defined. — [Kohlmeyer–Kruer, Proposition 7.4 and its application](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [saved primary manuscript](../Erdos%20theorem%20transfer%20investigation/erdos1062-fork-free-density.pdf.txt).
+- The required arithmetic theorem fixes its coefficient vector and number of S-unit coordinates. A new unknown real local-time coefficient cannot be inserted merely because it is well-defined. — [Kohlmeyer–Kruer, Proposition 7.4 and its application](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf), [saved primary manuscript](https://github.com/JENW1N/complete-math-solutions/blob/main/papers/erdos1062-fork-free-density.pdf).
 - Existing Hecke–Mahler results treat polynomial functions of floor sequences or sequences satisfying an explicit sparse-difference condition. They do not state that arbitrary half-ray codings of an accumulated planar cocycle have a finite arithmetic boundary reduction. — [Luca–Ouaknine–Worrell, primary paper](https://people.mpi-sws.org/~joel/publications/hecke-mahler25.pdf).
 
 ### Inferences
@@ -176,7 +176,7 @@ A fixed multiple of a convergent length contains only boundedly many floor defec
 
 ### Cited Findings
 
-- The current periodic model matches both axis floor words through `q+q′−1` and `p+p′−1`; clearing its denominator costs `6q log2+o(q)`. Its established sufficient supply condition remains `q′/q>5+delta`. — [Model, exact matching theorem, and height bound](../../early-attacks/augmentation-and-return-attacks/returns.md).
+- The current periodic model matches both axis floor words through `q+q′−1` and `p+p′−1`; clearing its denominator costs `6q log2+o(q)`. Its established sufficient supply condition remains `q′/q>5+delta`. — [Model, exact matching theorem, and height bound](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/returns.md).
 - The aligned skew identity supplies a genuine degree-two **interior annihilator**, but the separately computed `53/84` scalar model still has reduced denominator `D/6`, nearly the full degree-six denominator. Therefore the interior annihilator is not a global scalar denominator reduction. — [Sibling skew investigation](skew_denominator.md).
 - The companion Diophantine investigation provides unconditional nonresonant return supply below the much larger threshold needed by that degree-six model. — [Sibling Diophantine investigation](diophantine_supply.md).
 

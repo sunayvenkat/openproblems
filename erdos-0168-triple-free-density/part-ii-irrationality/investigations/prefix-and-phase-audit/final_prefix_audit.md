@@ -1,6 +1,6 @@
 # Final fresh-context audit of the Erdős 168 finite formula
 
-7 November 2026. **Verdict: PASS for the finite formula (C).** I independently reconstructed the geometric reductions, decisive high-prefix exchange, one-exclusion compatibility and same-optimum collision, and checked the specified real endpoint intervals by a separate exact integer certificate. I found no missing case or invalid inference in the assembled proof in [prefix_audit.md](<prefix_audit.md>). This verdict concerns finite corner-cover optimality only; it does not establish irrationality, historical novelty, external review or formal verification.
+7 November 2026. **Verdict: PASS for the finite formula (C).** I independently reconstructed the geometric reductions, decisive high-prefix exchange, one-exclusion compatibility and same-optimum collision, and checked the specified real endpoint intervals by a separate exact integer certificate. I found no missing case or invalid inference in the assembled proof in [prefix_audit.md](prefix_audit.md). This verdict concerns finite corner-cover optimality only; it does not establish irrationality, historical novelty, external review or formal verification.
 
 ## Do the geometric and boundary reductions hold for arbitrary restricted maximizers?
 
@@ -10,10 +10,10 @@ Yes. Inclusion-minimal maximum deficiency supplies the exact essentiality and st
 
 ### Cited Findings
 
-- The owned-edge definitions, axis-avoiding classification, three-strip proof and extension from critical subsets to all axis-avoiding subsets are in [multiroot.md](<../../early-attacks/augmentation-and-return-attacks/multiroot.md>).
-- The two-cone, root-balance, forced-chain and high-case claims being audited are in [vertical_critical.md](<../global-boundary-proof/vertical_critical.md>).
-- The independent deep-strip argument is in [deep_branch.md](<../boundary-dominance/deep_branch.md>).
-- The restricted pool, aggregate-maximizer version and degenerate prefix repairs are in [canonical_audit_and_collision.md](<../boundary-dominance/canonical_audit_and_collision.md>); their consolidated reconstruction, including a simpler root-balance proof, is in [prefix_audit.md](<prefix_audit.md>).
+- The owned-edge definitions, axis-avoiding classification, three-strip proof and extension from critical subsets to all axis-avoiding subsets are in [multiroot.md](../../../../meta/erdosgpt/research_notes/Erdos%20augmentation%20and%20return%20attacks/multiroot.md).
+- The two-cone, root-balance, forced-chain and high-case claims being audited are in [vertical_critical.md](../global-boundary-proof/vertical_critical.md).
+- The independent deep-strip argument is in [deep_branch.md](../boundary-dominance/deep_branch.md).
+- The restricted pool, aggregate-maximizer version and degenerate prefix repairs are in [canonical_audit_and_collision.md](../boundary-dominance/canonical_audit_and_collision.md); their consolidated reconstruction, including a simpler root-balance proof, is in [prefix_audit.md](prefix_audit.md).
 
 ### Inferences
 
@@ -113,9 +113,9 @@ Yes. The three-strip cap leaves the stated \(r=2,s=1\) and \(r=1\) windows. In t
 
 ### Cited Findings
 
-- The proposed high-prefix repair and finite windows are in [high_phase.md](<high_phase.md>).
-- The alternate incidence reconstruction is in [patch_global.md](<patch_global.md>).
-- The consolidated high cap and repair P4 are in [prefix_audit.md](<prefix_audit.md>).
+- The proposed high-prefix repair and finite windows are in [high_phase.md](high_phase.md).
+- The alternate incidence reconstruction is in [patch_global.md](patch_global.md).
+- The consolidated high cap and repair P4 are in [prefix_audit.md](prefix_audit.md).
 
 ### Inferences
 
@@ -177,9 +177,9 @@ Yes. One excluded owner permits a single optimum with all three restricted omiss
 
 ### Cited Findings
 
-- The one-exclusion compatibility lemma and aggregate collision are in [patch_global.md](<patch_global.md>).
-- The full construction, consolidated common-optimum argument and final formula are in [prefix_audit.md](<prefix_audit.md>).
-- I read [prefix_phase_checks.py](<prefix_phase_checks.py>) and [high_phase_check.py](<high_phase_check.py>) before checking the finite data. I did not rerun their already-replayed sweeps. The new bounded certificate below uses a different row-width residue count and exact BigInt quarter-units.
+- The one-exclusion compatibility lemma and aggregate collision are in [patch_global.md](patch_global.md).
+- The full construction, consolidated common-optimum argument and final formula are in [prefix_audit.md](prefix_audit.md).
+- I read [prefix_phase_checks.py](prefix_phase_checks.py) and [high_phase_check.py](high_phase_check.py) before checking the finite data. I did not rerun their already-replayed sweeps. The new bounded certificate below uses a different row-width residue count and exact BigInt quarter-units.
 
 ### Inferences
 

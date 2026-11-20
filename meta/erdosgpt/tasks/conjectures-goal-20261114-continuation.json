@@ -1,0 +1,62 @@
+{
+  "goal_achieved": false,
+  "full_solution_found": false,
+  "goal_status": "active",
+  "external_submission_made": false,
+  "catalog": {
+    "url": "https://conjectures.io/problems",
+    "live_card_count": 330,
+    "saved_payload": "tasks/conjectures-catalog-20261115.json",
+    "comparison": "The 24 keys absent from the old 307-card snapshot are the same 19 Erdos and five Hilbert/research keys already screened. No newly eligible easy target was discovered. The live catalog now labels Erdos 12(iii) solved."
+  },
+  "erdos461": {
+    "target": "A positive constant c with f(n,t) >= c*t for all n,t, where f counts distinct t-smooth components in a block of t consecutive positive integers.",
+    "catalog_url": "https://conjectures.io/problems/erdos461-erdos-461",
+    "second_site_url": "https://erdosproblems.ai/wiki/problems/primes/E0461",
+    "status_checked_previously": "Open; no full settling claim",
+    "exact_witness_file": "tasks/erdos461-profile-search-20261114.json",
+    "completed_search": [
+      {"t": 127, "f": 61},
+      {"t": 255, "f": 116},
+      {"t": 511, "f": 234},
+      {"t": 1023, "f": 473},
+      {"t": 2047, "f": 950}
+    ],
+    "verification": "CRT reconstruction and the exact periodic gcd reduction verify every saved distinct count. Actual smooth components were additionally checked by division for t <= 255. Each run used 300000 proposals and seed 141126463+t. All runs completed. These profiles are not full-target counterexamples or lower bounds.",
+    "do_not_repeat": "The t/2 rank conjecture is false, and the already published averaging argument rules out a universal lower constant 1/2. Unchanged CRT annealing runs, divisor matching guesses, or broad catalog screening do not close the full problem.",
+    "unproved_routes": [
+      "A linear lower bound for the rational rank of the divisibility incidence matrix would suffice, but none was proved.",
+      "The gcd Gram matrix has controlled off-diagonal square sum, but diagonal mass can concentrate on a few columns; a naive stable-rank proof therefore fails.",
+      "An entropy argument needs a uniform lower bound on the truncated smooth-component logarithm. The ordinary logarithmic mean is insufficient because a few huge components can dominate it.",
+      "Arithmetic Kakeya and inverse-sieve comparisons were considered, but no valid implication in either direction was obtained."
+    ]
+  },
+  "erdos13_general": {
+    "catalog_url": "https://conjectures.io/problems/erdos13-erdos-13-variants-general",
+    "second_site_url": "https://erdosproblems.ai/wiki/problems/integer_sequences/E0013",
+    "scope": "The main two-summand problem is solved; the general r-summand variant is open. Repeated larger summands are allowed.",
+    "result_file": "tasks/erdos13-r3-finite-20261114.json",
+    "completed_check": "For r=3, lazy-cut integer optimization returned top-quarter witnesses of sizes 8,12,16,24,32 at N=32,48,64,96,128. Numerical solver optimality was reported only at N=32 and 48; larger checks were unfinished bounds, although their bounded-time runs completed. No witness exceeding N/4 was found.",
+    "verification_limit": "Numerical optimization reports are not independent exact optimality certificates, and finite checks cannot prove the universal O(1) excess statement.",
+    "all_launched_processes_completed": true
+  },
+  "other_checks": {
+    "949": "The required second site explicitly records the arbitrary sum-free-set target open. Sidon, cardinality-less-than-continuum, and Baire-property cases are only special cases. No full set-theoretic or algebraic argument was obtained.",
+    "243": "No new solution. Existing local notes already warn that centered-error and rational-tail reductions do not settle the general statement.",
+    "65": "The exact fixed-vertex complete-bipartite minimizer question remains open at small part sizes. An average-degree counterexample in a later survey concerns a different formulation, and the large-parameter result does not settle all parameters.",
+    "770": {
+      "target_considered": "Infinitely many n with gcd(2^n-1,3^n-1)=1, equivalent to the listed h(n)=3 variant.",
+      "finite_direct_checks": [
+        {"n_form": "3^k", "k_min": 1, "k_max": 9, "all_gcds": 1},
+        {"n_form": "5^k", "k_min": 1, "k_max": 8, "all_gcds": 1},
+        {"n_form": "7^k", "k_min": 1, "k_max": 6, "all_gcds": 1},
+        {"n_form": "13^k", "k_min": 1, "k_max": 5, "all_gcds": 1}
+      ],
+      "limit": "These exact finite gcd checks supply no infinite family. No unbounded coprimality theorem was proved."
+    },
+    "951": "Norm-separated semigroups from a fixed number field and real-generator perturbations were considered only conceptually. No admissible counterexample semigroup or full proof was constructed.",
+    "124": "Tail deletion, gcd-one, bounded subset-sum gaps, and Brown slack alone do not prove completeness. No argument transferring the solved zero-tail case to every nonzero tail was obtained.",
+    "104": "Unit-circle incidence, hypergraph removal, and algebraic-curve ideas did not establish the required o(n^2) bound. A realizable finite incidence pattern is not a density contradiction."
+  },
+  "continuation_constraint": "A complete new-target proof or exact full-target counterexample is still required. Do not count any finite search, auxiliary identity, already published proof, formalization loophole, or earlier Erdos143 extension as completion of this goal."
+}
