@@ -21,7 +21,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 
 ### Files
 
-- [conjecture_candidates.md](../meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/conjecture_candidates.md)
+- conjecture_candidates.md (reference-only archive omitted)
 - [egyptian_attacks.md](../meta/erdosgpt/research_notes/Open%20Hexagon%20witness%20attacks/egyptian_attacks.md)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0307). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.

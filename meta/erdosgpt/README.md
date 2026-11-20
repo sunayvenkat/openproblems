@@ -1,6 +1,8 @@
-# ErdosGPT research import
+# Curated ErdosGPT research
 
-Mapped 2026-11-19 from the ErdosGPT workspace into this repository. The [problem inventory](PROBLEM_INDEX.md) maps every imported artifact to its recorded problem identifiers, including cross-problem surveys. [SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) records original workspace paths, original and published SHA-256 hashes, destination paths and exclusions. Source hashes cover original bytes. Published hashes normalize CRLF to LF for UTF-8 text (`hash_mode: lf-text`), so they work across Git checkout line-ending settings; binary hashes cover exact bytes.
+The scope correction retains 40 research entries: 39 numbered Erdős problems and the Erdős–Straus first-return problem with concrete outcomes. [SCOPE.md](SCOPE.md) gives the inclusion criteria and one evidence record per entry; [PROBLEM_INDEX.md](PROBLEM_INDEX.md) indexes only those retained problems. Reference-only pages, catalogue dumps, screening records and unrelated imported material have been removed. Supporting citations inside genuine research are not separate entries.
+
+[SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) records retained source paths and hashes. Original source hashes cover original bytes; published hashes normalize CRLF to LF for UTF-8 text and cover exact bytes for binary files. Earlier exclusions remain in its audit trail.
 
 ## Layout and execution
 
@@ -17,7 +19,6 @@ Markdown file links have been relocated to repository-relative destinations when
 - #389's adjacent-block target is distinct from the first-later-divisible-block theorem in the imported preprint.
 - #930's width-four uniqueness uses Baker's explicit abc; unrestricted unconditional uniqueness remains open.
 - #931's (3,4) Pell family refutes the unrestricted historical statement, while the modern earlier-longer catalogue statement remains open.
-- #108 and screened solved sources are attributed to prior work. No new priority or external referee acceptance is inferred.
 - Saved finite searches, necessary conditions, failed auxiliary lemmas and source-family exclusions are not full solutions of their parent problems. Archived `goal_status` fields describe old research sessions and do not start current tasks.
 
 ## Included and excluded artifacts
@@ -28,4 +29,4 @@ Excluded: downloaded third-party papers/extractions and catalogue HTML, Matrix47
 
 ## Verification
 
-The import checker validates destination hashes, JSON/JSONL and compressed certificates, Python syntax, unique source destinations, and the local links in the new navigation pages. Focused exact mathematical checkers are rerun separately and recorded in VERIFICATION.md. The import does not rerun every expensive search or certify every infinite proof, published citation, priority claim or catalogue status.
+The import checker validates destination hashes, JSON/JSONL and compressed certificates, Python syntax, unique source destinations, and the local links in the new navigation pages. Focused exact mathematical checkers are rerun separately and recorded in VERIFICATION.md. The scope correction does not rerun every expensive search or certify every infinite proof, published citation, priority claim or catalogue status.

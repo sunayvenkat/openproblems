@@ -15,8 +15,8 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 
 ### Files
 
-- [catalog-live-20261115.json](../meta/erdosgpt/research_notes/Hexagon%20integral%20covering%20attack/catalog-live-20261115.json)
+- catalog-live-20261115.json (reference-only archive omitted)
 - [live-delta-20261115.json](../meta/erdosgpt/research_notes/Hexagon%20integral%20covering%20attack/live-delta-20261115.json)
-- [live-catalog.json](../meta/erdosgpt/research_notes/Open%20Hexagon%20witness%20attacks/live-catalog.json)
+- live-catalog.json (reference-only archive omitted)
 
 See the [import and verification record](../meta/erdosgpt/README.md) for execution instructions, provenance and limits.

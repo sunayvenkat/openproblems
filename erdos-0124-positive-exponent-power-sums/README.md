@@ -12,10 +12,10 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 
 ### Files
 
-- [Hexagon conjecture solution search.md](../meta/erdosgpt/reports/Hexagon%20conjecture%20solution%20search.md)
-- [conjecture_candidates.md](../meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/conjecture_candidates.md)
-- [full_nt_archive_audit.md](../meta/erdosgpt/research_notes/Open%20Hexagon%20witness%20attacks/full_nt_archive_audit.md)
-- [catalog_cross_connections.md](../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/catalog_cross_connections.md)
+- Hexagon conjecture solution search.md (reference-only archive omitted)
+- conjecture_candidates.md (reference-only archive omitted)
+- full_nt_archive_audit.md (reference-only archive omitted)
+- catalog_cross_connections.md (reference-only archive omitted)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0124). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
 

@@ -14,7 +14,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 ### Files
 
 - [sidon.md](../meta/erdosgpt/research_notes/Hexagon%20additive%20matrix%20constructions/sidon.md)
-- [catalog_cross_connections.md](../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/catalog_cross_connections.md)
+- catalog_cross_connections.md (reference-only archive omitted)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0357). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
 

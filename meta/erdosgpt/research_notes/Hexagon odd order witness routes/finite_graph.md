@@ -13,7 +13,7 @@ Yes. A sixteen-point planar configuration with no three collinear and at most se
 - The [live catalogue](https://conjectures.io/problems) and [Hexagon homepage](https://hexagonmath.org/) were rechecked this turn. The saved 330-target and 999-work files were used as indices rather than current-status proofs.
 - [Live Erdős 1082(i)](https://conjectures.io/problems/erdos1082-erdos-1082-parts-i), checked 15 November 2026, has no attempts or published pieces and states: every planar set of \(n\) points with no three on a line determines at least \(\lfloor n/2\rfloor\) distances. The displayed original Lean type is \(\mathrm{True}\leftrightarrow\forall A,\ \mathrm{NonTrilinear}(A)\to A.\mathrm{card}/2\le\mathrm{distinctDistances}(A)\). No asymptotic or sufficiently-large qualifier appears.
 - [Hexagon 2610.00534v1, Theorem 1 and Section 10](https://hexagonmath.org/pdf/2610.00534v1) proves a maximum size of sixteen for planar seven-distance sets and gives an attaining triangular-lattice configuration. The paper explicitly attributes earlier sixteen-point examples to Erdős–Fishburn; the seed itself is not claimed new by this investigation.
-- Earlier source transfers were checked against [the existing finite-witness state](../Hexagon%20finite%20witness%20routes/ROUND_STATE.md) and [the previous combinatorics audit](../Open%20Hexagon%20witness%20attacks/full_co_archive_audit.md). The old convex unit-distance cap construction was not reused.
+- Earlier source transfers were checked against [the existing finite-witness state](../Hexagon%20finite%20witness%20routes/ROUND_STATE.md) and the previous combinatorics audit (reference-only archive omitted). The old convex unit-distance cap construction was not reused.
 
 ### Inferences
 

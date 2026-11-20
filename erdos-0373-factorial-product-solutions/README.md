@@ -15,7 +15,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 
 - [373.md](../meta/erdosgpt/research_notes/Hexagon%20finite%20witness%20routes/373.md)
 - [Hexagon finite witness routes.md](../meta/erdosgpt/reports/Hexagon%20finite%20witness%20routes.md)
-- [shortlist.md](../meta/erdosgpt/research_notes/Hexagon%20finite%20witness%20routes/shortlist.md)
+- shortlist.md (reference-only archive omitted)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0373). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
 

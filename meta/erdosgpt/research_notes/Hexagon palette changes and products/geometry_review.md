@@ -85,8 +85,8 @@ Yes. The logical derivation in products.md is valid under its two explicitly sta
 
 ### Cited Findings
 
-- The reviewed statement concerns affine factors L_j(x)=1−Σ_i a_ji x_i, product F=∏_j L_j, singleton zeros F(e_i)=0, and spectra V_j={L_j(x):F(x)≠0}. It assumes |V_j|≤K. Its stated external inputs are the essential-cover lower bound and the bound of 2m coordinates per hyperplane in an essential m-plane cover. — [Definitions, theorem and source citations](products.md)
-- The distinction from a stronger all-points/all-coordinates nondegeneracy hypothesis, the factor-count interpretation, and the actual-degree gap are already explicit in those notes. — [Product scope](products.md)
+- The reviewed statement concerns affine factors L_j(x)=1−Σ_i a_ji x_i, product F=∏_j L_j, singleton zeros F(e_i)=0, and spectra V_j={L_j(x):F(x)≠0}. It assumes |V_j|≤K. Its stated external inputs are the essential-cover lower bound and the bound of 2m coordinates per hyperplane in an essential m-plane cover. — Definitions, theorem and source citations (reference-only archive omitted)
+- The distinction from a stronger all-points/all-coordinates nondegeneracy hypothesis, the factor-count interpretation, and the actual-degree gap are already explicit in those notes. — Product scope (reference-only archive omitted)
 
 ### Inferences
 

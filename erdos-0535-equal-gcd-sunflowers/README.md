@@ -13,7 +13,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 ### Files
 
 - [combinatorics.md](../meta/erdosgpt/research_notes/Open%20Erdos%20problem%20candidates/combinatorics.md)
-- [full_co_archive_audit.md](../meta/erdosgpt/research_notes/Open%20Hexagon%20witness%20attacks/full_co_archive_audit.md)
+- full_co_archive_audit.md (reference-only archive omitted)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0535). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
 

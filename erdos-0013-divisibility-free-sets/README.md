@@ -17,7 +17,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 
 - [divisibility.md](../meta/erdosgpt/research_notes/Hexagon%20covering%20and%20polynomial%20routes/divisibility.md)
 - [Hexagon covering and polynomial routes.md](../meta/erdosgpt/reports/Hexagon%20covering%20and%20polynomial%20routes.md)
-- [full_co_archive_audit.md](../meta/erdosgpt/research_notes/Open%20Hexagon%20witness%20attacks/full_co_archive_audit.md)
+- full_co_archive_audit.md (reference-only archive omitted)
 - [arithmetic.md](../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/arithmetic.md)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0013). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.

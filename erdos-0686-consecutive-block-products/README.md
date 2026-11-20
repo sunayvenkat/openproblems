@@ -16,9 +16,9 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 
 - [erdos686-length-three.tex](notes/erdos686-length-three.tex)
 - [erdos686-continued-fractions.tex](../meta/erdosgpt/erdos686-continued-fractions.tex)
-- [workspace_and_proofs.md](../meta/erdosgpt/research_notes/Erdos%20theorem%20transfer%20investigation/workspace_and_proofs.md)
-- [conjecture_candidates.md](../meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/conjecture_candidates.md)
-- [crossmatch_proof_routes.md](../meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/crossmatch_proof_routes.md)
+- workspace_and_proofs.md (reference-only archive omitted)
+- conjecture_candidates.md (reference-only archive omitted)
+- crossmatch_proof_routes.md (reference-only archive omitted)
 - [686-699-647.md](../meta/erdosgpt/research_notes/Hexagon%20finite%20witness%20routes/686-699-647.md)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0686). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.

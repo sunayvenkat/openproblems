@@ -17,7 +17,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 ### Files
 
 - [erdos423-pattern-2000000.json](../meta/erdosgpt/erdos423-pattern-2000000.json)
-- [catalog-live-20261115.json](../meta/erdosgpt/research_notes/Hexagon%20integral%20covering%20attack/catalog-live-20261115.json)
+- catalog-live-20261115.json (reference-only archive omitted)
 - [live-delta-20261115.json](../meta/erdosgpt/research_notes/Hexagon%20integral%20covering%20attack/live-delta-20261115.json)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0423). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.

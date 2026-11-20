@@ -1,10 +1,10 @@
-# Import verification — 19 November 2026
+# Import verification history — 19 November 2026
 
-The import maps 1,163 source files across 60 Erdős problem pages (52 new, eight pre-existing), with 224 problem identifiers represented when survey-only references are included. Every imported file has at least one problem association. Original source hashes were rechecked after the import; the workspace research files remain unchanged.
+Before the scope correction, the import mapped 1,163 source files across 60 Erdős problem pages (52 new, eight pre-existing), with 224 problem identifiers represented when survey-only references are included. Every imported file has at least one problem association. Original source hashes were rechecked after the import; the workspace research files remain unchanged.
 
 ## Structural checks
 
-`python meta/erdosgpt/verify_import.py` passes:
+The original broad import passed these structural checks (historical counts; see SCOPE_VERIFICATION.md for the current scope):
 
 - 1,163 unique destination paths and published SHA-256 hashes;
 - syntax parsing for 347 Python scripts;

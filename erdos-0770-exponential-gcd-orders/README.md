@@ -13,7 +13,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 ### Files
 
 - [number_theory.md](../meta/erdosgpt/research_notes/Hexagon%20unused%20theorem%20transfers/number_theory.md)
-- [Hexagon unused theorem transfers.md](../meta/erdosgpt/reports/Hexagon%20unused%20theorem%20transfers.md)
+- Hexagon unused theorem transfers.md (reference-only archive omitted)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0770). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
 

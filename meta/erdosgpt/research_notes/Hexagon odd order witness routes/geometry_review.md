@@ -100,7 +100,7 @@ Both geometric conclusions are accepted within their exact family scopes. The pr
 
 ### Cited Findings
 
-The final geometric records are [finite_graph.md](finite_graph.md), [deformation.md](deformation.md), and [this review's exact results](geometry_review_checks.json). The arithmetic distinction is documented in [arithmetic_witness.md](arithmetic_witness.md); its source is [Hexagon2610.00651v1, Theorem4.2](https://hexagonmath.org/pdf/2610.00651v1).
+The final geometric records are [finite_graph.md](finite_graph.md), [deformation.md](deformation.md), and [this review's exact results](geometry_review_checks.json). The arithmetic distinction is documented in arithmetic_witness.md (reference-only archive omitted); its source is [Hexagon2610.00651v1, Theorem4.2](https://hexagonmath.org/pdf/2610.00651v1).
 
 ### Inferences
 

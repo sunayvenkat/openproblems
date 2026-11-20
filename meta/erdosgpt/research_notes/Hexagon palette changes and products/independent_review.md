@@ -9,7 +9,7 @@ Yes. The minimal-subcover, projection, private-witness, restriction, and factor-
 
 ### Cited Findings
 - Sauermann and Xu's Definition 1.1 requires: whole-cube coverage, occurrence of every coordinate in a retained hyperplane equation, and a cube vertex private to each plane. Their Theorem 1.2 gives m>=10^(-2)*d^(2/3)/(log d)^(2/3) for dimension d>=2. Their Lemma 2.4 says each plane of an essential m-plane cover uses at most 2m coordinates. These exact statements were checked in the primary PDF. — [Essential covers of the hypercube require many hyperplanes, pp. 1–3](https://arxiv.org/pdf/2310.05775)
-- The reviewed theorem concerns L_j=1-sum_i a_ji*x_i, F=product_j L_j, F(e_i)=0, and V_j={L_j(x):F(x)!=0}, with |V_j|<=K. Every factor has value one at the origin. — [products.md](products.md)
+- The reviewed theorem concerns L_j=1-sum_i a_ji*x_i, F=product_j L_j, F(e_i)=0, and V_j={L_j(x):F(x)!=0}, with |V_j|<=K. Every factor has value one at the origin. — products.md (reference-only archive omitted)
 
 ### Inferences
 

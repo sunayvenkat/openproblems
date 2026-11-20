@@ -12,6 +12,15 @@ def verify():
     here = Path(__file__).resolve().parent
     repo = here.parents[1]
     manifest = json.loads((here / "SOURCE_MANIFEST.json").read_text(encoding="utf-8"))
+    expected = set(manifest["scope_filter"]["retained_problem_ids"])
+    actual = {int(re.match(r"erdos-(\d+)-", p.parent.name)[1]) for p in repo.glob("erdos-[0-9]*/README.md")}
+    assert actual == expected, f"Problem scope mismatch: {actual ^ expected}"
+    inventory = (here / "PROBLEM_INDEX.md").read_text(encoding="utf-8")
+    headings = {int(n) for n in re.findall(r"^## Erdős (\d+)$", inventory, re.M)}
+    assert headings == expected, "Inventory includes missing or reference-only entries"
+    topics = manifest["scope_filter"]["retained_topics"]
+    assert all((repo / path).is_file() for path in topics.values())
+    assert all(set(item["problems"]) <= expected and set(item.get("topics", [])) <= set(topics) and (item["problems"] or item.get("topics")) for item in manifest["files"])
     seen = set()
     counts = {"files": 0, "python": 0, "json": 0, "compressed_certificates": 0, "navigation_links": 0}
     for item in manifest["files"]:
@@ -41,7 +50,7 @@ def verify():
                 if line.strip():
                     json.loads(line)
 
-    pages = [repo / "README.md", repo / "meta/README.md", here / "README.md", here / "PROBLEM_INDEX.md"]
+    pages = [repo / "README.md", repo / "meta/README.md", here / "README.md", here / "PROBLEM_INDEX.md", here / "SCOPE.md", here / "SCOPE_VERIFICATION.md"]
     pages += sorted(repo.glob("erdos-*/README.md"))
     for page in pages:
         for target in re.findall(r"\]\((<[^>]+>|[^\n)]*)\)", page.read_text(encoding="utf-8")):

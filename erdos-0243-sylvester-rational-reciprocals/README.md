@@ -39,7 +39,7 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 - [erdos243-small-alphabet.tex](notes/erdos243-small-alphabet.tex)
 - [243_dynamics.md](../meta/erdosgpt/research_notes/Hexagon%20finite%20witness%20routes/243_dynamics.md)
 - [Hexagon finite witness routes.md](../meta/erdosgpt/reports/Hexagon%20finite%20witness%20routes.md)
-- [workspace_and_proofs.md](../meta/erdosgpt/research_notes/Erdos%20theorem%20transfer%20investigation/workspace_and_proofs.md)
+- workspace_and_proofs.md (reference-only archive omitted)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0243). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
 

@@ -16,11 +16,11 @@ These are workspace results and source-audit outcomes. Status dates and attribut
 
 - [erdos835_targeted.md](../meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/erdos835_targeted.md)
 - [johnson.md](../meta/erdosgpt/research_notes/Hexagon%20finite%20witness%20routes/johnson.md)
-- [Hexagon conjecture solution search.md](../meta/erdosgpt/reports/Hexagon%20conjecture%20solution%20search.md)
+- Hexagon conjecture solution search.md (reference-only archive omitted)
 - [Hexagon finite witness routes.md](../meta/erdosgpt/reports/Hexagon%20finite%20witness%20routes.md)
-- [conjecture_candidates.md](../meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/conjecture_candidates.md)
-- [crossmatch_proof_routes.md](../meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/crossmatch_proof_routes.md)
-- [graph_geometry.md](../meta/erdosgpt/research_notes/Open%20conjecture%20transfer%20search/graph_geometry.md)
+- conjecture_candidates.md (reference-only archive omitted)
+- crossmatch_proof_routes.md (reference-only archive omitted)
+- graph_geometry.md (reference-only archive omitted)
 
 Scripts and their saved outputs are indexed together in the [complete problem inventory](../meta/erdosgpt/PROBLEM_INDEX.md#erdos-0835). The source snapshot retains sibling files and the original `tasks/` and `research_notes/` layout so script-relative reads remain valid.
 

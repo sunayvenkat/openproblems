@@ -41,7 +41,7 @@ A further replay of the same saved survivors checked literal coordinate-set equa
 Yes. The five-cycle polynomial is a genuine real 4-by-4 affine Pfaffian pencil with decomposable normalized updates. Five is the exact maximum number of variables for this normalized ternary criterion at half-order two. The block paired-principal formulation is an exact equivalence with the stated real rank condition.
 
 ### Cited Findings
-- The reviewed definitions, construction, and block identities are in [pfaffian.md](pfaffian.md). The source target remains the full uniform sensitivity-versus-degree question. — [Live source20](https://conjectures.io/problems/math30catalog-source20)
+- The reviewed definitions, construction, and block identities are in pfaffian.md (reference-only archive omitted). The source target remains the full uniform sensitivity-versus-degree question. — [Live source20](https://conjectures.io/problems/math30catalog-source20)
 
 ### Inferences
 
