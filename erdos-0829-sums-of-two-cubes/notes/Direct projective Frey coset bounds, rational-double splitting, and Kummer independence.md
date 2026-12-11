@@ -1,0 +1,70 @@
+# Direct Projective Frey Coset Bounds, Rational-Double Splitting, and Kummer Independence
+
+This note resolves three structural weakest links identified across [Modular descent](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Modular%20descent.md), [Denominator intersections](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Denominator%20intersections.md), and [Four relative Eisenstein directions](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Four%20relative%20Eisenstein%20directions%20across%20all%20twists.md), combining $3$-isogeny formal-group invariance over $p \mid d$, Beukers–Schlickewei $S$-unit bounds over a bounded-degree Galois field, exact projective doubling factorization, ninth-order Kummer character separation, and incidence-energy convexity.
+
+---
+
+## 1. Direct Coset Bound on a Single Projective Mod-3 Frey Class $P_0 + 2 F_d(\mathbb{Q})$
+
+By [Modular descent](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Modular%20descent.md), two positive primitive points on $F_d: X^3 + Y^3 = d Z^3$ ($d \neq 2$ cubefree) determine the same projective mod-$3$ Frey splitting field if and only if they lie in the same coset of $2 F_d(\mathbb{Q})$. Previously, the coset-level $S$-unit theorem on $F_1$ required passing down to a coset of $6 F_d(\mathbb{Q}) = 3 \cdot 2 F_d(\mathbb{Q})$ (losing $[2G : 6G] = 3^{r_d}$ cosets) because $\phi(T)$ at $p \mid d$ could permute the three infinity flexes of $F_1$. Transporting the $2$-torsion descent directly to $E'_1: Y^2 - Y = X^3$ eliminates the factor of $3$ and the $3^{r_d}$ coset loss completely.
+
+### Theorem 1 (Direct Projective Frey-Class Bound Without $3^{r_d}$ Coset Loss)
+Let $d > 2$ be cubefree ($d \neq 4$, or any positive-rank cubefree twist) and fix a single projective mod-$3$ Frey coset $c = P_0 + 2 F_d(\mathbb{Q})$ with representative $P_0 \in F_d(\mathbb{Q})$ and half $2 R_0 = P_0$. Define the scaled $3$-isogeny map
+$$\psi_d([u:v:w]) := \left(\frac{-uv}{d^{2/3} w^2},\; \frac{u^3}{d w^3}\right) \in E'_1 : Y^2 - Y = X^3$$
+over $K_d := \mathbb{Q}(\omega, d^{1/3})$, and set $H_0 := \mathbb{Q}(\omega, d^{1/3}, 4^{1/3}, \psi_d(R_0))$.
+1. **Bounded Galois Closure:** The field $H_0/\mathbb{Q}$ is Galois of degree $[H_0 : \mathbb{Q}] \le 72$, uniformly in $d$ and $P_0$.
+2. **Core-Prime Kernel Invariance:** For **every** $T \in F_d(\mathbb{Q})$ and **every** prime $p \mid d$ ($p \ge 5$), $\psi_d(T)$ reduces to the origin $O_{E'_1} \pmod{\mathfrak{p}}$ at every place $\mathfrak{p} \mid p$ of $H_0$. Consequently, writing $\widetilde{R} := \psi_d(R_0) + \psi_d(T)$ for $P = P_0 + 2T$, the residue $\widetilde{R} \pmod{\mathfrak{p}}$ is constant across the entire coset $c$.
+3. **Coset Counting Bound Without $3^{r_d}$:** Choose the anchor $P_0 \in c$ minimizing $v_p(q(P_0))$ at primes $p \mid d$. Let $s'_2(c, m)$ count primes $p \mid m$ ($p \nmid 6$) such that either:
+   - $p \nmid d$ and there exist $\sigma \in \operatorname{Gal}(H_0/\mathbb{Q})$ and $e \in E'_1[2] \setminus \{O_{E'_1}\}$ with $\sigma(\psi_d(R_0)) - \psi_d(R_0) = (\sigma - 1)(e)$ (for $p \equiv 1 \pmod 3$ with $P_0 \in 2 F_d(\mathbb{Q}_p)$, this requires $4d$ to be a cube modulo $p$); or
+   - $p \mid d$ and $\psi_d(R_0) \equiv e_{j_0} \pmod{\mathfrak{p}}$ for some $e_{j_0} \in E'_1[2] \setminus \{O_{E'_1}\}$ at some place $\mathfrak{p} \mid p$ of $H_0$.
+   Then, with an **absolute constant $C_0$** independent of $d, m, r_d, P_0$,
+   $$\#\big\{P \in P_0 + 2 F_d(\mathbb{Q}) : a,b > 0,\ q(P) \mid m\big\} \le C_0^{\,1 + s'_2(c, m)}.$$
+
+*Proof.* First, $\mathbb{Q}(\omega, d^{1/3}, 4^{1/3})$ has degree $\le 18$ over $\mathbb{Q}$ and contains $E'_1[2] = \{O_{E'_1}\} \cup \{((-4)^{-1/3}\omega^j, 1/2)\}$. Any $\sigma \in G_{\mathbb{Q}}$ sends $d^{1/3} \mapsto \omega^k d^{1/3}$, which sends $\psi_d(P_0) \mapsto [\omega^{-2k}] \psi_d(P_0)$ on $E'_1$; since $[\omega]$ commutes with $[2]$, $\sigma(\psi_d(R_0)) \in [\omega^{-2k}](\psi_d(R_0) + E'_1[2]) \subset H_0$, so $H_0/\mathbb{Q}$ is Galois of degree $\le 18 \cdot 4 = 72$.
+
+Second, for any primitive $T = [u:v:w] \in F_d(\mathbb{Q})$, $u^3 + v^3 = d w^3$ and $\gcd(u,v) = 1$ force $p \nmid uv$ for every $p \mid d$. Hence $v_{\mathfrak{p}}(X(\psi_d(T))) = -\frac{2}{3} v_{\mathfrak{p}}(d) - 2 v_{\mathfrak{p}}(w) < 0$, putting $\psi_d(T)$ in the strict formal kernel of $E'_1$ at every $\mathfrak{p} \mid p$ ($p \ge 5$, where $E'_1$ has good reduction since $\Delta(E'_1) = -27$).
+
+Third, put $b = \frac{e_3 - e_2}{e_3 - e_1}$, $f(P) = b \frac{X(\widetilde{R}) - e_1}{X(\widetilde{R}) - e_2}$, and $1 - f(P) = (1-b)\frac{X(\widetilde{R}) - e_3}{X(\widetilde{R}) - e_2}$, where $e_1, e_2, e_3$ are the distinct $X$-coordinates of $E'_1[2] \setminus \{O_{E'_1}\}$ (mutually noncongruent mod $\mathfrak{p}$ for $p \ge 5$). For $P = P_0 + 2 T$, $2 \widetilde{R} = \psi_d(P)$.
+- At $p \nmid 6d$: if $p \nmid q(P)$ then $2 \widetilde{R} \not\equiv O_{E'_1} \pmod{\mathfrak{p}}$, so $\widetilde{R} \notin E'_1[2] \pmod{\mathfrak{p}}$ and $f(P), 1-f(P)$ are $\mathfrak{p}$-adic units; if $p \mid q(P)$ and $\widetilde{R} \equiv O_{E'_1} \pmod{\mathfrak{p}}$, all three $v_{\mathfrak{p}}(X(\widetilde{R}) - e_j)$ equal $v_{\mathfrak{p}}(X(\widetilde{R})) < 0$, again giving units; finally $\widetilde{R} \equiv e_j \pmod{\mathfrak{p}}$ forces $e_j - \psi_d(R_0) \equiv \psi_d(T) \in E'_1(\mathbb{F}_p)$ (unramified in $H_0$ away from $6d$), yielding $\sigma(\psi_d(R_0)) - \psi_d(R_0) = (\sigma - 1)(e_j)$ at Frobenius $\sigma$.
+- At $p \mid d$ ($p \ge 5$): since $\psi_d(T) \equiv O_{E'_1} \pmod{\mathfrak{p}}$, either $\psi_d(R_0) \equiv O_{E'_1} \pmod{\mathfrak{p}}$ (so $\widetilde{R} \equiv O_{E'_1}$ throughout $c$, giving $\mathfrak{p}$-adic units for all $P \in c$ even when $p \mid m$), or $\psi_d(R_0) \equiv e_{j_0} \pmod{\mathfrak{p}}$. In the latter case, the local uniformizer $z = Y - 1/2$ at $(e_{j_0}, 1/2)$ gives $v_{\mathfrak{p}}(X(\widetilde{R}) - e_{j_0}) = 2 v_{\mathfrak{p}}(z(\widetilde{R})) = -v_{\mathfrak{p}}(X(2\widetilde{R})) = \frac{2}{3} v_{\mathfrak{p}}(d) + 2 v_{\mathfrak{p}}(q(P))$. Whenever $p \nmid m$, $v_{\mathfrak{p}}(q(P)) = 0 = v_{\mathfrak{p}}(q(P_0))$ makes $f(P)/f(P_0)$ and $(1-f(P))/(1-f(P_0))$ exact $\mathfrak{p}$-adic units!
+
+Thus $(f(P)/f(P_0), (1-f(P))/(1-f(P_0)))$ lies in an $S$-unit group of rank $O(1 + s'_2(c, m))$ over $H_0$ (`[H_0:\mathbb{Q}] \le 72`). Since $X(\widetilde{R})$ determines $\widetilde{R}$ up to sign and $2\widetilde{R} = \psi_d(P)$ determines $P$ up to sign, Beukers–Schlickewei's uniform bound gives $C_0^{1 + s'_2(c, m)}$. $\square$
+
+---
+
+## 2. Exact Splitting and $2^{s_2(d,m)}$ Sharp Bound on Rational Doubles Inside $\mathcal{D}_*^{\mathrm{sf}}(d,m)$
+
+### Theorem 2 (Doubling Factorization, Kernel Disjointness, and Sharp $2^{s_2(d,m)}$ Bound)
+For every positive primitive rational double $P_i = \pm [2] R_i \in 2 F_d(\mathbb{Q})$ ($d \notin \{1,2,4\}$):
+1. **Sign Lock and Zero Cancellation:** $R_i$ cannot have both numerators positive; up to coordinate swap, $R_i = [u_i : -v_i : w_i]$ with $u_i, v_i, w_i \in \mathbb{Z}_{>0}$, $\gcd(u_i, v_i) = 1$, $u_i > 2^{1/3} v_i$, and $d w_i^3 = u_i^3 - v_i^3 \in (\frac{1}{2} u_i^3, u_i^3)$.
+2. **Exact Triple Factorization of $q_i = q(P_i)$:** Setting $g_i := \gcd(v_i(2u_i^3 - v_i^3), u_i(u_i^3 - 2v_i^3)) \in \{1, 3\}$, we have $\gcd(g_i, w_i) = 1$ (so $w_i \mid q_i$ always) and
+   $$q_i = \frac{w_i (u_i + v_i) B_{\mathrm{dbl}, i}}{g_i}, \qquad B_{\mathrm{dbl}, i} := u_i^2 - u_i v_i + v_i^2,$$
+   with $s_i = a_i + b_i = \frac{(u_i + v_i)^3 (u_i - v_i)}{g_i}$ and $Q_i = \frac{(u_i^2 + u_i v_i + v_i^2) B_{\mathrm{dbl}, i}^3}{g_i^2}$. Moreover, $\gcd(B_{\mathrm{dbl}, i}, d w_i (u_i + v_i)) \mid 3$, every prime $p \ge 5$ dividing $B_{\mathrm{dbl}, i}$ splits completely in $L_d = \mathbb{Q}(\omega, \sqrt[3]{4d})$ ($p \equiv 1 \pmod 3$, $p \nmid d$, $4d \equiv \text{cube} \pmod p$), and $B_{\mathrm{dbl}, i} > \frac{1}{3} q_i^{1/2}$ (while $w_i \gg (q_i/d)^{1/4}$).
+3. **Sharp $2^{s_2(d,m)}$ Count Inside $\mathcal{D}_*^{\mathrm{sf}}(d,m)$:** On $\mathcal{D}_*^{\mathrm{sf}}(d,m)$ ($\theta_0 < 1/10$, $\eta < 1/13$), $\log B_{\mathrm{dbl}, i}^{\mathrm{sf}} > (1/2 - \theta_0)\log q_i - \log 18 > 0.39 \log q_i > \eta \log q_i$. Hence distinct rational doubles in $\mathcal{D}_*^{\mathrm{sf}}(d,m)$ have **pairwise distinct $L_d$-split radicals** $\operatorname{rad}_{L_d}(B_{\mathrm{dbl}, i})$, sharpening the Beukers–Schlickewei bound $C_2^{1+s_2(d,m)}$ (`C_2 \ge 2^{16}`) down to
+   $$\#\big(2 F_d(\mathbb{Q}) \cap \mathcal{D}_*^{\mathrm{sf}}(d,m)\big) \le 2^{s_2(d,m)}.$$
+
+*Proof.* For $u, v > 0$ ($u \neq v$), $[2][u:v:w] = [u(u^3+2v^3) : -v(2u^3+v^3) : w(u^3-v^3)]$ has opposite signs in its first two coordinates, proving (1). Since $\gcd(u_i, v_i) = 1$, $(2u_i^3 - v_i^3) + (u_i^3 - 2v_i^3) = 3(u_i^3 - v_i^3)$ and $2(u_i^3-2v_i^3)-(2u_i^3-v_i^3) = -3v_i^3$ give $g_i \in \{1, 3\}$; if $3 \mid w_i$ then $3 \mid u_i^3 - v_i^3 \implies u_i \equiv v_i \pmod 3 \implies 2u_i^3 - v_i^3 \equiv u_i^3 \not\equiv 0 \pmod 3$, forcing $g_i = 1$ and hence $w_i \mid q_i$. Next, $\gcd(B_{\mathrm{dbl},i}, u_i + v_i) = \gcd(3 u_i v_i, u_i+v_i) \mid 3$ and $\gcd(B_{\mathrm{dbl},i}, u_i^2 + u_i v_i + v_i^2) = \gcd(2 u_i v_i, u_i^2 + v_i^2) = 1$ (since $B_{\mathrm{dbl},i}$ is odd); thus $\gcd(B_{\mathrm{dbl},i}, d w_i(u_i+v_i)) \mid 3$. Whenever $p \ge 5$ divides $B_{\mathrm{dbl},i}$, $u_i^3 \equiv -v_i^3 \pmod p$ with $u_i \not\equiv -v_i \pmod p$ gives $p \equiv 1 \pmod 3$, $p \nmid d w_i$, and $d w_i^3 = u_i^3 - v_i^3 \equiv -2 v_i^3 \pmod p \implies 4d \equiv (-2v_i/w_i)^3 \pmod p$. By $B_{\mathrm{dbl},i} \ge \frac{3}{4} u_i^2$ and $d w_i^3 < u_i^3$, $q_i \le w_i (2 u_i) (\frac{7}{4} u_i^2) \le \frac{7}{2} d^{-1/3} u_i^4 \le 3 (\frac{4}{3} B_{\mathrm{dbl},i})^2 \implies B_{\mathrm{dbl},i} > \frac{1}{3} q_i^{1/2}$. Finally, $\log B_{\mathrm{dbl},i}^{\mathrm{sf}} \ge \frac{1}{2}\log q_i - \theta_0 \log q_i - \log 18 > 0.39 \log q_i > \eta \max(\log q_i, \log q_j)$ whenever $\operatorname{rad}_{L_d}(B_{\mathrm{dbl},i}) = \operatorname{rad}_{L_d}(B_{\mathrm{dbl},j})$ (by symmetry between $q_i, q_j$), giving (3). $\square$
+
+---
+
+## 3. Ternary Kummer Character Independence & Parallelogram Incidence Sharpening
+
+### Theorem 3 (Pairwise Distinct Kummer Lines and $\ge 12$-Term Relations on $\mathcal{D}_*^{\mathrm{sf}}(d,m)$)
+Let $w_i = (v_p(q_i) \bmod 3)_{p \nmid 6d}$ be the outside ternary Kummer vector of $P_i \in \mathcal{D}_*^{\mathrm{sf}}(d,m)$ on the genus-four cover $y^2 = x^9 - 1$ ([Denominator intersections](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Denominator%20intersections.md)). With $\theta_0 < 1/10$, $q_i > d^{10}$, and $\eta < 1/13$:
+1. All projective $\mathbb{F}_3$-lines $\mathbb{F}_3^\times w_i$ ($i = 1, \dots, M$) are pairwise distinct (so all $M$ denominators yield distinct ninth-order Galois character orbits).
+2. Every nontrivial linear relation $\sum_{i \in I} c_i w_i = 0$ ($c_i \in \mathbb{F}_3^\times$) has support size $|I| \ge 12$.
+
+*Proof.* By eq. (4) of [Denominator intersections](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Denominator%20intersections.md), if $w_i = \pm w_j$ ($i \neq j$, $q_i \ge q_j$), every prime $p \nmid 6d$ with $3 \nmid v_p(q_i)$ also has $3 \nmid v_p(q_j)$ and thus divides $\gcd(q_i, q_j)$, forcing the cube part $C(q_i) := \prod_p p^{3\lfloor v_p(q_i)/3\rfloor}$ to satisfy $\log C(q_i) \ge (1-\eta)\log q_i - 2\log(6d) > (1 - 1/13 - 2/10 - o(1))\log q_i > 0.72 \log q_i$, contradicting $C(q_i) \mid q_i^{\mathrm{sq}}$ ($\log C(q_i) < \theta_0 \log q_i < 0.10 \log q_i$). For (2), picking $i_0 \in I$ with maximal $q_{i_0}$ gives $0.79 \log q_{i_0} < J(q_{i_0}) \le \sum_{j \in I \setminus \{i_0\}} \log\gcd(q_{i_0}, q_j) < (|I|-1)\eta \log q_{i_0}$, so $|I| > 1 + 0.79/\eta > 11.27$. $\square$
+
+### Theorem 4 (General Parallelogram Square Law & $M^{5/4}$ Incidence Upgrade)
+1. On **any** multiplicative parallelogram $(P_{00}, P_{01}, P_{10}, P_{11})$ in $\mathcal{J} = \{([F(P)], q_P)\}$ (with **no** sign-consistency condition on split exponent increments $a_p, b_p$ as assumed in [Four relative Eisenstein directions](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Four%20relative%20Eisenstein%20directions%20across%20all%20twists.md), line 257), the norm cross-ratio $\frac{Q_{00} Q_{11}}{Q_{01} Q_{10}}$ ($Q_P = a_P^2 - a_P b_P + b_P^2 = \mathrm{Nm} F(P)$) is **always a rational square**, equal to $\left(\frac{\cos\theta_{01}\cos\theta_{10}}{\cos\theta_{00}\cos\theta_{11}}\right)^{2/3}$.
+2. Combining Cauchy–Schwarz on elliptic differences ($E_{\mathrm{ell}} \ge M^3 / K_-$ for $K_- = |S - S|/M$) with the Székely incidence bound $M \ll (J_0 K_R)^2$ ($J_0 = M^3/E_{\mathrm{ell}}$, $K_R = |R|/M$) yields $M \ll (K_- K_R)^2$, hence $\max(|S - S|, |R|) \gg M^{5/4}$ directly without weak PFR (improving the $M^{10/9}$ marginal bound of [Cross ratios](../research_notes/Occupied%20denominators%20in%20Estimate%20B/Cross%20ratios%20of%20occupied%20denominators.md) eq. (2) on $(K_-, K_R)$).
+
+---
+
+## 4. Verification
+
+Verified in [check_coset_double_kummer_breakthroughs.mjs](../code/check_coset_double_kummer_breakthroughs.mjs) (exit code `0`):
+- **Core-prime $E'_1$ invariance:** Verified $p \nmid u v$ (hence $\psi_d(T) \equiv O_{E'_1} \pmod{\mathfrak{p}}$) across positive and mixed-sign primitive points ($u \le 80, |v| \le 80$), and verified non-positivity of $[2]R$ for all positive $R$.
+- **Exact positive rational doubles:** Across all primitive positive rational doubles with half coordinates $u \le 110$, verified $u > 2^{1/3}v$, $g_i \in \{1, 3\}$, $\gcd(g_i, w_i) = 1$ ($w_i \mid q_i$), $B_{\mathrm{dbl}, i} > \frac{1}{3} q_i^{1/2}$, $\gcd(B_{\mathrm{dbl}, i}, d w_i(u_i+v_i)) \mid 3$, and $4d \equiv \text{cube} \pmod p$ for every split prime $p \ge 5$ dividing $B_{\mathrm{dbl}, i}$.
+- **Kummer thresholds & parallelogram square law:** Verified the numerical separation bounds ($0.10 < 0.72$ and $|I| \ge 12$) and exact rational-square identity for $Q_{00} Q_{11} / (Q_{01} Q_{10})$ across sample Eisenstein parallelograms.

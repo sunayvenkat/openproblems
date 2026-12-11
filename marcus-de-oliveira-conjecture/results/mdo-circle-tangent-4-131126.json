@@ -1,0 +1,9 @@
+{
+  "order": 4,
+  "seed": 131126,
+  "completed": 2000,
+  "best_jet_separation": 1.3808398868775384e-15,
+  "candidate": null,
+  "seconds": 2.567645788192749,
+  "scope": "Finite floating-point common-circle first-order separation search. A positive finite candidate needs exact rational verification; no universal conclusion follows from no candidate."
+}

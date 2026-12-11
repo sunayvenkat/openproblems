@@ -1,0 +1,102 @@
+14 November 2026: full proposed rational-dilation/power extension.
+
+Proof: erdos143-rational-power-separated.tex
+SHA256: c1c33bcc25b703112e538072f759d5a856f7cf2611a72e5f9ff78d7941ed8d2c
+
+Exact mathematical result:
+For arbitrary epsilon:N->(0,infinity), one countably infinite algebraically
+independent A subset (2,infinity) has divergent sum 1/(a log a), global
+|ka-b|>1 for all ordered distinct a,b and all positive integer k, and
+distinct integer anchors z_i with |a_i-z_i|<epsilon(z_i).
+For each d>=1 and H>0 a finite removal leaves ALL
+|(m/n) a^r-b^s|>H for ordered distinct remaining a,b, ALL m>=1, and
+1<=n,r,s<=d. The finite removal depends on d,H. Unbounded denominators
+on one fixed tail are not asserted and are impossible by density of Q.
+
+Additional proof beyond erdos143-power-separated.tex:
+1. Positive-density squarefree selection. If E has period M and every
+   member of E is coprime to M, every positive density delta suffices.
+   CRT gives relative density delta/p^2 for p not dividing M.
+   A fixed small-prime/large-prime split bounds nonsquarefree weight,
+   then the weighted Omega moment gives a common squarefree level of
+   weight >delta^2/1000 beyond any threshold.
+2. C-rough labels. Excluding primes <=C ensures a target coefficient
+   h<=C cannot cancel a distinguishing prime of a label. Squarefree
+   common-Omega blocks then avoid k(Dn)^r=h(Dn')^s for distinct labels.
+3. Private prime > own cap. This makes every relevant target coefficient
+   a unit in the initial-grid argument after re-encoding.
+4. The two-power residue bound becomes 3 R C^5/D, counting h as well
+   as the two exponents. The h factor also requires perturbations
+   smaller by a factor C, and a larger reverse-order threshold.
+5. With delta_C=product_{p<=C}(1-1/p), the prime-exclusion density is
+   >.97 delta_C. A round has J=floor(delta_C D/(16 R C^5)) blocks.
+   Selection and block weights give total gain
+   >delta_C^3/(256000 R C^5)>=1/(256000 R C^8), since delta_C>=1/C.
+6. Tags and caps floor(v^(1/9)) preserve a harmonic birth-mass lower
+   bound. Closed-box fusion preserves all old conditions and at least
+   one quarter of every birth weight. For the rational statement,
+   remove tags <=dH, obtain |m a^r-n b^s|>dH, then divide by n<=d.
+
+Fresh-context adversarial mathematical reviews:
+/root/audit_positive_density_selection reviewed positive-density selection,
+rough integer geometry, prepared-state density and geometric openness.
+No defect found after thorough examination.
+/root/audit_rational_power_extension reviewed residues and finite extension,
+assuming those four inputs. No defect found, including all-k bounds,
+unit-period density, p/P/q ordering, h factors and gain constants.
+/root/audit_rational_power_fusion reviewed the complete final theorem,
+assuming preceding lemmas. No issue found after thorough examination.
+The root rechecked the full current proof and interfaces.
+The final status wording and elementary explanatory examples do not alter
+the reviewed argument.
+
+Exact finite checks:
+erdos143-rational-power-check.py/json enumerate 27 exponent/coefficient
+residue cases modulo 35^r, r<=3, and test the associated implication on
+labels through 300. A three-point perturbed block passes 162 ordered
+power/coefficient comparisons with minima over ALL positive multipliers.
+Its minimum distance is 13000000091/590909095 >2.
+The positive-density example E={1,7,11,13} mod30 has density 2/15;
+exact CRT counts for square divisibility by 2,3,5,7,11 agree with the
+selection argument. The elementary rough-density bound was checked for
+caps 1 through 30. Finite checks do not prove arbitrary caps or infinite
+existence/divergence; those assertions rest on the written proof.
+
+Substantialness:
+The rational-power result includes the previous two-power theorem.
+A global scaling does not supply the new rational coefficient control:
+for equal exponents, a coefficient m/n survives the scaling unchanged.
+The C-roughness and arbitrary-positive-density selection address a new
+obstruction. For D coprime to6, {2D,3D} has integer two-power exclusions,
+but 3(2D)=2(3D). Algebraic independence prevents exact equalities, not
+uniform quantitative separation near such configurations.
+Apicella's private-prime construction is explicitly credited. Arbitrary
+proximity to integers is a routine extra denominator bound, not novelty.
+
+Public archive comparison, independently checked in the browser:
+https://zenodo.org/records/23676536 (version1.1, published26October2026)
+https://zenodo.org/records/23671025 (version1.0, published26October2026)
+The record lists exactly these two public versions. Their descriptions and
+README previews state the rational counterexample, with the revision adding
+another analytic formalization. Both archive file lists were inspected.
+No separate irrational-ratio, power or rational-dilation extension note was
+visible. Version1.1's README and documentation list concern the manuscript,
+formal proof, correspondence and verification records.
+These are record/README/file-list checks, not a full fresh audit of every
+archived source file. The ZIP download route took too long and failed;
+do not repeat it. No verified local download is claimed.
+
+Originality limitations:
+The inspected public manuscript states linear integer-dilation separation;
+the proposed result changes its statement and requires additional lemmas.
+Two focused searches located no matching primary rational-power theorem.
+This is not proof of research priority. Apicella's README acknowledges
+unpublished probabilistic extensions whose contents remain unavailable.
+The user answered that they have no access and instructed continuing
+independently. Do not keep asking for those notes or treat them as known
+overlap/non-overlap. No author correspondence or external posting is authorized.
+
+Cross-model skipped: non-interactive context.
+No external expert review, Lean build, TeX compilation, public submission
+or external message occurred. The full extension is internally checked;
+the stricter originality goal remains active because priority is unverified.

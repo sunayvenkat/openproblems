@@ -87,7 +87,8 @@ export function evaluate(v, m, k, rank, derivative = true) {
   return {value,p:p.value[0],q:q.value[0],grad};
 }
 
-function normalize(v, rank) {
+function normalize(v, rank, mask = null) {
+  if(mask)for(let z=0;z<v.length;z++)if(!mask[z])v[z]=0;
   for (let i = 0; i < v.length; i += 2*rank) {
     let norm = 0;
     for (let d = 0; d < 2*rank; d++) norm += v[i+d]**2;
@@ -133,18 +134,20 @@ function selfCheck() {
   console.log('Self-check: direct permutation sums, finite-difference gradients, identity and rank-one formulas passed.');
 }
 
-export function search(m,k,rank,restarts=100,steps=500,seed=1) {
+export function search(m,k,rank,restarts=100,steps=500,seed=1,mask=null) {
+  assert(mask===null || mask.length===2*m*k*rank);
   const random=rng(seed), n=m*k; let best=Infinity, witness, bestP, bestQ;
   const minima=[];
   for(let trial=0;trial<restarts;trial++) {
-    let v=normalize(Float64Array.from({length:2*n*rank},()=>2*random()-1),rank);
+    let v=normalize(Float64Array.from({length:2*n*rank},()=>2*random()-1),rank,mask);
     let e=evaluate(v,m,k,rank), alpha=.2;
     for(let iter=0;iter<steps;iter++) {
+      if(mask)for(let z=0;z<e.grad.length;z++)if(!mask[z])e.grad[z]=0;
       let norm=0; for(const x of e.grad)norm+=x*x;
       if(norm<1e-20)break;
       let next,ne;
       for(let ls=0;ls<25;ls++) {
-        next=normalize(Float64Array.from(v,(x,z)=>x-alpha*e.grad[z]),rank);
+        next=normalize(Float64Array.from(v,(x,z)=>x-alpha*e.grad[z]),rank,mask);
         ne=evaluate(next,m,k,rank,false);
         if(ne.value<=e.value-1e-4*alpha*norm)break;
         alpha*=.5;

@@ -1,0 +1,239 @@
+{
+  "root_and_residue_checks": [
+    {
+      "r": 1,
+      "s": 1,
+      "h": 1,
+      "maximum_unit_roots": 1,
+      "bad_density": "16/35",
+      "density_bound": "73/105"
+    },
+    {
+      "r": 1,
+      "s": 1,
+      "h": 2,
+      "maximum_unit_roots": 1,
+      "bad_density": "16/35",
+      "density_bound": "73/105"
+    },
+    {
+      "r": 1,
+      "s": 1,
+      "h": 3,
+      "maximum_unit_roots": 1,
+      "bad_density": "16/35",
+      "density_bound": "73/105"
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "h": 1,
+      "maximum_unit_roots": 4,
+      "bad_density": "12/35",
+      "density_bound": "292/105"
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "h": 2,
+      "maximum_unit_roots": 4,
+      "bad_density": "4/7",
+      "density_bound": "292/105"
+    },
+    {
+      "r": 1,
+      "s": 2,
+      "h": 3,
+      "maximum_unit_roots": 4,
+      "bad_density": "4/7",
+      "density_bound": "292/105"
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "h": 1,
+      "maximum_unit_roots": 3,
+      "bad_density": "12/35",
+      "density_bound": "219/35"
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "h": 2,
+      "maximum_unit_roots": 3,
+      "bad_density": "18/35",
+      "density_bound": "219/35"
+    },
+    {
+      "r": 1,
+      "s": 3,
+      "h": 3,
+      "maximum_unit_roots": 3,
+      "bad_density": "18/35",
+      "density_bound": "219/35"
+    },
+    {
+      "r": 2,
+      "s": 1,
+      "h": 1,
+      "maximum_unit_roots": 1,
+      "bad_density": "528/1225",
+      "density_bound": "2453/3675"
+    },
+    {
+      "r": 2,
+      "s": 1,
+      "h": 2,
+      "maximum_unit_roots": 1,
+      "bad_density": "528/1225",
+      "density_bound": "2453/3675"
+    },
+    {
+      "r": 2,
+      "s": 1,
+      "h": 3,
+      "maximum_unit_roots": 1,
+      "bad_density": "528/1225",
+      "density_bound": "2453/3675"
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "h": 1,
+      "maximum_unit_roots": 4,
+      "bad_density": "172/1225",
+      "density_bound": "9836/11025"
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "h": 2,
+      "maximum_unit_roots": 4,
+      "bad_density": "36/245",
+      "density_bound": "9836/11025"
+    },
+    {
+      "r": 2,
+      "s": 2,
+      "h": 3,
+      "maximum_unit_roots": 4,
+      "bad_density": "36/245",
+      "density_bound": "9836/11025"
+    },
+    {
+      "r": 2,
+      "s": 3,
+      "h": 1,
+      "maximum_unit_roots": 3,
+      "bad_density": "174/1225",
+      "density_bound": "2459/1225"
+    },
+    {
+      "r": 2,
+      "s": 3,
+      "h": 2,
+      "maximum_unit_roots": 3,
+      "bad_density": "174/1225",
+      "density_bound": "2459/1225"
+    },
+    {
+      "r": 2,
+      "s": 3,
+      "h": 3,
+      "maximum_unit_roots": 3,
+      "bad_density": "36/245",
+      "density_bound": "2459/1225"
+    },
+    {
+      "r": 3,
+      "s": 1,
+      "h": 1,
+      "maximum_unit_roots": 1,
+      "bad_density": "17968/42875",
+      "density_bound": "85753/128625"
+    },
+    {
+      "r": 3,
+      "s": 1,
+      "h": 2,
+      "maximum_unit_roots": 1,
+      "bad_density": "17968/42875",
+      "density_bound": "85753/128625"
+    },
+    {
+      "r": 3,
+      "s": 1,
+      "h": 3,
+      "maximum_unit_roots": 1,
+      "bad_density": "17968/42875",
+      "density_bound": "85753/128625"
+    },
+    {
+      "r": 3,
+      "s": 2,
+      "h": 1,
+      "maximum_unit_roots": 4,
+      "bad_density": "5988/42875",
+      "density_bound": "343036/385875"
+    },
+    {
+      "r": 3,
+      "s": 2,
+      "h": 2,
+      "maximum_unit_roots": 4,
+      "bad_density": "856/6125",
+      "density_bound": "343036/385875"
+    },
+    {
+      "r": 3,
+      "s": 2,
+      "h": 3,
+      "maximum_unit_roots": 4,
+      "bad_density": "856/6125",
+      "density_bound": "343036/385875"
+    },
+    {
+      "r": 3,
+      "s": 3,
+      "h": 1,
+      "maximum_unit_roots": 3,
+      "bad_density": "1992/42875",
+      "density_bound": "85777/128625"
+    },
+    {
+      "r": 3,
+      "s": 3,
+      "h": 2,
+      "maximum_unit_roots": 3,
+      "bad_density": "1998/42875",
+      "density_bound": "85777/128625"
+    },
+    {
+      "r": 3,
+      "s": 3,
+      "h": 3,
+      "maximum_unit_roots": 3,
+      "bad_density": "1998/42875",
+      "density_bound": "85777/128625"
+    }
+  ],
+  "within_block_check": {
+    "ordered_power_comparisons": 162,
+    "minimum_distance_over_all_positive_multipliers": "13000000091/590909095",
+    "required_radius": 2,
+    "largest_displacement_from_integer": "107/1181818190"
+  },
+  "positive_density_unit_period_check": {
+    "period": 30,
+    "density": "2/15",
+    "square_divisibility_densities": {
+      "2": "0",
+      "3": "0",
+      "5": "0",
+      "7": "2/735",
+      "11": "2/1815"
+    },
+    "rough_density_lower_bounds_checked": 30
+  },
+  "scope": "Finite exact checks only. Infinite existence, arbitrary caps, density uniformity, and divergence require the written proof."
+}

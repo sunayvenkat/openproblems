@@ -149,4 +149,38 @@ Completed restarts were 100 each for $(m,k,r)=(3,2,4),(4,2,5),(5,2,6),(4,3,4)$,
 and 200 for $(3,2,8)$. No negative value exceeding roundoff was found.
 Only the derivative at $t=1$ was optimized. Neither this experiment nor the
 conditional proposition proves \eqref{endpoint} or the full conjecture.
+
+\paragraph{A calculated first correction, 13 November 2026.}
+Let $h=(z_1^2/\sqrt2,z_1z_2,z_2^2/\sqrt2)$ and let
+$H_R=R^{-1/2}\sum_{a=1}^Rh(Z^{(a)})$ for independent Gaussian copies.
+Its covariance is the identity. For a homogeneous polynomial $P$ in three
+feature variables, the first correction to its Gaussian squared norm is
+\[
+ \mathbb E|P(H_R)|^2=\|P\|_F^2+R^{-1}C(P)+O(R^{-2}),
+\]
+where, writing $P_{ij}=\partial_i\partial_jP$,
+\begin{align*}
+C(P)={}&\|P_{11}\|^2+\|P_{33}\|^2
+       +2\|P_{12}\|^2+2\|P_{23}\|^2+\tfrac12\|P_{22}\|^2
+       +2\operatorname{Re}\langle P_{13},P_{22}\rangle.
+\end{align*}
+Indeed, the nonzero fourth cumulants, up to conjugation and interchange of
+the two holomorphic or antiholomorphic positions, are
+$K_{11,11}=K_{33,33}=4$, $K_{12,12}=K_{23,23}=K_{22,22}=2$,
+and $K_{13,22}=2$. In the copy-label expansion, a single four-element block
+and otherwise paired labels give
+$\frac14\sum_{i,j,k,l}K_{ij,kl}\langle P_{ij},P_{kl}\rangle$;
+all larger non-pair blocks have order at most $R^{-2}$.
+
+This quadratic form is not positive on arbitrary feature polynomials:
+$P=y_1y_3-y_2^2$ has $C(P)=-2$. It is not a product of linear forms in
+three variables. Consequently this example is not a tuple of factors of
+the kind required by the interpolation route, and does not refute Marcus.
+For the relevant restricted test $P=\prod_{i=1}^m L_i$, a one-linear-factor
+generalized-eigenvector search found no negative value for
+$m=3,4,5,8,12$. No universal restricted positivity is proved.
+The program \texttt{marcus-binary-replica-correction.py} checks the negative
+fixture and checks the displayed correction independently against the
+exact copy expansion at $m=3$, where
+$C(P)=4\mathbb E|P(H_2)|^2-\mathbb E|P(H_1)|^2-3\|P\|^2$.
 \end{document}

@@ -1,0 +1,954 @@
+{
+  "date": "2026-11-13",
+  "goal_achieved": true,
+  "full_solution_found": true,
+  "status": "complete",
+  "selection_warning": "The repository task-targets and selection-audit still include targets whose dedicated website pages record accepted solutions. Check each dedicated page before choosing. The existing reports/Conjectures problem selection.md already surveys the pool; do not repeat that survey.",
+  "closed_candidates_checked": [
+    {
+      "name": "Math15Catalog.source04, two-entry tight lonely-runner classification",
+      "url": "https://conjectures.io/problems/math15catalog-source04",
+      "result": "Dedicated page records an accepted proof by JenW1N in October 2026. The actual two-swap statement was reviewed, not just a weakened variant. No original full proof obtained in this turn."
+    },
+    {
+      "name": "Math15Catalog.source06, six-speed bound",
+      "result": "Dedicated page records accepted solution by Elias."
+    },
+    {
+      "name": "Math15Catalog.source10, graceful two-branch trees",
+      "result": "Dedicated page records accepted solution by JenW1N."
+    },
+    {
+      "name": "Math30Catalog.source28, degree-four minimal graphs",
+      "result": "Dedicated page records accepted solution by JenW1N."
+    },
+    {
+      "name": "Erdos653 and Erdos944",
+      "result": "Dedicated pages record complete accepted solutions; source files still say open."
+    }
+  ],
+  "new_search": {
+    "file": "research_notes/Lonely runner two swap classification/search.mjs",
+    "scope": "SAT search of exploratory arithmetic conditions for cooperative two-swap repairs. No proof of necessity/sufficiency for the full target was completed.",
+    "runs": [
+      {
+        "offset_limit": 100,
+        "multiplier_limit": 12,
+        "cases": 533610,
+        "patterns_found": 0
+      },
+      {
+        "offset_limit": 400,
+        "multiplier_limit": 30,
+        "cases": 64473612,
+        "patterns_found": 0
+      },
+      {
+        "offset_limit": 60,
+        "multiplier_limit": 60,
+        "cases": 5855042,
+        "patterns_found": 0
+      }
+    ],
+    "conclusion": "No counterexample or universal theorem. Do not continue this search for the already-solved target without a new purpose."
+  },
+  "erdos949": {
+    "url": "https://conjectures.io/problems/erdos949-erdos-949",
+    "live_page": "Open on the date checked; one contribution contains Zorn and special-case results.",
+    "statement": "For any sum-free S subset R, find A subset R\\S with |A| equal to the continuum and (A+A) disjoint from S.",
+    "work": "Seven propositions in erdos949-ramsey-reductions.tex: difference-graph obstruction; rich self-intersection; uniform difference multiplicities; a regular-continuum case; dyadic saturation necessary under a hypothetical negative answer; uniform-measure overlap criterion; positive translation-invariant-mean case. All are sufficient conditions or necessary counterexample properties, not a universal proof. The positive-mean proof was simplified to finite additivity and Erdos-Dushnik-Miller; Roth is no longer an input.",
+    "do_not_assume": [
+      "A large Sidon subset T of S gives avoidance of S; it gives only avoidance of T.",
+      "Finite-color or measurable Ramsey theorems apply to arbitrary S.",
+      "A sum-free set has a complement containing a large additive subgroup.",
+      "Cayley sum graph is triangle-free in characteristic zero; the characteristic-two argument does not transfer."
+    ],
+    "latest_files": [
+      "erdos949-ramsey-reductions.tex",
+      "erdos949-finite-checks.py",
+      "erdos949-finite-checks.json"
+    ],
+    "finite_checks": {
+      "sum_free_sets_checked": 356,
+      "greedy_sets_checked": 1186,
+      "midpoint_overlap_identities_checked": 2118,
+      "integer_ground": [
+        -6,
+        6
+      ],
+      "zero_excluded": true,
+      "result": "All finite identity checks passed.",
+      "scope": "Sanity checks only; finite-additive measure arguments, ErdÅ‘sâ€“Dushnikâ€“Miller, cardinal arguments and the unrestricted conjecture are not computationally verified."
+    },
+    "remaining_gap": "Arbitrary nonmeasurable sum-free sets of cardinality continuum may have continuum many rich differences without uniform thinness or positive invariant mean. No measure with continuum many positive-overlap shifts has been constructed for every such set. No contradiction to the necessary midpoint/dyadic conditions is proved. No global regularity of the continuum is assumed."
+  },
+  "existing_work_to_reuse": "The prior Marcus block-permanent research is summarized in marcus-goal-state.txt. Complete small cases and exact verifiers exist, but the arbitrary-m,k statement remains unresolved. Previous fixed-selection wording belongs to prior research records; the current user permits choosing a problem.",
+  "verification": "No Lean work or external submission in this turn. No goal completion claimed.",
+  "latest_attempt": {
+    "date": "2026-11-14",
+    "goal_achieved": true,
+    "full_solution_found": true,
+    "target": "Erdos143.erdos_143.parts.ii",
+    "record": "erdos143_full_counterexample",
+    "scope": "Complete mathematical counterexample reconstruction; attributed existing construction with an elementary replacement analytic lemma."
+  },
+  "structured_constructions_20261113": {
+    "goal_achieved": false,
+    "previous_turn_classification": "No progress toward full resolution; revalidated against the saved unsuccessful runs.",
+    "current_turn_classification": "New finite evidence rules out two attempted constructions at the tested parameters; no complete proof or counterexample.",
+    "theta_transfer": {
+      "samples": 3000,
+      "refinements_requested": 15,
+      "seed": 131126,
+      "log_ratio": 1.098612288668214,
+      "lengths": [
+        4,
+        12,
+        3
+      ],
+      "coefficients": [
+        [
+          [
+            0.9999999999999942,
+            -1.4465281952954941e-08
+          ],
+          [
+            1.0226396862959801e-07,
+            -9.337479661102724e-09
+          ],
+          [
+            -2.2448229060363244e-08,
+            8.364932321714233e-09
+          ]
+        ],
+        [
+          [
+            0.9999999999999996,
+            -2.357452529332432e-09
+          ],
+          [
+            2.5435294182018043e-08,
+            5.353255332292974e-09
+          ],
+          [
+            1.2538589773012846e-08,
+            9.531538282410237e-09
+          ]
+        ],
+        [
+          [
+            2.864071127478453e-08,
+            -9.515985720304522e-09
+          ],
+          [
+            7.955179308148886e-08,
+            -2.2381303365719026e-08
+          ],
+          [
+            0.8515760830307529,
+            -0.5242310319029123
+          ]
+        ]
+      ],
+      "seconds": 3.2260022163391113,
+      "scope": "Finite floating-point search of split quadratics on simple theta graphs; strict violations require exact certification."
+    },
+    "fano_search": {
+      "m": 7,
+      "k": 2,
+      "rank": 7,
+      "restarts": 150,
+      "steps": 700,
+      "seed": 131126,
+      "bestRatio": 1.0000006397847438,
+      "p": 127.74774476536156,
+      "q": 127.74766303435568,
+      "supports": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          6,
+          1
+        ],
+        [
+          6,
+          0,
+          2
+        ]
+      ],
+      "scope": "Finite numerical search of actual split forms on the Fano incidence pattern; strict negatives require exact certification."
+    },
+    "totient_search": {
+      "limit": 100000000,
+      "witness": null,
+      "strict_lis": 5761455,
+      "prime_count": 5761455,
+      "seconds": 10.421,
+      "checks": "Totients compared to independent gcd counts through 100; strict patience sorting compared to quadratic dynamic programming through 100.",
+      "scope": "Exact integer finite search only. No universal proof; a witness would require reconstructing the actual increasing sequence."
+    },
+    "all_launched_processes_completed": true,
+    "meaning": "No full solution. Theta and Fano are valid actual Marcus-domain constructions, but neither produced a negative. The totient computation is a finite check of a separate target, not a proof for all N.",
+    "do_not_repeat": "3000 uniform-path theta samples plus 15 refinements; 150 masked Fano restarts of 700 steps; totient longest-increasing-subsequence scan through 100000000.",
+    "not_claimed": "No universal rank bound, theta inequality, exact extremality theorem, novelty claim, or external submission."
+  },
+  "rank47_lift_screen": {
+    "target": "Math30Catalog.source16",
+    "live_url": "https://conjectures.io/problems/math30catalog-source16",
+    "live_status": "No accepted proof/refutation on the dedicated page when checked.",
+    "primary_source": "https://github.com/big-brain-zaru/FastMatrixF2",
+    "result": "The primary author already reports that both known rank-47 F2 schemes fail the first Z/4 lift: 4096 equations, 2256 variables, Jacobian rank 2117. Do not repeat this as a new computation. No lifting code was written or run here.",
+    "caution": "A Z/4 obstruction alone does not rule out every ramified characteristic-zero specialization or every rank-47 complex scheme. The orbit-tangent idea was considered but not proved or computed.",
+    "goal_achieved": false
+  },
+  "catalog_additions_20261113": {
+    "source": "https://conjectures.io/problems/changes",
+    "erdos_sources_read": [
+      151,
+      159,
+      295,
+      311,
+      322,
+      345,
+      388,
+      389,
+      393,
+      422,
+      423,
+      430,
+      461,
+      462,
+      467,
+      472,
+      478,
+      483,
+      545
+    ],
+    "other_added_titles": [
+      "Hilbert 13",
+      "Rank One Abelian Stark"
+    ],
+    "dedicated_pages_checked_open": [
+      151,
+      295,
+      430
+    ],
+    "warnings": [
+      "The saved November 6 catalog omits these 21 newly added targets.",
+      "Erdos430 explicitly excludes 1; its inclusion is not a valid counterexample.",
+      "Erdos389 is known only computationally for small n; n=4 needs k=207.",
+      "Erdos151 has a public claimed finite-order proof through 39, not independently checked here.",
+      "No complete solution or new finite search of these additions was obtained."
+    ]
+  },
+  "continuation_949_and_lift": {
+    "date_local": "2026-11-13",
+    "progress_classification": "Partial theoretical deductions for ErdÅ‘s 949 and finite sanity checks; no mathematical progress sufficient to resolve any full target.",
+    "full_solution_found": false,
+    "all_launched_processes_completed": true,
+    "goal_status": "active",
+    "external_submission_made": false,
+    "independent_infinite_proof_verification": false
+  },
+  "erdos151_circulant_check": {
+    "vertices": 42,
+    "maximum_degree": 9,
+    "raw_graphs": 12392,
+    "representatives": 2220,
+    "family": "Circulants with at most four opposite jump pairs, plus an optional half-turn.",
+    "result": "Every representative has a saved 10-set avoiding all maximal cliques of size at least two.",
+    "verification": "Independent integer-bit-mask enumeration of every clique in every witness and every raw jump set.",
+    "files": [
+      "erdos151-circulant-search.py",
+      "erdos151-circulant-42.json",
+      "erdos151-verify-circulants.mjs",
+      "erdos151-circulant-42-verification.json"
+    ],
+    "ramsey_bridge": "H(42)=10: R(3,10)<=42 gives the lower bound; R(3,11)>=47 gives a 46-vertex triangle-free graph with alpha<=10, hence an induced 42-vertex example.",
+    "ramsey_source": "https://www.cs.rit.edu/~spr/PUBL/e3k12.pdf, Table 1 and preceding paragraph, p.5.",
+    "degree_argument": "The neighborhood of a vertex contains no maximal clique, since every clique in it extends by that vertex. Hence beta(G)>=Delta(G). All remaining 42-vertex circulants of degree>=10 also satisfy the bound.",
+    "scope": "Every 42-vertex circulant satisfies ErdÅ‘s 151, combining the finite degree<=9 enumeration with the degree argument. Other graph families and the full conjecture are unresolved."
+  },
+  "erdos423_pattern_check": {
+    "limit": 2000000,
+    "terms": 1998381,
+    "holes": 1619,
+    "files": [
+      "erdos423-pattern-check.mjs",
+      "erdos423-pattern-2000000.json"
+    ],
+    "checks": "Exact first 20 terms and agreement of independent membership algorithms through 500.",
+    "result": "Finite binary-kernel signatures grow rapidly; no simple finite-state recurrence identified.",
+    "scope": "No density proof, no proof of nonautomaticity and no computational-range novelty claim."
+  },
+  "mdo_lp_and_circle_search": {
+    "spectral_runs": [
+      {
+        "order": 5,
+        "seed": 131126,
+        "completed": 250,
+        "coordinate_updates": 20766,
+        "best_normalized_signed_gap": -0.021207667776473416,
+        "seconds": 44.634313344955444,
+        "families": "Fourier, random complex QR; order six also Paley conference",
+        "checks": "Unitarity, affine pencil, direct determinants, LP value, monotonicity, disc and spectral separation checked.",
+        "scope": "Finite floating-point search with fixed unitaries and three a-values plus one b-value pinned. No completeness, global optimality or exact counterexample certificate."
+      },
+      {
+        "order": 6,
+        "seed": 131126,
+        "completed": 250,
+        "coordinate_updates": 29592,
+        "best_normalized_signed_gap": -0.04104022857195464,
+        "seconds": 118.51219320297241,
+        "families": "Fourier, random complex QR; order six also Paley conference",
+        "checks": "Unitarity, affine pencil, direct determinants, LP value, monotonicity, disc and spectral separation checked.",
+        "scope": "Finite floating-point search with fixed unitaries and three a-values plus one b-value pinned. No completeness, global optimality or exact counterexample certificate."
+      }
+    ],
+    "saved_cases_independently_recomputed": {
+      "results": [
+        {
+          "order": 5,
+          "normalized_gap": -0.02120766777647337,
+          "unitarity_error": 6.661338147750939e-16
+        },
+        {
+          "order": 6,
+          "normalized_gap": -0.04104022857195474,
+          "unitarity_error": 1.1102230246251565e-16
+        }
+      ],
+      "checks": "Leibniz determinant, unitary inner products, all permutation products and a monotone-chain convex hull.",
+      "scope": "Independent floating-point check of saved cases only; no universal or exact arithmetic claim."
+    },
+    "tangent_runs": [
+      {
+        "order": 4,
+        "seed": 131126,
+        "completed": 2000,
+        "best_jet_separation": 1.3808398868775384e-15,
+        "candidate": null,
+        "seconds": 2.567645788192749,
+        "scope": "Finite floating-point common-circle first-order separation search. A positive finite candidate needs exact rational verification; no universal conclusion follows from no candidate."
+      },
+      {
+        "order": 5,
+        "seed": 131126,
+        "completed": 3000,
+        "best_jet_separation": 1.3877787807814457e-15,
+        "candidate": null,
+        "seconds": 5.249842643737793,
+        "scope": "Finite floating-point common-circle first-order separation search. A positive finite candidate needs exact rational verification; no universal conclusion follows from no candidate."
+      },
+      {
+        "order": 6,
+        "seed": 131126,
+        "completed": 3000,
+        "best_jet_separation": 4.510281037539698e-16,
+        "candidate": null,
+        "seconds": 13.931571245193481,
+        "scope": "Finite floating-point common-circle first-order separation search. A positive finite candidate needs exact rational verification; no universal conclusion follows from no candidate."
+      }
+    ],
+    "tangent_reduction": "At a common-circle background, rotate all permutation products to real c_sigma and the determinant to real c. Let g_sigma and g be the imaginary radial derivatives. A strict separation lambda*c+g.r > max_sigma(lambda*c_sigma+g_sigma.r) yields an actual MOC counterexample under sufficiently small radial perturbation, using normal phase*(epsilon*lambda+i). No such separator was found.",
+    "files": [
+      "mdo-spectral-lp.py",
+      "mdo-spectral-lp-verify.py",
+      "mdo-circle-tangent.py"
+    ],
+    "scope": "Finite floating-point experiments only, with fixed unitaries. No positive candidate, completeness, global-optimality or universal proof."
+  },
+  "recent_literature_transfer_audit": {
+    "repository": "https://github.com/openai/math/tree/main/preprints",
+    "claims_read": {
+      "The joint Dickman law for consecutive integers": "Two adjacent integers only; it does not supply an arbitrary-length smooth block for ErdÅ‘s 389.",
+      "Short Egyptian fractions": "O(log log b) terms with unrestricted denominators; no direct proof of the restricted-denominator excess in ErdÅ‘s 295.",
+      "Primitive roots for every admissible integer base": "At least c_a*x/(log x)^2 in dyadic intervals, not the positive prime-relative density required by the catalog Artin target.",
+      "Cycle-clique Ramsey numbers": "Regime m>=n; it does not give R(C4,K_n)=O(n^(2-c)) as n grows.",
+      "Weighted Dilation Graphs, Smooth Shifted Primes, and Totient Fibers": "Large fibers and smooth shifted primes; no implication to minimum inverse-totient ratio or exact LIS extremality proved here.",
+      "An asymptotic formula for the number of totients": "Main/introduction/statements read. The minimum-preimage weighted interval result is conditional on a seed with ell(d)>k*d; unbounded ell(d)/d (Erdős 51) is explicitly left open.",
+      "The weak pinned planar distance theorem": "Main/introduction/extremal read. Uniform F_n(s)->0 gives o(n^3) isosceles triples directly, not the n^(2+epsilon) bound needed for the catalog degenerate-quadruple target. No transfer proved.",
+      "A Fock-space inequality and the Laughlin spectral gap": "Main/introduction read. Specific fermionic V1 Hamiltonian estimate, not the arbitrary bosonic product inequality sufficient for Marcus. No transfer proved.",
+      "Erdős 269 two-prime case": "Will Cook July 2026 reasoning-surface source records transcendence for two primes as already known. The catalog target quantifies over every finite prime set of size at least two; three or more remain unresolved. Do not repackage the rational variant or the known two-prime case as a full solution.",
+      "Erdős 477 monomial": "Upstream now records a known solution, but this is not an open live-pool selection made here. No original breakthrough claimed.",
+      "Erdős 975 constant-polynomial loophole": "Upstream target explicitly assumes nonzero natural degree; the proposed constant-prime shortcut is inapplicable."
+    },
+    "verification": "Abstracts/theorem statements read for relevance only. These large proofs were not independently audited or imported as a resolution."
+  },
+  "latest_continuation": {
+    "date": "2026-11-14",
+    "goal_achieved": true,
+    "full_solution_found": true,
+    "target": "Erdos143.erdos_143.parts.ii",
+    "record": "erdos143_full_counterexample",
+    "scope": "Complete mathematical counterexample reconstruction; attributed existing construction with an elementary replacement analytic lemma."
+  },
+  "erdos151_random_route_obstruction": {
+    "result": "Dense random-graph maximal-clique hypergraph heuristics ignore the deterministically clique-free neighborhoods. Since beta(G)>=Delta(G), only graphs with maximum degree below H(n) can be counterexamples.",
+    "warning": "No random-graph disproof, relevant tail estimate or new universal lower bound was proved."
+  },
+  "erdos151_ramsey_repair": {
+    "n": 41,
+    "target": 10,
+    "restarts": 20,
+    "steps": 5000,
+    "distinct_graphs": 5000,
+    "solver_calls": 4932,
+    "source": "https://cs.indstate.edu/ge/RAMSEY/g.3.11.46",
+    "ramsey_threshold_source": "https://arxiv.org/abs/2401.00392",
+    "threshold": "R(3,10)<=41 ensures H(41)>=10. A verified beta<=9 graph would therefore refute the full conjecture.",
+    "result": "No numerical infeasibility candidate or unknown case. All 20 final graphs have independently verified 10-set witnesses and proper five-colorings.",
+    "verification": {
+      "endpoints_checked": 20,
+      "all_valid": true,
+      "method": "Enumerate every subset of each saved 10-set. Every clique of size at least two has an extending vertex outside it.",
+      "scope": "Exact integer checks of the saved final graphs only. No exhaustive search of all 41-vertex graphs or universal proof."
+    },
+    "scope": "Finite randomized search, not an exhaustive result for all graphs on 41 vertices. Independent integer verification covers the 20 saved endpoints, not every intermediate graph.",
+    "files": [
+      "erdos151-exoo46.txt",
+      "erdos151-ramsey-repair.py",
+      "erdos151-ramsey-repair-141126151.json",
+      "erdos151-repair-verify.py",
+      "erdos151-repair-verification.json",
+      "erdos151-five-color-check.py",
+      "erdos151-five-color-filter.json"
+    ],
+    "implementation_audit": "An initial weighted-objective run was intentionally stopped after three completed restarts. Seed filtering was moved before graph construction and the solver was changed to feasibility. An endpoint-check omission was fixed, and the corrected deterministic 5000-step run was completed. Duplicate preliminary runs are not added to the distinct-graph total."
+  },
+  "erdos151_structural_reductions": {
+    "spanner_criterion": "If G has a spanning triangle-free subgraph R containing an edge from every maximal clique of G of size>=2, then beta(G)>=alpha(R)>=H(n).",
+    "five_color_case": "Every graph with a proper coloring in {0,...,4} has such an R: keep edges whose color difference is +/-1 mod5, then add all maximal edges (edges in no triangle). A triangle has three distinct colors, which cannot all be mutually nonadjacent in C5, so every clique of size>=3 is hit. The lifted C5 has no triangle, and adding an edge in no G-triangle creates no triangle. Thus every five-colorable graph satisfies the conjecture.",
+    "one_triangle_case": "Graphs with at most one triangle satisfy the conjecture. Delete one edge of the unique triangle. The result R is triangle-free and still hits that triangle and every other maximal clique, which is an unchanged edge.",
+    "first_counterexample_order": "Vertex deletion cannot increase beta: every clique-free set in G-v remains clique-free in G. Hence if n is the least order of any counterexample, H(n)>H(n-1), so n is a Ramsey threshold R(3,H(n)), and beta(G)=H(n)-1.",
+    "invalid_elimination_lemma": "It is false that every graph containing triangles has a triangle edge whose deletion does not increase beta. The explicitly constructed icosahedron has beta=6, whereas every one-edge deletion has beta=7.",
+    "obstruction_file": "erdos151-edge-deletion-obstruction.json",
+    "obstruction_verifier": "erdos151-edge-deletion-check.py",
+    "future_filter": "A counterexample must require at least six colors and have no triangle-free spanning subgraph hitting all maximal cliques. These are necessary filters only. The proper five-colorings were checked for the 20 saved endpoints, not all 5000 intermediate graphs.",
+    "status": "Partial reductions and an auxiliary-lemma counterexample; no solution of the full target and no novelty claim."
+  },
+  "erdos686_approximation_search": {
+    "date_local": "2026-11-14",
+    "targets": [
+      4,
+      25
+    ],
+    "block_lengths": [
+      2,
+      256
+    ],
+    "primitive_denominator_cutoff": "10^60",
+    "approximation_bases_tested": 8211712,
+    "exact_product_checks_after_modular_filters": 0,
+    "result": "No witness; all generated admissible scales were rejected by modular filters.",
+    "seconds": 1404.3760832000116,
+    "verification": "Controls recover the known disjoint ratio-nine example; modular lookup tables are checked against exact products. Result-file coverage and totals were checked after completion.",
+    "limitations": "Finite coefficient and primitive-denominator bounds, Decimal approximation and an asymptotic scale window. This is not exhaustive nonexistence up to 10^60, and gives no full target resolution.",
+    "files": [
+      "erdos686-continued-fractions.py",
+      "erdos686-continued-fractions.json",
+      "erdos686-continued-fractions.tex"
+    ]
+  },
+  "erdos686_fixed_lengths": {
+    "result": "Both ratios 4 and 25 are impossible for block lengths 4, 6 and 8.",
+    "proof": "Length four is an elementary integer factorization. Lengths six and eight use exact polynomial identities to force doubled lower centers N<400 and N<200, followed by exhaustive integer enumeration.",
+    "pairs_checked": 121193,
+    "independent_original_variable_checks": 586,
+    "independent_check": "Exact monotone bisection on the original consecutive products for every remaining lower block, without using the centered-polynomial formula or upper-center cutoff.",
+    "scope": "Fixed-length partial result only; no novelty claim, no bound on all block lengths, no full solution.",
+    "files": [
+      "erdos686-even-small-check.py",
+      "erdos686-even-small-check.json",
+      "erdos686-continued-fractions.tex"
+    ]
+  },
+  "erdos389_factorial_transfer_audit": {
+    "source_728": "https://arxiv.org/html/2601.07421v5",
+    "source_smooth_strings": "https://www.math.purdue.edu/~twooley/publ/1998%20consec.pdf",
+    "reformulation": "For r=n-1 and m=n+k-1, the quotient is C(2m,m)/C(2m,r).",
+    "gap": "The 728 proof controls factors m+i with positive offsets; factors m-i can have low base-p residues without forcing a carry. That large-prime argument does not transfer.",
+    "correction": "Arbitrary fixed-length strings of arbitrarily small power-smooth integers already exist by Balog-Wooley (1998). Smoothness alone is not sufficient here; simultaneous carry control is still missing.",
+    "example": "For n=4,m=9,k=6, both m and m-1 are sqrt(2m)-smooth, but the product quotient is 715/12.",
+    "status": "No full proof or counterexample, and the smooth-string construction has not been combined with the carry conditions."
+  },
+  "erdos151_additional_seed_audit": {
+    "source": "https://github.com/google-research/google-research/tree/master/ramsey_number_bounds/improved_bounds",
+    "n": 52,
+    "edges": 281,
+    "degrees": {
+      "10": 10,
+      "11": 42
+    },
+    "result": "Triangle-freeness, symmetry, and a proper five-coloring verified exactly. This seed belongs to the existing sufficient class and does not escape the earlier obstruction.",
+    "files": [
+      "erdos151-google52.txt",
+      "erdos151-google52-audit.json"
+    ],
+    "ramsey_warning": "No independent alpha<=11 proof was obtained: the 12-set MILP reached its time limit. Source data claims R(3,12)>=53.",
+    "other_seed": "The published LCF(8,5) six-chromatic triangle-free graph has a listed degree-13 vertex, too large for the n=41, beta<=9 search.",
+    "other_seed_source": "https://dmtcs.episciences.org/5259/pdf"
+  },
+  "erdos9_congruence_cover_search": {
+    "criterion": "A finite prime palette and one residue per prime covering every exponent pair modulo a common order period imply a positive-density unrepresented arithmetic progression after removing O((log X)^2) prime-equality exceptions.",
+    "control": "Exact known one-power period-24 covering reproduced; controls fail for two powers as expected.",
+    "periods_reported_numerically_infeasible": [
+      24,
+      60,
+      64,
+      120,
+      128,
+      180
+    ],
+    "periods_time_limited": [
+      240,
+      360
+    ],
+    "negative_certificate_warning": "The numerical infeasibility reports are not independently certified exact nonexistence results.",
+    "sampled_palettes": [
+      {
+        "prime_bound": 61,
+        "outcome": "Numerical infeasibility on finite necessary pair constraints."
+      },
+      {
+        "prime_bound": 257,
+        "outcome": "Time limit without candidate."
+      },
+      {
+        "prime_bound": 1000,
+        "outcome": "Several sample-feasible assignments, all tested assignments still had uncovered pairs; later solve timed out."
+      },
+      {
+        "prime_bound": 1000,
+        "extra_primes": [
+          65537,
+          274177
+        ],
+        "outcome": "Targeted dyadic pair checks continued to find misses; later solve timed out."
+      }
+    ],
+    "exact_invalid_assignment_checks": {
+      "records": [
+        {
+          "file": "erdos9-palette-1000.json",
+          "primes_verified_by_trial_division": 167,
+          "saved_pairs_checked": 0,
+          "uncovered_pair": [
+            3066512672,
+            1167332208
+          ],
+          "random_misses": 493,
+          "residue": "13009820961308699627480471218623509969744808907649386076212498538846855645076557470344495920108396102693551779001783957644989723337416316947783635754772304647074284172049624626258053300934145185825674586388143381836812793770890763133514364419220507080377840720861005516020902363077290954645306357098617362670150735398945111851342462561825490726227024878813329295738780191050337697378766432215073897385324311108275135",
+          "modulus": "19590340644999083431262508198206381046123972390589368223882605328968666316379870661851951648789482321596229559115436019149189529725215266728292282990852649023362731392404017939142010958261393634959471483757196721672243410067118516227661133135192488848989914892157188308679896875137439519338903968094905549750386407106033836586660683539201011635917900039904495065203299749542985993134669814805318474080581207891125910",
+          "whole_odd_modulus_gcd": 1
+        },
+        {
+          "file": "erdos9-palette-1000-fermat.json",
+          "primes_verified_by_trial_division": 169,
+          "saved_pairs_checked": 4027,
+          "uncovered_pair": [
+            3969105682,
+            749734034
+          ],
+          "random_misses": 155,
+          "residue": "245877560729026992915244116234071237440901051579890537291098608534486206366298265430517890675664295530285144219372985223252898826577546146871946317106262982164144292479756397618585435644581162031589658590304371503301204701457896254976149822228631999586857679216246555521007176824206926489605118901067251314437579396900711517670571365826528169530501184401039928275219670395789675705269200381285207700538568840362876677890621015",
+          "modulus": "352013699340666232021452107168285432658080246665808670339350920883889436367919653899317976396511855783079024493816029980511134510285892077976349290170809513458540601499256826723539618720086454696262671823118426210290103069662542126332398549244787935319853298939976601251034419941678311595581235057464011394861030685818594176956178110163189200841609705487210518804251268129965222775912994282344109592774359842267653188466749590",
+          "whole_odd_modulus_gcd": 1
+        }
+      ],
+      "scope": "Exact checks that the saved assignments are not full covers. They neither prove nor refute Erdős 9."
+    },
+    "files": [
+      "erdos9-congruence-cover.py",
+      "erdos9-prime-palette.py",
+      "erdos9-congruence-cover.tex",
+      "erdos9-cover-verification.json"
+    ],
+    "structural_observation": "A zero residue for a prime with order 2^(j+1) covers precisely v2(a-b)=j. Near-complete random coverage can therefore hide entire dyadic residual classes.",
+    "status": "No full solution and no candidate verified as a complete cover."
+  },
+  "erdos949_diagonal_availability_observation": {
+    "statement": "For every sum-free S in R, V={x:x notin S and 2x notin S} has cardinality continuum.",
+    "finite_lemma": "For every x, some k in {1,2,3,4,5,6,10} has kx,2kx outside S.",
+    "proof": "If x is red, 2x is blue. If 4x is blue take k=2. Otherwise 4x is red, so 5x is blue. If 10x is blue take k=5; otherwise 10x is red. Then 3x is blue because x+3x=4x; if 6x is blue take k=3, and if 6x is red then 4x+6x=10x contradicts sum-freeness. If x is blue, either 2x is blue (k=1), or apply this argument to 2x. Thus finitely many inverse dilates of V cover R, so |V|=continuum.",
+    "gap": "No proof that the bad-sum graph on V has a continuum independent set. A countably infinite red clique from Erdős–Dushnik–Miller is insufficient. This is only a finite diagonal lemma, not a full 949 solution and no novelty claim."
+  },
+  "mdo_hull_joint_search_20261114": {
+    "date": "2026-11-14",
+    "full_solution_found": false,
+    "progress_classification": "Two exact finite convex-hull reductions and finite numerical searches; no full proof or exact counterexample.",
+    "new_reductions": [
+      "Partial product hull P(k,J)=conv union_j (a_k+b_j)P(k-1,J-j), with 2^n states and no universal bound on retained vertex counts.",
+      "When one eigenvalue z varies, all permutation constraints reduce to (z+b_j) times vertices of the complementary partial-product hull. These fixed hulls give an equivalent linear program for every z."
+    ],
+    "proof_file": "mdo-hull-reductions.tex",
+    "programs": [
+      "mdo-hull-unitary.py",
+      "mdo-conference-spectral.py",
+      "mdo-joint-search.py",
+      "mdo-hull-coordinate.py"
+    ],
+    "runs": [
+      {
+        "file": "mdo-conference-spectral-141126417.json",
+        "order": 4,
+        "samples": 500,
+        "coordinate_updates": 22524,
+        "best_normalized_signed_gap": -7.6057725845144e-05,
+        "seconds": 51.79310321807861,
+        "scope": "Finite floating-point search in a fixed real orthogonal family. No full MOC result or exact counterexample certificate."
+      },
+      {
+        "file": "mdo-hull-coordinate-10-141126841.json",
+        "order": 10,
+        "samples": 8,
+        "cycles": 10,
+        "coordinate_updates": 160,
+        "unitary_updates": 640,
+        "largest_coordinate_constraint_count": 267,
+        "best_normalized_signed_gap": -1.8820382728634189e-06,
+        "seconds": 408.90637016296387,
+        "scope": "Finite floating-point search. No completeness or universal conclusion. Positive candidates require independent exact certification."
+      },
+      {
+        "file": "mdo-hull-coordinate-8-141126841.json",
+        "order": 8,
+        "samples": 20,
+        "cycles": 12,
+        "coordinate_updates": 480,
+        "unitary_updates": 1747,
+        "largest_coordinate_constraint_count": 154,
+        "best_normalized_signed_gap": -1.2278977025061334e-13,
+        "seconds": 289.36004424095154,
+        "scope": "Finite floating-point search. No completeness or universal conclusion. Positive candidates require independent exact certification."
+      },
+      {
+        "file": "mdo-hull-unitary-10-141126130.json",
+        "order": 10,
+        "samples": 120,
+        "starts": 10,
+        "step_limit": 220,
+        "ascent_updates": 240977,
+        "best_normalized_signed_gap": -9.198132930454137e-15,
+        "seconds": 187.09063005447388,
+        "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+      },
+      {
+        "file": "mdo-hull-unitary-12-141126130.json",
+        "order": 12,
+        "samples": 80,
+        "starts": 10,
+        "step_limit": 220,
+        "ascent_updates": 171108,
+        "best_normalized_signed_gap": -7.127813561838529e-14,
+        "seconds": 402.62398052215576,
+        "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+      },
+      {
+        "file": "mdo-hull-unitary-14-141126130.json",
+        "order": 14,
+        "samples": 35,
+        "starts": 10,
+        "step_limit": 220,
+        "ascent_updates": 75752,
+        "best_normalized_signed_gap": -8.886814665390861e-13,
+        "seconds": 640.3693761825562,
+        "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+      },
+      {
+        "file": "mdo-hull-unitary-8-141126130.json",
+        "order": 8,
+        "samples": 3,
+        "starts": 4,
+        "step_limit": 100,
+        "ascent_updates": 1200,
+        "best_normalized_signed_gap": -2.6060924823844078e-11,
+        "seconds": 0.7443606853485107,
+        "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+      },
+      {
+        "file": "mdo-joint-search-4-141126832.json",
+        "order": 4,
+        "samples": 500,
+        "cycle_limit": 25,
+        "spectral_updates": 100000,
+        "unitary_updates": 44032,
+        "best_normalized_signed_gap": 1.0803048030728644e-15,
+        "seconds": 185.65333914756775,
+        "scope": "Finite floating-point search. No global completeness or universal result. Any positive candidate needs independent exact certification."
+      },
+      {
+        "file": "mdo-joint-search-6-141126832.json",
+        "order": 6,
+        "samples": 180,
+        "cycle_limit": 20,
+        "spectral_updates": 43200,
+        "unitary_updates": 15842,
+        "best_normalized_signed_gap": -2.2418223390759818e-15,
+        "seconds": 165.38134002685547,
+        "scope": "Finite floating-point search. No global completeness or universal result. Any positive candidate needs independent exact certification."
+      }
+    ],
+    "checks": "DP support compared to full enumeration at orders 2,4,6,7; unitary tangent derivative finite-difference and ascent sign checks; coordinate hull LP compared with full permutation LP at orders 4,5 on both sides; LP value, disc, separation, monotonicity and final unitarity checks.",
+    "numerical_status": "No gap above 1e-7. The approximately +1.08e-15 gap in the order-four joint run is below the numerical threshold and is not a counterexample.",
+    "all_launched_processes_completed": true,
+    "source_audit": {
+      "Homadi2017": "https://etd.auburn.edu/bitstream/handle/10415/5587/My%20thesis.pdf?isAllowed=y&sequence=2",
+      "compound_matching_warning": "Merikoski-Virtanen compound matching fails at order four. Its failure does not imply failure of MOC. The new conference spectral search explicitly tested that family without finding a MOC violation.",
+      "Kovacec2026_warning": "https://www.mat.uc.pt/preprints/ps/p2611.pdf gives a strengthened polygon conjecture. A counterexample to that stronger statement is not a full solution to the catalog MOC target.",
+      "variational2026": "https://doi.org/10.1016/j.laa.2026.03.019; abstract read, full text not obtained. Do not import a global maximizer classification or proof from the abstract.",
+      "normal_dilation2020": "https://arxiv.org/html/2006.14846v1; the class is a simultaneous direct sum of essentially Hermitian pairs, not an implication for arbitrary normal pairs.",
+      "regular_induced_subgraph_warning": "https://arxiv.org/html/2608.08169v2 retracts a stronger v1 claim and supplies a conditional result in a type-based random family. It does not settle the universal Erdős 82 target."
+    },
+    "theory_limits": [
+      "Erdős 1192: trace descent for twisted moment-curve sums does not presently give a sum of r one-dimensional low-energy sets. No finite covering family was constructed.",
+      "Erdős 153: an L2 continuum-density limit alone gives no contradiction to bounded sum-gap energy. Endpoint-singular L2 densities can have integrable reciprocal sum-convolution.",
+      "Erdős 100: the clustered noncollinear triple/hyperbola argument treats integral distances. Separation of distinct distances does not make their differences discrete, so this is not a proof of the actual target.",
+      "Generic or local unitary ascent, or many unsuccessful finite searches, gives no universal MOC theorem."
+    ],
+    "goal_status": "active",
+    "submission": "No external submission, messages, or Lean formalization."
+  },
+  "historical_latest_attempt_20261113": {
+    "date": "2026-11-13",
+    "goal_achieved": false,
+    "progress_classification": "No mathematical progress toward full resolution: computations and a conditional-route audit only.",
+    "endpoint_search": {
+      "program": "marcus-endpoint-spectral.py",
+      "method": "Reuse the existing endpoint pencil, minimize D divided by the full product norm by one-form generalized eigenproblems.",
+      "runs": [
+        {
+          "file": "marcus-endpoint-spectral-3-2-6-131126.json",
+          "m": 3,
+          "completed_restarts": 200,
+          "best": -1.3322676295501882e-15,
+          "k": 2,
+          "r": 6
+        },
+        {
+          "file": "marcus-endpoint-spectral-3-3-6-131126.json",
+          "m": 3,
+          "completed_restarts": 200,
+          "best": -8.881784197001246e-16,
+          "k": 3,
+          "r": 6
+        },
+        {
+          "file": "marcus-endpoint-spectral-4-2-7-131126.json",
+          "m": 4,
+          "completed_restarts": 300,
+          "best": -2.664535259100374e-15,
+          "k": 2,
+          "r": 7
+        },
+        {
+          "file": "marcus-endpoint-spectral-5-2-8-131126.json",
+          "m": 5,
+          "completed_restarts": 200,
+          "best": -5.329070518200753e-15,
+          "k": 2,
+          "r": 8
+        },
+        {
+          "file": "marcus-endpoint-spectral-5-3-4-131126.json",
+          "m": 5,
+          "completed_restarts": 200,
+          "best": 1.0289527693553877,
+          "k": 3,
+          "r": 4
+        }
+      ],
+      "result": "No strict negative value beyond floating-point roundoff; no uniform positivity proof."
+    },
+    "split_search": {
+      "program": "marcus-split-spectral.py",
+      "method": "One-linear-factor exact Rayleigh minimization within the actual split-form domain; optional orthogonality restriction inside each block.",
+      "runs": [
+        {
+          "file": "marcus-split-spectral-3-2-4-0-131126.json",
+          "m": 3,
+          "completed_restarts": 3,
+          "best": 1.0001425981152068,
+          "k": 2,
+          "rank": 4,
+          "orthogonal": false
+        },
+        {
+          "file": "marcus-split-spectral-3-4-6-0-131126.json",
+          "m": 3,
+          "completed_restarts": 300,
+          "best": 1.0000044781489075,
+          "k": 4,
+          "rank": 6,
+          "orthogonal": false
+        },
+        {
+          "file": "marcus-split-spectral-4-3-6-1-131126.json",
+          "m": 4,
+          "completed_restarts": 400,
+          "best": 15.811234469117073,
+          "k": 3,
+          "rank": 6,
+          "orthogonal": true
+        }
+      ],
+      "checks": "Pencil quotient, normalized Fock multiplication and original Gram permanent agree; every completed coordinate sweep checked for monotonicity.",
+      "result": "No ratio below one. Restricted finite searches do not exclude other matrices."
+    },
+    "replica_correction": {
+      "program": "marcus-binary-replica-correction.py",
+      "derivation": "Explicit fourth-cumulant correction for normalized independent sums of the three binary-quadratic monomials; recorded in marcus-amplification-interpolation.tex.",
+      "checks": "Negative nonsplit fixture C(y1*y3-y2^2)=-2; coefficient independently agrees with the exact m=3 two-copy moment expansion.",
+      "runs": [
+        {
+          "file": "marcus-binary-replica-correction-12-131126.json",
+          "m": 12,
+          "completed_restarts": 100,
+          "best": 56.93679536348431
+        },
+        {
+          "file": "marcus-binary-replica-correction-3-131126.json",
+          "m": 3,
+          "completed_restarts": 20,
+          "best": 1.6905989232417815
+        },
+        {
+          "file": "marcus-binary-replica-correction-4-131126.json",
+          "m": 4,
+          "completed_restarts": 100,
+          "best": 3.9369334956480317
+        },
+        {
+          "file": "marcus-binary-replica-correction-5-131126.json",
+          "m": 5,
+          "completed_restarts": 100,
+          "best": 7.197048434116504
+        },
+        {
+          "file": "marcus-binary-replica-correction-8-131126.json",
+          "m": 8,
+          "completed_restarts": 100,
+          "best": 22.680809517965276
+        }
+      ],
+      "result": "No negative correction on products of linear feature forms in the finite searches. The nonsplit negative fixture refutes only unrestricted operator positivity, not Marcus or the endpoint hypothesis."
+    },
+    "all_launched_processes_completed": true,
+    "remaining": "Full arbitrary-m,k Marcus inequality and its general equality clause, or an exact valid counterexample. Do not repeat these completed searches or count them as a solution.",
+    "selection": "Current user permits any problem. The older fixed-selection wording is prior research context, not a new user restriction.",
+    "submission": "No external submission and no Lean work."
+  },
+  "erdos143_full_counterexample": {
+    "date": "2026-11-14",
+    "full_solution_found": true,
+    "target": "Erdos143.erdos_143.parts.ii",
+    "url": "https://conjectures.io/problems/erdos143-erdos-143-parts-ii",
+    "answer": "False: a countably infinite rational A subset (2,infinity) has |ka-b|>1 for every ordered distinct pair and positive integer k, but divergent reciprocal-logarithmic weight.",
+    "proof_file": "erdos143-counterexample.tex",
+    "proof_sha256": "5ff6c8e9785a36bb40a7015e6eea5e1cd6671411f392c48c9820023f4b0f2e3c",
+    "source_attribution": {
+      "author": "Mattia Apicella",
+      "title": "A rational counterexample to the reciprocal-logarithmic assertion in Erdos problem 143",
+      "revision": "3a9189c3e0c6a400e368948fc47ab2d449d1c1de",
+      "revision_date": "2026-10-26",
+      "url": "https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex",
+      "scope": "The rational-block construction is existing work by Apicella. This session does not claim original discovery, publication, external acceptance, or established novelty."
+    },
+    "work_completed_here": [
+      "Read the full revised construction and analytic argument.",
+      "Derived a self-contained elementary replacement for periodic primitive selection, using a weak zeta bound and the weighted first moment of Omega.",
+      "Reconstructed the finite extension, allowing the auxiliary q to be an integer coprime to all private primes.",
+      "Checked all infinite-union quantifiers and uniform mass gain >1/4608 per extension.",
+      "Obtained separate fresh-context adversarial reviews of the analytic lemma and the construction; both returned no defect.",
+      "Ran exact finite rational-arithmetic controls, with scope explicitly distinguished from the infinite proof."
+    ],
+    "completion_audit": [
+      {
+        "requirement": "A problem actually on the requested site",
+        "evidence": "Live dedicated catalog page and pinned bundle manifest identify Erdos143.erdos_143.parts.ii, source type hash d67e6578eee8f3a70ba0d0b5c0035e56073ee6d2505bee0c99f768e41e21e73d.",
+        "result": "proved"
+      },
+      {
+        "requirement": "Full solution, not a special case or finite search",
+        "evidence": "Theorem 1 and the final proof construct an infinite counterexample, refuting the complete universal convergence statement.",
+        "result": "proved"
+      },
+      {
+        "requirement": "All ordered pairs and every positive integer multiplier",
+        "evidence": "Rational denominator gaps preserve all old multiples uniformly; reverse direction follows from block ordering; primitivity protects within-block pairs; a single finite configuration contains any pair for all k.",
+        "result": "proved"
+      },
+      {
+        "requirement": "Countably infinite set contained in (1,infinity)",
+        "evidence": "Countable union of finite rational blocks above 2; unbounded partial mass proves infinitude; strict pair separation proves local finiteness.",
+        "result": "proved"
+      },
+      {
+        "requirement": "Reciprocal-logarithmic series diverges",
+        "evidence": "Primitive selection gives weight >1/48, each block >1/(192D), each round at least D/24 blocks, hence W(F_R)>R/4608.",
+        "result": "proved"
+      },
+      {
+        "requirement": "No unproved analytic assumption",
+        "evidence": "Selection uses the integral test, a finite Euler-product bound for zeta(s), Omega(n)=sum_{p^j divides n}1, Markov truncation and summation by parts for a periodic set.",
+        "result": "proved"
+      },
+      {
+        "requirement": "Nontrivial and persistent mathematical work",
+        "evidence": "The goal spans extensive earlier failed routes. The completed reconstruction combines analytic prime-factor estimates, primitive antichains, periodic residue filters and exact rational separation.",
+        "result": "documented"
+      },
+      {
+        "requirement": "Fidelity about source and originality",
+        "evidence": "Artifact and review record explicitly credit Apicella. The new analytic derivation and integer-q modification are separated from the existing resolution; no priority claim is made.",
+        "result": "documented"
+      }
+    ],
+    "reviews_file": "erdos143-review.txt",
+    "arithmetic_check": {
+      "points": 4,
+      "ordered_pairs_checked": 12,
+      "multiplier_scope": "For each ordered pair, the exact nearest positive integer multiplier minimizes the distance over all positive multipliers.",
+      "minimum_pair_distance": "1159257892879296/24151206101651",
+      "all_residues_checked_for_first_block": 10712,
+      "reset_grid_checks": 798,
+      "private_primes": [
+        103,
+        484229
+      ],
+      "scope": "Exact local arithmetic only. Toy labels are consecutive integers, not analytic weight certificates. These checks do not prove the infinite theorem; that proof is separate."
+    },
+    "limitations": [
+      "No Lean build or TeX compilation performed.",
+      "No external human expert acceptance claimed.",
+      "The finite arithmetic checks are not the proof of the infinite result.",
+      "This obtains a complete solution using existing construction; it does not claim an original breakthrough in the underlying conjecture."
+    ],
+    "external_actions": "No message or submission sent."
+  }
+}

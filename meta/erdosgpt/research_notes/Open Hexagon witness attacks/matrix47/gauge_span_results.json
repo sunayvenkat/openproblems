@@ -1,0 +1,47 @@
+{
+  "AT47": {
+    "variables": 2256,
+    "jacobian_rank": 2117,
+    "kernel_dimension": 139,
+    "gauge_columns": 142,
+    "gauge_rank": 139,
+    "gauge_equals_kernel": true,
+    "rank_one_tensor_span_rank": 47
+  },
+  "KM47": {
+    "variables": 2256,
+    "jacobian_rank": 2117,
+    "kernel_dimension": 139,
+    "gauge_columns": 142,
+    "gauge_rank": 139,
+    "gauge_equals_kernel": true,
+    "rank_one_tensor_span_rank": 47
+  },
+  "C3": {
+    "variables": 2256,
+    "jacobian_rank": 2117,
+    "kernel_dimension": 139,
+    "gauge_columns": 142,
+    "gauge_rank": 139,
+    "gauge_equals_kernel": true,
+    "rank_one_tensor_span_rank": 47
+  },
+  "C4": {
+    "variables": 2256,
+    "jacobian_rank": 2117,
+    "kernel_dimension": 139,
+    "gauge_columns": 142,
+    "gauge_rank": 139,
+    "gauge_equals_kernel": true,
+    "rank_one_tensor_span_rank": 47
+  },
+  "C5": {
+    "variables": 2256,
+    "jacobian_rank": 2117,
+    "kernel_dimension": 139,
+    "gauge_columns": 142,
+    "gauge_rank": 139,
+    "gauge_equals_kernel": true,
+    "rank_one_tensor_span_rank": 47
+  }
+}

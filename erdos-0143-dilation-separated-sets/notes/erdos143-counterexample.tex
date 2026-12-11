@@ -1,0 +1,263 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\w}{\mathrm w}
+\title{A complete negative answer to the convergence target in Erd\H{o}s 143(ii)}
+\author{Verification and alternative analytic argument}
+\date{14 November 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Attribution and status.}
+The rational-block construction below follows Mattia Apicella's
+\emph{A rational counterexample to the reciprocal-logarithmic assertion
+in Erd\H{o}s problem 143}, revised 26 October 2026\cite{apicella}.
+It is not an original resolution claimed by this research session.
+We give a self-contained reconstruction, replacing its analytic selection
+argument by an elementary weighted first-moment estimate and allowing the
+auxiliary parameter to be an integer rather than a prime.
+The selection lemma and the extension argument were checked separately in
+fresh-context mathematical reviews; neither review found a defect.
+This text gives the full proof, without claiming a Lean build or external
+expert acceptance.
+
+Put $\N=\{1,2,\ldots\}$, let $\log$ be natural logarithm, and write
+$\w(x)=1/(x\log x)$ for $x>1$. For a countable set $B$ of such numbers,
+$W(B)=\sum_{b\in B}\w(b)$ denotes the supremum of its finite subsums.
+An integer set is primitive if neither of two distinct elements divides
+the other.
+
+\begin{theorem}\label{main}
+There is a countably infinite $A\subset\Q\cap(2,\infty)$ such that
+\[
+ |ka-b|>1\quad(a,b\in A,\ a\ne b,\ k\in\N),
+ \qquad W(A)=\infty.
+\]
+In particular this refutes the full convergence assertion of
+\href{https://conjectures.io/problems/erdos143-erdos-143-parts-ii}
+{the catalog target Erd\H{o}s 143(ii)}. The set is locally finite.
+\end{theorem}
+
+\begin{lemma}[Elementary primitive selection]\label{selection}
+Let $E\subset\N$ be periodic with natural density $\delta>2/3$.
+For every $N\ge2$, there is a finite primitive
+$P\subset E\cap[N,\infty)$ with $W(P)>1/48$.
+\end{lemma}
+\begin{proof}
+Let $\Omega(n)$ count prime factors with multiplicity, and for large $X$
+put $L=\log\log X$ and $S(X)=\sum_{2\le n\le X}\w(n)$.
+The integral test gives $S(X)=L+O(1)$. If $\sigma=1+1/\log X$, then
+\[
+ \sum_{p\le X}\frac1p
+ \le e\sum_{p\le X}p^{-\sigma}
+ \le e\log\zeta(\sigma)
+ \le e\log(1+\log X)\le3L+O(1).
+\]
+Here and below $p$ denotes a prime. The middle inequality follows by
+expanding the finite Euler product: it is bounded by $\zeta(\sigma)$,
+and its logarithm is at least $\sum_{p\le X}p^{-\sigma}$.
+The integral test gives $\zeta(\sigma)\le1+1/(\sigma-1)$.
+Moreover,
+\[
+ \sum_p\sum_{j\ge2}p^{-j}
+ \le\sum_{m\ge2}\frac1{m(m-1)}=1.
+\]
+Consequently $T(X)=\sum_{p^j\le X}p^{-j}\le3L+O(1)$.
+
+Using $\Omega(n)=\sum_{p^j\mid n}1$ and writing $n=p^jm$, we get
+\begin{align*}
+ M(X):=\sum_{2\le n\le X}\Omega(n)\w(n)
+ &=\sum_{p^j\le X}\frac1{p^j}
+       \sum_{1\le m\le X/p^j}\frac1{m\log(p^jm)}\\
+ &\le S(X)T(X)+S(X)\le3L^2+O(L).
+\end{align*}
+For $m\ge2$ use $\log(p^jm)\ge\log m$. The $m=1$ contribution is at
+most $S(X)$, since distinct prime powers are distinct integers.
+
+Periodicity gives
+\[
+ \sum_{\substack{N\le n\le X\\n\in E}}\w(n)
+       =\delta L+O_{E,N}(1).
+\]
+Indeed, partial sums of $1_E(n)-\delta$ are bounded, so summation by
+parts shows their weighted sum is bounded; removing $n<N$ changes
+only a constant.
+Set $R=\lfloor12L\rfloor$. The weight of terms with $\Omega(n)>R$ is at
+most $M(X)/(R+1)\le L/4+O(1)$. Hence the terms in $E\cap[N,X]$ with
+$1\le\Omega(n)\le R$ have total weight at least
+\[
+ (\delta-1/4)L+O_{E,N}(1).
+\]
+If every one of these $R$ levels had weight at most $1/48$, their total
+would be at most $R/48\le L/4$. This is impossible for sufficiently
+large $X$, because $\delta-1/4>5/12>1/4$.
+Choose a level of weight greater than $1/48$ and let $P$ be that finite
+level inside $E\cap[N,X]$. Proper divisibility strictly increases
+$\Omega$, so $P$ is primitive.
+\end{proof}
+
+\paragraph{Finite configurations.}
+A block has data $(D_i,p_i,q_i,P_i)$, where $D_i\ge48$ is an integer,
+$p_i>2$ is prime, $q_i\ge2$ is an integer, and $P_i\subset\N\setminus\{1\}$
+is finite and primitive. Its points are
+\[
+ a_{i,n}=\frac{D_i n p_iq_i}{p_iq_i-1}\quad(n\in P_i).
+\]
+A finite ordered list of blocks is admissible if its union $F$ satisfies:
+\begin{enumerate}
+\item $|ka-b|>1$ for all distinct $a,b\in F$ and $k\in\N$, and every
+      block lies more than one to the right of all earlier blocks;
+\item the $p_i$ are distinct and $p_j\nmid q_iD_i n$ for every $i,j$
+      and every $n\in P_i$;
+\item $a_{i,n}/p_i>4$ for every point, and $\sum_i1/p_i<1/100$.
+\end{enumerate}
+The empty list is admissible.
+
+\begin{lemma}[Finite extension]\label{extension}
+Every admissible finite configuration $F_0$ extends, without changing any
+old data, to an admissible $F'$ with $W(F'\setminus F_0)>1/4608$.
+\end{lemma}
+\begin{proof}
+Write $t$ for the number of old blocks. Choose $D\ge48$ as a sufficiently
+large power of two times the product of all old integers $q_iD_i n$.
+Then every such integer divides $D$, and none of the old private primes
+$p_i$ divides $D$.
+
+For an old point $a=a_{i,n}$ put $v=D/(q_iD_i n)\in\N$. If $p_i\nmid\ell$,
+then for every $k\in\Z$
+\[
+ |ka-D\ell|=\frac a{p_i}
+       |kp_i-v(p_iq_i-1)\ell|>4.                 \tag{1}
+\]
+The integer in absolute values is nonzero modulo $p_i$, since neither
+$v$ nor $\ell$ is divisible by $p_i$.
+
+We add $J=\lfloor D/12\rfloor$ new blocks, all with scale $D$.
+For parameters $p,q$ of any such block define the bad residue classes
+\[
+ B_{p,q}=\{z\bmod pq:z\in\Z,\ |z|\le\lfloor(pq-1)/D\rfloor\}.
+\]
+If $\ell\bmod pq\notin B_{p,q}$, then
+\[
+ \left|\frac{Dpq}{pq-1}h-D\ell\right|>1\quad(h\in\Z).       \tag{2}
+\]
+Otherwise $z=pqh-(pq-1)\ell$ would have $D|z|\le pq-1$ and residue
+$\ell$ modulo $pq$. If $pq\ge2D$, the proportion of bad classes is
+\[
+ \frac{|B_{p,q}|}{pq}\le\frac2D+\frac1{pq}\le\frac3D.        \tag{3}
+\]
+
+Suppose $s<J$ blocks have been added, preserving admissibility and
+$p_j\nmid D$ for every private prime now present. Choose a new prime $p$
+larger than $D$, every old private prime, every currently stored integer
+$q_jD_jn$, and
+\[
+ \left(1/100-\sum_j1/p_j\right)^{-1}.
+\]
+This is possible because these are finitely many finite bounds.
+The private-prime sum, now including $p$, is still less than $1/100$.
+Let $E$ consist of the labels $\ell\in\N$ which are divisible by none of
+these private primes and which avoid $B_{p_j,q_j}$ for each of the $s$
+blocks already added during this extension. This is periodic. The union
+bound on residue classes, without any coprimality assumption on the
+periods, gives
+\[
+ \mathrm d(E)\ge1-\sum_j1/p_j-1/p-3s/D
+       >99/100-1/4=37/50>2/3.                    \tag{4}
+\]
+Here the first sum is over the primes present before choosing $p$.
+By (1) for the initial blocks and (2) for the new ones,
+\[
+ |ka-D\ell|>1\quad(a\in F,\ \ell\in E,\ k\in\Z),           \tag{5}
+\]
+where $F$ is the current finite union.
+
+Apply Lemma~\ref{selection} with a sufficiently large threshold to obtain
+finite primitive $P\subset E$ with $W(P)>1/48$ and
+\[
+ \min P\ge2D,\qquad D\min P>\max\{4p,\max F+1\}.
+\]
+For $F=\varnothing$ take $\max F=0$. Put $U=D\max P$.
+For every old point $a$ write $a=A_a/B_a$ with integers $A_a,B_a$ and
+$B_a>0$. Choose an integer $q\ge2$ coprime to all current private primes,
+including $p$, sufficiently large that
+\[
+ pq\ge2D,\qquad
+ \frac{U}{pq-1}<1,\qquad
+ \frac{U}{pq-1}<\frac1{B_a}\quad(a\in F).                   \tag{6}
+\]
+Such $q$ exist: take $q=1+K\prod_jp_j$, with the product now also including
+$p$, and increase $K\in\N$.
+Add the block $a_n=Dnpq/(pq-1)=Dn+\eta_n$, $n\in P$.
+Then $0<\eta_n\le U/(pq-1)$.
+
+For an old $a=A_a/B_a$ and any integer $k$, (5) and
+$ka-Dn\in B_a^{-1}\Z$ imply $|ka-Dn|\ge1+1/B_a$.
+Using (6), the triangle inequality gives $|ka-a_n|>1$ for every $k$.
+In the other direction $ka_n-a>1$ for every positive $k$, since
+$a_n>Dn>\max F+1$.
+Inside the new block, primitivity gives
+\[
+ |ka_n-a_{n'}|=\frac{Dpq}{pq-1}|kn-n'|>D>1
+       \quad(n\ne n',\ k\in\N).
+\]
+
+The new $p$ divides none of the old stored integers by its size.
+Every private prime, old or new, avoids the new $qDn$: it avoids $q$
+by (6), $D$ by the induction hypothesis and $p>D$, and $n$ because
+$P\subset E$. Also $a_n/p>Dn/p>4$. Thus all the admissibility
+conditions and the local condition $p_j\nmid D$ persist.
+
+Finally $a_n<2Dn\le n^2$ and $\log a_n\le2\log n$, so
+\[
+ W(\{a_n:n\in P\})>\frac{W(P)}{4D}>\frac1{192D}.
+\]
+The blocks are disjoint and above all earlier ones. This completes the
+induction through all $J$ insertions. Since $D\ge48$ gives $J\ge D/24$,
+\[
+ W(F'\setminus F_0)>\frac J{192D}\ge\frac1{4608}.
+\]
+The final configuration is admissible, so the same argument can be
+applied again with a new common scale.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Start from the empty configuration and repeatedly apply
+Lemma~\ref{extension}. The resulting finite unions satisfy
+\[
+ F_0=\varnothing\subset F_1\subset F_2\subset\cdots,
+       \qquad W(F_R)>R/4608\quad(R\ge1).
+\]
+Let $A=\bigcup_{R\ge1}F_R$. All points are rational and exceed $2$.
+Each distinct pair belongs to one $F_R$, where its separation holds for
+every positive integer multiplier, proving the separation assertion
+with its full quantifiers. The union is countable, and its finite subsums
+are unbounded, so it is infinite and $W(A)=\infty$.
+Taking $k=1$ shows distinct points are more than one apart, which also
+proves local finiteness.
+\end{proof}
+
+\paragraph{Effectivity.}
+The existence proof can be made a recursive description of rational
+points. Search over $X$ and $\Omega$ levels for the finite $P$ in
+Lemma~\ref{selection}, certifying its strict weight bound by rational
+lower approximations to the logarithmic weights. Dovetail the precision
+of these approximations; the strict bound proved above guarantees
+termination. All remaining inequalities involve rationals and finite
+primality or divisibility tests. This supplies a description, not a
+practical size bound for the very large parameters.
+
+\begin{thebibliography}{1}
+\bibitem{apicella}
+M. Apicella, \emph{A rational counterexample to the reciprocal-logarithmic
+assertion in Erd\H{o}s problem 143}, revised 26 October 2026.
+\url{https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex}.
+Author's exposition: \url{https://mattiaapicella.com/blog/erdos-143-un-controesempio/}.
+The source describes its formal verification and its pending external
+review. No Lean build of that source is claimed here.
+\end{thebibliography}
+\end{document}

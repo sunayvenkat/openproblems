@@ -1,0 +1,44 @@
+# Boundary analyses leave full conjectures unresolved
+
+**No new complete solution of a still-open listed problem was obtained.** This round tested real boundary first jets for Marcus–de Oliveira, proved a first-order theorem for one quaternion family, and excluded outward cross-unitary motion in two spectral chambers. A subsequent facet search produced only floating-point equality-scale values; all four exact reconstructions of its largest apparent excess were negative. These results restrict mechanisms, not the full conjecture. The assigned Green variants were already solved or withdrawn and therefore ineligible. All investigations, checks and reviews are terminal.
+
+## Thirteen boundary cases admit exact convex jets
+
+A strict exact separation of the determinant's joint value-and-derivative vector from all permutation jets would produce a genuine normal-matrix counterexample after sufficiently small independent imaginary perturbations of both spectra. Adjugates and omitted products make this criterion valid at singular base matrices and zero pair sums. It addresses the original scalar hull, not the stronger compound-convexity conjecture. Hexagon's mixed-determinant cone theorem remains a theorem for Hermitian inputs with a multiplier; it does not supply arbitrary-normal scalar convexity. ([Target](https://conjectures.io/problems/fulloldproblemscatalog-marcusdeoliveira-conjecture); [Hexagon scope](https://hexagonmath.org/pdf/2611.00117v1); [criterion](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/boundary_jets.md>))
+
+All **thirteen** new real negative-isospectral cases were exactly feasible: nine at order four and four at order five, including two genuinely singular order-five base matrices. Saved nonnegative rational weights match the determinant and every spectral derivative. Thus none gives a strict separator of this type. Feasibility at these inputs does not imply nearby finite-perturbation containment or a universal first-order theorem. ([Exact cases and certificates](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/boundary_jets.md>))
+
+The theoretical reduction identifies an exact rank-six cone: two isotangent and four symmetry-breaking coordinates, with a one-dimensional coefficient freedom invisible to first order. Its necessity and sufficiency were reviewed. The constraints imposed by arbitrary complex unitarity have not been proved to imply feasibility of that cone universally. ([Reduced criterion](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/boundary_theory.md>))
+
+## Quaternion repair is universal only within its first-order family
+
+For the full real right-quaternion unitary family, negative signed three-cycle weights can be replaced by positive orientation masses. Their total cost is \(s=8|\alpha\beta\gamma\delta|/N^2\le1/2\), where \(N=\alpha^2+\beta^2+\gamma^2+\delta^2>0\). Sum-of-squares identities put the remaining coefficient triple inside the scaled truncated cube, giving a nonnegative joint-jet representation independent of the real base spectrum. This proves the entire family result, including limiting zero coordinates and repeated spectra. ([Proof and exact identities](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/boundary_theory.md>))
+
+For the known Drury matrix, an explicit certificate assigns identity weight \(353/2401\), weight \(512/2401\) to each double transposition, and weight \(128/2401\) to four selected three-cycles. These weights match all boundary values and first derivatives identically. With nonzero quaternion coordinates and distinct real spectra, the target is in the relative interior of the six-dimensional jet hull. **This excludes a first-order supporting-face mechanism there, not higher-order separation or full MOC.** No publication-priority claim is made. ([Independent review](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/review_boundary_jets.md>))
+
+## The complete local facet menu yields no exact excess
+
+At the fixed base \((0,1,2,3)\), Qhull proposed faces that were reconstructed over the rationals. All **178 supplied inequalities** were verified against every original vertex and had the required facet dimension; exact symmetries reduced them to 57 representatives. This certifies each supplied facet, **not completeness of the list**. Any strict exact target violation would nevertheless be a valid full-jet separator. ([Construction and scope](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/jet_facets.md>))
+
+All **114 local starts**—two complex-unitary starts per representative—completed in 3.99 recorded seconds and 6,331 evaluations, each with status zero and none unvisited. All sixteen real Cayley coordinates were variable. The largest direct floating excess was only \(3.1086\times10^{-15}\), within the target-evaluation errors. Four rational reconstructions with increasing denominator limits were strictly negative, independently reproduced with Gaussian-rational arithmetic. No positive exact jet excess or finite-\(\varepsilon\) witness resulted. Local optimizer success does not certify global maxima or universal containment. ([Terminal record and exact reconstructions](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/jet_facets.md>))
+
+## Two block chambers bend inward at fixed spectra
+
+The block-face analysis uses independent complex spectra, rather than remaining inside the negative-isospectral specialization. Four nonconstant block-preserving products on one support line force that line through zero under the stated nonvanishing hypotheses. Exact examples give a genuine exposed edge of the full permutation hull. ([Geometry and examples](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/block_boundary.md>))
+
+In the ordered parallel-line chamber, separated within-block real spectral intervals and the full face condition force a spectral bound making every nonzero cross-unitary second coefficient inward under the stated strictness conditions. A different nested chamber permits an indefinite first block. For \(u,v>0\), \(c>\max(u,v)\) and \(M>1+u+v\), its curvature obeys
+\[
+\frac{\Im d_2}{y\det H_2}
+\le -(M+1)(M-1-u-v)\|Z\|_F^2<0
+\]
+for nonzero cross direction, with the notation defined in the proof. Only the positive second block is square-rooted. Both general arguments and exact finite quadratic-form certificates passed review. ([Chambers and independent audit](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/review_block_boundary.md>))
+
+At each strict exposed-edge base, every fixed nonzero cross direction therefore enters the full hull for sufficiently small nonzero parameter. **The spectra are fixed and the path is local**: there is no uniform finite parameter, distant-unitary theorem or conclusion for arbitrary joint spectral perturbations.
+
+## Eligibility and verification preserve the remaining gap
+
+Green 39, Green 40's \(f(2)=1\) variant and Green 51's one-half variant are already approved; Green 40's growing-radius target was withdrawn. They cannot serve as new successes. Hexagon's sharp cube \(L^1\) Poincaré framework did not change that status decision. ([Status audit and primary links](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/green_target.md>); [Hexagon theorem](https://hexagonmath.org/pdf/2611.00385v1))
+
+Two errors were corrected before any candidate claim: an adjugate display needed a **sum**, not a product, and rational reconstruction needed Gaussian-integer basis entries before multiplying rational coordinates. Exact checks were added or repeated; no candidate relied on either error. The independent standard-library verifier ultimately checked all thirteen convex certificates, all 178 supplied facets and all four negative reconstructions. The coordinator's earlier verifier rerun covered the thirteen certificates; other reruns covered the block and corrected symbolic checks, without rerunning optimizer menus. Mathematical reviews separately establish their stated subclass scopes. ([Verification review](<C:/Users/sunay/OneDrive/Documents/ChatGPT/ErdosGPT/research_notes/Hexagon boundary jet attacks/review_boundary_jets.md>))
+
+No computation or review is pending. Different real crossratios, general or higher-order jet inequalities, and nonparallel-circle or degenerate block faces remain **untested leads**, not results. Repeating the terminal thirteen-case or 114-start menus unchanged would not supply the missing unrestricted theorem or exact counterexample.

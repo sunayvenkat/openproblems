@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{proposition}{Proposition}
+\title{Partial-product convex hulls for determinant-conjecture searches}
+\author{Research notes; no novelty claim}
+\date{14 November 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Status.} These are exact finite-dimensional reductions,
+not a proof or disproof of the Marcus--de Oliveira conjecture. The programs
+implement them with floating-point arithmetic. No strictly positive
+candidate above the numerical threshold has been found.
+
+Fix complex spectra $a_1,\ldots,a_n$ and $b_1,\ldots,b_n$. Regard
+$\mathbb C$ as the real plane. For $J\subseteq\{1,\ldots,n\}$ with
+$|J|=k$, put
+\[
+ P_{k,J}=\operatorname{conv}\left\{
+   \prod_{i=1}^k(a_i+b_{\sigma(i)}):
+   \sigma:\{1,\ldots,k\}\longrightarrow J\text{ bijective}
+ \right\}.
+\]
+The empty product gives $P_{0,\varnothing}=\{1\}$.
+
+\begin{proposition}[Hull recurrence]
+\[
+ P_{k,J}=\operatorname{conv}\bigcup_{j\in J}
+       (a_k+b_j)P_{k-1,J\setminus\{j\}}.
+\]
+\end{proposition}
+\begin{proof}
+Partition the bijections according to $\sigma(k)=j$. Their products
+are $a_k+b_j$ times the corresponding products on the smaller index set.
+Multiplication by a fixed complex number is real linear, including when
+that number is zero, so it commutes with convexification. Taking the
+convex hull of the union gives the identity.
+\end{proof}
+Thus all permutation products have the same hull as $P_{n,[n]}$, and
+interior points may be discarded at every step. There are $2^n$ states;
+the cost still depends on the numbers of vertices retained. No polynomial
+bound on those vertex counts, or universal complexity improvement, is
+claimed here.
+
+Now keep $a_1,\ldots,a_{n-1}$ fixed and let $a_n=z$ vary. For each $j$,
+let $V_j$ be the vertex set of $P_{n-1,[n]\setminus\{j\}}$.
+
+\begin{proposition}[One-coordinate constraint reduction]
+For every complex $z$ and every complex direction $\eta$,
+\[
+ \max_{\sigma\in S_n}\operatorname{Re}\left(
+  \overline\eta\prod_{i=1}^n(a_i+b_{\sigma(i)})\right)
+ =\max_{1\leq j\leq n,\ w\in V_j}
+       \operatorname{Re}\bigl(\overline\eta(z+b_j)w\bigr).
+\]
+\end{proposition}
+\begin{proof}
+Apply the preceding recurrence after separating the last assignment.
+For each fixed $z$, the real linear functional
+$w\mapsto\operatorname{Re}(\overline\eta(z+b_j)w)$ attains its maximum
+on the finite polygon at a vertex. The same finite sets $V_j$ work for
+every $z$; they depend only on the fixed coordinates.
+\end{proof}
+
+For fixed unitary $U$, write
+$d(z)=\det(\operatorname{diag}(a_1,\ldots,a_{n-1},z)
+ +U\operatorname{diag}(b)U^*)=d_0+d_1z$.
+The determinant is affine in the single varying diagonal entry.
+Writing $z=x+iy$, the inequalities
+\[
+ t\leq\operatorname{Re}\bigl(\overline\eta
+          [d_0+d_1z-(z+b_j)w]\bigr)
+       \quad(j\in[n],\ w\in V_j)
+\]
+are real linear inequalities in $(x,y,t)$. Maximizing $t$ over a polygonal
+allowed region for $z$ is therefore a linear program equivalent to using
+all $n!$ permutation constraints. A different varying $a_i$ is moved to
+the last row of this recurrence. For a varying $b_i$, use
+\[
+ \det(\operatorname{diag}(a)+U\operatorname{diag}(b)U^*)
+ =\det(\operatorname{diag}(b)+U^*\operatorname{diag}(a)U).
+\]
+An inscribed polygon in the unit disc and fixed separating half-planes
+between eigenvalues restrict the search; they do not assert that an
+optimizer of the unrestricted conjecture lies in that region.
+
+\paragraph{Implementation checks and limits.}
+\texttt{mdo-hull-unitary.py} checks the recurrence against full permutation
+enumeration at orders $2,4,6,7$ and checks its unitary tangent derivative
+by finite differences. \texttt{mdo-hull-coordinate.py} compares the new
+coordinate LP with the original full-permutation LP at orders $4,5$,
+on both spectral sides. These are finite numerical checks in addition
+to the mathematical identities above. They do not certify floating-point
+convex hulls or determinants in arbitrary cases. A strict candidate would
+still require an independent exact or rigorously bounded certificate.
+
+\paragraph{Search status.}
+Fixed-spectra unitary searches at orders $10,12,14$, a separate
+skew-conference spectral search at order $4$, and joint spectral/unitary
+searches at orders $4,6$ found no signed gap exceeding $10^{-7}$.
+The largest signed gap in the joint order-four run was about $10^{-15}$,
+which is below the numerical threshold and is not a counterexample.
+The partial-hull joint searches at orders $8,10$ also found no violation
+above that threshold; their saved files record $480,160$ spectral updates,
+respectively, and at most $154,267$ constraints in any coordinate LP.
+No global optimality or conclusion about the universal conjecture follows.
+\end{document}

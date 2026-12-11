@@ -1,0 +1,71 @@
+14 November 2026: contrasting-ratio construction, internally checked.
+
+Supplement: erdos143-contrasting-ratios.tex
+SHA256: c55d88485f5422286a334a1e492e90b5c7c3fc1968c3c89f6487424dc2d5051f
+Proved companion inputs: erdos143-power-separated.tex
+Companion SHA256: c0d183bd09c7a53fc7aacfae6964f9a5d0077a0808b9c8a7374aa2bfebddcd92
+Opposite-behaviour construction: erdos143-rational-power-separated.tex
+
+Full supplementary theorem:
+An algebraically independent, divergent reciprocal-log-weight A can have
+global integer-dilation separation, growing integer-power gaps on tails,
+and arbitrary integer closeness, while also having arbitrarily late
+arbitrarily close pairs at EVERY lambda=2^u/3^v, u,v positive integers.
+The family is dense in the positive reals.
+This is incompatible with the rational-power theorem for the same set.
+It gives a genuine difference of behaviour, not merely an example of
+algebraic independence permitting approximate relations in a finite pair.
+
+Finite pair lemma:
+All private primes in the actual companion construction exceed200.
+Prepared numerator quotients and the reset prime l also exceed200.
+Thus the reset D is coprime to6. Choose a large prime N and labels
+3^v N and 2^u N. They avoid every private prime.
+The initial grid identity controls all old-source powers; ordering
+controls the reverse direction. At the integer pair, prime3 distinguishes
+one direction and prime2 the other, so no integer power-multiple equality
+is possible. Nonzero differences are multiples of D>R.
+A large auxiliary denominator preserves finite power geometry and all
+old rational lattice margins, while the two birth points have exact ratio
+2^u/3^v. Prime arithmetic and arbitrary anchor bounds are preserved.
+
+Fusion:
+Each macro-stage has a companion mass step followed by a ratio-pair step,
+with preparation and nested closed boxes after EACH step.
+The ratio band is open and contains the exact birth pair; dense prepared
+re-encoding can avoid its zero relation while staying in the band.
+Later boxes preserve that strict band. Polynomial avoidance gives
+algebraic independence of the final points, not of the rational centers.
+Fifth-root tags/caps give at least gamma/j birth weight in the mass step;
+at least one quarter survives, so the total diverges.
+Every lambda appears infinitely often, with band error below2^(-j).
+Pairs use disjoint labels; any finite removal meets only finitely many.
+Using lambda2/3 and swapping pairs also gives late3/2 near-relations,
+so the stronger bounded-denominator property fails already for d2,H1.
+
+Fresh-context adversarial review:
+/root/audit_contrasting_ratios checked the entire supplement against the
+companion definitions and cited lemmas. No concrete defect found after
+thorough examination, including the finite pair extension, restored
+preparation, fusion, and tail quantifiers.
+The root separately checked all interfaces. Subsequent edits only made
+the enumeration and distinct-private-prime sum explicit.
+
+Exact finite check:
+erdos143-contrast-check.json uses D211,p223,N229,q32416190071,
+ratio4/3 and caps3. Primality was checked by integer trial division.
+Both the exact-ratio birth pair and a rational perturbation breaking that
+relation passed all18 ordered power tests, each minimized over all positive
+integer multipliers, for36 comparisons total. The perturbed relation error
+is exactly1/10^12. This checks finite geometry only; the points remain
+rational, and it does not certify infinite algebraic independence.
+
+Attribution and remaining work:
+The private-prime method is Apicella's. The two quantified contrasting
+constructions go beyond the inspected published rational statement.
+This is not an exhaustive novelty or priority assessment. Unpublished
+extensions remain unavailable. User has no access and requested proceeding
+independently; do not ask again or infer their contents.
+Cross-model skipped: non-interactive context.
+No external expert review, Lean build, TeX compilation, external message,
+public posting or submission occurred. The originality goal remains active.

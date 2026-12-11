@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\w}{\mathrm w}
+\title{Contrasting rational-dilation behaviour in divergent-weight counterexamples}
+\author{Supplement to the power-separated construction}
+\date{14 November 2026}
+\begin{document}
+\maketitle
+
+This supplement uses the fully proved finite-state lemmas in
+\texttt{erdos143-power-separated.tex}, here called the companion proof.
+It gives a second construction with different rational-dilation behaviour.
+The private-prime method originates in Apicella's rational construction;
+no claim of established research priority is made.
+
+Put $\w(x)=1/(x\log x)$ and
+$\Lambda=\{2^u/3^v:u,v\in\N\}$.
+
+\begin{theorem}\label{contrast}
+For every $\varepsilon:\N\to(0,\infty)$ there is a countably infinite
+$A=\{a_1,a_2,\ldots\}\subset(2,\infty)$, algebraically independent over $\Q$, with
+$\sum_{a\in A}\w(a)=\infty$, global $|ka-b|>1$ for ordered distinct
+$a,b\in A$ and all $k\in\N$, and distinct integer anchors satisfying
+$|a_i-z_i|<\varepsilon(z_i)$.
+For every $d\in\N$ and $H>0$, some finite removal gives
+\[
+ |ka^r-b^s|>H
+ \qquad(a\ne b,\ k\in\N,\ 1\le r,s\le d).
+\]
+Nevertheless, for every $\lambda\in\Lambda$, every $\eta>0$ and
+every finite $F\subset A$, there are distinct $a,b\in A\setminus F$
+with $|\lambda a-b|<\eta$.
+\end{theorem}
+
+The family $\Lambda$ is dense in $(0,\infty)$: irrationality of
+$\log2/\log3$ makes $u\log2-v\log3$ dense in $\R$, even with
+$u,v$ both positive. The rational-power-separated construction in
+\texttt{erdos143-rational-power-separated.tex} has the opposite
+tail behaviour at every fixed $\lambda\in\Lambda$.
+Thus the additional rational-dilation conclusion is a genuine
+quantitative restriction on the constructed set.
+
+\paragraph{The finite-state input.}
+Use the companion proof's integer-power states, tags $\tau_i$,
+caps $c_i$, and representations $x_i=p_iU_i/V_i$.
+Their geometry is
+\[
+ |kx_i^r-x_j^s|>\min(\tau_i,\tau_j)
+ \quad(i\ne j,\ k\in\N,\ 1\le r,s\le\min(c_i,c_j)),
+ \qquad x_i>4\tau_i p_i.
+\]
+Private primes may be assigned to several points. The sum of reciprocals
+over distinct private primes is less than $1/100$; they avoid every numerator quotient $U_i$ and
+each point's own denominator. A prepared state has prime quotients
+$U_i$ larger than all private primes with $\sum_i1/U_i<1/200$.
+All states used below have private primes greater than $200$.
+This restriction holds in the companion construction from the empty
+state, since each new private prime exceeds the grid, whose chosen
+prime factor exceeds $200$.
+
+The companion extension lemma adds tag-$R$, cap-$C$ points of birth
+weight $>\gamma/(RC^4)$, where $\gamma=1/128000$, for $R,C$ at least
+the old tags and caps. Its preparation lemma gives dense prepared
+centers in every nonempty open geometric region, avoiding finitely
+many nonzero polynomial zero sets. Its openness lemma handles all
+positive multipliers, including those arbitrarily large.
+
+\begin{lemma}[Adding a prescribed ratio pair]\label{pair}
+Let a prepared state as above be given, let $R,C$ dominate its tags
+and caps, and fix $\lambda=2^u/3^v\in\Lambda$.
+It has a finite admissible extension by two points $\alpha,\beta$
+of tag $R$ and cap $C$, preserving the old points, such that
+$\beta=\lambda\alpha$.
+The points have integer anchors $z_\alpha,z_\beta$ with
+$0<\alpha-z_\alpha<e(z_\alpha)/4$ and
+$0<\beta-z_\beta<e(z_\beta)/4$, where
+$e(z)=\min(\varepsilon(z),1/4)$.
+\end{lemma}
+\begin{proof}
+Choose, as in the companion extension, a grid
+$D=l^K\prod_i U_i^{c_i}>R$, with $l>200$ prime different from
+all numerator and private primes. Thus $D$ is coprime to $6$ and
+to every private prime.
+For an initial point $x_i=p_iU_i/V_i$, any $r\le c_i$ and $s\ge1$,
+and any label $\ell$ not divisible by $p_i$, the companion grid identity is
+\[
+ |kx_i^r-(D\ell)^s|
+ =(x_i/p_i)^r
+ \left|kp_i^r-D^{s-1}(D/U_i^r)V_i^r\ell^s\right|>4\tau_i.
+\]
+It holds for all integer $k$ by reduction of the integer factor modulo $p_i$.
+
+Choose a fresh private prime $p>D,C$, larger than every old numerator
+quotient and large enough to preserve the private reciprocal sum.
+Choose a prime $N$ larger than $D$, $p$ and every old private prime,
+and large enough that both $D3^vN$ and $D2^uN$ exceed
+$4Rp$ and $\max_i x_i^{c_i}+R+2$.
+The two labels $3^vN$ and $2^uN$ avoid all private primes:
+the latter exceed $200$, and $N$ is a larger distinct prime.
+The grid identity therefore controls both labels against every old
+source power, and the ordering controls the reverse direction.
+
+At the integer pair $(D3^vN,D2^uN)$ there is no exact integer
+power-multiple relation in either order. A source involving $3^vN$
+has prime factor $3$, absent from $D2^uN$; in the reverse order the
+distinguishing prime is $2$. Every nonzero powered difference is
+an integer multiple of $D$, hence has absolute value at least $D>R$.
+
+Now take an auxiliary prime $q$ arbitrarily large and set
+\[
+ \alpha=\frac{D3^vNpq}{pq-1},\qquad
+ \beta=\frac{D2^uNpq}{pq-1}.
+\]
+Then $\beta=\lambda\alpha$ exactly.
+As $q\to\infty$, both coordinates approach their integer anchors.
+Finite geometric openness protects all their within-pair conditions.
+For an old point with reduced denominator $B_i$, the grid distance
+exceeds the integer tag by at least $B_i^{-r}$.
+Choose $q$ large enough that the target powers, for all exponents
+at most $C$, move by less than the minimum of these finitely many
+lattice margins. This protects all old-source multipliers at once;
+the reverse ordering persists. Also impose the stated anchor
+bounds and $q$ larger than all private primes.
+The new quotients $qD3^vN,qD2^uN$ avoid every private prime, and the
+own denominator $pq-1$ avoids $p$. The new private prime avoids old
+quotients by its size. All state invariants hold.
+\end{proof}
+
+\paragraph{Fusion.}
+Enumerate the members of $\Lambda$ in a sequence $\lambda_j$ in
+which each appears infinitely often. At macro-stage $j$ set
+$R=C=t_j$, where $t_j^5\le j<(t_j+1)^5$.
+Perform two finite steps, with one preparation-and-box operation
+after each.
+
+First apply the companion extension lemma, keeping all old centers.
+It adds birth weight $>\gamma/t_j^5\ge\gamma/j$.
+Prepare a new center and choose nested closed boxes exactly as in
+the companion fusion, retaining all birth windows and avoiding the
+first $2j-1$ polynomial zero sets whose variables are present.
+
+Second apply Lemma~\ref{pair} with $\lambda=\lambda_j$.
+For its new labels require the additional open condition
+\[
+ |\lambda_j x_{\alpha_j}-x_{\beta_j}|<2^{-j}.
+\]
+This open region contains the just-extended rational center, because
+its ratio is exact. Intersect it with the old interval interiors,
+new birth windows, and the strict geometric region.
+Dense preparation gives a center there avoiding the first $2j$
+currently applicable polynomial zero sets.
+Choose nested rational-endpoint closed boxes inside that open region,
+with diameters at most $2^{-2j}$. Use diameters at most $2^{-(2j-1)}$
+in the first step. Preserve all previous boxes and conditions.
+
+The companion closed-box argument now applies without change.
+It yields distinct algebraically independent limits, the prescribed
+integer closeness, global integer separation and the growing
+integer-power tail gaps. Each limit weight is greater than one
+quarter of its birth weight, so the mass steps alone give
+$\sum_{j\le J}\gamma/(4j)$ and divergence.
+
+The limiting pair born in the second step obeys
+$|\lambda_j\alpha_j-\beta_j|<2^{-j}$, since its entire birth box lies
+in that strict open band. These pairs have disjoint labels.
+For fixed $\lambda\in\Lambda$, infinitely many indices have
+$\lambda_j=\lambda$. A finite $F$ meets only finitely many of these
+pairs. Choose a later such index with $2^{-j}<\eta$.
+This proves the final assertion of Theorem~\ref{contrast}.
+
+In particular the example fails the bounded-denominator conclusion
+already at $d=2$, $H=1$: use $\lambda=2/3$ and swap the arbitrarily
+late pairs to obtain distances for $3/2$ tending to zero.
+The stronger construction and this contrast example therefore give
+two different rational-dilation behaviours under the same divergent
+weight, algebraic independence, integer closeness and integer-power
+tail conditions.
+\end{document}

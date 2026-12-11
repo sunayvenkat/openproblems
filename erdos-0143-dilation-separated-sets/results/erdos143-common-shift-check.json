@@ -1,0 +1,37 @@
+{
+  "original_prime_valuations": [
+    [
+      1,
+      -1
+    ],
+    [
+      -2,
+      1
+    ],
+    [
+      1,
+      -2
+    ]
+  ],
+  "shift_tests": [
+    {
+      "shift": "47053000000079472517/47053000000000000000001",
+      "minimum_distance": "73359859202544068052952504458725703/104174627217877000000002213984809"
+    },
+    {
+      "shift": "-47053000000079472517/47053000000000000000001",
+      "minimum_distance": "73359650853289631947050613716737197/104174627217877000000002213984809"
+    },
+    {
+      "shift": "7999009999548573518/47053000000000000000001",
+      "minimum_distance": "73359772737603476039640185559419512/104174627217877000000002213984809"
+    }
+  ],
+  "ordered_coefficient_comparisons_over_all_positive_multipliers": 72,
+  "fixed_set_collision": {
+    "theta": "-1272725/454544",
+    "k": 454545,
+    "error": "0"
+  },
+  "scope": "Finite rational arithmetic only. Centers remain rational; the dense G_delta parameter set and infinite divergent sums require the written tree proof."
+}

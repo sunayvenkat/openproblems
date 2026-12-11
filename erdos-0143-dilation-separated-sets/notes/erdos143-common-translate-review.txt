@@ -1,0 +1,149 @@
+14 November 2026: full common-translate rational-power extension
+
+Proof: erdos143-common-translate-powers.tex
+SHA256: 3abb9a9c6397a6f8b9654a5bd1d8ab7ad5a332d4c0de2376137c74ec88970a46
+
+Exact theorem:
+For every positive function epsilon:N->(0,infinity), a dense G_delta set
+G of transcendental real parameters has the following property. For
+every theta in G there is a countably infinite A_theta contained in
+(theta+Q) intersect (2,infinity), with divergent sum 1/(a log a) and
+|k a-b|>1 for all ordered distinct a,b and every positive integer k.
+There are distinct integer anchors z_i with |a_i-z_i|<epsilon(z_i).
+Only epsilon is prescribed; the anchors are chosen by the construction.
+For each d>=1 and H>0, some finite removal leaves ALL
+|(m/n) a^r-b^s|>H, for ordered distinct remaining a,b, all m>=1 and
+1<=n,r,s<=d. The removal depends on d,H.
+Every point is transcendental, distinct-point ratios are irrational,
+all differences are rational, and Q(A_theta)=Q(theta).
+This is a category theorem, not a Lebesgue-measure assertion.
+The rational intercept set can depend on theta. The common-translate
+and algebraic-independence variants are complementary: this theorem
+does not assert algebraic independence of its points.
+
+New arithmetic preparation:
+The numerator quotients in the power extension need not be prime.
+It suffices that the sum of reciprocals of their distinct prime
+divisors is <1/200. Fix the rational intercepts and let t0 be an
+admissible rational center. Write M for the product of private primes.
+For nonprivate primes set K_p=1+max_i max(0,-v_p(t0+q_i)) and
+B_Y=product_{p<=Y, nonprivate} p^{K_p}. Common shifts
+t=t0+M^2 A/B_Y with gcd(A,B_Y)=1 preserve every private valuation.
+They make every nonprivate prime <=Y a denominator prime of every
+coordinate, so all numerator quotients have no prime factor <=Y.
+
+For any fixed real interval of allowed centers, inclusion-exclusion
+gives (interval length)*phi(B_Y)+O(2^{omega(B_Y)}) allowed numerators.
+The ratio phi(B_Y)/2^{omega(B_Y)} tends to infinity, so centers occur
+in every such interval with |A|=O(B_Y). The new quotients are O(B_Y).
+Since log B_Y<=pi(Y) log Y+O(1) and pi(Y)=o(Y), the sum of reciprocals
+of their prime divisors is at most m*pi(Y)/Y+o(1), tending to zero.
+The manuscript proves pi(Y)=o(Y) using finite Euler products and the
+divergence of the harmonic series; no prime tuple or prime distribution
+in an arithmetic progression is assumed. This roughness step permits
+one shared parameter while retaining the power-extension gain.
+
+Extension and topology:
+Squarefree equal-Omega levels of any periodic positive-density set
+coprime to its period provide weight >delta^2/1000 beyond any threshold.
+C-rough labels prevent bounded target coefficients from absorbing
+a distinguishing prime. Unit-root counts modulo private prime powers
+give a bad-label density bound 3 R C^5/D.
+A finite round gains >1/(256000 R C^8), with all old coordinates fixed.
+The sparse numerator-support condition is the only extra preparation
+needed for this round; quotient primality is never used.
+
+Combining common preparation and extension works inside every open
+subinterval of a parent's protecting interval. Fixed rational intercepts
+are retained along a branch. A countable disjoint-child tree with dense
+child interiors makes each level union open dense. Baire category gives
+the dense G_delta parameter family. Closed protecting intervals preserve
+strict conditions for every positive multiplier. Tags and caps with
+t_j^9<=j<(t_j+1)^9 give birth weight >gamma/j; birth windows preserve at
+least one quarter of that weight at the final parameter. This proves
+divergence. Removing finitely many small-tag/cap stages and dividing
+|m a^r-n b^s|>dH by n<=d proves the rational-power tail conclusion.
+
+Additional complete obstruction theorem:
+For any fixed unbounded-above B, all parameters for which B+theta is
+positive and globally integer-dilation separated are contained in a
+closed nowhere dense set. Fix b0 in B. In every open interval above
+2-b0, large b in B gives an integer j with
+theta=(b-b0)/j-b0 in that interval. Then (j+1)(theta+b0)=theta+b.
+Therefore no countable family of fixed sets can supply the comeager
+parameter family of the main theorem. In particular the new conclusion
+is not obtained simply by translating a fixed rational example.
+
+Fresh-context adversarial mathematical reviews:
+- /root/audit_common_rough_preparation reviewed the entire common
+  preparation lemma, private and foreign valuations, signed interval
+  counts, height bounds, and elementary prime-density estimate.
+  No defect found after thorough examination.
+- /root/audit_sparse_power_extension reviewed positive-density
+  selection, rough integer geometry, openness, residue estimates, and
+  the finite extension under the new sparse-support assumption.
+  No defect found; no step needs individually prime quotients.
+- /root/audit_generic_translate_powers reviewed local extension, the
+  dense tree, final quantifiers, field conclusions and fixed-set
+  obstruction, assuming the preceding lemmas. No defect found.
+  A wording ambiguity in the review prompt about prescribed anchors
+  was resolved: the theorem prescribes epsilon only. The manuscript
+  now explicitly states that the anchors are selected.
+The root separately checked the full written proof and interfaces.
+Final status wording and empty-maximum wording do not change the proof.
+
+Earlier linear-only common-translate precursor:
+erdos143-common-translate.tex
+SHA256: 1771be3394edfc6c8b36c8c3fa3750ffad29fbc194dd12a32692b1b5db811067
+It admits common private-valuation-preserving shifts without sparse
+preparation and obtains a linear coefficient extension gain
+1/(256000 R C^4). Reviews audit_translate_linear_extension,
+audit_common_shift, and audit_translate_dense_tree found no defect.
+Its common-translate result is included in the main power theorem.
+
+Exact finite checks:
+erdos143-common-shift-check.py/json preserve private valuations
+[1,-1],[-2,1],[1,-2] for three rational points under signed and small
+common shifts, including foreign private primes in denominators.
+There are 72 ordered coefficient comparisons with minima over ALL
+positive multipliers. An exact fixed-translation collision is also
+checked. All assertions passed.
+erdos143-common-rough-check.py/json add nonprivate denominator primes
+13^2,17,19^3 and test Y=47,71,101,257. They verify the required
+extra denominator exponents 3,2,4, preservation of every private
+valuation, small-prime avoidance of every new quotient, and 240
+ordered power/coefficient minima over all positive multipliers
+across the original and shifted vectors. Signed inclusion-exclusion
+counts in three intervals obey the stated error bound.
+All assertions passed. The samples do NOT certify the limiting
+1/200 reciprocal-support budget. The asymptotic preparation,
+the category conclusion, and infinite divergence rest on the proof.
+
+Attribution and originality:
+Apicella's private-prime grid construction and rational counterexample
+are prior work. Arbitrary integer proximity is a routine denominator
+refinement and is not claimed as a research contribution here.
+The inspected pinned public manuscript has one main theorem for a
+rational set with linear integer-dilation separation and divergent
+weight. It contains no common-parameter/category theorem or bounded
+rational-power tail theorem. These observations support a substantial
+extension of that public statement; they do not establish priority
+against every other publication or unavailable unpublished notes.
+
+Primary comparison:
+https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex
+The full 32878-character source was read, including its theorem and
+construction. Both public Zenodo versions23676536 and23671025 were
+previously checked through descriptions, READMEs and archive file lists.
+No separate extension note was visible. This was not a complete fresh
+audit of every archive file; a failed long ZIP download was not repeated.
+The public README acknowledges unavailable probabilistic extensions.
+The user has no access and requested independent continuation; their
+unknown contents must not be described as overlapping or disjoint.
+
+Verification limits:
+Cross-model skipped: non-interactive context. Reviews above are
+fresh-context internal reviews, not external expert validation.
+No Lean build, TeX compilation, publication, submission or external
+message occurred. No certified research-priority claim is made.
+

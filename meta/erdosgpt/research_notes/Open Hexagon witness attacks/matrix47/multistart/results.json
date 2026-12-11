@@ -1,0 +1,144 @@
+{
+  "source": {
+    "source_sha256": "2afae2bca201874fd474e455063fa0bb26147cfde1605de00b63d82f2734692f",
+    "transpose_factors": [
+      true,
+      true,
+      true
+    ],
+    "verified_integer_tensor_entries": 4096
+  },
+  "scope": "Sixteen perturbed rank-48 deletion starts",
+  "iterations_per_start": 4000,
+  "results": [
+    {
+      "drop": 2,
+      "initial_residual": 9.991087179156878,
+      "best_residual": 0.9999999999999997,
+      "best_iteration": 2700,
+      "elapsed_seconds": 12.094567399995867,
+      "additional_initial_noise": 0.03
+    },
+    {
+      "drop": 7,
+      "initial_residual": 10.121505622886316,
+      "best_residual": 0.9999999999999989,
+      "best_iteration": 3500,
+      "elapsed_seconds": 13.01124019996496,
+      "additional_initial_noise": 0.03
+    },
+    {
+      "drop": 6,
+      "initial_residual": 9.880078704243992,
+      "best_residual": 0.9999999999999993,
+      "best_iteration": 4000,
+      "elapsed_seconds": 13.448500099999364,
+      "additional_initial_noise": 0.03
+    },
+    {
+      "drop": 10,
+      "initial_residual": 10.073930700737172,
+      "best_residual": 0.9999999999999994,
+      "best_iteration": 2500,
+      "elapsed_seconds": 12.983154500019737,
+      "additional_initial_noise": 0.03
+    },
+    {
+      "drop": 2,
+      "initial_residual": 32.147449582292694,
+      "best_residual": 0.9999999999999997,
+      "best_iteration": 3200,
+      "elapsed_seconds": 13.468522600014694,
+      "additional_initial_noise": 0.1
+    },
+    {
+      "drop": 7,
+      "initial_residual": 31.39137960624771,
+      "best_residual": 0.9999999999999997,
+      "best_iteration": 2900,
+      "elapsed_seconds": 13.112637199985329,
+      "additional_initial_noise": 0.1
+    },
+    {
+      "drop": 6,
+      "initial_residual": 31.838693898666563,
+      "best_residual": 0.9999999999999993,
+      "best_iteration": 3500,
+      "elapsed_seconds": 13.724112700030673,
+      "additional_initial_noise": 0.1
+    },
+    {
+      "drop": 10,
+      "initial_residual": 32.45410905769175,
+      "best_residual": 0.9999999999999998,
+      "best_iteration": 3900,
+      "elapsed_seconds": 13.170542999985628,
+      "additional_initial_noise": 0.1
+    },
+    {
+      "drop": 2,
+      "initial_residual": 122.03802727190546,
+      "best_residual": 2.2740204816967515,
+      "best_iteration": 4000,
+      "elapsed_seconds": 13.106527999974787,
+      "additional_initial_noise": 0.3
+    },
+    {
+      "drop": 7,
+      "initial_residual": 122.5745066805801,
+      "best_residual": 2.5866640084045347,
+      "best_iteration": 4000,
+      "elapsed_seconds": 12.717731099983212,
+      "additional_initial_noise": 0.3
+    },
+    {
+      "drop": 6,
+      "initial_residual": 131.67255418753516,
+      "best_residual": 2.2435680591123317,
+      "best_iteration": 4000,
+      "elapsed_seconds": 14.229455000022426,
+      "additional_initial_noise": 0.3
+    },
+    {
+      "drop": 10,
+      "initial_residual": 122.22878407100578,
+      "best_residual": 2.4670664033181,
+      "best_iteration": 4000,
+      "elapsed_seconds": 13.410899000009522,
+      "additional_initial_noise": 0.3
+    },
+    {
+      "drop": 2,
+      "initial_residual": 1626.3510583836942,
+      "best_residual": 2.096904813423623,
+      "best_iteration": 4000,
+      "elapsed_seconds": 14.100235399964731,
+      "additional_initial_noise": 1.0
+    },
+    {
+      "drop": 7,
+      "initial_residual": 1548.6844055289505,
+      "best_residual": 2.4774873447244383,
+      "best_iteration": 4000,
+      "elapsed_seconds": 13.570791199977975,
+      "additional_initial_noise": 1.0
+    },
+    {
+      "drop": 6,
+      "initial_residual": 1522.1002720836307,
+      "best_residual": 2.275695522380749,
+      "best_iteration": 4000,
+      "elapsed_seconds": 12.718362000014167,
+      "additional_initial_noise": 1.0
+    },
+    {
+      "drop": 10,
+      "initial_residual": 1537.2227125703203,
+      "best_residual": 2.4601787071827204,
+      "best_iteration": 4000,
+      "elapsed_seconds": 13.809551800019108,
+      "additional_initial_noise": 1.0
+    }
+  ],
+  "exact_rank47_certificate": false
+}

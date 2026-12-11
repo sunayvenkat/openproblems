@@ -1,0 +1,56 @@
+const samples = [];
+for (let j = -20; j <= 20; j++) {
+  const curvePoint = times(2, addPoints(basis1, times(j, basis2)));
+  const raw = fermatPair(core19, curvePoint);
+  const [[u, den], [v]] = raw;
+  if (u <= 0n || v <= 0n || valuation(den, 7n) !== 1) continue;
+  const [a, b] = u < v ? [u, v] : [v, u];
+  let root = 0;
+  while ((a - BigInt(root) * b) % 343n !== 0n) root++;
+  samples.push({j, curvePoint, raw, root, digits: den.toString().length});
+}
+console.log(samples.map(({j, root, digits}) => [j, root, digits]));
+const listT = samples.map(s => divide(fraction(12n*19n), s.curvePoint[0]));
+function primeSmall(n) {
+  if (n < 2) return false;
+  for (let d=2; d*d<=n; d++) if(n % d === 0) return false;
+  return true;
+}
+const listProduct = commonCubeSum(19n, samples.map(point=>point.raw));
+console.log('lcm/n digits', listProduct.multiplier.toString().length, listProduct.n.toString().length);
+for (let i=0; i<listT.length; i++) {
+  const banned=listT.reduce((prod,[a,b],k)=> k===i ? prod : prod*a*b,114n);
+  const evidence=[];
+  for(const value of listT[i]) {
+    let remainder=value;
+    for(let div=gcd(remainder,banned);div>1n;div=gcd(remainder,banned)) remainder/=div;
+    let cert=0;
+    for(let l=29;l<997;l+=7){
+      if(!primeSmall(l)) continue;
+      const large=BigInt(l), red=remainder%large;
+      if(red !==0n && red**BigInt((l-1)/7)%large!==1n){cert=l;break}
+    }
+    evidence.push([remainder.toString().length,cert]);
+  }
+  console.log(samples[i].j, evidence);
+}
+const ratios=new Map;
+for(let l=5;l<150;l++) {
+  if(!primeSmall(l) || l===7||l===19)continue;
+  const q=BigInt(l);
+  let count=1;
+  for(let x=0n;x<q;x++)for(let y=0n;y<q;y++){
+    if((y*y-x**3n+432n*19n**2n)%q===0n) count++;
+  }
+  if(count%7!==0||count%49===0) continue;
+  const factor=count/7;
+  if(reduce(times(factor,basis2),q)===null)continue;
+  for(let t=0;t<7;t++){
+    if(reduce(times(factor,addPoints(basis1,times(-t,basis2))),q)===null){
+      if(!ratios.has(t)) ratios.set(t,[l,count]);
+      break;
+    }
+  }
+  if(ratios.size>=2)break;
+}
+console.log(ratios);

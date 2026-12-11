@@ -249,6 +249,13 @@ Only actively pursued problems with concrete outcomes appear below. See [the inc
 - [meta/erdosgpt/research_notes/Open Erdos problem candidates/verify_triple_quartic.py](research_notes/Open%20Erdos%20problem%20candidates/verify_triple_quartic.py)
 - [meta/erdosgpt/tasks/erdos137_check.py](tasks/erdos137_check.py)
 
+## Erdős 0141
+
+[Problem page](../../erdos-0141-eleven-consecutive-primes-in-ap/README.md). Added 11 December 2026; all files live in the problem folder.
+
+- [erdos-0141-eleven-consecutive-primes-in-ap/notes/cpap-eleven.md](../../erdos-0141-eleven-consecutive-primes-in-ap/notes/cpap-eleven.md)
+- [erdos-0141-eleven-consecutive-primes-in-ap/code/search_cpap11.mjs](../../erdos-0141-eleven-consecutive-primes-in-ap/code/search_cpap11.mjs)
+
 ## Erdős 0143
 
 [Problem page](../../erdos-0143-dilation-separated-sets/README.md).
@@ -994,6 +1001,14 @@ Only actively pursued problems with concrete outcomes appear below. See [the inc
 - [meta/erdosgpt/tasks/erdos357-sorted-field-gaps.json](tasks/erdos357-sorted-field-gaps.json)
 - [meta/erdosgpt/tasks/erdos357-sorted-field-offsets.json](tasks/erdos357-sorted-field-offsets.json)
 
+## Erdős 0364
+
+[Problem page](../../erdos-0364-consecutive-powerful-triples/README.md). Added 11 December 2026; all files live in the problem folder.
+
+- [erdos-0364-consecutive-powerful-triples/notes/powerful-triples.md](../../erdos-0364-consecutive-powerful-triples/notes/powerful-triples.md)
+- [erdos-0364-consecutive-powerful-triples/code/pell_powerful_discriminants.mjs](../../erdos-0364-consecutive-powerful-triples/code/pell_powerful_discriminants.mjs)
+- [erdos-0364-consecutive-powerful-triples/code/pell_powerful_triples.mjs](../../erdos-0364-consecutive-powerful-triples/code/pell_powerful_triples.mjs)
+
 ## Erdős 0366
 
 [Problem page](../../erdos-0366-consecutive-full-integers/README.md).
@@ -1243,6 +1258,16 @@ Only actively pursued problems with concrete outcomes appear below. See [the inc
 
 - [meta/erdosgpt/research_notes/Hexagon integral covering attack/live-delta-20261115.json](research_notes/Hexagon%20integral%20covering%20attack/live-delta-20261115.json)
 - [meta/erdosgpt/research_notes/Hexagon unused theorem transfers/number_theory.md](research_notes/Hexagon%20unused%20theorem%20transfers/number_theory.md)
+
+## Erdős 0829
+
+[Problem page](../../erdos-0829-sums-of-two-cubes/README.md). Added 11 December 2026; all files live in the problem folder.
+
+- [erdos-0829-sums-of-two-cubes/README.md](../../erdos-0829-sums-of-two-cubes/README.md)
+- [erdos-0829-sums-of-two-cubes/reports/Erdős 829 progress and remaining obstacles.md](../../erdos-0829-sums-of-two-cubes/reports/Erdős%20829%20progress%20and%20remaining%20obstacles.md)
+- [erdos-0829-sums-of-two-cubes/reports/Erdős 829 proof checklist.md](../../erdos-0829-sums-of-two-cubes/reports/Erdős%20829%20proof%20checklist.md)
+- [erdos-0829-sums-of-two-cubes/paper/primitive-divisors-and-multiple-representations.tex](../../erdos-0829-sums-of-two-cubes/paper/primitive-divisors-and-multiple-representations.tex)
+- [erdos-0829-sums-of-two-cubes/Erdos829.lean](../../erdos-0829-sums-of-two-cubes/Erdos829.lean)
 
 ## Erdős 0835
 

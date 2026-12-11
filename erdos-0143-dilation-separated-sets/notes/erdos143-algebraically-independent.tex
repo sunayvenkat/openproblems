@@ -1,0 +1,339 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\w}{\mathrm w}
+\title{Algebraically independent counterexamples with growing dilation separation}
+\author{Research draft: a proposed extension of Apicella's construction}
+\date{14 November 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Status and attribution.}
+This is a candidate extension, under mathematical and prior-art review.
+The private-prime extension mechanism originates in Mattia Apicella's
+rational counterexample\cite{apicella}. The proposed additional argument
+replaces rigid rational blocks by flexible finite rational states and
+uses nested boxes to produce an algebraically independent limit.
+The strengthened version also makes the separation tend to infinity
+on tails and retains arbitrarily prescribed proximity to integers.
+No completion or established priority is claimed in this draft.
+
+Write $\N=\{1,2,\ldots\}$ and $\w(x)=1/(x\log x)$ for $x>1$.
+All logarithms are natural. For a countable $B\subset(1,\infty)$ let
+$W(B)=\sum_{b\in B}\w(b)$, the supremum of its finite subsums.
+
+\begin{theorem}\label{main}
+For every function $\varepsilon:\N\to(0,\infty)$ there is a countably
+infinite set $A=\{a_1,a_2,\ldots\}\subset(2,\infty)$ algebraically
+independent over $\Q$ such that
+\[
+ |ka_i-a_j|>1\quad(i\ne j,\ k\in\N),\qquad W(A)=\infty.
+\]
+Moreover, there are distinct integers $z_i\ge2$ with
+$|a_i-z_i|<\varepsilon(z_i)$, and for every $H>0$ there is a finite
+$F_H\subset A$ such that
+\[
+ |ka-b|>H\qquad(a,b\in A\setminus F_H,\ a\ne b,\ k\in\N).
+\]
+In particular all its elements are transcendental and all ratios of
+distinct elements are irrational. Algebraic independence here means
+that every nonzero polynomial with rational coefficients evaluated at
+any finite list of distinct elements is nonzero.
+\end{theorem}
+
+\paragraph{The selection input, with an elementary proof.}
+We record the analytic input so the construction has no unproved
+number-theoretic hypothesis. An integer set is primitive when no element
+properly divides another.
+
+\begin{lemma}\label{selection}
+If $E\subset\N$ is periodic of density $\delta>2/3$, then beyond every
+threshold $N\ge2$ it contains a finite primitive $P$ with $W(P)>1/48$.
+\end{lemma}
+\begin{proof}
+Let $\Omega(n)$ count prime factors with multiplicity, set
+$L=\log\log X$ and $S(X)=\sum_{2\le n\le X}\w(n)=L+O(1)$.
+For $\sigma=1+1/\log X$, positivity and the finite Euler product give
+\[
+ \sum_{p\le X}p^{-1}\le e\sum_{p\le X}p^{-\sigma}
+ \le e\log\zeta(\sigma)
+ \le e\log(1+\log X)\le3L+O(1).
+\]
+The last estimate uses $\zeta(\sigma)\le1+1/(\sigma-1)$.
+Also $\sum_p\sum_{j\ge2}p^{-j}\le\sum_{m\ge2}1/(m(m-1))=1$,
+so $T(X)=\sum_{p^j\le X}p^{-j}\le3L+O(1)$.
+Since $\Omega(n)=\sum_{p^j\mid n}1$, expanding and writing $n=p^jm$
+gives
+\[
+ \sum_{2\le n\le X}\Omega(n)\w(n)
+ =\sum_{p^j\le X}p^{-j}
+       \sum_{1\le m\le X/p^j}\frac1{m\log(p^jm)}
+ \le S(X)(T(X)+1)\le3L^2+O(L).
+\]
+For $m\ge2$ replace $\log(p^jm)$ by $\log m$; the $m=1$
+contribution is at most $S(X)$ because prime powers are distinct integers.
+Periodicity and summation by parts give
+$\sum_{n\in E\cap[N,X]}\w(n)=\delta L+O_{E,N}(1)$.
+For $R=\lfloor12L\rfloor$, the terms with $\Omega(n)>R$ have weight
+at most $L/4+O(1)$. Thus the first $R$ positive levels in $E\cap[N,X]$
+have weight at least $(\delta-1/4)L+O_{E,N}(1)$.
+If each level had weight at most $1/48$, their total would be at most
+$R/48\le L/4$, a contradiction for large $X$ since $\delta>2/3$.
+A level of $\Omega$ is primitive, so one of these finite levels is $P$.
+\end{proof}
+
+\paragraph{Flexible rational states.}
+A state consists of finitely many labeled positive rational numbers
+$x_1,\ldots,x_m$ with positive integer tags $\tau_1,\ldots,\tau_m$,
+finitely many distinct odd private primes
+$p_1,\ldots,p_t$, an assignment $h(i)\in\{1,\ldots,t\}$, and integer
+representations
+\[
+ x_i=\frac{p_{h(i)}r_i}{s_i},\qquad r_i,s_i\in\N.
+\]
+The state is admissible when
+\begin{gather}
+ |kx_i-x_j|>\min(\tau_i,\tau_j)\quad(i\ne j,\ k\in\N),
+ \qquad x_i>4\tau_i p_{h(i)},
+                                                        \tag{A}\label{A}\\
+ p_j\nmid r_i\quad\hbox{for all }i,j,\qquad
+ p_{h(i)}\nmid s_i,\qquad \sum_{j=1}^t1/p_j<1/100.        \tag{B}\label{B}
+\end{gather}
+No common dilation or common denominator is required among the points
+assigned to the same private prime. The empty state is admissible.
+The maximum of an empty finite point set is taken to be zero.
+
+\begin{lemma}[Extension for flexible states]\label{extension}
+Fix $\varepsilon:\N\to(0,\infty)$. Let $R\ge1$ be an integer at least
+every old tag. Every finite admissible state extends, keeping its old
+values, labels, tags, private primes and representations fixed, by
+finitely many new points of tag $R$ whose total weight is greater than
+$c/R$, where $c=1/4608$. All new points can be required to exceed the
+old maximum by more than $R+2$. Each new point $y$ has an integer
+anchor $z\ge2$ with
+\[
+ 0<y-z<\tfrac14\min(\varepsilon(z),1/4).
+\]
+\end{lemma}
+\begin{proof}
+Choose $D\ge48R$ as a power of two times $\prod_i r_i$, sufficiently
+large. Then $r_i\mid D$ and no private prime divides $D$.
+For an initial point $x_i=p r_i/s_i$, $v=D/r_i\in\N$, and
+$\ell$ not divisible by its private prime $p$,
+\[
+ |kx_i-D\ell|=\frac{x_i}{p}|kp-vs_i\ell|>4\tau_i
+ \quad(k\in\Z).                                      \tag{1}
+\]
+The integer in absolute values is nonzero modulo $p$, by \eqref{B}.
+
+Add $J=\lfloor D/(12R)\rfloor$ structured blocks successively, keeping
+$D$ fixed and assigning tag $R$ to every new point. A new block has the form
+\[
+ y_n=\frac{Dnpq}{pq-1}\quad(n\in P),                     \tag{2}
+\]
+where $p$ is a fresh private prime, $q\ge2$ is an integer and $P$ is
+finite and primitive. Its representations in the state are
+$r_n=qDn$ and $s_n=pq-1$.
+For any such block with $pq\ge2D$, define the bad residue classes
+\[
+ B_{p,q}=\{z\bmod pq: z\in\Z,\ |z|\le\lfloor R(pq-1)/D\rfloor\}.
+\]
+If $\ell\bmod pq\notin B_{p,q}$, then
+\[
+ \left|\frac{Dpq}{pq-1}h-D\ell\right|>R\quad(h\in\Z).     \tag{3}
+\]
+Indeed, failure would give an integer
+$z=pqh-(pq-1)\ell\equiv\ell\pmod{pq}$ with $D|z|\le R(pq-1)$.
+Also $|B_{p,q}|/(pq)\le2R/D+1/(pq)\le3R/D$.
+
+After $u<J$ insertions choose a fresh prime $p$ larger than $D$, every
+current private prime, every current numerator quotient $r_i$, and
+$\bigl(1/100-\sum_j1/p_j\bigr)^{-1}$. Hence $p$ divides none of the
+current $r_i$ and the enlarged private-prime sum stays below $1/100$.
+All earlier private primes avoid $D$, and $p>D$ does too.
+Let $E$ be the periodic labels $\ell\in\N$ divisible by none of the
+private primes, including $p$, and avoiding $B_{p_j,q_j}$ for the
+$u$ structured blocks already inserted at this scale.
+The union bound gives
+\[
+ \mathrm d(E)>99/100-3uR/D\ge37/50>2/3.                   \tag{4}
+\]
+Equations (1) and (3) imply $|kx-D\ell|>\tau_x$ for every current
+point $x$ of tag $\tau_x$, every $\ell\in E$ and every integer $k$.
+
+By Lemma~\ref{selection}, choose finite primitive $P\subset E$ of
+weight $>1/48$, with $\min P\ge2D$ and
+$D\min P>\max\{4Rp,\max_i x_i+R+2\}$.
+Put $U=D\max P$. Write each current point in lowest terms as $A_x/B_x$,
+with $B_x>0$. Choose $q=1+K\prod_jp_j$, where the product includes
+the fresh $p$, and $K\in\N$ is large enough that $pq\ge2D$ and
+\[
+ \frac{U}{pq-1}<
+ \min\left(\frac14,\ \min_x\frac1{B_x},\
+            \min_{n\in P}\frac{\min(\varepsilon(Dn),1/4)}4\right),
+                                                               \tag{5}
+\]
+omitting the second minimum if the state is empty.
+For $n\in P$ the new point is $y_n=Dn+\eta_n$, with
+$0<\eta_n\le U/(pq-1)$.
+The rational lattice $kx-Dn\in B_x^{-1}\Z$, the integer tag $\tau_x$,
+and $|kx-Dn|>\tau_x$ give $|kx-Dn|\ge\tau_x+1/B_x$.
+Thus (5) implies $|kx-y_n|>\tau_x=\min(\tau_x,R)$ for all $k\in\Z$.
+Conversely $ky_n-x>R+2\ge\tau_x$ for $k\in\N$ by the chosen ordering.
+Within the block, primitivity gives
+$|ky_n-y_{n'}|=Dpq|kn-n'|/(pq-1)>D>R$ for $n\ne n'$.
+
+Every private prime avoids $r_n=qDn$: it avoids $q$ by its chosen
+congruence, $D$ by construction, and $n$ by $P\subset E$.
+The new private prime avoids its own $s_n=pq-1$.
+Earlier representations remain valid and their quotients $r_i$ are
+not divisible by the fresh $p$. Also $y_n/p>4R$.
+This proves admissibility, including the local invariant that no
+private prime divides $D$.
+Finally $y_n<2Dn\le n^2$ gives $\w(y_n)>\w(n)/(4D)$, so this block
+adds weight $>1/(192D)$. All $J$ insertions are possible, and
+$J\ge D/(24R)$, giving total new weight $>1/(4608R)$.
+The anchors $z=Dn$ have the required approximation by (5).
+\end{proof}
+
+\begin{lemma}[Repositioning]\label{reposition}
+Fix a finite list of private primes and the assignment of the $m$ labels
+to them. In every nonempty open subset of $\R^m$ satisfying the geometric
+conditions \eqref{A}, with the tags also fixed, there is a rational
+admissible state with these private primes and this assignment,
+provided their reciprocal sum is
+less than $1/100$. Its coordinates can simultaneously avoid the zero
+sets of any prescribed finite list of nonzero real polynomials.
+\end{lemma}
+\begin{proof}
+Let $M=\prod_{j=1}^t p_j$. For each assigned prime $p$ the set
+\[
+ T_p=\{pr/s:r,s\in\N,\quad r\equiv s\equiv1\pmod M\}
+\]
+is dense in $(0,\infty)$. To approximate $z>0$, let $s\to\infty$
+through $1\pmod M$ and choose $r\equiv1\pmod M$ nearest $zs/p$.
+The error in $pr/s$ is at most $pM/(2s)$, and $r$ is eventually positive.
+Thus the coordinatewise product of the $T_{p_{h(i)}}$ is dense.
+Each representation satisfies \eqref{B}: no private prime divides $r$
+or $s$. A nonzero polynomial on $\R^m$ has a closed zero set with empty
+interior, so the complement of finitely many such zero sets is open
+and dense. Intersecting it with the prescribed nonempty open set and
+using the dense product yields the desired rational state.
+\end{proof}
+
+\begin{lemma}[Finite geometric openness]\label{openness}
+The set of vectors in $(2,\infty)^m$ satisfying \eqref{A}, for fixed
+tags and private-prime assignment, is open in $\R^m$.
+\end{lemma}
+\begin{proof}
+Near any such vector restrict every coordinate to $[a,b]$ for fixed
+$0<a<b<\infty$, and put $T=\max_i\tau_i$.
+When $k>(b+T)/a$, we have $kx_i-x_j>T$ throughout this box.
+Only finitely many positive multipliers remain, and all their
+inequalities, and $x_i>4\tau_i p_{h(i)}$, are strict continuous
+inequalities. Their intersection is open near the given vector.
+\end{proof}
+
+\paragraph{Fusion and proof of Theorem~\ref{main}.}
+Fix the prescribed function $\varepsilon$ and put
+$e(z)=\min(\varepsilon(z),1/4)$.
+Enumerate all nonzero polynomials with integer coefficients in finitely
+many variables from $X_1,X_2,\ldots$ as $f_1,f_2,\ldots$.
+At stage $v$ we shall have an admissible finite rational state with
+labels $1,\ldots,m_v$, and a closed interval $I_{i,v}$ of positive
+length for each label. Its rational center is the state's value.
+Require that the product box satisfies \eqref{A}, that each interval
+has diameter at most $2^{-v}$, and that it avoids the zeros of every
+$f_j$ with $j\le v$ whose variables have labels at most $m_v$.
+Intervals of old labels must lie in the interiors of their previous
+intervals. Each label born at stage $v$ has tag $\tau_i=R_v=2^v$,
+a recorded rational birth value $b_i$, and an integer anchor $z_i$.
+Its first interval is contained in
+$(b_i-e(z_i)/4,b_i+e(z_i)/4)$.
+
+Start from the empty state. At stage $v$ apply Lemma~\ref{extension}
+$R_v$ times, using $R=R_v$ in every application. All current tags are
+at most $R_v$. Each application keeps all preceding points fixed and
+adds birth weight $>c/R_v$. Thus the finite batch adds total birth
+weight $>c$, and all points in this batch have tag $R_v$.
+Label the new points consecutively. The number $m_v$ tends to infinity,
+since each extension adds at least one point.
+Take the open product of the preceding interval interiors for old
+labels and $(b_i-e(z_i)/4,b_i+e(z_i)/4)$ for the new labels.
+Its intersection with the geometric region \eqref{A} is nonempty,
+because it contains the extended state's center, and is open by
+Lemma~\ref{openness}.
+Apply Lemma~\ref{reposition} there, avoiding the finitely many polynomials
+currently required. The tags, private primes and label assignments are kept;
+only the rational coordinates and their integer representations are
+changed. This new center is an admissible rational state.
+Around it choose rational-endpoint closed intervals of positive length,
+of diameter at most $2^{-v}$, whose product lies in that open set and
+avoids those polynomial zeros. The center lies in each interval's
+interior. This completes the inductive step.
+
+For each label $i$, its intervals are nested nonempty compact intervals
+whose diameters tend to zero. Let $a_i$ be their unique common point.
+The product box at the birth of any pair is contained in the strict
+geometric region, so
+$|ka_i-a_j|>\min(\tau_i,\tau_j)\ge2>1$ for every positive $k$ and $i\ne j$.
+Also $a_i>4\tau_i p_{h(i)}>2$, and $|a_i-b_i|<e(z_i)/4\le1/16$.
+Since $|b_i-z_i|<e(z_i)/4$, it follows that
+$|a_i-z_i|<e(z_i)/2<\varepsilon(z_i)$.
+The anchors are distinct: two equal anchors would give
+$|a_i-a_j|<1/4$, contradicting separation.
+
+Each $f_j$ is handled once its index and all its variable labels are
+present. That stage's product box, and therefore the final coordinates,
+avoid its zero set. This proves algebraic independence over $\Q$:
+clear denominators in any proposed rational-coefficient relation.
+
+For $b_i>2$ and $|a_i-b_i|<1/4$, we have $a_i<2b_i$ and
+$\log a_i<2\log b_i$. Therefore
+\[
+ \w(a_i)>\tfrac14\w(b_i).
+\]
+The distinct labels give distinct limit points by separation. The
+points born during the first $v$ stages thus have total limit
+weight greater than $vc/4=v/18432$. Hence $W(A)=\infty$.
+The set is countably infinite and locally finite, again by separation.
+For $H>0$, remove the finitely many points born in stages with $2^v\le H$.
+Every remaining tag exceeds $H$, so every ordered pair in the remaining
+set has all its positive-multiplier distances greater than $H$.
+This proves every assertion of the theorem.
+
+\paragraph{What changes from the rational construction.}
+This is not a fixed perturbation of the final rational set. Such a
+perturbation can destroy separation for arbitrarily large multipliers.
+Instead the numerator quotients are re-encoded after every finite
+extension, while private primes are preserved. The next scale is
+chosen from those new integer quotients. Nested boxes protect old
+geometric and polynomial conditions and keep all birth weights within
+a uniform factor. No arithmetic representation is asserted for the
+irrational limit points themselves. Growing tags enlarge the bad residue
+sets by a factor $R$, so a single round has weight gain $c/R$;
+repeating $R$ rounds restores a fixed gain before the next fusion step.
+The extra approximation requirement only enlarges the finitely chosen
+auxiliary denominator. For example, one may prescribe
+$\varepsilon(z)=\tfrac12 z^{-12}$ and retain the near-integer conclusion
+of the rational construction while adding both independence and growing
+tail separation.
+
+\begin{thebibliography}{2}
+\bibitem{apicella} M. Apicella,
+\emph{A rational counterexample to the reciprocal-logarithmic assertion
+in Erd\H{o}s problem 143}, revised 26 October 2026.
+\url{https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex}.
+\bibitem{kll} D. Koukoulopoulos, Y. Lamzouri, J. D. Lichtman,
+\emph{Erd\H{o}s's integer dilation approximation problem and GCD graphs},
+2025. \url{https://arxiv.org/abs/2502.09539}.
+Its introduction records Haight's density-zero theorem for sets with
+irrational pairwise ratios; that assertion is different from convergence
+of the reciprocal-logarithmic series.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,170 @@
+# Split primes of the multiplier and division by three
+
+Write \(n=dm^3\), with \(d>0\) cube-free. Put \(\Lambda=F_d(\mathbb Q)\), where \(F_d:x^3+y^3=d\) has the infinity flex as origin, and \(r=\operatorname{rank}\Lambda\). Let \(s\) count the rational primes \(p\equiv1\bmod3\) dividing \(m\). There is an absolute \(C\) such that
+\[
+                      R(dm^3)\le 3^r C^{1+s}.                         \tag{1}
+\]
+In fact **one coset of \(3\Lambda\)** contributes at most \(C^{1+s}\) ordered positive points. Both statements hold for signed nonzero representations as well. There is no dependence on the number of split primes of \(d\) outside the multiplier, the number of inert primes, or any prime exponent. Thus (1) proves the Erdős bound unconditionally when \(r+s=O(\log\log(3n))\), including when the support of the cube-free part is much larger. For a union of \(b\) occupied cosets one can use \(bC^{1+s}\). The earlier unit-equation bound \(C^{1+\omega_{1\bmod3}(n)}\) is available separately. [Bound using the split primes of the whole integer](catalogue.md#what-can-be-proved-using-only-primes-congruent-to-one-modulo-three)
+
+For a fixed twist and a fixed set \(S\) of \(s\) split primes, the same bound counts the **union** of its signed rational points over all multipliers whose split primes belong to \(S\). The proof uses only this restriction on the denominator of each point. Inert primes and all valuations can vary from one point to the next.
+
+## An explicit isogeny and two units
+
+Use \(K=\mathbb Q(\omega)\), \(\omega^2+\omega+1=0\), and \(E:U^3+V^3=W^3\). The automorphism \(g[U:V:W]=[\omega U:\omega V:W]\) fixes the origin \(O=[1:-1:0]\). Its fixed points are the three infinity flexes \(J\). Put \(\lambda=1-g\), \(\bar\lambda=1-g^2\). Both are isogenies with kernel \(J\), of degree three, and \(\lambda\bar\lambda=[3]\). Indeed \(g^3=1\), \(g\ne1\), and the endomorphism ring has no zero divisors, so \(1+g+g^2=0\). These maps and the elliptic curve have good models at every finite prime away from 3.
+
+For \([u:v:w]\in E\) set \(a=u+v,\ b=u+\omega v,\ c=u+\omega^2v\). Then \(a+\omega b+\omega^2c=0\). On \(E\), as identities of rational functions,
+\[
+ \frac{\omega c(\lambda R)}{b(\lambda R)}
+     =\frac{U(R)^3}{V(R)^3},\qquad
+ -\frac{a(\lambda R)}{\omega b(\lambda R)}
+     =\frac{W(R)^3}{V(R)^3}.                                         \tag{2}
+\]
+For verification, divide the chord-law coordinates of \(R-gR\) to get
+\[
+ [u(\lambda R):v(\lambda R)]
+       =[\omega U^3-V^3:\omega V^3-U^3].
+\]
+This computation on a dense open proves the identities everywhere they are defined.
+
+Take a coset that contributes and choose a represented \(P_0\) in it. Scale each point \(P=(u/q,v/q)\) to \(P'=[u:v:\alpha q]\in E(K(\alpha))\), with \(\alpha=\sqrt[3]d\) and \(\gcd(u,v)=1\). Fix \(R_0\in\lambda^{-1}(P_0')\). The field \(L=K(\alpha,R_0)\) has degree at most 18 over \(\mathbb Q\), since the isogeny fiber has degree three. For every represented \(P=P_0+[3]T\) in the same coset use
+\[
+              R=R_0+\bar\lambda T'\in E(L),\qquad \lambda R=P'.
+\]
+Define \(Y=W(R)/V(R)\) and \(X=\omega c(P')/b(P')\). These are finite and \(X\ne0\) for the affine rational representations under consideration. By (2), \(Y^3-1=X\).
+
+Let \(S_L\) consist of the infinite places and all places above 3 or the \(s\) split primes of \(m\). The two quantities \(Y-1,Y-\omega\) have **fixed valuations throughout the coset outside \(S_L\)**. There are two cases.
+
+- At an inert rational prime the coprime integer numerators give unit \(b,c\), since the two nonreal roots do not belong to the residue field of the rational integers. At a split prime outside \(dm\), \(abc=dq^3\) is a unit. Thus \(X\) is a unit in both cases. It follows that \(Y\) is integral and all three factors of \(Y^3-1\) are units.
+- Consider a split \(p\mid d\) with \(p\nmid m\) and any place of \(L\) over it. Every scaled rational point \(T'\) reduces to \(J\), because its denominator coordinate is \(\alpha q(T)\) and its two primitive numerators are units at \(p\). This includes the origin. Thus \(\bar\lambda T'\) reduces to \(O\), and \(R\) has the same reduction as \(R_0\). In particular the reduction of \(P'\) specifies which one of \(a,b,c\) is nonunit, since the three roots are distinct. The other two are units, \(q\) is a unit, and the valuation of the nonunit is exactly that of \(d\). Therefore \(v(X)\) is fixed. If \(v(X)<0\), all three \(Y-\omega^i\) have valuation \(v(X)/3\). For \(v(X)=0\) they are units. If \(v(X)>0\), precisely one has valuation \(v(X)\). Its index is fixed because the morphism \([W:V]:E\to\mathbb P^1\) has good reduction and \(R,R_0\) have the same reduction.
+
+Set \(f=(Y-1)/(\omega-1)\), \(h=-(Y-\omega)/(\omega-1)\), and define \(f_0,h_0\) using \(R_0\). Both are nonzero and \(f+h=1\). The valuation calculation gives \(f/f_0,h/h_0\in\mathcal O_{L,S_L}^{\times}\). The pairs \((f,h)\) therefore lie in the subgroup generated by \((f_0,h_0)\) and the square of this \(S_L\)-unit group. Its rank is at most \(1+2(|S_L|-1)\ll 1+s\), with an absolute constant because \([L:\mathbb Q]\le18\). The Beukers–Schlickewei bound \(2^{8k+8}\) for \(x+y=1\) in a group of rank \(k\) gives at most \(C^{1+s}\) possible \(Y\). Each recovers \(X=Y^3-1\), and the invertible linear fractional expression \(X=\omega(u+\omega^2v)/(u+\omega v)\) recovers \([u:v]\). The real cube equation then determines the point on the twist uniquely. Positive-rank twists have trivial rational torsion, so there are \(3^r\) cosets. Rank-zero torsion and the axial pairs cost an absolute constant. [Beukers and Schlickewei, Theorem 1.1](https://webspace.science.uu.nl/~beuke106/s-units.pdf) · [Twist and torsion facts](geometry.md)
+
+## The zero coset only needs primes equal to one modulo nine
+
+Suppose \(P=[3]T\) with \(T=(u/q,v/q)\) primitive and signed. Define the fixed binary sextic
+\[
+                     D(u,v)=u^6+u^3v^3+v^6 .
+\]
+Every prime factor of \(D(u,v)\) other than 3 is \(1\bmod9\), is coprime to \(d q\), and divides \(q(P)\) to exactly its exponent in \(D(u,v)\). In fact the quadratic factor of the primitive numerators of \(P\) is
+\[
+ \begin{cases}
+   (D(u,v)/3)^3,&u\equiv v\bmod3,\\
+   3D(u,v)^3,&u\not\equiv v\bmod3 .
+ \end{cases}                                                         \tag{5}
+\]
+To see this, apply the ratio formula (2) for \(\lambda\) and its conjugate for \(\bar\lambda\). For \(x=u^3,\ y=v^3\) the resulting primitive ratio before cancellation is
+\[
+ F:G=(x^3+6x^2y+3xy^2-y^3):(y^3+6xy^2+3x^2y-x^3).
+\]
+Here \(F+G=9xy(x+y)\) and \(F^2-FG+G^2=3(x^2+xy+y^2)^3\). Evaluating \(F\) at \(x=0,\ y=0,\ x=-y\) shows that no prime other than 3 divides both. If \(u\equiv v\bmod3\), the cubes \(x,y\) have the same unit residue modulo 9. Both forms vanish modulo 9 and their sum has valuation exactly two. Otherwise neither form vanishes modulo 3. Thus the canceling gcd is respectively 9 or 1, which proves (5). Since \(D=\Phi_9(u,v)\), a prime \(p\ne3\) dividing it sees \(u/v\) of multiplicative order exactly nine; \(u^3+v^3=dq^3\) is a unit there. The primitive norm of \(P\) then has valuation \(3v_p(q(P))\), giving the assertion.
+
+For any finite set \(S_9\) of primes \(1\bmod9\), there are at most \(C^{1+|S_9|}\) such points \(P\) **over all positive cube-free cores together** for which the \(1\bmod9\) prime factors of \(q(P)\) lie in \(S_9\). The primitive integer pair \((u,v)\) solves the Thue–Mahler equation in which the only allowed prime factors of \(\Phi_9(u,v)\) are those in \(S_9\cup\{3\}\). The form is fixed and irreducible of degree six, so the uniform Thue–Mahler bound applies. The primitive ratio fixes the positive cube-free core and the original point uniquely, up to simultaneous sign fixed by the positive cube sum. Consequently the zero coset at one integer obeys the desired polylogarithmic bound whenever \(|S_9|=O(\log\log(3n))\), independently of rank and with no restriction on any other prime. If \(S_9\) is empty, there is no non-torsion example: then \(D\) is 1 or 3, and \(D\ge(3/4)\max(|u|,|v|)^6\) forces both numerators to have absolute value at most one. The resulting points belong to the rank-zero cores 1 and 2. For \(T=(1,2)\) on \(F_9\), the sextic is 73. [Uniform Thue–Mahler bound, §1](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0122/LOG_0037.pdf) · [Signed primitive product at every index](The%20size%20of%20primes%20new%20on%20a%20rational%20line.md#exact-primitive-weight-on-a-signed-rational-line)
+
+## Which primes can occur after repeated division by three?
+
+For \(a\ge1\) define a set of rational primes using the **fixed** cubic \(F_1\):
+\[
+ \mathcal A_a=\{p\equiv1\bmod3:\ 3^{2a+1}\mid\#F_1(\mathbb F_p)\},
+ \qquad \mathcal A_a(d)=\{p\in\mathcal A_a:p\nmid d,\ d\text{ is a cube modulo }p\}.
+\]
+Here the group order includes the points at infinity. If \(P=[3^a]T\) is nontorsion, write \(P=(u_P/q_P,v_P/q_P)\) in primitive form and \(A(P)=u_P^2-u_Pv_P+v_P^2\). Every prime \(p\ne3\) of \(A(P)\) belongs to \(\mathcal A_a(d)\), divides \(q_P\), and satisfies
+\[
+ p\equiv1\pmod {3^{a+1}},\qquad p\ge (\sqrt{3}\,3^a-1)^2 .
+ \tag{6}
+\]
+In fact put \(m_{\mathcal A}=\prod_{p\in\mathcal A_a(d)}p^{v_p(m)}\). At a single \(n=dm^3\) the consequences for represented points in \(3^a\Lambda\) are
+\[
+ \#\{P\in3^a\Lambda\setminus\{O\}:q_P\mid m\}
+      \le C^{1+\omega(m_{\mathcal A})},\qquad
+ \tfrac23 H(P)\le \log m_{\mathcal A}+O(1).                         \tag{7}
+\]
+The constants are absolute even as \(a,r,d\) vary. For a prescribed finite \(S\subset\mathcal A_a\), at most \(C^{1+|S|}\) nontorsion points occur across **all twists together** if every prime of \(q_P\) belonging to \(\mathcal A_a\) lies in \(S\). With \(S\) empty there are none.
+
+To prove the prime restriction, use (5) on the immediate predecessor \(Q=[3^{a-1}]T\). All \(p\ne3\) in \(A(P)\) are good split primes and \(v_p(A(P))=3v_p(q_P)\). On the smooth model \(F_d/\mathbb F_p\), the reduction of \(P\) is a nonzero infinity flex. Its annihilator in \(\mathcal O=\mathbb Z[\omega]\) is \((\lambda)\), where \(\lambda=1-\omega\). The reduction of \(T\) is killed by \(\lambda^{2a+1}\) and is not killed by \(\lambda^{2a}\), since \(3^a\) is a unit times \(\lambda^{2a}\). Its annihilator is therefore exactly \((\lambda^{2a+1})\). All the CM endomorphisms commute with Frobenius at the split prime, so Frobenius is an Eisenstein integer \(\pi\) of norm \(p\), as in the companion argument. Rationality of the reduction gives
+\[
+                  \pi-1\in(\lambda^{2a+1})=3^a\lambda\mathcal O .
+\]
+Thus \(3^{2a+1}\mid N(\pi-1)\) and \(\sqrt p+1\ge|\pi-1|\ge\sqrt3\,3^a\). Also \(\operatorname{Tr}(\lambda(x+y\omega))=3x\), so \(p=1+\operatorname{Tr}(\pi-1)+N(\pi-1)\equiv1\bmod3^{a+1}\). Since \(a\ge1\), Frobenius fixes \(F_d[3]\) pointwise. All nine flexes are rational over \(\mathbb F_p\), including one with zero second coordinate. Hence \(d\) is a cube modulo \(p\) and \(F_d\simeq F_1\) there. Its order is \(N(\pi-1)\), as claimed. [CM Frobenius computation](The%20size%20of%20primes%20new%20on%20a%20rational%20line.md#counting-the-possible-frobenius-elements)
+
+Now apply the *same sextic* \(\Phi_9\) to \(Q\). All its prime factors except 3 lie in \(\mathcal A_a(d)\cap\{p:p\mid m\}\). The preceding Thue–Mahler count gives (7), without increasing its degree or its constant at any depth. For the height inequality use \(\log A(P)=2H(P)+O(1)\), valid for both signs, and \(v_3(A(P))\le1\). For example, the size bound rules out \(109\equiv1\bmod27\) at every ninefold multiple. The prime 271 divides the quadratic factor of \([9](3,-2)\) on \(F_{19}\). At the next depth, 2269 divides the quadratic factor of \([27](11/2,5/2)\) on \(F_{182}\).
+
+The restriction is stronger than its congruence consequence. The natural density of \(\mathcal A_a\) among all rational primes is \(1/(2\cdot3^{2a-1})\). Indeed \(F_1\) has all nine flexes rational at every split \(p\). Its Frobenius is the generator of a prime of norm \(p\) congruent to 1 modulo \(\lambda^2\). There is only one such associate because the six units map bijectively onto \((\mathcal O/(\lambda^2))^\times\). The additional condition on the order of \(F_1\) is exactly that this generator be 1 modulo \(\lambda^{2a+1}\), since \(\lambda\) is the only prime above 3. The ray class group of this modulus has order \(2\cdot3^{2a}/6=3^{2a-1}\) by class number one. The modulus is stable under conjugation, so its ray class field is Galois over \(\mathbb Q\), and the required rational primes split completely in that field. If \(d\) has a prime factor other than 3, the density of \(\mathcal A_a(d)\) is a further factor of three smaller. The cyclic cubic extension \(\mathbb Q(\omega,\sqrt[3]d)/\mathbb Q(\omega)\) ramifies above that prime, while the ray class field is unramified there. They are linearly disjoint over \(\mathbb Q(\omega)\), and complete splitting in their compositum gives the density. These densities describe the available primes. An individual multiplier can select them preferentially. [Milne, ray class groups and the density theorem](https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=158)
+
+There is also a constraint on the integer index \(j\) of a represented point on any rational line. Write \(j=3^b k\) with \(3\nmid k\). For every \(1\le a\le b\), let \(s_a(d,m)=\#\{p\in\mathcal A_a(d):p\mid m\}\). Then
+\[
+               (b-a+1)\tau(k)\le s_a(d,m)
+               \qquad\text{if } q([j]G)\mid m.                       \tag{8}
+\]
+Indeed, among the divisors \(h\mid j\), exactly \((b-a+1)\tau(k)\) are divisible by \(3^a\). Each such \(h\) is at least three and supplies a good split prime first seen at \(h\) and dividing \(A([h]G)\). These primes are different for different \(h\), lie in \(\mathcal A_a(d)\) by (6), and persist in \(q([j]G)\). [Sharp primitive index](The%20size%20of%20primes%20new%20on%20a%20rational%20line.md#the-sharp-exceptional-index-on-every-rational-line) · [Exact arithmetic verifier](../code/check_829_split_multiplier.py)
+
+## An independent restriction from division by four
+
+For \(b\ge2\), use the second fixed cubic \(F_2:x^3+y^3=2\) to define
+\[
+ \mathcal B_b=\{p\equiv1\bmod3:4^b\mid\#F_2(\mathbb F_p)\},
+ \quad \mathcal B_b(d)=\{p\in\mathcal B_b:p\nmid d,\ d/2\text{ is a cube modulo }p\}.
+\]
+Write \(m_{\mathcal B}\) for the part of \(m\) supported on \(\mathcal B_b(d)\). The signed representations in \(2^b\Lambda\) satisfy
+\[
+  \#\{P\in2^b\Lambda\setminus\{O\}:q_P\mid m\}\le C^{1+\omega(m_{\mathcal B})},
+  \qquad \tfrac12 H(P)\le\log m_{\mathcal B}+O(1).                  \tag{9}
+\]
+For points in both \(2^b\Lambda\) and \(3^a\Lambda\), the **intersection** \(\mathcal B_b(d)\cap\mathcal A_a(d)\) suffices in both parts of (9). These bounds have absolute constants. As in (7), a fixed allowed set of \(s\) primes from the corresponding \(d\)-independent sets bounds the count across all twists together by \(C^{1+s}\).
+
+For the proof, write \(P=[4]U=[2]R\), with \(U=(u/q,v/q)\) and \(R=[2]U\). The doubling law gives numerator ratio \(F:G\), where
+\[
+  F=v(2u^3+v^3),\qquad G=-u(u^3+2v^3).
+\]
+The coordinate before reducing the denominator is \(q(v^3-u^3)\). Coprimality of \(u,v\) gives \(\gcd(F,G)=1\) or 3. Indeed a common prime divides \(2u^3+v^3\) and \(u^3+2v^3\), hence is 3, and when \(u\equiv v\bmod3\) both expressions have valuation one by their cubes modulo nine. Define the fixed positive binary octic \(B=F^2+FG+G^2\). Up to this gcd squared, it equals \(u_R^2+u_Rv_R+v_R^2\) in the primitive coordinates of \(R\). At every \(p\ne3\) dividing \(B\), the ratio \(u_R/v_R\) has order three, so \(p\equiv1\bmod3\), \(p\nmid u_R-v_R\) and \(dq_R^3\equiv2v_R^3\bmod p\). In particular \(p\nmid dq_R\) and \(d/2\) is a local cube. The denominator formula for the double of \(R\) gives \(v_p(q_P)=v_p(B)\). The identity
+\[
+ F^2-FG+G^2=(u^2-uv+v^2)(u^2+uv+v^2)^3
+\]
+applied to \(R\) shows that every such \(p\) divides \(A(P)\), establishing the additional intersection restriction when \(3^a\mid P\) in the group.
+
+If \(P=[2^b]T\), choose \(R=[2^{b-1}]T\). Its reduction is affine while its double is a flex. Thus the component of \(\bar R\) of 2-power order has order exactly two. The corresponding component of \(\bar T\) has order \(2^b\). Since 2 is inert in \(\mathcal O\), its CM annihilator is exactly \((2^b)\), forcing \(\pi-1\in2^b\mathcal O\). The local cube condition identifies \(F_d\) with \(F_2\). Consequently \(4^b\mid\#F_2(\mathbb F_p)\), \(p\equiv1\bmod 2^b\), and \(p\ge(2^b-1)^2\). The valuation \(v_3(B)\) is at most three by the gcd calculation and \(v_3(u_R^2+u_Rv_R+v_R^2)\le1\). Positivity and homogeneity give \(\log B=8H(U)+O(1)=H(P)/2+O(1)\). Here \(F,G\) have no common real projective zero.
+
+The octic has at least three distinct linear factors over a fixed number field: the two quartics \(F-\omega G,F-\omega^2G\) have disjoint zeros, and neither can be a fourth power of a linear form, since its two end coefficients are nonzero and its \(u^2v^2\) coefficient vanishes. In its splitting field choose three distinct linear factors, rescaled to satisfy one linear relation. Away from a fixed finite set of primes containing all denominators and constants in this factorization, the linear factors evaluated at \((u,v)\) are integral. When \(B(u,v)\) is a unit they are all units. Ratios from the relation solve one two-term unit equation whose group rank is \(O(1+\omega(m_{\mathcal B}))\). Their ratio determines the primitive slope, hence \(U\) and the core. This proves (9). [Two-term unit bound](https://webspace.science.uu.nl/~beuke106/s-units.pdf)
+
+The density of \(\mathcal B_b\) is \(1/(2\cdot4^{b-1})\). At a split prime the rational 2-torsion point \((1,1)\) on \(F_2\) and its CM multiples give all of \(F_2[2]\). The infinity flexes also give \(F_2[\lambda]\). Thus Frobenius is the unique generator of the prime ideal congruent to 1 modulo \(2\lambda\). The units map bijectively onto the six invertible residues of that modulus. The order test defining \(\mathcal B_b\) is equivalent to \(\pi\equiv1\bmod 2^b\lambda\), since 2 is inert. The ray class number of this modulus is \(4^{b-1}\), giving the density as above. If the cube-free core \(d\ne2\), the extra cube test cuts this density by three, because the Kummer extension over \(\mathbb Q(\omega)\) has degree three and the ray class field has power-of-two degree. [Ray class groups and prime splitting](https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=158)
+
+In the intersection for a fixed \(d\), both \(d\) and \(d/2\) are local cubes. Thus \(F_d,F_1,F_2\) are isomorphic over \(\mathbb F_p\), and their common Frobenius satisfies \(\pi-1\in2^b3^a\lambda\mathcal O\). In particular each such \(p\) is at least \((\sqrt3\,2^b3^a-1)^2\). The converse local description uses the ray class of \(2^b\lambda^{2a+1}\) and the condition that \(d\) be a cube at \(p\). Indeed the primary generator for \(F_1\) congruent to 1 modulo this modulus fixes \(F_1[2]\), so an affine point with equal coordinates is rational and \(1/2\) is a local cube. The ray field here has degree \(4^{b-1}3^{2a}\) over \(\mathbb Q(\omega)\), by the same unit calculation.
+
+Write \(j=2^v3^w k\) with \(\gcd(k,6)=1\), \(v\ge b\ge2,\ w\ge a\ge1\). If \(q([j]G)\mid m\), at least
+\[
+                     (v-b+1)(w-a+1)\tau(k)
+\]
+**different primes of \(m\)** pass both local tests. Each \(h\mid j\) divisible by \(2^b3^a\) supplies a primitive norm prime. At that prime \([h/2]G\) is affine but its double reduces to a nonzero flex. The doubling norm identity forces the positive-sign quadratic \(u_{h/2}^2+u_{h/2}v_{h/2}+v_{h/2}^2\) to vanish modulo \(p\). The proof of (9) therefore puts \(p\) in \(\mathcal B_b(d)\), and (8) puts it in \(\mathcal A_a(d)\). First occurrence makes all the chosen primes distinct. In the sample of 19 generators, the verifier tested the local group orders and complete valuations at 282 tripling and 91 quadrupling prime incidences below 10,000 through index 30. [Finite computations](../code/check_829_split_multiplier.py)
+
+## Counting without a rank factor under ordinary Vojta
+
+Let \(m_+\) be the split part of \(m\), \(t=\log(2d)\), and \(L_+=1+\log(m_+)/t\). Assuming only ordinary rational Vojta with empty boundary on the fixed pair-proximity fourfold, for every \(\epsilon>0\)
+\[
+             R(dm^3)\ll_\epsilon 2^{\epsilon s}\log(2+L_+).             \tag{3}
+\]
+In particular \(s\le A\log\log(3n)\) gives \(R(n)\ll_{A,\nu}(\log(3n))^\nu\) for every fixed \(\nu>0\), in unrestricted rank and without \(abc\). More generally, before counting \(s\) one may discard any set of primes whose full combined logarithmic weight in \(m_+\) is at most \(Bt\), for fixed \(B\), changing the implied constant by a factor depending on \(B\). This permits all split core primes with \(v_p(m)\le B\) to be discarded.
+
+In a shell \(Y\le H(P)<2Y\) above \(C_Bt\), let \(A_P\) be the log denominator contributed by the retained split primes. One has \(cY\le A_P\le CY\) by the split-part estimate. To each point attach a probability vector with coordinates
+\[
+                x_{P,p}=v_p(q(P))\log(p)/A_P .
+\]
+For a collection of points whose pairwise log gcds are at most \(c\eta Y\), one has \(\sum_p\min(x_{P,p},x_{Q,p})\le\eta\) at distinct \(P,Q\). Here the numerator of each summand can be bounded using its smaller unnormalized weight and the smaller of the two total weights. For each fixed \(\eta>0\) the fourfold theorem partitions the shell into \(O_\eta(1)\) such collections, by coloring its graph of large pairwise overlaps. Low-height positive points number \(O_B(1)\) on each twist under the same conjecture. [Coloring theorem and split weights](Products%20of%20denominators%20at%20one%20integer.md#a-height-comparison-for-pairs)
+
+For completeness, take entrywise square roots of the probability vectors, obtaining unit vectors \(v_P\) in \(\mathbb R^s\). Cauchy–Schwarz applied to the smaller and larger entries gives
+\[
+  0\le \langle v_P,v_Q\rangle
+   \le \sqrt{\Bigl(\sum_p\min(x_{P,p},x_{Q,p})\Bigr)
+                  \Bigl(\sum_p\max(x_{P,p},x_{Q,p})\Bigr)}
+   \le \sqrt{2\eta}.
+\]
+Write \(\rho^2=2\eta\) and take \(k=\max(1,\lceil4e\rho^2s\rceil)\). The symmetric tensors \(v_P^{\otimes k}\) lie in dimension \(D=\binom{s+k-1}{k}\). For \(M\) vectors the squared Frobenius norm of the Gram matrix is at least \(M^2/D\), by its trace and rank, and is at most \(M+M(M-1)\rho^{2k}\). For sufficiently small absolute \(\eta\), \(D\rho^{2k}\le(e\rho^2(s+k)/k)^k\le1/2\). Hence \(M\le2D\) and
+\[
+               \log M\ll 1+\log(2/\eta)+\eta s\log(2/\eta).
+\]
+For \(s=0\) the high shell is empty. Otherwise take \(\eta\) sufficiently small in terms of \(\epsilon\). Only \(O(\log(2+L_+))\) high shells occur, since \(\log m_+\ge cY\) in every one. This proves (3).
+
+The same argument also gives an unconditional estimate beyond the range where (1) is sharp:
+\[
+ R(dm^3)\ll \log(2+L_+)\,
+    \exp\!\left(C(r+1)\log\!\left(2+\frac{s}{r+1}\right)\right).       \tag{4}
+\]
+Indeed the denominator subgroup property gives \(\log\gcd(q(P),q(Q))\ll H(P-Q)\) for distinct points in positive rank. Cover the canonical-height ball containing a shell by \((C/\sqrt\eta)^r\) balls of radius a sufficiently small absolute multiple of \(\sqrt{\eta Y}\). Within each ball the preceding tensor bound applies. Low-height points cost \(O(C^r)\) by lattice packing. For \(s\le C_0(r+1)\) choose a fixed small \(\eta\); otherwise choose \(\eta=c(r+1)/s\) with small fixed \(c>0\). This gives (4). Consequently the fixed-power Erdős bound holds without conjectures if \((r+1)\log(2+s/(r+1))=O(\log\log(3n))\). For example this allows \(r\) of order \(\sqrt{\log\log n}\) and \(s\) as large as \(\exp(c\sqrt{\log\log n})\), regardless of all the prime exponents. [Denominator subgroups and height norm](geometry.md)

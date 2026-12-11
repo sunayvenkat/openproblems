@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-14",
+  "full_solution_found": true,
+  "target": "Erdos143.erdos_143.parts.ii",
+  "url": "https://conjectures.io/problems/erdos143-erdos-143-parts-ii",
+  "answer": "False: a countably infinite rational A subset (2,infinity) has |ka-b|>1 for every ordered distinct pair and positive integer k, but divergent reciprocal-logarithmic weight.",
+  "proof_file": "erdos143-counterexample.tex",
+  "proof_sha256": "5ff6c8e9785a36bb40a7015e6eea5e1cd6671411f392c48c9820023f4b0f2e3c",
+  "source_attribution": {
+    "author": "Mattia Apicella",
+    "title": "A rational counterexample to the reciprocal-logarithmic assertion in Erdos problem 143",
+    "revision": "3a9189c3e0c6a400e368948fc47ab2d449d1c1de",
+    "revision_date": "2026-10-26",
+    "url": "https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex",
+    "scope": "The rational-block construction is existing work by Apicella. This session does not claim original discovery, publication, external acceptance, or established novelty."
+  },
+  "work_completed_here": [
+    "Read the full revised construction and analytic argument.",
+    "Derived a self-contained elementary replacement for periodic primitive selection, using a weak zeta bound and the weighted first moment of Omega.",
+    "Reconstructed the finite extension, allowing the auxiliary q to be an integer coprime to all private primes.",
+    "Checked all infinite-union quantifiers and uniform mass gain >1/4608 per extension.",
+    "Obtained separate fresh-context adversarial reviews of the analytic lemma and the construction; both returned no defect.",
+    "Ran exact finite rational-arithmetic controls, with scope explicitly distinguished from the infinite proof."
+  ],
+  "completion_audit": [
+    {
+      "requirement": "A problem actually on the requested site",
+      "evidence": "Live dedicated catalog page and pinned bundle manifest identify Erdos143.erdos_143.parts.ii, source type hash d67e6578eee8f3a70ba0d0b5c0035e56073ee6d2505bee0c99f768e41e21e73d.",
+      "result": "proved"
+    },
+    {
+      "requirement": "Full solution, not a special case or finite search",
+      "evidence": "Theorem 1 and the final proof construct an infinite counterexample, refuting the complete universal convergence statement.",
+      "result": "proved"
+    },
+    {
+      "requirement": "All ordered pairs and every positive integer multiplier",
+      "evidence": "Rational denominator gaps preserve all old multiples uniformly; reverse direction follows from block ordering; primitivity protects within-block pairs; a single finite configuration contains any pair for all k.",
+      "result": "proved"
+    },
+    {
+      "requirement": "Countably infinite set contained in (1,infinity)",
+      "evidence": "Countable union of finite rational blocks above 2; unbounded partial mass proves infinitude; strict pair separation proves local finiteness.",
+      "result": "proved"
+    },
+    {
+      "requirement": "Reciprocal-logarithmic series diverges",
+      "evidence": "Primitive selection gives weight >1/48, each block >1/(192D), each round at least D/24 blocks, hence W(F_R)>R/4608.",
+      "result": "proved"
+    },
+    {
+      "requirement": "No unproved analytic assumption",
+      "evidence": "Selection uses the integral test, a finite Euler-product bound for zeta(s), Omega(n)=sum_{p^j divides n}1, Markov truncation and summation by parts for a periodic set.",
+      "result": "proved"
+    },
+    {
+      "requirement": "Nontrivial and persistent mathematical work",
+      "evidence": "The goal spans extensive earlier failed routes. The completed reconstruction combines analytic prime-factor estimates, primitive antichains, periodic residue filters and exact rational separation.",
+      "result": "documented"
+    },
+    {
+      "requirement": "Fidelity about source and originality",
+      "evidence": "Artifact and review record explicitly credit Apicella. The new analytic derivation and integer-q modification are separated from the existing resolution; no priority claim is made.",
+      "result": "documented"
+    }
+  ],
+  "reviews_file": "erdos143-review.txt",
+  "arithmetic_check": {
+    "points": 4,
+    "ordered_pairs_checked": 12,
+    "multiplier_scope": "For each ordered pair, the exact nearest positive integer multiplier minimizes the distance over all positive multipliers.",
+    "minimum_pair_distance": "1159257892879296/24151206101651",
+    "all_residues_checked_for_first_block": 10712,
+    "reset_grid_checks": 798,
+    "private_primes": [
+      103,
+      484229
+    ],
+    "scope": "Exact local arithmetic only. Toy labels are consecutive integers, not analytic weight certificates. These checks do not prove the infinite theorem; that proof is separate."
+  },
+  "limitations": [
+    "No Lean build or TeX compilation performed.",
+    "No external human expert acceptance claimed.",
+    "The finite arithmetic checks are not the proof of the infinite result.",
+    "This obtains a complete solution using existing construction; it does not claim an original breakthrough in the underlying conjecture."
+  ],
+  "external_actions": "No message or submission sent."
+}

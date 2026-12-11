@@ -21,4 +21,19 @@ Other material:
 - `notes/marcus-block-working.tex`, `notes/marcus-amplification-interpolation.tex`, `notes/marcus-reflection-experiments.tex`: working notes.
 - `code/`: counterexample searches (block, chaos, replica, spectral, Gaussian interpolation, vector SDP) and the SDP certificate pipeline. Their outputs are in `results/`.
 
+### 13–14 November 2026 searches (uploaded 11 December 2026)
+
+These later rounds found no counterexample and proved no new case. The updated `notes/marcus-goal-state.txt` logs each run, its best value and the routes not to repeat.
+
+- `code/marcus-endpoint-spectral.py`: tests a dimension-uniform endpoint inequality, with 1,100 restarts over (m,k,r) = (3,2,6), (4,2,7), (3,3,6), (5,2,8), (5,3,4). No negative value appeared beyond roundoff. A negative value would not refute Marcus anyway.
+- `code/marcus-split-spectral.py`: one-linear-factor Rayleigh minimisation on the real Marcus domain.
+- `code/marcus-binary-replica-correction.py`: an independent moment check of the fourth-cumulant correction now added to `notes/marcus-amplification-interpolation.tex`. The correction can be negative on a nonsplit feature polynomial, but that is not a Marcus counterexample.
+- `code/marcus-theta-transfer.py`: tensor-network tests on three disjoint paths with shared endpoints.
+- `code/marcus-fano-search.mjs`: a Fano-plane structured search.
+- `code/marcus-block-search.mjs` now takes an optional support mask.
+
+Each script's outputs are in `results/` with the run date in the filename (`131126` means 13 November 2026). See also `meta/erdosgpt/reports/Hexagon matrix counterexample routes.md` and its `research_notes/` folder, which tested both Marcus conjectures with permanent/Fock and mixed-determinant frameworks. That round proved one restricted order-four specialisation and found no counterexample.
+
+To continue, read `notes/marcus-goal-state.txt` first. One route is to push the exact SOS pipeline to the next unproved (m,k) (`code/marcus-invariant-sdp.py` → `code/marcus-invariant-certify.py` → `code/marcus-invariant-verify.mjs`). Alternatively, find a proof strategy that avoids the failed inductive inequality.
+
 No novelty check has been done.

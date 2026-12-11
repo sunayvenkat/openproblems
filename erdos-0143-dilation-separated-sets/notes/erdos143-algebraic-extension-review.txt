@@ -1,0 +1,75 @@
+14 November 2026: proposed qualitative extension; priority not established.
+
+Historical artifact version: erdos143-algebraically-independent.tex
+SHA256: 46397f1d6a2f52a94c67ca5d0ba03cee8a1ce2ae39c20dd3b11a29fe81356e9f
+The file was subsequently strengthened with tagged tail separation.
+The current strongest standalone proof and review are
+erdos143-power-separated.tex and erdos143-power-separated-review.txt.
+
+Exact proposed theorem:
+There is a countably infinite algebraically independent A subset (2,infinity)
+with |ka-b|>1 for all ordered distinct a,b in A and positive integers k,
+and sum_{a in A} 1/(a log a)=infinity.
+
+Attribution and distinction:
+The original rational counterexample and its private-prime block mechanism
+are Mattia Apicella's. The earlier erdos143-counterexample.tex reconstructs
+that result, with an elementary replacement for its analytic selection
+lemma. No research novelty was established for that reconstruction.
+The present draft enlarges the admissible rational states: old points
+assigned to one prime need no common dilation or denominator. Each finite
+state can be independently re-encoded densely while retaining its private
+primes and the uniform weight increment. Standard nested-box fusion then
+excludes all rational polynomial relations. The new finite-state flexibility
+is the substantive additional argument; polynomial avoidance is standard.
+
+A scalar dilation of the rational example retains rational pairwise ratios
+and cannot yield this theorem. Individual transcendence or strict separation
+alone would not establish a substantial strengthening.
+
+Mathematical checks:
+1. /root/audit_flexible_state_extension independently checked flexible-state
+   extension, repositioning, and geometric openness, assuming the selection
+   lemma. No defect found after thorough examination.
+2. /root/audit_independent_fusion independently checked the nested boxes,
+   all-multiplier strict separation at the limit, polynomial enumeration,
+   and persistent birth-weight lower bounds, assuming the preceding lemmas.
+   No issue found.
+3. The root rechecked all proofs and interfaces. The selection lemma is
+   unchanged from the earlier version separately reviewed by
+   /root/audit_weighted_selection, which found no defect.
+4. erdos143-flexible-state-check.json records exact finite rational checks:
+   four repositioned points, twelve ordered pair minima over all positive
+   multipliers, one broken old rational linear relation, and 800 reset-grid
+   checks. These computations do not certify an infinite independent set;
+   that assertion rests on the proof.
+
+Priority and literature check:
+/root/audit_extension_novelty compared the draft with Apicella's pinned
+26 October manuscript, current public repository and blog, and the primary
+Koukoulopoulos-Lamzouri-Lichtman paper. No public irrational-ratio or
+algebraic-independence extension was located. KLL's density-zero statements
+do not imply reciprocal-logarithmic convergence and do not contradict the
+proposed theorem.
+
+However, Apicella's README explicitly mentions unpublished later probabilistic
+extensions without stating their conclusions. That sentence was already in
+the initial 2 October commit. The public tree, branch, five commits, and
+inspected linked materials do not identify those extensions. They may overlap
+the present draft. Absence of a located public theorem is not proof of priority.
+
+Primary sources:
+https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex
+https://github.com/mapice/erdos-143-candidate-disproof/blob/a3af68479376baaff4fa02cab8f40909f48ce772/README.md#L154
+https://arxiv.org/html/2502.09539v1
+
+Limits:
+No exhaustive prior-art search, author correspondence, or unpublished notes
+were available. Haight's original full paper and the linked Zenodo records
+were not fully audited; relevant density claims were checked in KLL.
+Cross-model skipped: non-interactive context.
+No external expert review, Lean build, TeX compilation, external message,
+or submission was performed. These are same-model agent checks, not human
+peer review. This is a complete proposed proof of a qualitative extension,
+not a certified original breakthrough. The stricter originality goal remains
+active; the old rational reconstruction does not complete it.

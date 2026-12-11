@@ -1,0 +1,13 @@
+{
+  "points": 4,
+  "ordered_pairs_checked": 12,
+  "multiplier_scope": "For each ordered pair, the exact nearest positive integer multiplier minimizes the distance over all positive multipliers.",
+  "minimum_pair_distance": "1159257892879296/24151206101651",
+  "all_residues_checked_for_first_block": 10712,
+  "reset_grid_checks": 798,
+  "private_primes": [
+    103,
+    484229
+  ],
+  "scope": "Exact local arithmetic only. Toy labels are consecutive integers, not analytic weight certificates. These checks do not prove the infinite theorem; that proof is separate."
+}

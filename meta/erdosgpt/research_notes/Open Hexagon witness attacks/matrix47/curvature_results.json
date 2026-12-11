@@ -1,0 +1,9 @@
+{
+  "residual_norm": 0.9999999999999998,
+  "gradient_norm": 3.381757528708722e-13,
+  "smallest_numerical_hessian_eigenvalues": [],
+  "eigensolver_status": "ARPACK error -1: No convergence (81 iterations, 0/1 eigenvectors converged)",
+  "derivative_self_checks": "passed",
+  "prior_attempt": "2001 iterations, 0/3 eigenvectors converged",
+  "scope": "One stalled deletion start; numerical only"
+}

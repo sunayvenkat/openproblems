@@ -1,7 +1,7 @@
-ACTIVE GOAL, fixed selection: Marcus block-permanent conjecture.
-Catalog: https://conjectures.io/problems/fulloldproblemscatalog-marcusblockpermanent-conjecture
-Do not choose another problem. Full goal remains unachieved: arbitrary m,k.
-User does not want Lean formalization yet.
+ACTIVE GOAL: completely solve one target from conjectures.io; the user permits any problem.
+Full goal remains unachieved. No full proof or counterexample has been obtained.
+Old fixed-Marcus selection language below is historical, not a current user constraint.
+The user does not require Lean formalization.
 
 STRONGEST CURRENT RESULTS (6 Nov 2026, continuation):
 Complete cases now proved, including equality iff block diagonal with no zero
@@ -85,7 +85,7 @@ Output marcus-banded-transfer-results.json. No proof for general rings.
 All processes started in this continuation have completed.
 
 RUNTIME:
-Python python works.
+Python C:/Users/sunay/AppData/Local/Python/pythoncore-3.14-64/python.exe works.
 cvxpy, scipy etc installed under .research-tools/python. Native DLL imports
 need require_escalated tool execution due sandbox DLL access; auto-review
 has approved these research runs. Node standalone exact verifier works in
@@ -164,3 +164,304 @@ selection contain survey. Many tempting entries already solved. All survey
 agents finished. No need to repeat the catalog or request permission.
 Applicable user guidelines: Ponytail full; Karpathy coding skill loaded.
 Deep-research skill used for initial delegated catalog survey, now finished.
+
+13 NOVEMBER 2026: LATEST CONTINUATION, NO FULL SOLUTION
+All newly launched processes finished; none remains live.
+See tasks/conjectures-goal-20261113.json latest_attempt for full run index.
+Endpoint normalized searches: 1,100 restarts over (m,k,r)=(3,2,6),
+(4,2,7),(3,3,6),(5,2,8),(5,3,4); no negative beyond roundoff.
+marcus-endpoint-spectral.py now reuses marcus-gaussian-interpolation.py.
+Actual split-factor coordinate eigensolver: marcus-split-spectral.py.
+300 restarts m3k4r6 best1.0000044781489075;
+400 orthogonal-inside-block restarts m4k3r6 best15.811234469117073.
+All are numerical finite searches, not universal certificates.
+New explicit fourth-cumulant correction for binary-quadratic replicas in
+marcus-amplification-interpolation.tex; independent small-copy moment check
+in marcus-binary-replica-correction.py. The quadratic form can be negative
+on a nonsplit feature polynomial, but that is NOT a Marcus counterexample
+or a negative endpoint example. Products of m=3,4,5,8,12 linear feature
+forms gave positive correction in bounded searches. Do not repeat them.
+This continuation's mathematical progress classification is NO PROGRESS
+toward full resolution. No general inequality or valid counterexample found.
+Goal remains active, not complete and not blocked merely by difficulty.
+Current user allows any problem; earlier fixed-selection text is historical.
+
+NEXT CONTINUATION, 13 NOVEMBER: STRUCTURED CONSTRUCTIONS
+No full solution; all launched processes completed.
+marcus-theta-transfer.py implements a new constant-size tensor network
+for three internally disjoint paths joining the same two endpoint variables.
+Each edge e carries p_e=a*x_u^2+b*x_u*x_v+c*x_v^2, always split over C.
+Numerator: edge bra/ket endpoint degrees are 0..2 (nine paired states),
+vertex tensor is delta(sum holodegrees=sum antidegrees)*(sum holodegrees)!.
+Denominator: replace p_e by sqrt(2)*a*y_u+b*w_e+sqrt(2)*c*y_v,
+where each mixed edge feature w_e is private. Integrate it to get four
+paired endpoint states; this equals the block Gram permanent because
+the simple graph has no parallel edges. Path lengths >=2 are necessary.
+A path transfer is E*(V*E)^(length-1); three path boundaries contract
+with the degree-three vertex tensors. Scales tracked in logs.
+Independent direct Fock expansion and per(G) DP checks passed on four
+random small theta configurations. 3000 samples,15 refinements:
+best log ratio1.098612288668214 (ratio3), no counterexample.
+Do not infer a universal theta bound from these numerical minima.
+marcus-fano-search.mjs uses 7 triples {i,i+1,i+3} mod7, two vectors
+per triple. m7k2r7, 150 restarts*700 steps, min ratio1.0000006397847438.
+marcus-block-search.mjs now accepts an optional coordinate mask; default
+behavior unchanged. Existing permutation, gradient and analytic checks
+passed, plus masked equality/support checks. No negative witness.
+Separate exact-integer totient LIS scan to100000000 found no counterexample
+to Erdos49 exact strict prime extremality; f(N)=pi(N) throughout scan,
+final5761455. Both totient sieve and strict LIS checked independently
+through100. Results in erdos49-finite-search-100000000.json; no universal
+result or novelty claimed. Dedicated target is still open at
+https://conjectures.io/problems/erdos49-erdos-49-variants-primes-maximal
+Full objective remains unresolved and active.
+
+NEXT CONTINUATION, 13 NOVEMBER: ERDOS 949 AND NEW CATALOG ADDITIONS
+No complete solution to any target. Partial theoretical progress only.
+erdos949-ramsey-reductions.tex contains seven proved sufficient conditions
+or necessary counterexample properties, all explicitly marked partial:
+K4-free difference graph plus a sum-obstruction example; rich r_S(2s)
+criterion; uniformly bounded r_S(h)<c case; regular-c with |R_S|<c case;
+midpoint exceptions <c and dyadic saturation under a negative answer;
+uniform finitely additive measure with c positive-overlap shifts; and the
+positive translation-invariant-mean case. The last proof was simplified
+to finite additivity plus Erdos-Dushnik-Miller; Roth is no longer needed.
+The uniform-measure criterion does NOT assume translation invariance.
+It still requires a measure null on all <c sets and c positive-overlap
+shifts. No such measure is constructed for every S. This is the key gap,
+along with full-cardinality, many-rich-differences nonmeasurable S.
+No global regularity of c is assumed. Finite identity checks in
+erdos949-finite-checks.py passed all 356 sum-free subsets of +-1,...,+-6,
+1186 greedy sets and 2118 midpoint-overlap identities. They do not verify
+infinite-cardinal or finite-additive measure arguments independently.
+
+Rank-47 F2-to-characteristic-zero matrix multiplication lifting was
+considered for Math30Catalog.source16. The primary author already gives
+the exact Z/4 obstruction for BOTH known F2 schemes, rank2117 in
+4096 equations/2256 variables. Source:
+https://github.com/big-brain-zaru/FastMatrixF2
+Do not recompute this as a new result. No lifting code was written here.
+A Z/4 obstruction alone does NOT exclude ramified lifts or all complex
+rank47 algorithms. An orbit-tangent argument was considered, not proved.
+The Marcus norm/operator pass found no general inequality or witness.
+
+IMPORTANT FRESH POOL: https://conjectures.io/problems/changes lists
+21 additions on 13 November absent from the old local 6 November catalog:
+Erdos151,159,295,311,322,345,388,389,393,422,423,430,461,462,467,472,
+478,483,545; Hilbert13 and RankOneAbelianStark. Read all 19 Erdős upstream
+statements this turn. Dedicated151,295,430 pages still have no attempts.
+No complete solution or new finite computation of these targets obtained.
+Erdos430 EXCLUDES1 in terms, so including1 is not a valid refutation.
+It is equivalent to385(i), not a fresh easy sequence recurrence.
+Erdos389 equivalent to integrality of
+(n+2k-1)!*(n-1)!/(n+k-1)!^2; n4 minimal k207 already known, only small n
+checked in source. No general existence proof here.
+Erdos151 beta(G)=n-tau(G) must be >=H(n). Public primary issue claims
+finite proof through39, not independently audited. Attempting a triangle-
+free subgraph meeting all maximal cliques cannot be assumed: on K4-free
+graphs this would require a no-monochromatic-triangle edge2-coloring,
+which Folkman graphs can forbid. No counterexample or reduction proved.
+Erdos295 near-(e-1)N denominator counting does NOT force many extra terms:
+one enormous denominator can contain many obstructing large primes.
+No contradiction to a bounded number of such outliers was established.
+Other fresh targets were screened only, not solved. All processes ended;
+no external submission, no independent verification, goal stays active.
+
+CONTINUATION: CIRCULANTS, SEQUENCE KERNELS AND MOC TANGENTS
+No complete solution; goal active. See tasks/conjectures-goal-20261113.json.
+Erdos151: 12392 raw circulants on42 vertices, 2220 unit-equivalence
+representatives with degree<=9, all have exactly checked valid 10-set
+witnesses. Independent BigInt verifier checks every clique in each set.
+H(42)=10 follows from R(3,10)<=42 and R(3,11)>=47 in primary Goedgebeur--
+Radziszowski Table1. Thus this finite family satisfies151, not all graphs.
+Erdos423: exact membership through2000000 gives1998381 terms and1619holes;
+rapidly growing finite binary-kernel signatures reveal no simple automaton.
+No density proof, nonautomaticity proof or larger-range record claimed.
+MOC: mdo-spectral-lp.py completed250 restarts each in orders5 and6,
+with Fourier/random unitaries and additionally Paley conference in order6.
+Best signed normalized gaps -0.021207667776473416 and -0.04104022857195464.
+Saved cases independently checked by Leibniz determinants and a separate hull.
+Initial separation assertion failed at default LP tolerance; tighter solver
+tolerance and direct checks passed for all accepted runs. No failing output
+was included in the totals. No counterexample or universal theorem.
+Common-circle tangent LP uses a first-order convex-hull separation as a
+sufficient counterexample test, then checks any candidate at finite epsilon.
+2000/3000/3000 samples in orders4/5/6 found no separation above roundoff.
+No first-order positivity theorem is proved. All launched processes ended.
+New OpenAI math preprint abstracts screened: joint Dickman is two-point,
+short Egyptian fractions has unrestricted denominators, Artin gives
+infinitude not positive relative density, and cycle-clique uses m>=n.
+These do not directly solve the corresponding catalog targets. The full
+papers were not independently verified. Do not import a stronger theorem.
+
+151 DEGREE COROLLARY AND RANDOM-GRAPH OBSTRUCTION
+Every neighborhood contains no maximal clique: any contained clique extends
+by its center. Thus beta>=Delta. Degree>=10 handles every other circulant
+on42 vertices, so together with the exact enumeration all42-vertex
+circulants satisfy151. This is a finite-order class, not the full target.
+The same elementary bound invalidates the dense-random-graph heuristic:
+maximal-clique hyperedges have exceptional large independent neighborhoods.
+No random-graph disproof or new asymptotic theorem was obtained.
+
+151 RAMSEY REPAIR AND STRUCTURAL FILTERS
+Goal still active; no full solution. R(3,10)<=41 is verified from
+https://arxiv.org/abs/2401.00392, so beta<=9 on41 vertices would suffice.
+Exoo46 adjacency was read at https://cs.indstate.edu/ge/RAMSEY/g.3.11.46
+and saved in erdos151-exoo46.txt; symmetry and triangle-freeness checked.
+Corrected erdos151-ramsey-repair.py completed20*250 steps:5000 distinct
+graphs,4932 feasibility calls,no candidate,no unknown. Final20 graphs
+all have saved10-set witnesses, independently checked by enumerating every
+subset of each witness with integer adjacency masks. All20 also have
+proper5-colorings, verified in erdos151-five-color-filter.json.
+The preliminary stopped/unchecked-endpoint runs duplicate portions of the
+corrected walk and are not additional5000-graph results.
+Five-color theorem: lift red C5 edges through a proper5-coloring; this
+spanning subgraph is triangle-free and meets every clique of size>=3.
+Add all maximal edges; these lie in no G-triangle and cannot create a
+triangle. Independent sets in the resulting R are clique-free in G, so
+beta(G)>=alpha(R)>=H(n). Thus counterexamples require at least6 colors
+and, more strongly, no such triangle-free maximal-clique-hitting spanner.
+This condition is not claimed sufficient for a counterexample.
+At most one triangle is likewise handled by deleting a triangle edge.
+Minimum counterexample order must be a Ramsey jump, since beta(G-v)<=beta(G).
+Auxiliary monotone triangle-edge elimination is FALSE: the12-vertex
+icosahedron has beta6, and deleting any of its30 edges gives beta7.
+erdos151-edge-deletion-check.py proves this by exact enumeration of all
+subsets of every graph; data in erdos151-edge-deletion-obstruction.json.
+Do not pursue that elimination lemma again or claim the icosahedron
+refutes151. These are partial results, with no independently checked novelty.
+All processes were completed or intentionally stopped. No external submission.
+
+
+CONTINUATION 2026-11-14: CONSECUTIVE-PRODUCT RATIOS
+Full goal remains ACTIVE and UNACHIEVED. No full solution or counterexample.
+Erdos686 ratios4/25: finite CF candidate search k=2..256, primitive denominator<=10^60, 8,211,712 approximation bases, 1404.38 seconds, no witness. All generated admissible scales failed modular filters. Not exhaustive below the denominator bound; coefficient bounds, Decimal precision and scale window limit coverage.
+Exact fixed-length proof for k=4,6,8 only. k4 uses an integer factorization. k6 and k8 identities give N<400/200 respectively; exhaustive 121,193 pairs contain no solution. Independent original-product bisection checks all586 lower blocks. See erdos686-continued-fractions.tex and erdos686-even-small-check.py/json.
+All launched processes finished. No external submission. Do not repeat the same CF run. A full solution needs unbounded block lengths or a different complete target.
+Erdos389 correction: arbitrary-length n^epsilon-smooth strings do exist (Balog-Wooley1998). This is not the missing theorem. Their construction does not supply the required simultaneous carries; 728 positive-offset carry lemma does not handle negative offsets. n4,m9,k6 gives quotient715/12 despite m,m-1 both sqrt(2m)-smooth.
+
+2026-11-14 continuation: full goal still unachieved. Additional Google 52-vertex Ramsey seed verified triangle-free, 281 edges, degrees 10/11, and five-colorable, hence excluded by the existing sufficient class. New Erdős 9 finite-congruence-cover program reproduces the one-power control but finds no complete two-power cover. Numerical infeasibility at periods 24,60,64,120,128,180 is not independently certified; 240/360 timed out. Sampled palettes through prime 1000, with optional Fermat factors 65537/274177, still have exact missed-pair certificates in erdos9-cover-verification.json. Dyadic stratification is necessary to detect residual classes. All launched processes completed. New literature audits and the partial 949 diagonal-availability lemma are recorded in the task JSON. Do not count any of this as a full solution.
+
+14 NOVEMBER CONTINUATION: MOC HULL AND JOINT SEARCH
+No full solution or exact counterexample. Goal remains active.
+Exact mathematical reductions and proof: mdo-hull-reductions.tex.
+Hull DP uses 2^n states, without a general retained-vertex complexity bound.
+For one varying eigenvalue, complementary partial-product hull vertices
+give a finite equivalent LP for all values of that coordinate.
+Full-permutation controls pass at orders4,5 on both sides.
+Run metadata and source/transfer warnings: mdo-current-pass-summary.json
+and tasks/conjectures-goal-20261113.json[mdo_hull_joint_search_20261114].
+All launched searches ended; nine saved result files are inventoried.
+None has a gap exceeding1e-7. The joint n4 +1.08e-15 result is not
+a counterexample or an exact certificate. Do not rerun unchanged searches.
+No global maximizer theorem, full MOC proof, or universal1192 covering
+construction was obtained. Integral-distance arguments do not settle100.
+
+14 NOVEMBER: FULL SOLUTION OBTAINED FOR ERDOS143(ii)
+The complete universal convergence target is false. Proof and attribution:
+erdos143-counterexample.tex. Construction follows Mattia Apicella
+(revised26October2026, source commit3a9189c3e0c6a400e368948fc47ab2d449d1c1de).
+No original-discovery claim. This session independently reconstructed it
+and replaced the analytic selection step by an elementary weighted Omega
+first-moment argument; integer auxiliary q also suffices.
+Two fresh-context adversarial reviews found no defect in their respective
+analytic/construction contracts. Exact local rational checks passed.
+Full completion audit: erdos143-solution-audit.json. No Lean build,
+external expert acceptance, message or submission is claimed.
+All earlier no-solution statements above are historical.
+
+USER CORRECTION 14 NOVEMBER 2026: NEW ORIGINALITY GOAL ACTIVE
+The earlier reconstructed143 solution does not meet the new objective.
+A substantial extension or a different originally solved open problem is
+required. No original breakthrough has yet been verified. Current record:
+tasks/original-breakthrough-goal-20261114.json. Candidate under development:
+algebraically independent143 counterexample by flexible rational states
+and nested-box fusion. Do not treat previous completion as current success.
+
+14 NOVEMBER: ALGEBRAIC-INDEPENDENCE EXTENSION DRAFT WRITTEN
+Full proposed proof: erdos143-algebraically-independent.tex.
+Separate reviews found no gap in flexible-state extension and fusion;
+selection lemma was separately reviewed earlier. Attribution, review scope,
+and priority limitations: erdos143-algebraic-extension-review.txt.
+The extra finite-state re-encoding is absent from the inspected public paper,
+but Apicella explicitly mentions unpublished probabilistic extensions whose
+contents are unavailable. Do not claim certified originality or completion
+of the stricter goal on the strength of the public-source comparison alone.
+
+14 NOVEMBER: TWO-POWER SEPARATION EXTENSION WRITTEN AND INTERNALLY CHECKED
+Current strongest proof: erdos143-power-separated.tex. It gives an
+algebraically independent A with divergent reciprocal-log sum and arbitrary
+integer closeness; for each d,H a finite removal leaves ALL |k a^r-b^s|>H
+for all ordered distinct remaining a,b, all k>=1 and 1<=r,s<=d.
+New ingredients: squarefree equal-Omega support antichains, dense rational
+re-encoding with large prime numerator quotients, prime-power root counts,
+and fifth-root tag/cap growth retaining harmonic mass.
+Three fresh scoped mathematical reviews and exact finite kernel checks
+found no defect. Full review: erdos143-power-separated-review.txt.
+This substantially extends the public statement/construction; priority
+remains unverified because acknowledged unpublished extensions are unseen.
+The stricter originality goal is still active, not blocked or completed.
+
+14 NOVEMBER: RATIONAL-DILATION/POWER EXTENSION INTERNALLY CHECKED
+Strongest standalone proof: erdos143-rational-power-separated.tex.
+For every d,H, a finite removal leaves |(m/n)a^r-b^s|>H for all
+ordered distinct remaining a,b, all m>=1 and 1<=n,r,s<=d, while
+reciprocal-log weight diverges, A is algebraically independent, and
+arbitrary integer closeness holds. New positive-density squarefree
+selection and C-rough labels give gain 1/(256000 R C^8);
+ninth-root stage tags/caps retain harmonic divergence.
+Three fresh mathematical reviews and exact finite checks found no defect.
+Review and limitations: erdos143-rational-power-review.txt.
+Both public Zenodo versions23676536 and23671025 were read via browser
+descriptions, README previews and file lists. No separate extension note
+was visible. A ZIP download took49minutes and failed; DO NOT REPEAT.
+Unpublished work remains unknown. User has no access and said continue
+independently. Do not ask again or treat unknown notes as known overlap.
+Goal remains active. Mathematical extension is full; priority unverified.
+
+14 NOVEMBER: CONTRASTING DENSE RATIONAL-RATIO BEHAVIOUR PROVED
+erdos143-contrasting-ratios.tex, using the full proved lemmas of
+erdos143-power-separated.tex, constructs another algebraically independent
+divergent-weight A with growing integer-power tail gaps and arbitrary
+integer closeness, yet late near-relations at every2^u/3^v.
+Private primes>200 leave primes2,3 available for the manual ratio pairs.
+Each mass step is followed by pair insertion and prepared closed-box fusion.
+One fresh scoped full-supplement review and finite exact checks passed.
+Review: erdos143-contrast-review.txt. No priority claim or goal completion.
+Erdos243 was also inspected as a second open catalog target: no new proof.
+Its bounded-negative/periodic centered-error cases already have published
+partial results; do not repeat those as purported breakthroughs.
+
+14 NOVEMBER: COMMON-TRANSLATE RATIONAL-POWER EXTENSION COMPLETED
+Full proposed proof: erdos143-common-translate-powers.tex.
+SHA256: 3abb9a9c6397a6f8b9654a5bd1d8ab7ad5a332d4c0de2376137c74ec88970a46.
+For any prescribed positive epsilon, a dense G_delta family of transcendental
+theta admits A_theta contained in theta+Q with divergent reciprocal-log
+weight, global |ka-b|>1, and growing rational-power tail gaps for every
+fixed exponent and denominator bound. Distinct integer anchors are selected
+by the construction; only epsilon is prescribed. All differences are rational
+and Q(A_theta)=Q(theta). This is complementary to, not an algebraically
+independent strengthening of, the earlier algebraic-independence variant.
+New common-shift preparation uses all small nonprivate primes in a
+denominator, preserves private valuations, and makes numerator quotients
+rough. Inclusion-exclusion and elementary pi(Y)=o(Y) give sparse reciprocal
+prime support in every real parameter interval. The power extension requires
+only this sparse support, not individual prime quotients. A dense interval
+tree supplies the Baire-category parameter family; no measure claim is made.
+An additional complete theorem shows every fixed-translate good-parameter
+set is nowhere dense. No countable family of fixed sets can supply the
+generic family. The result cannot be obtained simply by translating one
+fixed rational counterexample.
+Three fresh scoped reviews found no gap; root checked the full proof.
+Exact common-shift and rough-preparation kernel checks passed. They do not
+numerically certify the limiting 1/200 support budget or the infinite claims.
+Review: erdos143-common-translate-review.txt. Linear precursor:
+erdos143-common-translate.tex, also reviewed in three scopes.
+Goal marked COMPLETE on the basis of this full independently developed
+substantial extension, at the proof-draft standard requested for the user's
+verification. This does not certify research priority, external correctness
+or the absence of overlap with unavailable unpublished work. It does not
+count the old reconstruction as an original contribution. The user has no
+access to the unpublished notes and requested independent continuation.
+No external message or submission, Lean build, TeX compilation, cross-model
+review or external expert validation occurred. All agents and checks ended.

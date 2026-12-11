@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-14",
+  "full_solution_found": false,
+  "progress_classification": "Two exact finite convex-hull reductions and finite numerical searches; no full proof or exact counterexample.",
+  "new_reductions": [
+    "Partial product hull P(k,J)=conv union_j (a_k+b_j)P(k-1,J-j), with 2^n states and no universal bound on retained vertex counts.",
+    "When one eigenvalue z varies, all permutation constraints reduce to (z+b_j) times vertices of the complementary partial-product hull. These fixed hulls give an equivalent linear program for every z."
+  ],
+  "proof_file": "mdo-hull-reductions.tex",
+  "programs": [
+    "mdo-hull-unitary.py",
+    "mdo-conference-spectral.py",
+    "mdo-joint-search.py",
+    "mdo-hull-coordinate.py"
+  ],
+  "runs": [
+    {
+      "file": "mdo-conference-spectral-141126417.json",
+      "order": 4,
+      "samples": 500,
+      "coordinate_updates": 22524,
+      "best_normalized_signed_gap": -7.6057725845144e-05,
+      "seconds": 51.79310321807861,
+      "scope": "Finite floating-point search in a fixed real orthogonal family. No full MOC result or exact counterexample certificate."
+    },
+    {
+      "file": "mdo-hull-coordinate-10-141126841.json",
+      "order": 10,
+      "samples": 8,
+      "cycles": 10,
+      "coordinate_updates": 160,
+      "unitary_updates": 640,
+      "largest_coordinate_constraint_count": 267,
+      "best_normalized_signed_gap": -1.8820382728634189e-06,
+      "seconds": 408.90637016296387,
+      "scope": "Finite floating-point search. No completeness or universal conclusion. Positive candidates require independent exact certification."
+    },
+    {
+      "file": "mdo-hull-coordinate-8-141126841.json",
+      "order": 8,
+      "samples": 20,
+      "cycles": 12,
+      "coordinate_updates": 480,
+      "unitary_updates": 1747,
+      "largest_coordinate_constraint_count": 154,
+      "best_normalized_signed_gap": -1.2278977025061334e-13,
+      "seconds": 289.36004424095154,
+      "scope": "Finite floating-point search. No completeness or universal conclusion. Positive candidates require independent exact certification."
+    },
+    {
+      "file": "mdo-hull-unitary-10-141126130.json",
+      "order": 10,
+      "samples": 120,
+      "starts": 10,
+      "step_limit": 220,
+      "ascent_updates": 240977,
+      "best_normalized_signed_gap": -9.198132930454137e-15,
+      "seconds": 187.09063005447388,
+      "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+    },
+    {
+      "file": "mdo-hull-unitary-12-141126130.json",
+      "order": 12,
+      "samples": 80,
+      "starts": 10,
+      "step_limit": 220,
+      "ascent_updates": 171108,
+      "best_normalized_signed_gap": -7.127813561838529e-14,
+      "seconds": 402.62398052215576,
+      "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+    },
+    {
+      "file": "mdo-hull-unitary-14-141126130.json",
+      "order": 14,
+      "samples": 35,
+      "starts": 10,
+      "step_limit": 220,
+      "ascent_updates": 75752,
+      "best_normalized_signed_gap": -8.886814665390861e-13,
+      "seconds": 640.3693761825562,
+      "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+    },
+    {
+      "file": "mdo-hull-unitary-8-141126130.json",
+      "order": 8,
+      "samples": 3,
+      "starts": 4,
+      "step_limit": 100,
+      "ascent_updates": 1200,
+      "best_normalized_signed_gap": -2.6060924823844078e-11,
+      "seconds": 0.7443606853485107,
+      "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+    },
+    {
+      "file": "mdo-joint-search-4-141126832.json",
+      "order": 4,
+      "samples": 500,
+      "cycle_limit": 25,
+      "spectral_updates": 100000,
+      "unitary_updates": 44032,
+      "best_normalized_signed_gap": 1.0803048030728644e-15,
+      "seconds": 185.65333914756775,
+      "scope": "Finite floating-point search. No global completeness or universal result. Any positive candidate needs independent exact certification."
+    },
+    {
+      "file": "mdo-joint-search-6-141126832.json",
+      "order": 6,
+      "samples": 180,
+      "cycle_limit": 20,
+      "spectral_updates": 43200,
+      "unitary_updates": 15842,
+      "best_normalized_signed_gap": -2.2418223390759818e-15,
+      "seconds": 165.38134002685547,
+      "scope": "Finite floating-point search. No global completeness or universal result. Any positive candidate needs independent exact certification."
+    }
+  ],
+  "checks": "DP support compared to full enumeration at orders 2,4,6,7; unitary tangent derivative finite-difference and ascent sign checks; coordinate hull LP compared with full permutation LP at orders 4,5 on both sides; LP value, disc, separation, monotonicity and final unitarity checks.",
+  "numerical_status": "No gap above 1e-7. The approximately +1.08e-15 gap in the order-four joint run is below the numerical threshold and is not a counterexample.",
+  "all_launched_processes_completed": true,
+  "source_audit": {
+    "Homadi2017": "https://etd.auburn.edu/bitstream/handle/10415/5587/My%20thesis.pdf?isAllowed=y&sequence=2",
+    "compound_matching_warning": "Merikoski-Virtanen compound matching fails at order four. Its failure does not imply failure of MOC. The new conference spectral search explicitly tested that family without finding a MOC violation.",
+    "Kovacec2026_warning": "https://www.mat.uc.pt/preprints/ps/p2611.pdf gives a strengthened polygon conjecture. A counterexample to that stronger statement is not a full solution to the catalog MOC target.",
+    "variational2026": "https://doi.org/10.1016/j.laa.2026.03.019; abstract read, full text not obtained. Do not import a global maximizer classification or proof from the abstract.",
+    "normal_dilation2020": "https://arxiv.org/html/2006.14846v1; the class is a simultaneous direct sum of essentially Hermitian pairs, not an implication for arbitrary normal pairs.",
+    "regular_induced_subgraph_warning": "https://arxiv.org/html/2608.08169v2 retracts a stronger v1 claim and supplies a conditional result in a type-based random family. It does not settle the universal Erdős 82 target."
+  },
+  "theory_limits": [
+    "Erdős 1192: trace descent for twisted moment-curve sums does not presently give a sum of r one-dimensional low-energy sets. No finite covering family was constructed.",
+    "Erdős 153: an L2 continuum-density limit alone gives no contradiction to bounded sum-gap energy. Endpoint-singular L2 densities can have integrable reciprocal sum-convolution.",
+    "Erdős 100: the clustered noncollinear triple/hyperbola argument treats integral distances. Separation of distinct distances does not make their differences discrete, so this is not a proof of the actual target.",
+    "Generic or local unitary ascent, or many unsuccessful finite searches, gives no universal MOC theorem."
+  ],
+  "goal_status": "active",
+  "submission": "No external submission, messages, or Lean formalization."
+}

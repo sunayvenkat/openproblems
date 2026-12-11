@@ -1,0 +1,30 @@
+# An exact search for eleven consecutive primes in arithmetic progression
+
+The catalog asks specifically whether eleven consecutive primes in arithmetic progression exist. A single positive example resolves this entry. The general Erdős question asks for every finite length. The second catalog records the record of ten and explicitly identifies eleven as open. Searching the four reachable commits of the public repository found two sentences that listed eleven as a candidate. Neither contained a mathematical attempt. The latest revision inspected was `0190ac86db932b3b5d891698cf54ef724c16cb78`. [Conjectures.io target](https://conjectures.io/problems/erdos141-erdos-141-variants-eleven) · [Erdős Problems AI status and quantifiers](https://erdosproblems.ai/wiki/problems/additive_combinatorics/E0141) · [earlier repository triage](https://github.com/sunayvenkat/openproblems/blob/ee59405917e144c3bbfeb02ebb9ccb9766c31faf/meta/erdosgpt/research_notes/Hexagon%20conjecture%20solution%20search/conjecture_candidates.md#L31) · [repository tree](https://github.com/sunayvenkat/openproblems/tree/0190ac86db932b3b5d891698cf54ef724c16cb78)
+
+## Scope of the finite search
+
+All computations below use the single difference \(d=2310\). If the first prime is larger than 11, every prime \(p\le11\) must divide \(d\), since otherwise the first \(p\) slots visit every residue modulo \(p\). The ordinary prime lists beginning at \(2,3,5,7,11\) each have unequal successive gaps among their first four terms. Thus \(2310\) is the minimum possible difference. The ten-prime record uses difference \(210\). Its authors give the sieving method and discuss the jump in cost at eleven. [Dubner, Forbes, Lygeros, Mizony, Nelson and Zimmermann, *Ten consecutive primes in arithmetic progression*](https://doi.org/10.1090/S0025-5718-01-01374-6)
+
+Take the eleven target offsets \(h_i=2310i\), \(0\le i\le10\). The open interval of offsets has 23,090 positions outside the targets. For each prime \(p\le193\) in order, choose the residue \(r\bmod p\) containing the most currently uncovered positions subject to \(h_i\not\equiv r\bmod p\) for every \(i\). Break ties with the least residue. Impose \(a\equiv-r\bmod p\). The Chinese remainder theorem gives the following integers.
+
+~~~text
+a = 113667532499003330480396228967258492998899907486391927351993491187537143364899
+M = 198962376391690981640415251545285153602734402721821058212203976095413910572270
+~~~
+
+The resulting residue forces an explicit factor of at most 193 at 20,869 of the 23,090 intermediate offsets. I tested every \(a+tM\), \(0\le t<2^{24}\). For each prime \(193<p\le10000\), the sieve removes exactly the translates for which some target is a multiple of \(p\). The targets exceed 10000, so each removal certifies compositeness. Exactly 40,220 translates survived. Each had a strong Miller–Rabin witness to compositeness to base two among its first five required values. The longest prefix passing that one-base test among survivors had length four. This certifies a negative result on 16,777,216 starts from one residue. On this slice \(\log(a+tM)\) ranges approximately from 177 to 195, so each gap has length about 12 to 13 times the natural logarithm of the candidate. The computation covers no other difference or residue class.
+
+## A completely covered progression
+
+For each of the 2,221 remaining offsets \(k\), in increasing order, append a distinct prime \(p>23100\) in increasing order and impose \(a'\equiv-k\bmod p\). The largest appended prime is 46,451. The resulting modulus \(M'\) has 10,142 decimal digits. The program checks that each of the 23,090 intermediate values has a particular prime divisor of \(M'\) and each of the eleven targets is coprime to \(M'\). The completely covered progression is separate from the searched family above.
+
+The forms \(M't+a'+h_i\) are admissible. For \(p\mid M'\) they are all nonzero modulo \(p\), and for every \(p\nmid M'\) the eleven forms forbid at most eleven residues modulo \(p>193\). For positive \(t\), all the assigned divisors are strictly smaller than the intervening values. Consequently any simultaneous prime value supplies eleven consecutive primes in arithmetic progression. Dickson's conjecture would give infinitely many such translates. The implication from Schinzel–Sierpiński Hypothesis H to arbitrarily long progressions of consecutive primes was already known. [Schinzel and Sierpiński, *Sur certaines hypothèses concernant les nombres premiers*](https://doi.org/10.4064/aa-4-3-185-208)
+
+## What an unspecified subset of prime values can force
+
+For any increasing tuple of \(K\) distinct integers and any \(r\ge3\), there is a subsequence of size \(M\ge ((r-2)K+1)/(r-1)\) in which no \(r\) consecutive members are in arithmetic progression. Examine the elements in increasing order. Accept each new value unless it would complete an arithmetic progression of \(r\) successive accepted elements. Each rejection requires an existing run of \(r-2\) equal successive differences and can occur only at the unique next value extending that run. If there is a later accepted value, its difference from the previous accepted value is strictly larger than the previous common difference. Hence the sets of \(r-2\) successive accepted differences supporting different rejections are disjoint. The \(M-1\) accepted differences therefore support at most \((M-1)/(r-2)\) rejections. Rearranging gives the bound.
+
+For \(r=11\), an adversarial subset can retain at least \(90\%\) of any prescribed tuple and still contain no eleven successive equal-spaced entries. Maynard's theorem can force some members of a large admissible tuple to be prime. A lower bound for their number without more information about their indices cannot enforce the eleven desired entries by this combinatorial argument. [Maynard, *Small gaps between primes*](https://doi.org/10.4007/annals.2015.181.1.7)
+
+The accompanying `search_cpap11.mjs` uses standard Node.js and exact integer arithmetic for the CRT and compositeness tests. Running `node search_cpap11.mjs` reproduces both computations. Neither experiment supplies eleven primes.

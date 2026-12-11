@@ -1,0 +1,44 @@
+{
+  "scope": "Four fixed deleted-term starts; numerical discovery only",
+  "provenance": {
+    "source_sha256": "2afae2bca201874fd474e455063fa0bb26147cfde1605de00b63d82f2734692f",
+    "transpose_factors": [
+      true,
+      true,
+      true
+    ],
+    "verified_integer_tensor_entries": 4096
+  },
+  "iterations": 1000,
+  "results": [
+    {
+      "drop": 2,
+      "initial_residual": 4.075092312042415,
+      "best_residual": 1.0000000019101942,
+      "best_iteration": 1000,
+      "elapsed_seconds": 2.234260400000494
+    },
+    {
+      "drop": 7,
+      "initial_residual": 4.159300106577215,
+      "best_residual": 1.0000000067895964,
+      "best_iteration": 1000,
+      "elapsed_seconds": 3.1646685999585316
+    },
+    {
+      "drop": 6,
+      "initial_residual": 4.05599203737183,
+      "best_residual": 1.0000000048280135,
+      "best_iteration": 1000,
+      "elapsed_seconds": 3.4028657999588177
+    },
+    {
+      "drop": 10,
+      "initial_residual": 4.174119196662895,
+      "best_residual": 1.0000000019470598,
+      "best_iteration": 1000,
+      "elapsed_seconds": 3.8507822999963537
+    }
+  ],
+  "exact_rank47_certificate": false
+}

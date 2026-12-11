@@ -1,0 +1,93 @@
+14 November 2026: complete proposed proof of a two-power extension.
+
+Proof: erdos143-power-separated.tex
+SHA256: c0d183bd09c7a53fc7aacfae6964f9a5d0077a0808b9c8a7374aa2bfebddcd92
+
+Exact theorem and evidence:
+For every positive function epsilon on the positive integers, construct one
+countably infinite algebraically independent A subset (2,infinity), with
+divergent sum 1/(a log a), global ordered |ka-b|>1 for every positive k,
+and distinct integer anchors z_i with |a_i-z_i|<epsilon(z_i).
+For each fixed exponent bound d and tolerance H, finitely many points can
+be removed so that ALL remaining ordered distinct a,b satisfy
+|k a^r-b^s|>H for ALL k>=1 and 1<=r,s<=d.
+The theorem does not claim one tail works for unbounded exponents at once.
+
+Mathematical proof audit:
+- Squarefree level selection: elementary zeta/weighted-Omega bounds and
+  sum_p 1/p^2<1/2 give a squarefree common-Omega level of weight >1/1000
+  in every periodic set of density >3/4, beyond any threshold.
+- Integer power blocks: a squarefree equal-Omega level coprime to D has
+  no k(Dn)^r=(Dn')^s relation for distinct labels. Nonzero differences
+  are integer multiples of D.
+- Preparation: choose arbitrarily large prime numerator quotients first,
+  then denominators congruent to one modulo the private-prime product.
+  This gives dense rational states while keeping sum 1/u_i<1/200;
+  no theorem about primes in arithmetic progressions is used.
+- Reset grid: D=l^K product_i u_i^(c_i), so its prime support has reciprocal
+  sum <1/100 and every initial power is controlled by its private prime.
+- Nonlinear residues: for exponents r,s, reduction modulo (pq)^r leaves
+  a unit coefficient times label^s. The at most s^2 unit roots per residue
+  bound the exceptional density; summing gives 3 R C^4/D per block.
+- Extension: J=floor(D/(16 R C^4)) blocks, each of weight >1/(4000D),
+  give total weight >1/(128000 R C^4). All choices are finite and q is
+  chosen after P. Rational lattice gaps protect all old multipliers;
+  finite geometric openness protects all within-block multipliers.
+- Fusion: tags and caps t_v=floor(v^(1/5)) give birth mass >=gamma/v.
+  Dense prepared re-encoding and nested CLOSED boxes preserve strict
+  geometric conditions, integer closeness, and polynomial avoidance.
+  Each final weight is >1/4 of its birth weight, so harmonic divergence
+  survives. Fixed d,H discard only finitely many stages.
+
+Fresh-context adversarial reviews:
+1. /root/audit_squarefree_preparation: selection, integer geometry,
+   dense preparation and openness. No defect found after thorough review.
+2. /root/audit_power_residue_extension: nonlinear residues and full finite
+   extension, assuming the first group of lemmas. No defect found.
+3. /root/audit_power_fusion: every main-theorem requirement in the final
+   fusion, assuming preceding lemmas. No issue found.
+The root separately checked all three groups and every interface.
+The later example {12,18} and status wording do not change the reviewed proof.
+
+Exact finite checks:
+erdos143-power-check.py/json use only standard-library exact arithmetic.
+All unit power-map roots and exceptional residues modulo 35^r were
+enumerated for 1<=r,s<=3; residue implications were checked for labels
+through 300. A perturbed three-point block passed 54 ordered power
+comparisons with minima over ALL positive integer multipliers.
+Minimum distance was 13000000091/590909095, greater than the required 2.
+These are finite kernel checks, not a certificate for arbitrary degrees
+or infinite divergence; those assertions rest on the complete proof.
+
+Substantialness and attribution:
+Apicella's rational counterexample and private-prime extension are prior
+work. Arbitrary near-integer closeness is a routine denominator refinement
+and receives no independent novelty credit.
+/root/audit_extension_novelty compared the statements and constructions.
+The power-separated theorem is a substantive extension of both the
+statement and the construction, rather than a restatement of the public
+linear theorem or a consequence of algebraic independence alone.
+Ordinary primitive blocks allow {12,18}, although 27*12=18^2.
+Near (12L,18L), independent real perturbations can retain strong linear
+separation while making |27L a-b^2| arbitrarily small. Generic polynomial
+avoidance gives nonzero values, not the new uniform quantitative gaps.
+Squarefree support antichains, prime-quotient preparation and the nonlinear
+residue bound address these additional difficulties.
+
+Priority limitation:
+A bounded primary-source search found no matching two-power theorem.
+This is not proof of priority. Apicella explicitly mentions unpublished
+probabilistic extensions whose contents remain unavailable and might
+overlap. The claim established here is a complete internally checked
+proposed strengthening of the published rational theorem, not certified
+original research priority or external expert acceptance.
+
+Primary comparison source:
+https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex
+Unpublished-work caveat:
+https://github.com/mapice/erdos-143-candidate-disproof/blob/a3af68479376baaff4fa02cab8f40909f48ce772/README.md#L154
+
+Cross-model skipped: non-interactive context.
+No external review CLI, human peer review, Lean build, TeX compilation,
+author correspondence, external message, publication, or submission occurred.
+The stricter originality goal remains active; priority remains unverified.

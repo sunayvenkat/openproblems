@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "order": 5,
+      "normalized_gap": -0.02120766777647337,
+      "unitarity_error": 6.661338147750939e-16
+    },
+    {
+      "order": 6,
+      "normalized_gap": -0.04104022857195474,
+      "unitarity_error": 1.1102230246251565e-16
+    }
+  ],
+  "checks": "Leibniz determinant, unitary inner products, all permutation products and a monotone-chain convex hull.",
+  "scope": "Independent floating-point check of saved cases only; no universal or exact arithmetic claim."
+}

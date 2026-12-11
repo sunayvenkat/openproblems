@@ -1,0 +1,56 @@
+14 November 2026: complete mathematical reconstruction, not an original resolution.
+
+Target: https://conjectures.io/problems/erdos143-erdos-143-parts-ii
+The target asks whether every countably infinite A subset (1,infinity)
+with |ka-b|>=1 for every ordered distinct pair and positive integer k
+has convergent sum 1/(a log a).
+
+Artifact: erdos143-counterexample.tex.
+It supplies a countably infinite rational counterexample with the stronger
+strict separation |ka-b|>1 and partial masses greater than R/4608.
+The rational-block construction is credited to Mattia Apicella.
+Primary revision inspected: 3a9189c3e0c6a400e368948fc47ab2d449d1c1de,
+26 October 2026. The source's external review remains pending.
+No original-discovery claim is made here.
+
+Changes in this reconstruction:
+- An elementary first-moment estimate replaces the source's character
+  and Abel-average selection argument. It gives primitive weight >1/48
+  beyond any threshold in a periodic set of density >2/3.
+- The auxiliary q can be an integer congruent to 1 modulo the product
+  of the current private primes. Its primality is unnecessary.
+- The resulting fixed gain per extension is >1/4608.
+- No near-integer power-rate assertion is needed for the catalog target.
+
+Fresh-context adversarial review 1, /root/audit_weighted_selection:
+Reviewed the definitions and elementary primitive-selection lemma only.
+Checked the zeta bound, weighted Omega first moment, m=1 contribution,
+tail truncation, constants, and fixed E,N quantifiers. No issue found.
+
+Fresh-context adversarial review 2, /root/audit_rational_extension:
+Reviewed finite configurations through effectivity, assuming the exact
+selection lemma stated in the artifact. Checked composite q, common grid,
+private-prime invariants, density exclusions, uniform multiplier bounds,
+mass gain and the union. No defect found.
+
+The root separately rechecked both proofs and their interface. In particular:
+- All period and prime exclusions are fixed before primitive selection.
+- q is chosen after the finite P and can meet every denominator bound.
+- Coprimality is checked for every stored integer and every private prime.
+- The rational lattice gap 1/B controls all old multiples at once.
+- J=floor(D/12)>=D/24 blocks give the fixed gain independently of D.
+- A single finite configuration contains any selected pair and protects
+  that pair for all k; there is no interchange of limits in k.
+- Unbounded positive finite subsums imply ordinary nonsummability.
+
+Exact local arithmetic check: erdos143-arithmetic-check.py/json.
+Four toy rational points: all 12 ordered pairs checked over all positive
+multipliers by testing the nearest integer multiplier. All 10,712 residue
+classes checked for the first block's forbidden-label equivalence.
+798 reset-grid tests passed. These toy labels do NOT satisfy or verify
+the analytic weight bound. The infinite result rests on the proof, not
+on this finite computation.
+
+Cross-model skipped: non-interactive context.
+No external review CLI, Lean build, TeX compilation, human expert review,
+external message, or submission was performed.

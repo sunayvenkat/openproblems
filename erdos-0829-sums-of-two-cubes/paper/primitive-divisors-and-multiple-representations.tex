@@ -1,0 +1,766 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.03in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Primitive Divisors and Multiple Representations on Fermat Cubic Twists},pdfauthor={Sunay Venkat},pdfsubject={Erdos problem 829 and sums of two cubes}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\hh}{\widehat h}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{\bfseries Primitive Divisors and Multiple Representations\\on Fermat Cubic Twists}
+\author{Sunay Venkat}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+How often can an integer be written as a sum of two positive cubes?
+On the Mordell model of a Fermat cubic twist, we obtain the sharp
+bound \(2\) for the last multiple of a nontorsion rational point
+whose reduced abscissa numerator has no new prime divisor. We also
+give two quantitative constructions. At least \(c(\log X)^3\) distinct
+integers up to \(X\) have four individually coprime positive cube
+representations. At least \(c'Y^{1/15}\) positive square-free twists
+up to \(Y\) have four independent rational points. The first construction
+uses two chords through a common point and a height bound for repeated
+values. The second uses four sections and a square-free sieve.
+For balanced split primes we give a pointwise criterion excluding all integral
+coordinate sums and a bound averaged over completions of a prescribed core.
+These results leave open the uniform logarithmic-power bound in
+Erd\H{o}s problem 829.
+\end{abstract}
+
+\section{The counting problem}\label{sec:split}
+Let \(R(n)\) count ordered pairs of nonnegative integers with \(a^3+b^3=n\).
+Erd\H{o}s problem 829 asks whether \(R(n)\ll(\log(2n))^C\) for an
+absolute \(C\) and every positive \(n\) \cite{erdos}. A basic example
+already shows two ways for multiplicity to arise:
+\[
+  1729=1^3+12^3=9^3+10^3,\qquad
+  4104=2^3+16^3=9^3+15^3.
+\]
+Both pairs at 1729 are primitive. At \(4104=19\cdot6^3\) the two gcds
+are 2 and 3, giving rational points of denominators 3 and 2 respectively
+on \(F_{19}:x^3+y^3=19\).
+
+Write \(n=dm^3\) with \(d>0\) cube-free. Let \(P_d(q)\) count unordered
+positive coprime pairs at \(dq^3\), let \(U(n)\) count all unordered
+positive pairs, and put
+\[
+   D_d(m)=\#\{q\mid m:P_d(q)>0\}.
+\]
+Constants implied by \(\ll,\gg\) are independent of the counting cutoff.
+All logarithms are natural.
+
+\begin{proposition}\label{prop:split}
+One has \(U(dm^3)=\sum_{q\mid m}P_d(q)\). A uniform logarithmic-power
+bound for \(R\) is equivalent to the conjunction of the two estimates
+\begin{align}
+ P_d(q)&\ll(\log(2dq^3))^A, \tag{A}\label{A}\\
+ D_d(m)&\ll(\log(2dm^3))^B. \tag{B}\label{B}
+\end{align}
+\end{proposition}
+\begin{proof}
+If \(g=\gcd(a,b)\), then \(g^3\mid dm^3\). At each prime \(p\),
+\(v_p(d)\le2\), so \(g\mid m\). Dividing the coordinates by \(g\)
+gives a unique primitive pair at \(d(m/g)^3\). Multiplication by \(m/q\)
+is the inverse on the \(q\)-th summand. Consequently
+\[
+    D_d(m)\le U(dm^3)\le D_d(m)\max_{q\mid m}P_d(q).
+\]
+Also \(P_d(q)\le U(dq^3)\), and \(U(n)\le R(n)\le2U(n)+2\).
+These inequalities give both implications.
+\end{proof}
+
+The elliptic curve attached to the count is the smooth projective model
+of \(F_d\), with origin \(O=(1:-1:0)\). Its Mordell model and the
+abscissa of an affine point are
+\[
+ E_d:\ Y^2=X^3-432d^2,\qquad X=\frac{12d}{x+y}.
+\]
+Sections~\ref{sec:new}--\ref{sec:rank} concern three different questions:
+a new prime on \emph{one} rational line, several primitive integral pairs
+at \emph{one} integer, and independent rational points on \emph{many}
+twists. In particular, high rank alone does not specify how many of the
+points have the required denominators or signs.
+
+\section{The last exceptional numerator}\label{sec:new}
+For a nontorsion \(G\in F_d(\Q)\), let \(Q\) be its image on \(E_d\).
+Write \(X([j]Q)=N_j/B_j^2\) in lowest terms, \(B_j>0\).
+A prime of \(N_j\) is \emph{new} if it divides none of
+\(N_1,\ldots,N_{j-1}\). Everest, Ingram and Stevens proved that the
+last exceptional numerator index is at most 12 and pointed to the twist
+7 as a possible sharp example \cite[Theorem 2.3]{eis}. Their theorem
+for the full Fermat denominator is different and already gives a new
+prime for every \(j>1\).
+
+\begin{theorem}\label{thm:new}
+For positive cube-free \(d\) and \(G\) of infinite order, \(N_j\) has a
+new prime \(p\equiv1\pmod3\), \(p\nmid6d\), for every \(j\ge3\).
+The same holds at \(j=2\) except for \(G=(2,-1)\) on \(F_7\) and
+its coordinate swap. In the exceptional case \(N_1=84,\ N_2=28\).
+Thus the supremum of the last exceptional numerator index is two.
+\end{theorem}
+
+Write \([i]G=(u_i/q_i,v_i/q_i)\) in joint lowest terms with \(q_i>0\).
+The integers \(u_i,v_i\) are coprime: a common prime would contradict
+joint lowest terms or cube-freeness of \(d\). Put
+\(T_i=u_i^2-u_iv_i+v_i^2\), so \((u_i+v_i)T_i=dq_i^3\).
+At a good split prime, the three flexes at infinity form a subgroup
+of order three. The quadratic factor distinguishes the two nonidentity
+flexes from \(O\).
+
+\begin{lemma}\label{lem:product}
+For \(j>1\) write \(j=3^a k\), \(3\nmid k\). Let \(\Pi_j\) be the
+product of \(p^{v_p(q_j)}\) over primes \(p\nmid6d\), \(p\equiv1\bmod3\),
+which first divide a denominator at \(j\) and divide \(T_j\). Then
+\begin{equation}\label{eq:mobius}
+ \prod_{b\mid k} T_{j/b}^{\mu(b)}=3^{c_j}(e_j\Pi_j)^3,\qquad
+ c_j\in\{0,1\},\quad e_j\mid\operatorname{rad}(j),\quad 3\nmid e_j .
+\end{equation}
+\end{lemma}
+\begin{proof}
+At a good split prime let \(h\) be the order of the reduction of \(G\)
+modulo the subgroup of infinity flexes. This is the first denominator
+index. If \([h]G\) reduces to \(O\), the quadratic factor never vanishes
+there. At a nonidentity flex it vanishes precisely at \(i=ht\) with
+\(3\nmid t\). At these indices
+\[
+ v_p(T_i)=3v_p(q_i)=3\{v_p(q_h)+v_p(t)\}.
+\]
+Indeed \(u_i+v_i\) is a unit and a local parameter transverse to the
+line at infinity has order \(v_p(q_i)\). Translating by the flex puts
+the point in the formal group; multiplication by \(t\) adds \(v_p(t)\)
+to its depth by the formal logarithm. With \(v_3(i)\) fixed, M\"obius
+inversion sends the constant depth to the index \(h\). The summands
+of \(v_p(t)=\sum_{r\ge1}{\bf1}_{p^r\mid t}\) contribute one surplus
+factor \(p\) in \(e_j\) at \(j/h=p^r\).
+
+For a split \(p\mid d\), scale \([u:v:q]\) to
+\([u:v:q\sqrt[3]{d}]\) on the good curve \(F_1\). Its depth at a flex
+is \(v_p(q)+v_p(d)/3>1/(p-1)\), with \(v_p(p)=1\).
+This is again in the isometric range of the formal logarithm.
+At a nonidentity flex and \(3\nmid i\) the norm valuation is
+\(v_p(d)+3v_p(q_1)+3v_p(i)\); it is zero at the other multiples.
+The constant cancels in \eqref{eq:mobius} for \(j>1\) on that slice.
+Inert primes do not divide \(T_i\), by coprimality. Finally
+\(v_3(T_i)={\bf1}_{3\mid d q_i}\), by the norm formula modulo 3 and 9.
+If \(3\nmid d\), denominators divisible by 3 occur at the multiples
+of a single index, or never. One way to see the subgroup assertion is
+the isogeny to \(y^2-dy=x^3\), given by
+\((x,y)\mapsto(-xy,x^3)\): its abscissa has denominator exactly \(q_i^2\),
+and points reducing to infinity form a subgroup. On a fixed 3-adic
+index slice the M\"obius transform of this indicator is zero or one.
+The same is true for the constant indicator when \(3\mid d\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:new}]
+Put \(M(P)=\max(|u|,|v|)\) for joint primitive numerators, and normalize
+the quadratic height by \(H(P)=\lim_{r\to\infty}4^{-r}\log M([2^r]P)\).
+This is the canonical height for the hyperplane class \(3(O)\):
+after scaling to \(F_1\), the projective height differs from \(\log M\)
+by a bounded amount. Thus \(H([i]G)=i^2H(G)\) \cite{silverman}.
+On numerator directions the doubling polynomials are
+\[
+       [v(2u^3+v^3):-u(u^3+2v^3)] .
+\]
+Their gcd divides 3. For \(|v/u|\le1\), separating \(|v/u|\ge1/2\)
+from \(|v/u|\le1/2\) gives \(M(P)^4/6\le M(2P)\le3M(P)^4\);
+the same estimates hold after interchanging the coordinates. Iteration
+bounds \(H(P)-\log M(P)\) between \(-\log(6)/3\) and \(\log(3)/3\).
+In particular \(H(G)>1/4\). For \(M\ge3\) this follows immediately.
+At \(M=2\) the two nontorsion directions with positive cube sum are
+\((1,2),(-1,2)\) up to interchange, and their doubles have \(M=20,5\).
+Smaller directions yield torsion. Since \(3M^2/4\le T_i\le3M^2\)
+at \(P=[i]G\), we have
+\[
+       |\log T_i-2i^2H(G)|\le E=\log3+\tfrac23\log6<2.30.
+\]
+If \(\Pi_j=1\), taking logarithms of \eqref{eq:mobius} gives
+\[
+ \tfrac12 j^2\prod_{\ell\mid k}(1-\ell^{-2})
+   <\log3+3\log j+E\,2^{\omega(k)},
+\]
+with the product over primes. For \(j\ge9\) the left side exceeds
+\(0.30j^2\), while the right side is at most
+\(1.10+3\log j+4.60\sqrt j\). Comparison at 9 suffices by monotonicity
+after division by \(j^2\). At 5 the product is \(24/25\); at 6, 7 and
+8 it is at least \(3/4\). All four indices contradict the inequality.
+
+At index two a prime other than 3 dividing \(u^2+uv+v^2\) is good,
+split, absent from \(q_1\), and occurs in \(T_2\). Substitution in the
+doubling polynomials gives the norm identity
+\(T_1(u^2+uv+v^2)^3\) before cancellation at 3. If the second norm
+has no such prime it is 1 or 3, so \(M\le2\); only \((-1,2)\) survives.
+At index three the factor \(u^6+u^3v^3+v^6\) supplies a good new prime.
+Its valuation at 3 is at most one, its size is at least \(3M^6/4>3\),
+and its other prime factors give order nine for \(u/v\) in the residue
+field. Indeed write \(x=u^3,y=v^3\). Before cancellation the tripled
+numerator direction is \([f(x,y):f(y,x)]\), where
+\(f=x^3+6x^2y+3xy^2-y^3\). Its norm is \(3(x^2+xy+y^2)^3\);
+its coordinate sum is \(9xy(x+y)\). No prime other than 3 can divide
+both coordinates, by evaluation at \(x=0,y=0,x=-y\). Thus every such
+order-nine prime occurs in \(T_3\), and \(u^3+v^3\) is a unit there. At index four apply the doubling argument
+to \(2G\). It cannot be exceptional, since \(H(2G)>1\) and the
+exceptional direction has height at most \((\log5+\log(3)/3)/4<1/2\).
+A denominator prime present at 4 and absent at 2 first occurs at 4.
+
+At the chosen prime \(p\), \(u_j+v_j\) is a unit, so
+\(X([j]Q)=12dq_j/(u_j+v_j)\) has positive valuation. At earlier
+indices both \(q_i\) and \(u_i+v_i\) are units at \(p\). This gives
+a new numerator prime. Direct doubling on \(E_7\) gives the two
+exceptional abscissas.
+\end{proof}
+
+On one saturated rational line the theorem assigns a different split
+prime to each represented index \(j\ge2\), apart from the stated exception.
+Two independent lines can use the same prime. This distinction is important
+when summing over denominators in \eqref{B}.
+
+
+\section{Four primitive positive representations}\label{sec:four}
+
+\begin{theorem}\label{thm:four}
+For all sufficiently large \(X\), at least \(c(\log X)^3\) distinct
+positive integers \(n\le X\) have four distinct unordered representations
+\(n=a_i^3+b_i^3\) with \(a_i,b_i>0\) and \(\gcd(a_i,b_i)=1\) for every \(i\).
+\end{theorem}
+Individual four-way examples appear in the tables of Hollerbach and
+Boyer \cite{hollerbach,boyer}. An earlier study discussed a heuristic
+in which primitive pairs behave independently and pointed out the
+difficulty with that assumption \cite{bloms}. Here a group-law relation
+allows four pairs to move together. The values in
+Theorem~\ref{thm:four} can have cube factors.
+
+\subsection{The two chords}
+Start at \(n_0=2724248230569896697541\), with the following affine
+points in the order indicated:
+\[
+\begin{array}{ll}
+ P_1=(10230894,11824693), &P_2=(8518752,12818077),\\
+ P_3=(3515718,13891669), &P_4=(13039368,7975069).
+\end{array}
+\]
+The first two and the last two pairs of points lie on lines through
+\(R=(-41039550,41571781)\). Thus \(P_1+P_2=P_3+P_4=-R\).
+Each coordinate swap is inversion on \(F_{n_0}\). Regrouping gives
+\(P_1-P_3=P_4-P_2\) and two lines of directions
+\((1153,-2617)\), \((313,-769)\) through
+\[
+             R'=(42662376973/1608,-40478042125/1608).
+\]
+
+To move their common point, intersect the line
+\((X+sz,Y-tz)\) with the cubic through \((X,Y)\).
+After removing \(z=0\) the residual equation has discriminant
+\[
+ Q_{s,t}(X,Y)=9(Xs^2+Yt^2)^2-12(s^3-t^3)(X^2s-Y^2t).
+\]
+Let \(C\to\mathbb P^1_{[X:Y]}\) be the joint double cover obtained by
+taking square roots of the two discriminants. Modulo 5 the binary
+quadratics are \(3XY\) and \(X^2+2XY+3Y^2\); they have simple disjoint
+branch loci. The cover is geometrically connected of degree four.
+Riemann--Hurwitz gives \(2g-2=-8+4\cdot2=0\), and \(R'\) supplies a
+rational origin. Thus \(C\) is an elliptic parameter curve.
+
+\subsection{Six independent directions}
+The quotient by simultaneous change of both signs is the binary
+quartic \(z^2=Q_1(x,1)Q_2(x,1)\). With the image of the seed as
+origin, the quotient map is a 2-isogeny. Its Jacobian has the model
+\[
+\begin{aligned}
+ y^2={}&x^3+x^2-8999568266894284413764796725408x\\
+       &{}+10391551655769513409547269375961283036103808820 .
+\end{aligned}
+\]
+For reproducibility, the \(x\)-coordinates of six points on this model
+are given in Table~\ref{tab:six}; use the positive square root of the
+right side. Also \(T=(1733030011041490,0)\) has order two.
+At a good odd prime, a root \(e\) of the cubic gives the character
+of \(x-e\) modulo squares, with the derivative value at \((e,0)\).
+Evaluation on the three intersections of a line proves additivity.
+Table~\ref{tab:six} gives the resulting binary evaluations.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{rl}
+\(i\)&\(x(H_i)\)\\ \hline
+1&431937030989647\\
+2&1743438706556491\\
+3&2685754795991842\\
+4&14399225711875989505171/8404201\\
+5&141861756923977699295659/83631025\\
+6&555017469439445559473122/320087881
+\end{tabular}\qquad
+\begin{tabular}{rrc}
+\(p\)&\(e\)&\(T,H_1,\ldots,H_6\)\\ \hline
+5&0&1101001\\11&4&0011011\\13&5&0001001\\17&0&1100110\\
+23&2&1000110\\41&24&0100010\\43&15&1001000
+\end{tabular}
+\caption{Rational points and square-class evaluations for the regrouped pencil.
+A one denotes a nonsquare.}\label{tab:six}
+\end{table}
+
+The seven rows have full rank over \(\F_2\). Reduction at 5 bounds
+the rational 2-torsion by \(\{0,T\}\), and the first column shows that
+\(T\) is not a double. Dividing a putative relation by its common
+power of two would give a nontrivial binary relation among the seven
+columns. This proves \(\rk C(\Q)\ge6\).
+
+\subsection{Primitivity and distinct integer values}
+Choose coprime integer coordinates \(X,Y\) for \([X:Y]\).
+The residual roots have denominators dividing \(2(s^3-t^3)\).
+At a prime \(p\) away from this number, a common factor of both
+coordinates of an endpoint would give \((X,Y)=-z(s,-t)\bmod p\)
+with \(z\) a unit. The cube sum of the endpoint then forces
+\(z^3(s^3-t^3)=0\bmod p\), a contradiction. Divide the endpoints
+of the regrouped pencil by 1608. At the remaining finite set of
+primes, integrality and possession of a unit coordinate are open
+conditions containing the seed. This uses local projective coordinates
+in a chart where one of \(X,Y\) is a unit. A real arc about the seed
+preserves all four positive signs and distinctness; fix the common sign
+of \(X,Y\) there. In this neighborhood the desired integer is
+\[
+                 n=\frac{|X^3+Y^3|}{1608^3}.
+\]
+
+Here it is essential to count different \(n\). Write \(M(U)=|X^3+Y^3|\)
+for a parameter \(U\in C(\Q)\), and let \(Z\) be the twelve points
+above \(X^3+Y^3=0\). These are simple because
+\(Q_{s,t}(-\zeta,1)=-3\zeta^2(s-t\zeta)^4\ne0\) for \(\zeta^3=1\).
+For \(V=U'-U\notin Z-Z\),
+\begin{equation}\label{eq:gcd}
+ \log\gcd(M(U),M(U'))\le
+       \sum_{\delta\in Z-Z}\hh(V-\delta)+O(1)\ll1+\hh(V).
+\end{equation}
+To see this, pass to a fixed field splitting \(Z\).
+At a good place, if the two values are divisible to depth \(e\),
+the two sections meet \(Z_i,Z_j\) to that depth. Subtracting in the
+formal group puts \(V-(Z_j-Z_i)\) at least as deep in the identity
+neighborhood. At the finitely many other finite places use disjoint
+local-parameter disks about the simple zeros. Off these disks the local
+Weil function is bounded; inside a disk the same subtraction loses at
+most a fixed constant. The local heights are bounded below at the
+archimedean places. Summation and the canonical height inequality give
+\eqref{eq:gcd}. On a compact subarc avoiding \(Z\), the degree-four
+map to \(\mathbb P^1\) also gives
+\begin{equation}\label{eq:size}
+   \log M(U)=3h([X:Y])+O(1)=12\hh(U)+O(\sqrt{\hh(U)}+1).
+\end{equation}
+The error follows by translating a degree-one summand of the pullback
+of infinity and using the canonical height pairing.
+
+Replace the six generators by common multiples so they satisfy all
+local neighborhoods after translation by the seed, lie in the identity
+component at infinity, and generate a subgroup meeting \(Z-Z\) only
+possibly at zero. In a box of side \(\eta L\) centered at
+\((L,0,\ldots,0)\), heights are \(\asymp L^2\), while differences have
+height \(O(\eta^2 L^2)\). Two distinct parameters in the arc giving the
+same integer would contradict \eqref{eq:gcd} and \eqref{eq:size} for
+small fixed \(\eta>0\). Varying the first coordinate gives an irrational
+rotation of the real circle; its visits to the arc have positive frequency
+uniformly in the initial phase. There are therefore \(\gg L^6\) distinct
+integers of logarithm \(O(L^2)\). Taking \(L\) a small multiple of
+\(\sqrt{\log X}\) proves Theorem~\ref{thm:four}.
+
+\section{A square-free rank-four family}\label{sec:rank}
+
+\begin{theorem}\label{thm:rank}
+For all sufficiently large \(Y\),
+\[
+  \#\{d\le Y:\ d>0\text{ square-free},\ \rk F_d(\Q)\ge4\}
+       \gg Y^{1/15}.
+\]
+\end{theorem}
+Stewart and Top gave unconditional rank-three results for cubic
+twists \cite{st}; Stewart describes a rank-four count for cube-free
+twists under parity \cite{stewart95}. Here the sections are rational
+over \(\Q(v)\) and the resulting twists are square-free. Rational points
+on a twist can have distinct denominators, so the result is different
+from Theorem~\ref{thm:four}.
+
+\begin{proof}
+Put \(b=1+v^2\) and define
+\[
+\begin{aligned}
+ A&=8v^{10}+40v^8+64v^6+40v^4+8v^2,\\
+ D&=v^{12}+8v^{10}+24v^8+30v^6+24v^4+8v^2+1,\\
+ t&=A/D,\quad h=2t(t-1)/(bv^2),\quad
+ (s_1,s_2,s_3,s_4)=(2,2/v^2,2t/b,2(1-t)/b).
+\end{aligned}
+\]
+To verify all four square conditions at once put
+\[
+\begin{array}{ll}
+ A_1=v^6+4v^4-1,& A_2=v^6+4v^4+8v^2+3,\\
+ A_3=v^6-4v^2-1,& A_4=3v^6+8v^4+4v^2+1 .
+\end{array}
+\]
+Then \(s_i^2-4h/s_i=z_i^2\), where
+\[
+ (z_i)_{i=1}^4=
+ \left(-2A_1A_2/D,-2A_3A_4/(v^2D),2A_3A_1/(vD),2A_2A_4/(bD)\right).
+\]
+The points \((X_i,Y_i)=(-4h/s_i,4hz_i/s_i)\) lie on \(y^2=x^3+16h^2\),
+which is 3-isogenous to \(E_h\). Over \(z^3=h\) these are maps to the
+constant curve \(y^2=x^3+16\). The pullbacks of \(dx/y\) are
+\(L_i\,dv/(3z^2)\), with \(L_i=(3h s_i'/s_i-h')/z_i\).
+A relation modulo torsion gives the same relation among the pullbacks.
+At \(v=2,3,4,5\) the four rows modulo 101 are
+\[
+ \begin{pmatrix}
+ 73&28&74&1\\94&43&78&44\\94&28&74&74\\33&19&1&33
+ \end{pmatrix},\qquad \det=50\bmod101 .
+\]
+All denominators are units at these evaluations. A primitive integral
+relation is impossible.
+
+Write \(hD^3=-16H(v)\). Direct multiplication gives
+\[
+\begin{aligned}
+ H={}&(v^2-v+1)(v^2+1)(v^2+v+1)\\
+ &{}\cdot(v^3-2v^2-1)(v^3+2v-1)(v^3+2v+1)(v^3+2v^2+1)\\
+ &{}\cdot(v^4-v^3+4v^2-v+1)(v^4+3v^2+1)(v^4+v^3+4v^2+v+1).
+\end{aligned}
+\]
+The gcd of \(H\) and its derivative is 1 modulo 13. Thus the cubic
+trivializing cover is geometrically connected. The geometric constant
+trace is zero: the descent automorphism on the constant curve has only
+finitely many fixed points. Silverman's specialization theorem
+\cite{silverman-family} preserves independence outside a bounded-height
+set of parameters, hence outside a finite subset of \(\mathbb P^1(\Q)\).
+Homogenize \(H\) to degree 30. The twist class at \(a/b\) is represented,
+up to sign, by \(2H_{\rm hom}(a,b)\); the sign does not affect rank.
+This binary form is separable, has factors of degree at most four, and
+takes the value 2 at \((0,1)\). There is no fixed square divisor.
+The square-free binary-form theorem of Stewart and Top
+\cite[Theorem 1]{st} yields \(\gg Y^{2/30}\) distinct absolute
+square-free values up to \(Y\). Each comes from primitive arguments,
+so excluding the finitely many exceptional parameters costs \(O(1)\)
+values. This proves the assertion.
+\end{proof}
+
+For example, \(v=2\) yields \(d=14641937310\). At \(p=59,89,149,179\),
+multiplication of the four points by \((p+1)/5\) gives discrete-log
+rows \((1,2,1,1),(1,1,1,0),(1,2,0,4),(1,3,0,1)\) in groups of order
+five. Their determinant is \(1\bmod5\), and reduction at 41 rules out
+rational 5-torsion. Thus this particular fiber also certifies independence.
+
+
+\section{When does an admissible divisor give an integer pair?}\label{sec:squares}
+
+For \(s=a+b\), the factorization of \(a^3+b^3=N\) gives
+\begin{equation}\label{eq:square}
+ s\mid N,\qquad N<s^3\le4N,\qquad
+ \Delta_s=\frac{4N/s-s^2}{3}=(a-b)^2 .
+\end{equation}
+Conversely, an integral square with square root congruent to \(s\bmod2\)
+recovers the pair by half-sum and half-difference; the interval gives
+positivity. This divisor test goes back at least to Broughan
+\cite{broughan}. We use a square-root expansion at a common prime
+power to exclude every possible \(s\) on a specified class of inputs.
+
+\begin{theorem}\label{thm:square}
+Let \(h=3k\ge3\), and let \(p_i=1+12a_iT\) be distinct primes in
+\([P,2P]\), with \(P=\min_i p_i\), \(1\le a_i\le A\), and \(T\) a
+positive power of one prime. Set \(L=256hA\) and \(N=\prod_i p_i\).
+If \(T>(4k+8)L^{2k}\), no divisor of \(N\) in the interval
+\eqref{eq:square} gives an integer square \(\Delta_s\).
+\end{theorem}
+\begin{proof}
+For a divisor with \(j\) factors, the ratio \(s^3/N\) lies between
+\(2^{-h}P^{3j-h}\) and \(2^{3j}P^{3j-h}\).
+Since \(P>4\cdot2^h\), any admissible divisor uses exactly \(k\)
+primes. Denote the corresponding set of indices by \(I\), and write
+\[
+ S(X)=\prod_{i\in I}(1+12a_iX),\qquad
+ V(X)=\prod_{i\notin I}(1+12a_iX),\qquad
+ W(X)=\frac{4V(X)-S(X)^2}{3}.
+\]
+Then \(W(T)=\Delta_s\), \(\deg W\le2k\), and \(W\in1+4X\Z[X]\).
+Its square root with constant coefficient 1 has integral coefficients:
+\(4^m\binom{1/2}{m}=2(-1)^{m-1}C_{m-1}\) for the Catalan numbers.
+Yet \(W\) cannot be a real polynomial square. At a root
+\(-1/(12a_i)\) of an omitted factor it equals \(-S^2/3<0\).
+
+Let \(E\) be the truncation of \(\sqrt W\) through degree \(k\).
+On \(|X|\le1/L\) each of \(|S^2-1|\) and \(|V-1|\) is at most
+\(\exp(24kA/L)-1<1/10\). Thus \(|W-1|<1/6\), and each coefficient
+of degree \(j\) in \(W\) or \(E\) has modulus at most \(2L^j\).
+
+If \(W(T)=z^2\), then \(T^{k+1}\mid(z-E(T))(z+E(T))\).
+For an odd prime underlying \(T\) the entire power divides one factor,
+since \(E(T)\) is a unit. At 2 one factor has valuation exactly one
+unless equality up to sign already holds. One factor is therefore
+zero or has absolute value at least \(T^{k+1}/2\).
+But \(|E(T)|\le4(LT)^k\) and \(|z|\le2(1+12AT)^k\le2(LT)^k\).
+The threshold forces \(z=\pm E(T)\). Now \(W-E^2\) is a nonzero
+integer polynomial of degree at most \(2k\), with coefficients of
+modulus at most \((4k+6)L^{2k}\). If \(T\) were a root, \(T\) would
+divide its lowest nonzero coefficient. This contradicts the threshold.
+\end{proof}
+
+For an example take \(T=2^{512}\) and the slopes
+\[
+\begin{array}{rrrrrr}
+100884&104919&110238&115188&119349&124248\\
+128925&133731&138924&143490&148680&152898\\
+158256&163425&168126&172830&176934&181668 .
+\end{array}
+\]
+The 18 primes have product of 2,887 decimal digits; consecutive gaps
+exceed \(0.03P\). Exactly 7,289 divisors satisfy the real interval.
+Of these, 131 give a square in \(\Z_p\) at every \(p\mid6N\), and
+zero give an integer square. At \(p\mid N/s\) the residue is the unit
+square \(-s^2/3\); at \(p\mid s\) its character is that of \(3N/s\).
+All primes in the example are \(1\bmod9\), and \(\Delta_s\equiv1\bmod8\).
+The count of 131 precedes any higher descent test. The theorem is
+pointwise; infinitude under its particular size hypothesis is unknown.
+
+\begin{proposition}\label{prop:complete}
+Prescribe \(3k\) distinct split primes in \([Y,2Y]\), \(Y>4\), with product
+\(M\). If \(Q\) runs over products of \(k\) distinct other split primes
+in that interval, then
+\[
+                         \sum_Q P_{MQ}(1)\le (27^k-1)/2 .
+\]
+\end{proposition}
+\begin{proof}
+Each ordered positive pair gives \(\rho=-a/b\bmod M\) with \(\rho^3=1\).
+Both coordinates are smaller than \(B=(M(2Y)^k)^{1/3}\), and \(B^2<M\)
+because \(M\ge Y^{3k}>(2Y)^{2k}\). Equal residues force
+\(M\mid ab'-ba'\) with \(|ab'-ba'|<M\). The reduced positive fractions
+therefore coincide. The pair determines \(Q\), so a residue is used at
+most once over the whole sum. There are \(3^{3k}\) residues. Interchanging
+the entries inverts the residue, and the fixed residue 1 cannot occur
+since there is no diagonal pair on these square-free inputs.
+\end{proof}
+
+For example, from a pool of \(1028k\) such primes, prescribe any \(4k\).
+One can select \(2k\) more so that every product of \(3k\) prescribed
+and \(k\) selected primes has zero representations. Indeed there are
+at most \(\binom{4k}{k}27^k/2\le256^k/2\) bad pairs of subsets by
+Proposition~\ref{prop:complete} and the binomial theorem. A random
+additional \(2k\)-set contains any particular bad \(k\)-set with
+probability at most \((2/1024)^k\); the expected number is less than one.
+This leaves uncontrolled the number of \emph{different} residues
+producing one prescribed exceptional \(Q\).
+
+\section{Uniform estimates and the remaining obstruction}\label{sec:uniform}
+Write \(D(n)=D_d(m)\) for \(n=dm^3\). We record the quantitative
+estimates from the accompanying projection and denominator calculations:
+\begin{equation}\label{eq:coeff}
+ \limsup_{n\to\infty}
+ \frac{\log\max(1,R(n))\log\log n}{\log n}\le0.312418,\qquad
+ \limsup_{n\to\infty}
+ \frac{\log\max(1,D(n))\log\log n}{\log n}\le0.165 .
+\end{equation}
+The elementary divisor bounds give \(\log2\) and \((\log2)/3\),
+respectively. The two improvements arise from different counts.
+
+For the first bound, the slope of a primitive pair gives one of three roots
+at each split prime. A ternary word records these choices, while the
+Mordell--Weil height gives a real unit direction. Local agreement makes
+the difference or sum of two points larger in the height pairing.
+A joint projection on the ternary space and the real sphere exploits
+both restrictions. The construction uses the elliptic repulsion method
+of Helfgott and Venkatesh \cite{hv} and the spherical projection method
+of \cite[Ch.~2]{projection}. For the ternary parameters
+\((409/10000,3/20000,41/50000)\) and real parameters
+\((1120135/10^8,85/10^6)\), the two projection gains exceed \(1/2\)
+in sum by more than \(7\cdot10^{-8}\). The resulting exponential
+cost per prime is \(\exp(\kappa)\), with
+\(0.31241727<\kappa<0.31241730\).
+The companion derivation gives the projection spaces and rational
+enclosures used in this comparison.
+
+Here is the passage from the primitive count to the full count.
+For fixed \(\epsilon>0\) let \(D_0=e^{\kappa+\epsilon}\), enlarging
+the uniform prefactor as necessary. Summing the bound
+\(O_\epsilon(D_0^{\omega(N)})\) over cubed gcds costs at most
+\(1+uD_0\) at \(p^{3u}\parallel n\), and \((u+1)D_0\) at
+\(p^{3u+1}\parallel n\) or \(p^{3u+2}\parallel n\).
+Each factor is at most \(D_0^{v_p(n)}\), since \(D_0^3>1+D_0>2\).
+The primes below \(\log n/(\log\log n)^3\) contribute
+\(o(\log n/\log\log n)\) to the logarithm. For the other primes the
+sum of exponents is at most
+\(\log n/(\log\log n-3\log\log\log n)\).
+Letting \(\epsilon\) decrease to zero gives the first inequality.
+
+For \(D(n)\), choose one point per occupied denominator. If \(f_{p,j}\)
+is the fraction with denominator divisible by \(p^j\) and \(\bar s\)
+is their mean \(\log q\), two independent samples share logarithmic
+denominator weight
+\[
+    \sum_{p^j\mid m} f_{p,j}^2\log p\ \ge\ \bar s^2/\log m
+    \qquad(m>1).
+\]
+Each shared level defines a subgroup; the difference of the two points
+retains it. Combining the resulting height bound with a product measure
+on prime roots and fixed-weight divisor masks gives the second constant.
+The companion calculation includes both endpoint ranges of the optimization.
+
+\paragraph{Moments and density.}
+Put \(c_0=\Gamma(4/3)^2/(2\Gamma(5/3))\), the area of the unordered
+positive part of the unit cube-sum region. For \(V=U\) and for \(V=D\)
+the calculations give
+\[
+ \sum_{n\le X}V(n)^j=c_0X^{2/3}+O_b(X^{2/3-\delta_b})
+       \quad (1\le j\le b\log\log X)
+\]
+with some \(\delta_b>0\) for each fixed \(0<b<2.13389\) and
+\(0<b<4\), respectively. In passing from nonnegative to positive
+unordered pairs, the cube inputs contribute \(O(X^{1/3})\):
+Fermat's last theorem for exponent three excludes positive pairs there.
+Heath-Brown's cubic-surface estimate already implies sparsity of
+collisions and the fixed-order moment conclusion \cite{hb}.
+The gain here concerns the range of growing \(j\). An isolated
+exceptional integer can still escape detection at these orders.
+
+On a set of positive cube-free cores of relative density at least
+\(99.999\%\), the rank bound from the Koymans--Smith Selmer distribution
+\cite{ks} and height packing give \(R(dm^3)\ll\log(2dm^3)\) for
+\emph{every} multiplier \(m\). In the opposite direction, the rank-eleven
+twist of Elkies and Rogers \cite{er} gives infinitely many integers
+with \(D(n)\gg(\log n)^{11/13}\). The exponent for signed representations
+is due to Silverman and Stewart \cite{silverman-taxi,stewart08}.
+For the refinement, take a box of side \(T\) in a fixed rank-\(r\)
+lattice. A positive proportion of its \(O_d(T^r)\) points are on the
+positive real arc, and each denominator has logarithm \(O_d(T^2)\).
+On a fixed twist the number of primitive pairs at any one denominator
+is bounded in terms of the rank \cite{st-book}. Clearing the denominators
+therefore gives \(\gg_d T^r\) distinct occupied divisors with
+\(\log n\ll_d T^{r+2}\). This yields \(r/(r+2)=11/13\) at \(r=11\).
+
+\paragraph{The extremal count on a fixed rank-one twist.}
+There is a second way to measure the cost of denominators. Fix a positive
+cube-free \(d\) of rank one, let \(P\) generate \(F_d(\Q)\), and put
+\(H=\widehat h(\phi(P))\) for \(\phi(x,y)=(-xy,x^3)\) on \(Y^2-dY=X^3\),
+with the usual normalization of the canonical height. The companion
+rank-one calculation gives an absolute \(c_*>0\) with
+\[
+   \max_{1\le m\le X}R(dm^3)\sim c_*(\log X/H)^{1/3}.
+\]
+Here the maximization is over multipliers on one fixed twist. To see
+the origin of the exponent, let \(W_j\) be the denominator of \(jP\).
+Writing \(w_i\) for the sum of \(\log p\) over prime powers first
+occurring at index \(i\), the cost of making every point indexed by
+a finite set \(S\) integral is exactly
+\[
+ \log\lcm_{j\in S}W_j=\sum_{i:\,i\mid j\ {\rm for\ some}\ j\in S} w_i.
+\]
+Inversion of \(\log W_j=Hj^2+o_d(j^2)\) gives
+\(w_i=Hi^2\prod_{p\mid i}(1-p^{-2})+o_d(i^2)\).
+The weights explain the cubic scale for collecting many indices.
+Optimizing over divisor-closed sets and imposing the positive real arc
+gives the stated equivalent. The companion note
+\emph{A sharp maximum and density tail for sums of two cubes on rank-one twists}
+gives the variational formula for \(c_*\) and the associated density law.
+
+\paragraph{What the coupled descent detects.}
+For a square-free product of split primes, factor \(a^3+b^3\) into
+\(s=a+b,\ a+\omega b,\ a+\bar\omega b\) in the Eisenstein integers,
+where \(\omega^2+\omega+1=0\). The three possibilities at each
+oriented prime form a word with letters \(0,1,-1\). Cubic reciprocity
+gives linear equations on those letters \cite{selmer}. On the
+quadratic nonresidue graph (with the usual primary generators and
+unit conditions), the edges joining unlike letters have even degree
+at every vertex. In a triangular block these edges are either absent
+or form the whole triangle. Its labels are then all equal or all
+distinct, exactly the ternary equation \(x+y+z=0\). Thus a binary
+condition supplies a row for the cubic system on the same word.
+Ninth-division ramified ideal classes supply further rows on those
+labels before a spherical separation bound is applied.
+
+On a square-free family these arguments permit \(h=\omega(N)\to\infty\)
+with ordinary cubic nullity \(h-O(1)\) but \(2\le P_N(1)\ll1\).
+The companion constructions also give an obstruction, on inputs
+allowing cube multipliers: \(\exp(\Omega(\log N/\log\log N))\)
+candidate sums pass the quadratic graph, ordinary cubic and specified
+ninth-division ideal rows, eighteenth-power factor tests, and both
+signed spherical determinant tests pairwise. They even have primitive
+exact-sum local lifts in the same global 18-Kummer class at all primes
+dividing \(6N\) and all primes through \(c\log N\), although the
+integer fiber is empty. These are assertions about the specified
+tests; they do not give an upper bound on the number of actual pairs
+at an arbitrary input. Yu's separating family uses inert-prime
+character rows \cite{yu}. Wu and Zhu construct rational rank-two
+twists with large 3-primary Tate--Shafarevich groups \cite{wz}.
+Neither phenomenon alone specifies integral points at one denominator.
+
+\paragraph{The remaining uniform question.}
+For \eqref{A} one must control actual squares among admissible sums on
+an arbitrary balanced input. For \eqref{B}, take \(j\) distinct
+denominators \(q_i\) on one twist and put \(m=\lcm(q_1,\ldots,q_j)\).
+The required inequality is equivalently
+\(\log(2dm^3)\gg j^\delta\) for some absolute \(\delta>0\).
+Theorem~\ref{thm:new} constrains first occurrences along each line.
+How often primes are reused across independent lines remains the
+obstruction to this last inequality.
+
+\section*{Computational and formal verification}
+The companion material contains the coordinate certificates, the
+finite computations in this paper, and the longer analytic and
+descent arguments summarized in Section~\ref{sec:uniform}.
+Table~\ref{tab:checks} gives entry points; the scripts use exact integer
+or rational arithmetic for the listed checks.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{ll}
+File & Check \\ \hline
+\texttt{check\_829.mjs} & two chord pencils and four positive pairs\\
+\texttt{check\_829\_four\_sections.mjs} & sections, reductions, and independence\\
+\texttt{check\_829\_split\_multiplier.py} & numerator indices and primitive products\\
+\texttt{check\_829\_colored\_slice.py} & interval certificate for occupied divisors\\
+\texttt{check\_829\_prime\_power\_square\_lift.mjs} & 18 primes and exact square tests
+\end{tabular}
+\caption{Verification scripts in the companion's \texttt{code} directory
+under \texttt{erdos-0829-sums-of-two-cubes}.}\label{tab:checks}
+\end{table}
+
+The accompanying \texttt{Erdos829.lean} compiles with Lean 4.19.0 and
+its standard library. The kernel checks Proposition~\ref{prop:split},
+the exact square criterion, rational reconstruction at a fixed core,
+the four-pair seed, and the two exceptional numerator values. The
+asymptotic families and the uniform primitive-divisor bound appear
+there as propositions awaiting formal proofs. Their arguments in this
+paper are ordinary mathematical proofs.
+
+\section*{AI disclosure}
+OpenAI's Astra model conducted the research presented in this paper.
+The author, Sunay Venkat, takes full responsibility for the results and
+the final manuscript.
+
+\begin{thebibliography}{99}
+\bibitem{bloms} M. Bloms et al., \href{https://www.pme-math.org/journal/issues/PMEJ.Vol.11.No10.pdf}{Integer points on cubic twists of elliptic curves}, \emph{Pi Mu Epsilon J.} \textbf{11} (2004), 515--518.
+\bibitem{boyer} C. Boyer, \href{https://cs.uwaterloo.ca/journals/JIS/VOL11/Boyer/boyer.pdf}{New upper bounds for taxicab and cabtaxi numbers}, \emph{J. Integer Seq.} \textbf{11} (2008), Article 08.1.6.
+\bibitem{broughan} K. A. Broughan, \href{https://cs.uwaterloo.ca/journals/JIS/VOL6/Broughan/broughan25.html}{Characterizing the sum of two cubes}, \emph{J. Integer Seq.} \textbf{6} (2003), Article 03.4.6.
+\bibitem{er} N. D. Elkies and N. F. Rogers, \href{https://arxiv.org/abs/math/0403116}{Elliptic curves \(x^3+y^3=k\) of high rank}, arXiv:math/0403116 (2004).
+\bibitem{erdos} Erd\H{o}s Problems, \href{https://www.erdosproblems.com/829}{Problem 829}, online problem collection.
+\bibitem{eis} G. Everest, P. Ingram, and S. Stevens, \href{https://arxiv.org/abs/math/0703553}{Primitive divisors on twists of the Fermat cubic}, arXiv:math/0703553 (2007).
+\bibitem{hb} D. R. Heath-Brown, \href{https://doi.org/10.4064/aa-79-1-17-30}{The density of rational points on cubic surfaces}, \emph{Acta Arith.} \textbf{79} (1997), 17--30.
+\bibitem{hv} H. A. Helfgott and A. Venkatesh, \href{https://arxiv.org/abs/math/0405180}{Integral points on elliptic curves and 3-torsion in class groups}, \emph{J. Amer. Math. Soc.} \textbf{19} (2006), 527--550.
+\bibitem{hollerbach} U. Hollerbach, \href{https://oeis.org/A003825/a003825.html}{Taxi, Taxi!} Tables of equal sums of two cubes, OEIS archive.
+\bibitem{ks} P. Koymans and A. Smith, \href{https://arxiv.org/abs/2405.09311}{Sums of rational cubes and the \(3\)-Selmer group}, arXiv:2405.09311 (2024).
+\bibitem{projection} OpenAI, \href{https://cdn.openai.com/pdf/ten-proofs-oai.pdf}{Ten advances in mathematics and theoretical computer science}, Chapter 2, 2026.
+\bibitem{selmer} E. S. Selmer, \href{https://doi.org/10.1007/BF02395746}{The Diophantine equation \(ax^3+by^3+cz^3=0\)}, \emph{Acta Math.} \textbf{85} (1951), 203--362.
+\bibitem{silverman-family} J. H. Silverman, Heights and the specialization map for families of abelian varieties, \emph{J. Reine Angew. Math.} \textbf{342} (1983), 197--211.
+\bibitem{silverman-taxi} J. H. Silverman, \href{https://sites.math.rutgers.edu/~tunnell/courses/574/574-S19/taxi.pdf}{Taxicabs and sums of two cubes}, \emph{Amer. Math. Monthly} \textbf{100} (1993), 331--340.
+\bibitem{silverman} J. H. Silverman, \emph{The Arithmetic of Elliptic Curves}, second edition, Springer, 2009.
+\bibitem{st-book} J. H. Silverman and J. T. Tate, \href{https://doi.org/10.1007/978-3-319-18588-0}{Rational Points on Elliptic Curves}, second edition, Springer, 2015.
+\bibitem{stewart95} C. L. Stewart, \href{https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/cms-conf-proc-1995_0.pdf}{Thue equations and elliptic curves}, \emph{CMS Conf. Proc.} \textbf{15} (1995).
+\bibitem{stewart08} C. L. Stewart, \href{https://doi.org/10.1093/imrn/rnn040}{Cubic Thue equations with many solutions}, \emph{Int. Math. Res. Not.} (2008), rnn040.
+\bibitem{st} C. L. Stewart and J. Top, \href{https://doi.org/10.1090/S0894-0347-1995-1290234-5}{On ranks of twists of elliptic curves and power-free values of binary forms}, \emph{J. Amer. Math. Soc.} \textbf{8} (1995), 943--973.
+\bibitem{wz} H. Wu and L. Zhu, \href{https://arxiv.org/abs/2611.29541}{Rank-two twists of the Fermat cubic with \(3\)-primary Tate--Shafarevich group \((\Z/3\Z)^{2m}\)}, arXiv:2611.29541 (2026).
+\bibitem{yu} Y. Yu, \href{https://doi.org/10.5281/zenodo.24738550}{Erd\H{o}s problem 829: a quadratic-character rank bound and a separating family for sums of two cubes}, Zenodo preprint (2026).
+\end{thebibliography}
+\end{document}

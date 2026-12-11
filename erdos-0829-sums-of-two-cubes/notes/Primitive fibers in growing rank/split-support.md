@@ -1,0 +1,141 @@
+# Prime factors of the numerators on a Fermat cubic twist
+
+Write \(n=dm^3\), with \(d>0\) cube-free. For a positive representation \(A^3+B^3=n\), set \(g=\gcd(A,B)\), \(a=A/g,\ b=B/g,\ W=m/g\). Then \(a^3+b^3=dW^3\), and \(a,b,W\) are pairwise coprime. Conversely one such triple with \(W\mid m\) determines the ordered representation. Coordinates may be swapped separately in a collection of distinct unordered pairs. A positive rational point on \(F_d\) means a positive triple with these coprimality conditions, without a requirement \(W\mid m\).
+
+## Which numerator conditions give a bound on the entire rational curve?
+
+### Takeaway
+
+On each \(F_d\), at most \(2^{16(1+s)}\) distinct positive points can have a chosen primitive numerator supported on \(s\) prescribed rational primes. This is a direct specialization of the Thue–Mahler method. A second bound replaces the prime count by the multiplicative rank of the chosen numerators and the number of places at which the points use different local cube roots. Both estimates are independent of the Mordell–Weil rank, apply to \(W=1\), and allow the denominator to vary without bound.
+
+### Cited Findings
+
+- A subgroup of \((\mathbb C^\times)^2\) with rank \(r\) contains at most \(2^{8r+8}\) solutions of \(X+Y=1\), also in its division closure. [Beukers and Schlickewei, Theorem 1.1](https://webspace.science.uu.nl/~beuke106/s-units.pdf#page=1)
+- Uniform Thue–Mahler estimates for irreducible binary forms bound primitive solutions with right side supported on given primes, independently of the size of the coefficients. Here the relevant form is \(b^3-dW^3=-a^3\). [Evertse, Győry and Stewart, §2](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/mahlers-dio-final1.pdf#page=10)
+- The prior numerical bound \(2\cdot4^s\) for one smooth chosen summand is sharper at a single primitive integer fiber. The present Thue–Mahler application simultaneously counts every primitive fiber \(dW^3\) of a given cube class. The earlier project also uses unit equations with the primes of the sum \(a+b\) or its complementary factor after fixing a descent class. [Prior summand theorem, (1)](../prime%20divisors%20and%20multiplicative%20rank%20of%20the%20summands.md) · [Earlier Thue–Mahler construction](../neutral-thue-mahler.md)
+
+### Inferences
+
+For \(d=1\) the positive-point set is empty by the exponent-three case of Fermat's theorem. Take \(d>1\), put \(\theta=\sqrt[3]d\), and let \(K_0=\mathbb Q(\theta)\) and \(K=K_0(\omega)\), where \(\omega^2+\omega+1=0\). Let \(\sigma\) fix \(\omega\) and send \(\theta\) to \(\omega\theta\). For each point set
+\[
+ \delta=b-\theta W,\qquad \delta_j=\sigma^j\delta.
+\]
+They are nonzero algebraic integers. Their product is \(-a^3\), and \(\delta_0+\omega\delta_1+\omega^2\delta_2=0\). Thus
+\[
+ X=-\omega\,\delta_0/\delta_2,\qquad Y=-\omega^2\,\delta_1/\delta_2,\qquad X+Y=1 .
+\]
+The ratio \((b/W-\theta)/(b/W-\omega^2\theta)\) recovers \(b/W\), since the two constants differ. The positive cube root of \(d-(b/W)^3\) recovers the other rational coordinate. Consequently the map to the ordered unit-equation solutions is injective.
+
+Suppose the prime factors of each chosen \(a\) belong to \(S\), \(|S|=s\). Then \(\delta\) is a unit outside the primes of \(K_0\) over \(S\). Let \(g_p\) count the primes of \(K_0\) over \(p\). The pure cubic field has one real embedding and one complex pair. Its \(S\)-unit group has rank \(1+\sum_{p\in S}g_p\). The homomorphism \(z\mapsto(z/\sigma^2z,\sigma z/\sigma^2z)\) kills the rational \(S\)-units of rank \(s\). Adjoining the two roots of unity in the displayed equation preserves rank. The image therefore has rank at most \(1+\sum_{p\in S}(g_p-1)\le1+2s\). Beukers–Schlickewei gives the asserted \(2^{16(s+1)}\). In particular this counts points with either numerator \(S\)-smooth as unordered representations, by choosing that orientation. Rowwise large common factors of the original integers \(A,B\) and the complete prime support of \(W\) are allowed.
+
+There is a useful version with an arbitrarily large union of numerator primes. For a finite family indexed by \(i\), choose the numerator \(a_i\). Define
+\[
+ r_a=\operatorname{rank}\langle a_i/a_1\rangle,\quad
+ h_p=\#\{\mathfrak p\mid p\text{ in }K_0:\ v_{\mathfrak p}(\delta_i)>0
+     \text{ for some }i\},\quad
+ c=\sum_{p:h_p>0}(h_p-1).
+\]
+Then
+\[
+                        M\le 2^{8(r_a+c+3)}.                         \tag{1}
+\]
+Indeed, consider the vector of finite-place valuations of \(\delta_i\), supported on the displayed finite collection of places. Applying the map that sums the coordinates over \(p\), weighted by their residue degrees, gives \(3v_p(a_i)\) by the norm identity. On the supported coordinate space the kernel has dimension exactly \(c\). The span of the differences of the valuation vectors therefore has dimension at most \(r_a+c\). Passing from ideals to elements costs at most the ordinary unit rank one, so the group generated by \(\delta_i/\delta_1\) has rank at most \(r_a+c+1\). Adjoining \(\delta_1\) costs at most one. The preceding image and unit-equation argument proves (1).
+
+No \(p\mid d\) can divide \(a_i\). If \(p\mid a_i\) then \(W_i,b_i\) are units at \(p\). At \(p\nmid3d\), Dedekind factorization applies, since \(p\) is prime to the discriminant of \(T^3-d\). The primes that can divide \(\delta_i\) correspond exactly to the linear factors with roots \(b_i/W_i\bmod p\). Thus \(h_p-1>0\) records actual use of distinct roots. All primes \(p\equiv2\bmod3,\ p\nmid d\) contribute zero to \(c\), regardless of their number. A split prime \(p\equiv1\bmod3\) contributes zero if the points whose numerator it divides use a single root. The prime three contributes at most two. Formula (1) proves the asked-for order on any oriented portion with \(r_a+c=O(\log\log(3n))\).
+
+More generally, if all prime factors of \(a_i\) lie in \(S_0\cup J_i\) with \(J_i\subseteq\mathcal P\), \(|J_i|\le k\), then the count on the whole rational curve is at most
+\[
+ 2^{16(1+|S_0|+k)}
+ \sum_{j=0}^k\binom{|\mathcal P|}{j}.
+\]
+This allows a polynomial-logarithmic \(\mathcal P\), fixed \(k\) and \(|S_0|=O(\log\log n)\). Each prime exponent can vary freely.
+
+There is also a uniform estimate for a small exceptional cofactor of the numerator. Include 3 in \(S\), at the price of one prime if necessary. Put \(u=a/\prod_{p\in S}p^{v_p(a)}\). At a fixed \(u\), every \(p^e\parallel u\) gives valuation \(3e\) on a single degree-one prime of \(K_0\) over \(p\). Indeed \(p\nmid3dW\) and \(b/W\bmod p\) selects exactly one simple root. There is one possible prime when \(p\equiv2\bmod3\) and at most three when \(p\equiv1\bmod3\). Thus there are at most \(3^{\omega_{1\bmod3}(u)}\) possible outside-\(S\) valuation vectors, where \(\omega_{1\bmod3}\) counts distinct primes congruent to one modulo three. At each fixed vector all \(\delta_i/\delta_1\) are \(S\)-units. Their conjugate pairs have rank at most \(1+2s\) by the rational kernel used above, and adjoining \(\delta_1\)'s pair costs one more. Consequently the number at a fixed \(u\) is at most \(2^{16s+24}3^{\omega_{1\bmod3}(u)}\). An arbitrary fixed product of inert primes costs one allocation, regardless of its size.
+
+In particular, simultaneously over all \(W\) on \(F_d\), the number with \(u\le X\) is
+\[
+                 \ll 2^{16s}\,X(1+\log X)\qquad(X\ge1).              \tag{1a}
+\]
+Indeed \(3^{\omega_{1\bmod3}(u)}\) is the sum of \(2^{\omega(v)}\) over square-free split-supported \(v\mid u\). There are exactly \(2^{\omega(v)}\) ideals of \(\mathbb Z[\omega]\) of norm such a \(v\). Summing first over \(v\) bounds the total allocation count by \(X\sum_{N\mathfrak a\le X}(N\mathfrak a)^{-1}\ll X(1+\log X)\). The last inequality follows by counting generators in planar disks in the Euclidean Eisenstein ring and partial summation. Thus the desired order follows when the \(S\)-free part is polynomial-logarithmic and \(|S|=O(\log\log n)\), with further numerator primes still allowed.
+
+### Gaps
+
+The rational norm \(-a_i^3\) imposes no known uniform bound on \(r_a\). Choosing an orientation separately can reduce \(r_a+c\), but even rows whose numerator prime sets are disjoint have \(c=0\) and can have large \(r_a\). The denominator theorem charges split primes of \(W_i\). Its denominator weights vanish simultaneously at every \(W_i=1\). [Restricted split-support theorem](<../../reports/Cube sums with restricted split primes.md>)
+
+## Can a portion of a numerator be counted across different common factors?
+
+### Takeaway
+
+A product of sufficiently large powers of at most \(k\) specified primes in the two primitive numerators confines a member of the original integer fiber to a bounded number of residue classes. A factor of the multiplier \(m\) enters the modulus with positive weight. This gives a rank-free logarithmic bound for a polynomial-logarithmic pool of candidate primes, even when the remainder of both numerators has arbitrary support.
+
+### Cited Findings
+
+- For one primitive fiber the short-interval argument and the two complementary congruence moduli for a prescribed divisor of \(a_i b_i\) are in the project's summand-support note. [Earlier congruences and (7)](../prime%20divisors%20and%20multiplicative%20rank%20of%20the%20summands.md)
+
+### Inferences
+
+Fix a nonempty set \(J\) of at most \(k\) primes, integers \(e_p\ge1\), and put
+\[
+ D=\prod_{p\in J}p^{e_p},\qquad m_J=\prod_{p\in J}p^{v_p(m)},\qquad H=n^{1/3}.
+\]
+Across all representations at \(n\) for which \(D\mid ab\), the following uniform bounds hold:
+\[
+ \begin{array}{ll}
+ m_JD^2\ge H &\Longrightarrow\quad \#\{D\mid ab\}\le6^k,\\
+ m_JD^3\ge H &\Longrightarrow\quad \#\{D\mid a\}\le3^k.
+ \end{array}                                                        \tag{2}
+\]
+Here the coordinates in the second line can be oriented in advance. The bounds also hold with that orientation chosen for each distinct unordered pair. To prove (2), take \(p^e\mid a\). Then \(p\nmid dWb\), so \(v_p(g)=v_p(m)=t_p\). We have \(A\equiv0\bmod p^{t_p+e}\), and \(B/p^{t_p}\) lies in one of at most three unit cube-root classes of \(n/p^{3t_p}\) modulo \(p^{3e}\). The latter assertion follows from the structure of the units at each prime power, including two and three. These constraints have no dependence on \(g\) or \(W\). The symmetric statements apply when \(p^e\mid b\).
+
+For each coprime partition \(D=UV\) with \(U\mid a,\ V\mid b\), the coordinate \(A\) occupies at most \(3^{\omega(V)}\) classes modulo \(m_J UV^3\) and \(B\) occupies at most \(3^{\omega(U)}\) classes modulo \(m_J VU^3\). The geometric mean of the moduli is \(m_JD^2\). Both \(A,B\) are in \((0,H)\), and each determines the other. There are at most \(2^{|J|}\) partitions. For the one-sided case take \(V=1\). This proves both assertions.
+
+Let \(\mathcal P\) be a specified pool of \(s\) rational primes. Count all rows admitting some nonempty \(J\subseteq\mathcal P,\ |J|\le k\), and some \(D\mid ab\) as in the first line of (2). Their number satisfies
+\[
+ \#\ll_k (1+s)^k(1+\log(2n))^{k-1}.                                 \tag{3}
+\]
+The same works for the one-sided threshold. For each fixed support distinguish one pivot prime. Record the actual exponents of the other primes in \(ab\), each \(O(\log(2n))\), and choose the least positive pivot exponent which makes (2) hold. It is no larger than the available exponent. Each resulting label has bounded multiplicity by (2). For \(k=1\), the estimates are \(6s\) and \(3s\) respectively. If the one-sided condition is imposed on either numerator, orient each unordered representation at the qualifying coordinate.
+
+A canonical pool of polynomial-logarithmic size contains all primes of \(m\), together with the prime divisors of the nonzero integers \(d j^3-h^3\), for \(1\le j\le T,\ 0<|h|\le T,\ \gcd(h,j)=1\). Its size is \(O(\log(2m)+T^2\log(2dT))\), by bounding the size of each factor. For an imbalanced prime \(p\mid ab\), membership in the second part means some cube root of \(d\bmod p\) has a rational representative \(h/j\) of height at most \(T\). Coprimality ensures \(p\nmid j\). The permitted root need not be the root realized by this row. Taking \(T=(1+\log(2n))^A\) gives an input-defined polylogarithmic bound in (3), independent of rank. The whole-support estimate in the preceding section also accepts this same pool.
+
+For a precise complementary condition put \(t_p=v_p(m)\), and for each numerator pair take the \(k\) largest weights, or all available weights if fewer occur. Every row left by (3) and both one-sided tests has all three sums strictly below \((\log n)/3\). The weights for the mixed test are \((t_p+2v_p(ab))\log p\) over \(p\in\mathcal P\) dividing \(ab\). For the separate tests the weights are \((t_p+3v_p(a))\log p\) over \(p\in\mathcal P\) dividing \(a\), and the same weights for \(b\). This describes the surviving subset using arithmetic of the integer and its actual points.
+
+At \(4104=2^3+16^3=9^3+15^3\), \(d=19,m=6\). The primitive pairs are \((1,8)\) with \(W=3\) and \((3,5)\) with \(W=2\). The one-sided certificates from \(p=2,3\) have moduli \(2^{1+9}\) and \(3^{1+3}\) respectively, each exceeding \(4104^{1/3}\). An integer-arithmetic check of all 6,105 pairs \(1\le A\le B\le110\) verified 16,990 local congruences above, including 2,987 at three. This range contains 33 inputs represented in different gcd strata.
+
+### Gaps
+
+A primitive numerator can have large prime bases outside the input pool. With small bases it can still distribute its logarithmic mass across many of them. The near-cube construction gives no bound on either possibility for an unrestricted square-free \(n\).
+
+## Can powers of repeated primes replace a count with multiplicity?
+
+### Takeaway
+
+At one integer \(n\), every family whose chosen primitive numerators have a prime power at least \(n^{1/9}\) has at most \(9(r+1)\) members, where \(r\) is the affine multiplicative rank of those numerators. The corresponding bound in the rank of the slopes is \(36(r+1)\), even if the qualifying prime power can alternate between the two numerators. For \(k\) distinct bases with fixed positive margin, the polynomial degree in the rank is \(k\).
+
+### Cited Findings
+
+- The earlier primitive-fiber bounds treat a prime \(p>n^{1/9}\) and products with at most \(k\) prime factors counted with multiplicity. Their slope polynomial has degree \(2k\) for the two-sided divisibility test. [Prior prime divisors and multiplicative rank bounds, (4), (6), (7)](../prime%20divisors%20and%20multiplicative%20rank%20of%20the%20summands.md)
+
+### Inferences
+
+Write \(L=\log n\), \(q_i=a_i/b_i\). Assume that one of \(a_i,b_i\) has a prime power \(p_i^{e_i}\ge n^{1/9}\). For a fixed \(p\) the least such exponent works for every marked row that chose \(p\). There are at most six such rows by the one-sided part of (2), applied separately at the two orientations. Set \(u_{ip}=v_p(q_i)\log p/L\), and form the real matrix
+\[
+             C_{ij}=\operatorname{sign}(u_{j,p_j})\,u_{i,p_j}.
+\]
+Its diagonal entries are at least \(1/9\). Each absolute row sum is at most \(6\sum_p|u_{ip}|=6\log(a_ib_i)/L\le4\). The rank is at most \(r+1\), where \(r=\operatorname{rank}\langle q_i/q_1\rangle\), since every column evaluates an affine linear function of \(r\) exponent variables. The sum of the eigenvalues is the trace and at most \(\operatorname{rank}C\) eigenvalues can be nonzero counting multiplicities. The row-sum spectral-radius bound therefore gives \(M/9\le4(r+1)\). If every chosen prime power divides the designated \(a_i\), use \(u_{ip}=v_p(a_i)\log p/L\), multiplicity three, and \(\sum u_{ip}\le1/3\), giving \(M\le9(r_a+1)\). For example \(20683=10^3+27^3=19^3+24^3\). The chosen numerators \(27,24\) have all prime bases strictly below \(20683^{1/9}\) because \(3^9=19683\). The powers \(27\) and \(8\) pass the prime-power test.
+
+For fixed \(k\ge1\) and \(0<\eta<1/3\), suppose for each row that full powers at at most \(k\) selected distinct prime bases in \(a_ib_i\) have product at least \(n^{1/6+\eta}\). With the same slope-ratio rank \(r\),
+\[
+                       M\ll_{k,\eta}\binom{r+k}{k}.                   \tag{4}
+\]
+Put \(\varepsilon=\eta/(3k)\) and discard selected bases with \(|u_{ip}|<\varepsilon\). Let \(J_i\) be the remaining nonempty support. Round each \(|u_{ip}|\) down to its multiple \(w_{ip}=\varepsilon\lfloor |u_{ip}|/\varepsilon\rfloor\). The retained rounded sum is at least \(1/6+\eta/3\). For each fixed \(J\) and fixed tuple of these rounded weights, the integer \(D=\prod_{p\in J}p^{\lceil w_pL/\log p\rceil}\) divides every marked \(a_ib_i\) in that class and is at least \(n^{1/6}\). By (2) the class has at most \(6^k\) rows. There are \(O_{k,\eta}(1)\) rounded tuples per support. Thus each particular support \(J_i\) occurs at most \(O_{k,\eta}(1)\) times.
+
+Use the matrix \(C_{ij}=\prod_{p\in J_j}u_{ip}/u_{jp}\). Its diagonal equals one. Its columns evaluate polynomials of degree at most \(k\) in \(r\) parameters, hence its rank is at most \(\binom{r+k}{k}\). Since \(|u_{jp}|\ge\varepsilon\), the preceding support multiplicity times
+\[
+ \varepsilon^{-k}\sum_{h=1}^k\sum_{|J|=h}\prod_{p\in J}|u_{ip}|
+ \le\varepsilon^{-k}\sum_{h=1}^{k}\frac{(2/3)^h}{h!}
+\]
+bounds every absolute row sum. Applying the same trace argument proves (4). On a single chosen numerator the argument with threshold \(n^{1/9+\eta}\) gives the same polynomial in \(r_a\).
+
+### Gaps
+
+The multiplicative numerator and slope ranks in these tests have no known uniform comparison to the curve's Mordell–Weil rank that would suffice here. With unrestricted coordinate primes, (1) and (4) both permit a large family of points with growing ranks. Controlling those surviving families is the outstanding global step.

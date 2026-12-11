@@ -1,0 +1,407 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\w}{\mathrm w}
+\title{Divergent-weight dilation-separated sets in a common rational translate}
+\author{Research draft extending Apicella's private-prime construction}
+\date{14 November 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Attribution and status.}
+Apicella's rational counterexample and private-prime finite-extension
+method are prior work \cite{apicella}. This draft adds a common-translation
+construction using rational shifts small at finitely many primes and
+a dense-tree argument in the real parameter. It has been internally
+checked; no established priority or external acceptance is claimed.
+
+Write $\w(x)=1/(x\log x)$ for $x>1$ and $W(B)=\sum_{b\in B}\w(b)$.
+All logarithms are natural.
+
+\begin{theorem}\label{main}
+For every $\varepsilon:\N\to(0,\infty)$ there is a dense $G_\delta$
+set $G\subset\R$ of transcendental numbers with the following property.
+For every $\theta\in G$ there is a countably infinite
+$A_\theta=\{a_1,a_2,\ldots\}\subset(\theta+\Q)\cap(2,\infty)$ such that
+\[
+ |ka-b|>1\quad(a,b\in A_\theta,\ a\ne b,\ k\in\N),
+ \qquad W(A_\theta)=\infty.
+\]
+There are distinct integers $z_i\ge2$ with
+$|a_i-z_i|<\varepsilon(z_i)$.
+For every $d\in\N$ and $H>0$ there is a finite $F\subset A_\theta$
+such that
+\[
+ \left|\frac mn a-b\right|>H
+ \quad(a,b\in A_\theta\setminus F,\ a\ne b,\ m\in\N,\ 1\le n\le d).
+\]
+Every element of $A_\theta$ is transcendental, all ratios of distinct
+elements are irrational, and every difference belongs to $\Q$.
+Moreover $\Q(A_\theta)=\Q(\theta)$.
+\end{theorem}
+
+Here dense $G_\delta$ means a countable intersection of open dense
+subsets of $\R$. It is a statement about Baire category, with no
+Lebesgue-measure claim. The rational shifts in $A_\theta$ may depend
+on $\theta$; no single fixed rational set is translated for all parameters.
+
+\paragraph{Positive-density selection.}
+Let $\Omega(n)$ count prime factors with multiplicity.
+
+\begin{lemma}\label{select}
+Suppose $E\subset\N$ has a period $M$, density $\delta>0$, and
+$\gcd(n,M)=1$ for every $n\in E$.
+Beyond every threshold $N\ge2$ there is a finite nonempty $P\subset E$
+with $\min P\ge N$ and $W(P)>\delta^2/1000$, all of whose elements are squarefree
+and belong to one level of $\Omega$.
+\end{lemma}
+\begin{proof}
+Put $L=\log\log X$ and $S(X)=\sum_{2\le n\le X}\w(n)=L+O(1)$.
+For $\sigma=1+1/\log X$, the Euler product and integral test give
+\[
+ \sum_{p\le X}\frac1p
+ \le e\sum_{p\le X}p^{-\sigma}
+ \le e\log\zeta(\sigma)
+ \le e\log(1+\log X)\le3L+O(1).
+\]
+Higher prime powers contribute at most
+$\sum_{m\ge2}1/(m(m-1))=1$ to $\sum_{p^j\le X}p^{-j}$.
+Expanding $\Omega(n)=\sum_{p^j\mid n}1$ consequently gives
+\[
+ \sum_{2\le n\le X}\Omega(n)\w(n)
+ \le S(X)\left(1+\sum_{p^j\le X}p^{-j}\right)
+ \le3L^2+O(L).
+\]
+For $n=p^jm$, the terms $m\ge2$ use $\log(p^jm)\ge\log m$;
+the $m=1$ terms are bounded by $S(X)$.
+
+Also $C_2=\sum_p p^{-2}<1/2$, since
+$C_2\le1/4+1/9+1/25+1/49+1/14<1/2$, bounding the remaining
+odd terms by an integral.
+Choose fixed $Y$ with $\sum_{p>Y}p^{-2}<\delta/8$.
+For $p\le Y$ dividing $M$, no point of $E$ is divisible by $p^2$.
+For $p\le Y$ not dividing $M$, the Chinese remainder theorem gives
+density $\delta/p^2$ for $E\cap p^2\N$.
+Periodicity and summation by parts bound their total reciprocal-log
+weight by $\delta C_2L+O_{E,Y,N}(1)$.
+The remaining primes contribute at most
+$(\delta/8)S(X)+\sum_p\w(p^2)$, using
+$\sum_{p^2\mid n,\ n\le X}\w(n)\le p^{-2}S(X)+\w(p^2)$.
+Thus the squarefree terms in $E\cap[N,X]$ have weight at least
+$(3\delta/8)L+O_{E,Y,N}(1)$.
+Those with $\Omega(n)>\lfloor48L/\delta\rfloor$ have weight at most
+$(\delta/16)L+O_\delta(1)$ by the first moment.
+The remaining at most $48L/\delta$ levels have total weight
+at least $(5\delta/16)L+O(1)$.
+If every level had weight at most $\delta^2/1000$, the total would
+be at most $(48\delta/1000)L$, a contradiction for large $X$.
+\end{proof}
+
+\paragraph{Rational states.}
+A finite state has positive rational coordinates $x_i$, integer tags
+$\tau_i\ge1$, integer coefficient caps $c_i\ge1$, distinct odd private
+primes, assignments $p(i)$, and representations
+$x_i=p(i)r_i/s_i$ with positive integers $r_i,s_i$.
+It is admissible if
+\begin{gather}
+ |kx_i-hx_j|>\min(\tau_i,\tau_j)
+ \quad(i\ne j,\ k\in\N,\ 1\le h\le\min(c_i,c_j)),           \tag{G}\label{G}\\
+ x_i>4\tau_i p(i),\qquad p(i)>c_i,                         \tag{S}\label{S}\\
+ p\nmid r_i\ \hbox{for every private }p,\qquad
+ p(i)\nmid s_i,\qquad \sum_{p\ {\rm private}}1/p<1/100.     \tag{P}\label{P}
+\end{gather}
+The empty state is admissible, with maximum zero.
+For fixed tags, caps and assignments the geometric region
+\eqref{G}--\eqref{S} is open: near a finite vector restrict
+coordinates to $[a,b]$, $a>0$; if $C=\max c_i$ and $T=\max\tau_i$,
+all multipliers $k>(Cb+T)/a$ are automatic. Only finitely many
+strict continuous inequalities remain.
+
+\begin{lemma}[Linear rational-coefficient extension]\label{extend}
+Let $R,C\ge1$ be integers at least every old tag and cap.
+Every admissible finite state extends, keeping all old data fixed,
+by finitely many new points with tag $R$ and cap $C$, of total weight
+greater than
+\[
+ \frac{\gamma}{RC^4},\qquad \gamma=\frac1{256000}.
+\]
+For any prescribed $\varepsilon:\N\to(0,\infty)$, each new point $y$
+has an integer anchor $z\ge2$ with
+$0<y-z<\min(\varepsilon(z),1/4)/4$.
+\end{lemma}
+\begin{proof}
+Put $Q_C=\prod_{p\le C}p$ and $\delta_C=\prod_{p\le C}(1-1/p)$,
+products over primes. Empty products are one, and $\delta_C\ge1/C$.
+Choose $D$ as a sufficiently large power of two times $\prod_i r_i$,
+with $D\ge64RC/\delta_C$. No private prime divides $D$.
+For an initial point $x_i=p r_i/s_i$, any $1\le h\le c_i$,
+and a label $\ell$ not divisible by $p$,
+\[
+ |kx_i-hD\ell|
+ =\frac{x_i}{p}|kp-h(D/r_i)s_i\ell|>4\tau_i\quad(k\in\Z). \tag{1}
+\]
+The integer factor is nonzero modulo $p$, since $h\le c_i<p$.
+
+Add $J=\lfloor\delta_C D/(16RC)\rfloor$ successive blocks at this
+fixed scale, each of the form
+\[
+ y_n=\frac{Dnpq}{pq-1}\quad(n\in P).                       \tag{2}
+\]
+Here $p$ is a new private prime, $q$ is an auxiliary prime, and $P$
+will be a squarefree common-$\Omega$ level with no prime factors at most $C$.
+For a previous block with primes $p,q>D,C$, failure of
+$|Dpq\,z/(pq-1)-hD\ell|>R$, for an integer $z$ and $1\le h\le C$,
+gives an integer
+\[
+ w=pqz-h(pq-1)\ell,\qquad |w|\le R(pq-1)/D,\qquad
+ w\equiv h\ell\pmod{pq}.
+\]
+Since $h$ is a unit modulo $pq$, this excludes at most
+$2R/D+1/(pq)\le3R/D$ of the labels for each $h$.
+The union over $h\le C$ is a periodic bad set of density at most $3RC/D$.
+
+After $j<J$ insertions, choose a new prime $p$ larger than $D,C$, every current
+private prime and numerator quotient, and the inverse of the remaining
+private reciprocal-sum budget. The enlarged private sum stays below $1/100$.
+Let $E$ consist of labels coprime to $Q_C$, divisible by no private
+prime (including $p$), divisible by no auxiliary prime of this round,
+and outside the $j$ bad sets. Keep the auxiliary prime sum below $1/100$.
+The prime-exclusion density is greater than $(98/100)\delta_C$:
+factor out primes at most $C$ and use
+$\prod(1-1/p)\ge1-\sum1/p$ for the remaining private and auxiliary primes.
+Hence
+\[
+ \delta:=\mathrm d(E)>
+ (98/100)\delta_C-\frac{3jRC}{D}
+ \ge(98/100-3/16)\delta_C>\tfrac34\delta_C.                 \tag{3}
+\]
+Every member of $E$ is coprime to a period of $E$, whose only prime
+factors are in $Q_C$ or the private and current auxiliary lists.
+Equation (1) and the bad-set construction give, for every current
+point $x$ with tag $\tau_x$ and cap $c_x$,
+\[
+ |kx-hD\ell|>\tau_x
+ \quad(k\in\Z,\ \ell\in E,\ 1\le h\le c_x).               \tag{4}
+\]
+
+By Lemma~\ref{select}, choose a finite $P\subset E$ as specified,
+with $W(P)>\delta^2/1000>\delta_C^2/2000$, beyond a threshold such that
+\[
+ \min P\ge2D,\qquad
+ D\min P>\max\left(4Rp,\ \max_{x\ {\rm current}}c_xx+R+2\right).
+\]
+Write the current points in lowest terms with denominators $B_x>0$.
+Choose the auxiliary prime $q>D,C,p,\max P$ and all private primes,
+large enough to preserve the auxiliary reciprocal-sum budget and to make,
+for every $n\in P$,
+\[
+ 0<\eta_n:=y_n-Dn<
+ \min\left(\frac{\min(\varepsilon(Dn),1/4)}4,\
+            \frac1C,\
+            \frac1C\min_{x\ {\rm current}}\frac1{B_x}\right),       \tag{5}
+\]
+omitting the last minimum for an empty state.
+This is possible because $P$ is finite and $\eta_n\to0$ as $q\to\infty$.
+The lattice $kx-hDn\in B_x^{-1}\Z$ upgrades (4) to
+$|kx-hDn|\ge\tau_x+1/B_x$.
+Since $h\le c_x\le C$, (5) gives $|kx-hy_n|>\tau_x$ for all integer $k$.
+The reverse inequality follows from $ky_n-hx\ge y_n-c_xx>R+2$.
+
+Within the new block, $kn=hn'$ with $n\ne n'$ and $h\le C$ is impossible:
+every prime factor of $n$ exceeds $C$, so it must divide $n'$.
+Squarefreeness and equality of $\Omega$ then force $n=n'$.
+Thus $|ky_n-hy_{n'}|\ge Dpq/(pq-1)>D>R$.
+The new representations are $r_n=qDn$ and $s_n=pq-1$.
+All private primes avoid $r_n$, by their avoidance of $D,n,q$;
+$p$ avoids its own denominator, and avoids all old quotients by its size.
+Also $y_n/p>4R$ and $p>C$. All state invariants are preserved.
+
+Finally $y_n<2Dn\le n^2$ gives $\w(y_n)>\w(n)/(4D)$.
+Each block adds weight $>\delta_C^2/(8000D)$.
+Since $J\ge\delta_C D/(32RC)$, the round adds weight
+$>\delta_C^3/(256000RC)\ge1/(256000RC^4)$.
+Its anchors $z=Dn$ satisfy the asserted bound.
+\end{proof}
+
+\paragraph{Recoding by one common rational shift.}
+For a nonzero rational $x$, let $v_p(x)$ be its prime-$p$ exponent,
+and put $v_p(0)=+\infty$.
+
+\begin{lemma}\label{shift}
+Suppose $x_i=t_0+q_i$ is an admissible state, with $t_0,q_i\in\Q$.
+Let $\mathcal P$ be its finite private-prime set.
+The rational parameters
+\[
+ \mathcal T=\{t\in\Q:v_p(t-t_0)\ge2\ \hbox{for every }p\in\mathcal P\}
+\]
+are dense in $\R$. For every $t\in\mathcal T$ whose coordinates
+$t+q_i$ satisfy the geometric conditions, those coordinates are
+admissible with the same tags, caps and private-prime assignments
+and suitable new integer representations.
+\end{lemma}
+\begin{proof}
+Put $M=\prod_{p\in\mathcal P}p$.
+The numbers $t=t_0+M^2A/B$, with $A\in\Z$, $B\in\N$ and
+$B\equiv1\pmod M$, belong to $\mathcal T$ and are dense:
+for a target $z$, take $B\to\infty$ and $A$ nearest
+$B(z-t_0)/M^2$, giving error at most $M^2/(2B)$.
+
+For the assigned prime $p(i)$, admissibility gives $v_{p(i)}(x_i)=1$.
+For every other private prime $p$, it gives $v_p(x_i)\le0$.
+Adding a rational number of $p$-valuation at least two preserves each
+of these valuations: if two summands have unequal valuations, the
+valuation of their sum is the smaller one, as reduction modulo $p$
+after factoring out that power shows.
+In lowest terms the new positive coordinate consequently has its
+assigned prime exactly once in its numerator, no other private prime
+in its numerator, and no assigned prime in its denominator.
+Dividing the numerator by the assigned prime supplies the required
+new quotient $r_i$. All other arithmetic conditions are unchanged.
+\end{proof}
+
+We now regard the rational $q_i$ as fixed intercepts and the real
+parameter $t$ as variable. Store a rational center $t_0$ and a
+positive-length rational-endpoint closed interval $I$ around it, such
+that all the finite geometric conditions hold for $(t+q_i)_i$
+for every $t\in I$.
+For any nonempty open $J\subset I^\circ$, Lemma~\ref{shift} supplies
+an admissible rational center $t\in J$ with the same old intercepts.
+Apply Lemma~\ref{extend} there, and write every new rational coordinate
+$y_i$ as $t+q_i$ by defining $q_i=y_i-t\in\Q$.
+Scalar continuity and geometric openness give a smaller closed interval
+$I'\subset J$ around $t$ protecting the whole extended state.
+For a new point with birth value $b_i=y_i$ and anchor $z_i$, also require
+\[
+ I'\subset\left(t-\frac{e(z_i)}4,t+\frac{e(z_i)}4\right),
+ \qquad e(z)=\min(\varepsilon(z),1/4).
+\]
+Then every future parameter in $I'$ keeps the final point within
+$e(z_i)/4$ of its birth value. This local extension is possible
+inside \emph{every} open subinterval $J$ of the current interval.
+
+\paragraph{A dense tree and proof of Theorem~\ref{main}.}
+Start with the closed intervals $[k,k+1]$, $k\in\Z$, each carrying
+the empty state and a rational interior center.
+These are the level-zero nodes.
+For level $j\ge1$ let $t_j$ be the positive integer satisfying
+$t_j^5\le j<(t_j+1)^5$, and use $R=C=t_j$ at that level.
+
+At any parent node, construct countably many children whose closed
+intervals are pairwise disjoint, lie in the parent's interior, and
+have interiors with dense union there.
+Here is an explicit way to do so. Enumerate a rational open-interval
+basis for the parent's interior. If the next basis interval already
+meets a constructed child's interior, skip it. Otherwise choose a
+nonempty open subinterval disjoint from the finitely many previously
+constructed closed child intervals, and carry out the local extension
+above inside it. Such a subinterval exists because an open interval
+cannot consist only of finitely many endpoints.
+Choose the new closed child interval to have diameter at most $2^{-j}$
+and to obey all new birth windows.
+The child inherits every old intercept, appends the newly born
+intercepts, and carries the new admissible rational center.
+This procedure meets every basis interval, so the child interiors
+have dense union in the parent.
+
+Let $U_j$ be the union of the node interiors at level $j$.
+Then $U_0=\R\setminus\Z$, and every $U_j$ is open and dense in $\R$:
+child interiors are dense in every parent interior.
+Let $T$ be the complement of the countable set of real algebraic numbers.
+The set
+\[
+ G=T\cap\bigcap_{j=0}^{\infty}U_j
+\]
+is a dense $G_\delta$ by the Baire category theorem.
+
+Fix $\theta\in G$. It belongs to a unique coherent nested chain of
+node interiors, since siblings have disjoint closed intervals.
+Along that chain the old rational intercepts remain fixed forever.
+Enumerate their union as $q_1,q_2,\ldots$, and set $a_i=\theta+q_i$.
+Each level adds finitely many points of birth weight
+$>\gamma/t_j^5\ge\gamma/j$, so infinitely many labels are born.
+For every finite prefix, $\theta$ belongs to its protecting closed
+interval, and therefore its coordinates obey all the strict geometric
+conditions for every positive multiplier.
+In particular $a_i>2$ and $|ka_i-a_\ell|>1$ for $i\ne\ell$.
+The points are distinct and $A_\theta$ is countably infinite and
+locally finite.
+
+For a point born at a node with rational center $t$, birth value $b_i$
+and anchor $z_i$, membership $\theta\in I$ gives
+$|a_i-b_i|=|\theta-t|<e(z_i)/4\le1/16$.
+Since $0<b_i-z_i<e(z_i)/4$, we obtain
+$|a_i-z_i|<e(z_i)/2<\varepsilon(z_i)$.
+Equal anchors would place two points less than $1/4$ apart, so the
+anchors are distinct.
+Moreover $a_i<2b_i$ and $\log a_i<2\log b_i$, whence
+$\w(a_i)>\w(b_i)/4$.
+The points born in the first $J$ levels thus have total weight
+greater than $(\gamma/4)\sum_{j=1}^J1/j$, proving divergence.
+
+For fixed $d\in\N$ and $H>0$, remove all points born at levels with
+$t_j<d$ or $t_j\le dH$. There are finitely many such levels, each
+with finitely many points on the chosen chain.
+Every remaining point has cap at least $d$ and tag greater than $dH$.
+The stored geometry gives
+$|ma-nb|>dH$ for distinct remaining $a,b$, all $m\in\N$ and $1\le n\le d$.
+Dividing by $n$ gives the asserted rational-dilation inequality.
+
+All differences are rational because the intercepts are rational.
+If $a_i/a_\ell=r\in\Q$ for $i\ne\ell$, then $r\ne1$ and
+$(1-r)\theta=rq_\ell-q_i$, contradicting transcendence of $\theta$.
+Every $a_i$ is transcendental. Finally
+$\theta=a_1-q_1\in\Q(A_\theta)$, while all points belong to $\Q(\theta)$,
+so $\Q(A_\theta)=\Q(\theta)$.
+This completes the proof.
+
+\paragraph{The new arithmetic flexibility.}
+The extension uses only prime valuations of rational finite centers.
+It does not require individually prime numerator quotients.
+Those valuations survive a common rational shift divisible by the
+squares of all private primes, and such shifts are dense in the real
+line. Consequently old rational intercepts can stay fixed while one
+parameter moves. The dense interval tree makes the eligible parameter
+set contain a dense $G_\delta$, and the generated field has
+transcendence degree one.
+
+\begin{theorem}[A fixed translation shortcut is unavailable]\label{fixed}
+For any fixed unbounded-above $B\subset\R$, the parameters $\theta$
+for which $\theta+B\subset(2,\infty)$ is dilation-separated by more
+than one are contained in a nowhere dense subset of $\R$.
+Thus a countable collection of fixed sets $B$ cannot supply all the
+parameters in the dense $G_\delta$ of Theorem~\ref{main}.
+\end{theorem}
+\begin{proof}
+Fix $b_0\in B$. The good parameters are contained in the closed set
+\[
+ F_B=\left\{\theta\ge2-b_0:
+ |(k-1)\theta+kb_0-b|\ge1
+ \ \hbox{for every }b\in B\setminus\{b_0\},\ k\ge2\right\}.
+\]
+It has empty interior. Indeed, let $(\alpha,\beta)$ be an open
+interval inside $(2-b_0,\infty)$.
+For $b\in B$ sufficiently large, the interval
+\[
+ \left(\frac{b-b_0}{\beta+b_0},
+       \frac{b-b_0}{\alpha+b_0}\right)
+\]
+has length greater than one, so contains a positive integer $j$.
+Then $\theta=(b-b_0)/j-b_0\in(\alpha,\beta)$ and, for $k=j+1$,
+$(k-1)\theta+kb_0-b=0$. Hence this parameter is not in $F_B$.
+No open interval can be contained in $F_B$, including one meeting
+its half-line boundary. Thus $F_B$ is closed and nowhere dense.
+The countable-family assertion follows from the Baire category theorem.
+\end{proof}
+
+\begin{thebibliography}{1}
+\bibitem{apicella} M. Apicella,
+\emph{A rational counterexample to the reciprocal-logarithmic assertion
+in Erd\H{o}s problem 143}, revised 26 October 2026.
+\url{https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex}.
+\end{thebibliography}
+\end{document}

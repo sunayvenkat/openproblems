@@ -1,0 +1,10 @@
+{
+  "ratio_at_birth": "4/3",
+  "comparisons_over_all_positive_multipliers": 36,
+  "minimum_distances": [
+    "1992666951885490500120210318961825537952107/41971838216253763359892907768334961152",
+    "3891928932297716739636394379725579416882319574252027/81976246516120631562290835485029221000000000000"
+  ],
+  "nonzero_ratio_error_after_perturbation": "1/1000000000000",
+  "scope": "Finite exact pair geometry only; points remain rational. Infinite algebraic independence and divergence require the written fusion proof."
+}

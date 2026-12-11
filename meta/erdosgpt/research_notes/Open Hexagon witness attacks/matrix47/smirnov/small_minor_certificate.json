@@ -1,0 +1,66 @@
+{
+  "minor_rows_alpha": [
+    0,
+    1,
+    2
+  ],
+  "minor_columns_gamma_beta": [
+    [
+      0,
+      12
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      11
+    ]
+  ],
+  "minor_matrix": [
+    [
+      "-x^3",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-x",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "x^3"
+    ]
+  ],
+  "contributing_terms_by_entry": [
+    [
+      [
+        26
+      ],
+      [],
+      []
+    ],
+    [
+      [
+        13,
+        26
+      ],
+      [
+        31
+      ],
+      []
+    ],
+    [
+      [],
+      [],
+      [
+        45
+      ]
+    ]
+  ],
+  "determinant": "x^7",
+  "conclusion": "For every nonzero complex x, rank(error(x)) >= 3."
+}

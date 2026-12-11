@@ -1,0 +1,1496 @@
+{
+  "order": 10,
+  "seed": 141126130,
+  "samples": 120,
+  "starts": 10,
+  "step_limit": 220,
+  "ascent_updates": 240977,
+  "best_normalized_signed_gap": -9.198132930454137e-15,
+  "best_case": {
+    "a": [
+      [
+        -0.5,
+        -0.8125
+      ],
+      [
+        0.125,
+        -0.125
+      ],
+      [
+        -0.8125,
+        -0.9375
+      ],
+      [
+        -0.5625,
+        -0.3125
+      ],
+      [
+        -0.3125,
+        -0.1875
+      ],
+      [
+        -0.125,
+        -0.5625
+      ],
+      [
+        0.9375,
+        0.0625
+      ],
+      [
+        0.875,
+        -0.125
+      ],
+      [
+        -0.5,
+        0.25
+      ],
+      [
+        -0.875,
+        -0.75
+      ]
+    ],
+    "b": [
+      [
+        -0.125,
+        0.25
+      ],
+      [
+        0.1875,
+        -0.3125
+      ],
+      [
+        0.6875,
+        0.75
+      ],
+      [
+        0.5625,
+        0.25
+      ],
+      [
+        -0.125,
+        -0.8125
+      ],
+      [
+        -0.6875,
+        0.3125
+      ],
+      [
+        -0.9375,
+        0.875
+      ],
+      [
+        -0.4375,
+        0.0625
+      ],
+      [
+        0.9375,
+        -0.5
+      ],
+      [
+        0.25,
+        -0.4375
+      ]
+    ],
+    "unitary": [
+      [
+        [
+          -1.438851894059433e-16,
+          1.572050499090678e-17
+        ],
+        [
+          -6.389838992766986e-17,
+          -5.404061417170647e-17
+        ],
+        [
+          1.1059555812333182e-16,
+          -1.0262549719023157e-16
+        ],
+        [
+          1.5353123715151347e-18,
+          -1.2482272269716085e-16
+        ],
+        [
+          0.8029138640437008,
+          0.5960950653430507
+        ],
+        [
+          1.0150813209066453e-17,
+          2.382152713327286e-17
+        ],
+        [
+          -4.7344471537166096e-18,
+          -1.139746704297327e-16
+        ],
+        [
+          4.03537283388168e-16,
+          3.755712585836453e-16
+        ],
+        [
+          -3.130163408597357e-16,
+          -6.485811847911225e-16
+        ],
+        [
+          -2.529281312581657e-07,
+          -9.144064954601022e-08
+        ]
+      ],
+      [
+        [
+          1.1429976144313368e-16,
+          -1.0804904304339556e-16
+        ],
+        [
+          3.8241423396562957e-16,
+          -9.916088499298379e-17
+        ],
+        [
+          0.42847161758865626,
+          0.9035552406582343
+        ],
+        [
+          -1.808950261547748e-16,
+          5.4247435936426175e-16
+        ],
+        [
+          -1.386624858287818e-16,
+          1.0045069020103449e-16
+        ],
+        [
+          5.323508853430462e-17,
+          4.959081326468687e-17
+        ],
+        [
+          -1.2235963764921555e-16,
+          4.993762361178129e-16
+        ],
+        [
+          1.0422935743701285e-16,
+          3.7592385938405433e-17
+        ],
+        [
+          2.289301828422042e-16,
+          -1.4281236675074611e-16
+        ],
+        [
+          -7.815771396331187e-17,
+          -5.308483304937437e-17
+        ]
+      ],
+      [
+        [
+          0.9648812069978735,
+          0.26268661249156683
+        ],
+        [
+          1.4811099997863668e-16,
+          5.122609077669576e-16
+        ],
+        [
+          8.117051863933456e-18,
+          -1.2381128168580569e-17
+        ],
+        [
+          1.9621302935549824e-18,
+          9.053918011882188e-18
+        ],
+        [
+          -2.552193900126961e-17,
+          -4.093211167881681e-17
+        ],
+        [
+          -2.2492275649809637e-16,
+          5.958533342825492e-17
+        ],
+        [
+          2.1860867203951938e-17,
+          -2.6112900676128536e-17
+        ],
+        [
+          -4.782250073315239e-08,
+          -1.6392739043494683e-07
+        ],
+        [
+          6.073929381408115e-08,
+          4.117592218134129e-08
+        ],
+        [
+          3.494876588205681e-17,
+          -2.974426766785057e-16
+        ]
+      ],
+      [
+        [
+          -7.819754654444773e-16,
+          -4.1801156029104444e-16
+        ],
+        [
+          -8.91592950451187e-15,
+          1.2491768449471735e-14
+        ],
+        [
+          -2.558482950160248e-17,
+          -9.169541683824831e-18
+        ],
+        [
+          -2.103717661669271e-16,
+          1.9571499314039434e-16
+        ],
+        [
+          -1.9857833516898603e-16,
+          1.2539577145218806e-16
+        ],
+        [
+          -0.9994258678722856,
+          0.03388118397765883
+        ],
+        [
+          -2.5791408392978156e-17,
+          -3.365176869494348e-16
+        ],
+        [
+          1.97899569365629e-14,
+          8.48728616897402e-15
+        ],
+        [
+          2.0875631565368709e-16,
+          -1.9818296519414262e-16
+        ],
+        [
+          -9.682611110221218e-17,
+          -4.2841882625426594e-17
+        ]
+      ],
+      [
+        [
+          -7.324872834260005e-08,
+          -4.3979713853422726e-09
+        ],
+        [
+          5.168769010850072e-16,
+          -3.3884386085602767e-16
+        ],
+        [
+          2.0344341124173797e-16,
+          -3.6813238994250983e-16
+        ],
+        [
+          2.7172745689372666e-16,
+          -5.960844937875047e-17
+        ],
+        [
+          1.844579243560053e-15,
+          -1.7131800366910806e-16
+        ],
+        [
+          -1.8598034852600184e-16,
+          -3.7980631590425047e-16
+        ],
+        [
+          1.714384770590481e-16,
+          -1.0356545130531774e-16
+        ],
+        [
+          -6.2323895471886034e-15,
+          -1.1541362976411951e-14
+        ],
+        [
+          0.9249425742604851,
+          0.38010687223514433
+        ],
+        [
+          1.190487378345016e-15,
+          2.9820668864051313e-16
+        ]
+      ],
+      [
+        [
+          7.494779404339065e-17,
+          -5.348449419126335e-16
+        ],
+        [
+          -1.081635068137084e-13,
+          7.429878771240158e-14
+        ],
+        [
+          4.552666068161441e-17,
+          2.6172413155458e-17
+        ],
+        [
+          2.030854089577441e-16,
+          3.976366236090208e-17
+        ],
+        [
+          -2.58319099311063e-07,
+          -7.486838357764562e-08
+        ],
+        [
+          -6.125533375417848e-17,
+          3.0354692123011153e-17
+        ],
+        [
+          -6.985486200104647e-17,
+          -1.1777455361161726e-16
+        ],
+        [
+          7.325711855079265e-17,
+          2.3177582363147705e-16
+        ],
+        [
+          6.340148029708803e-16,
+          8.601886219398843e-17
+        ],
+        [
+          -0.9999537156156358,
+          0.00962115514946854
+        ]
+      ],
+      [
+        [
+          1.9493160855063205e-16,
+          8.961546412939849e-17
+        ],
+        [
+          6.518011329756725e-08,
+          1.4144177160911084e-07
+        ],
+        [
+          2.259430146207522e-16,
+          2.1381435811451258e-16
+        ],
+        [
+          -0.04828505546736069,
+          -0.9988335964606359
+        ],
+        [
+          6.391238268747355e-17,
+          4.1693282161825924e-17
+        ],
+        [
+          1.7425890563617327e-16,
+          -2.2109890219350832e-16
+        ],
+        [
+          1.4921913107624171e-12,
+          6.467280025606165e-13
+        ],
+        [
+          -1.773354170793971e-16,
+          1.3280448201059655e-16
+        ],
+        [
+          -4.5981393237212264e-17,
+          7.374132881267273e-17
+        ],
+        [
+          2.6391754708622047e-17,
+          1.028621915949663e-16
+        ]
+      ],
+      [
+        [
+          -7.454513127349343e-16,
+          3.1454946571017267e-16
+        ],
+        [
+          -0.8114059000125118,
+          -0.584483075396422
+        ],
+        [
+          -2.2889745872905168e-18,
+          4.923933142873712e-18
+        ],
+        [
+          -8.312600575672362e-08,
+          -1.3169772040557378e-07
+        ],
+        [
+          -1.9007556570498403e-18,
+          2.939158216699146e-18
+        ],
+        [
+          2.676285041921713e-16,
+          1.5231882332011298e-14
+        ],
+        [
+          4.5039083826681876e-08,
+          -4.781871437600348e-09
+        ],
+        [
+          -1.6010854873678038e-16,
+          2.2752799958218877e-17
+        ],
+        [
+          -5.865816382543912e-18,
+          2.481662170900616e-16
+        ],
+        [
+          4.6123988011622116e-14,
+          1.232258432346153e-13
+        ]
+      ],
+      [
+        [
+          -1.4169803208809933e-16,
+          3.72468605619911e-17
+        ],
+        [
+          3.559552013806645e-08,
+          -2.80061486137799e-08
+        ],
+        [
+          -1.5442058245624567e-17,
+          -2.767512053178403e-17
+        ],
+        [
+          1.5680098581464535e-12,
+          -4.561404790365323e-13
+        ],
+        [
+          1.9563282386883464e-16,
+          2.2463116486549e-16
+        ],
+        [
+          6.776967717173454e-16,
+          8.470970199262993e-17
+        ],
+        [
+          0.17326616166374412,
+          -0.9848750363484241
+        ],
+        [
+          -1.0750375422727024e-16,
+          1.2352111224137625e-16
+        ],
+        [
+          1.8548987338676373e-16,
+          -9.266736635334972e-17
+        ],
+        [
+          -2.7763413506616544e-16,
+          -2.3658354944288517e-16
+        ]
+      ],
+      [
+        [
+          -9.245109168977241e-08,
+          1.435687178756215e-07
+        ],
+        [
+          -2.6132804160542237e-16,
+          -2.6261715732573006e-16
+        ],
+        [
+          -1.8818346376207948e-17,
+          -1.9894288376471843e-17
+        ],
+        [
+          7.368757526354549e-17,
+          -1.0388821726720065e-16
+        ],
+        [
+          -2.3169796244080577e-16,
+          2.0544292603939777e-17
+        ],
+        [
+          -1.917410781035388e-14,
+          8.784599614101007e-15
+        ],
+        [
+          -2.820813219492769e-17,
+          1.6135159758934567e-17
+        ],
+        [
+          -0.9997479499378749,
+          -0.02245075934089759
+        ],
+        [
+          -1.9897731496484552e-14,
+          1.5753457335464067e-14
+        ],
+        [
+          4.536542360334094e-17,
+          -1.3737054941944425e-16
+        ]
+      ]
+    ],
+    "determinant": [
+      -11.426656842231578,
+      1.7749216264929852
+    ],
+    "direction": [
+      -0.9950006577745057,
+      0.09986836850725464
+    ],
+    "support": 11.546789601250234,
+    "scale": 17.380931190579044,
+    "gap": -9.198132930454137e-15,
+    "sample": 100,
+    "start": 3,
+    "family": "Gaussian integer spectra / 16"
+  },
+  "records": [
+    {
+      "sample": 1,
+      "hull_vertices": 34,
+      "family": "perturbed common circle",
+      "local_best": -7.767544443532149e-07,
+      "global_best": -7.767544443532149e-07,
+      "seconds": 1.4892799854278564
+    },
+    {
+      "sample": 2,
+      "hull_vertices": 19,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -3.100330962089485e-11,
+      "global_best": -3.100330962089485e-11,
+      "seconds": 1.5863473415374756
+    },
+    {
+      "sample": 3,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.62038820363267e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5556116104125977
+    },
+    {
+      "sample": 4,
+      "hull_vertices": 27,
+      "family": "perturbed common circle",
+      "local_best": -6.628731135710099e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.515824317932129
+    },
+    {
+      "sample": 5,
+      "hull_vertices": 17,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -6.059250913374844e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.453920602798462
+    },
+    {
+      "sample": 6,
+      "hull_vertices": 22,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -8.967569096406394e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5544614791870117
+    },
+    {
+      "sample": 7,
+      "hull_vertices": 29,
+      "family": "perturbed common circle",
+      "local_best": -4.2484164670308295e-07,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.506657600402832
+    },
+    {
+      "sample": 8,
+      "hull_vertices": 27,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -4.455556878461693e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.571016788482666
+    },
+    {
+      "sample": 9,
+      "hull_vertices": 25,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -7.820206294713254e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.540808916091919
+    },
+    {
+      "sample": 10,
+      "hull_vertices": 25,
+      "family": "perturbed common circle",
+      "local_best": -1.1457272268348292e-09,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5578601360321045
+    },
+    {
+      "sample": 11,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.4558348790707975e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.6220407485961914
+    },
+    {
+      "sample": 12,
+      "hull_vertices": 17,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.495094198184081e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5389549732208252
+    },
+    {
+      "sample": 13,
+      "hull_vertices": 22,
+      "family": "perturbed common circle",
+      "local_best": -4.173880886642792e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.615006446838379
+    },
+    {
+      "sample": 14,
+      "hull_vertices": 18,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.4800087390000885e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.526656150817871
+    },
+    {
+      "sample": 15,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.6547422576006552e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5454187393188477
+    },
+    {
+      "sample": 16,
+      "hull_vertices": 23,
+      "family": "perturbed common circle",
+      "local_best": -1.2610267949403868e-09,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5495660305023193
+    },
+    {
+      "sample": 17,
+      "hull_vertices": 22,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.719643404384148e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5258946418762207
+    },
+    {
+      "sample": 18,
+      "hull_vertices": 19,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.7377471936276216e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4820373058319092
+    },
+    {
+      "sample": 19,
+      "hull_vertices": 19,
+      "family": "perturbed common circle",
+      "local_best": -1.1446967315749463e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5457427501678467
+    },
+    {
+      "sample": 20,
+      "hull_vertices": 24,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.308560144731318e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5413987636566162
+    },
+    {
+      "sample": 21,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.2093065335598492e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4893288612365723
+    },
+    {
+      "sample": 22,
+      "hull_vertices": 28,
+      "family": "perturbed common circle",
+      "local_best": -1.1210924191131255e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5722301006317139
+    },
+    {
+      "sample": 23,
+      "hull_vertices": 16,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -8.980458602558798e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.58475661277771
+    },
+    {
+      "sample": 24,
+      "hull_vertices": 23,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.1140245766118467e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5387647151947021
+    },
+    {
+      "sample": 25,
+      "hull_vertices": 26,
+      "family": "perturbed common circle",
+      "local_best": -2.2612166542668574e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5398125648498535
+    },
+    {
+      "sample": 26,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.3228882361460119e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5599591732025146
+    },
+    {
+      "sample": 27,
+      "hull_vertices": 18,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.22989140468585e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5515110492706299
+    },
+    {
+      "sample": 28,
+      "hull_vertices": 26,
+      "family": "perturbed common circle",
+      "local_best": -4.782590558382528e-09,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5479872226715088
+    },
+    {
+      "sample": 29,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -8.484438920146537e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5512185096740723
+    },
+    {
+      "sample": 30,
+      "hull_vertices": 26,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -4.747147193679404e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.548962116241455
+    },
+    {
+      "sample": 31,
+      "hull_vertices": 20,
+      "family": "perturbed common circle",
+      "local_best": -1.102676647226368e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5883691310882568
+    },
+    {
+      "sample": 32,
+      "hull_vertices": 16,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.3388808382035687e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4667599201202393
+    },
+    {
+      "sample": 33,
+      "hull_vertices": 15,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.5388161860796175e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.60538911819458
+    },
+    {
+      "sample": 34,
+      "hull_vertices": 29,
+      "family": "perturbed common circle",
+      "local_best": -2.4500607879692757e-08,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5598762035369873
+    },
+    {
+      "sample": 35,
+      "hull_vertices": 19,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.657058618624037e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.531862497329712
+    },
+    {
+      "sample": 36,
+      "hull_vertices": 18,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -3.2892941618046115e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5777666568756104
+    },
+    {
+      "sample": 37,
+      "hull_vertices": 23,
+      "family": "perturbed common circle",
+      "local_best": -8.086574691616823e-06,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5349969863891602
+    },
+    {
+      "sample": 38,
+      "hull_vertices": 19,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.268789367326728e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.607006311416626
+    },
+    {
+      "sample": 39,
+      "hull_vertices": 30,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.100838468952091e-05,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5046820640563965
+    },
+    {
+      "sample": 40,
+      "hull_vertices": 26,
+      "family": "perturbed common circle",
+      "local_best": -1.4680999667253179e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5547504425048828
+    },
+    {
+      "sample": 41,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.8344947779317475e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.548374891281128
+    },
+    {
+      "sample": 42,
+      "hull_vertices": 23,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -7.037973556940072e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5227389335632324
+    },
+    {
+      "sample": 43,
+      "hull_vertices": 23,
+      "family": "perturbed common circle",
+      "local_best": -3.205902672257402e-06,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.505286455154419
+    },
+    {
+      "sample": 44,
+      "hull_vertices": 19,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.2929436009112127e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5483202934265137
+    },
+    {
+      "sample": 45,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.1233539473998714e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5189781188964844
+    },
+    {
+      "sample": 46,
+      "hull_vertices": 27,
+      "family": "perturbed common circle",
+      "local_best": -2.6371021926223403e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5577306747436523
+    },
+    {
+      "sample": 47,
+      "hull_vertices": 26,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.105809058151966e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5196404457092285
+    },
+    {
+      "sample": 48,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.92573971510239e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5815250873565674
+    },
+    {
+      "sample": 49,
+      "hull_vertices": 25,
+      "family": "perturbed common circle",
+      "local_best": -3.322566212775894e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5757837295532227
+    },
+    {
+      "sample": 50,
+      "hull_vertices": 26,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -3.810564250922167e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5462329387664795
+    },
+    {
+      "sample": 51,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.398461936613099e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5081279277801514
+    },
+    {
+      "sample": 52,
+      "hull_vertices": 29,
+      "family": "perturbed common circle",
+      "local_best": -2.385016482844935e-05,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4922027587890625
+    },
+    {
+      "sample": 53,
+      "hull_vertices": 17,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.9283596194910876e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5493462085723877
+    },
+    {
+      "sample": 54,
+      "hull_vertices": 15,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.6231937134040514e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.441850185394287
+    },
+    {
+      "sample": 55,
+      "hull_vertices": 29,
+      "family": "perturbed common circle",
+      "local_best": -1.0029081652341624e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5275733470916748
+    },
+    {
+      "sample": 56,
+      "hull_vertices": 26,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.2049434857939376e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.555666446685791
+    },
+    {
+      "sample": 57,
+      "hull_vertices": 25,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.014300215067285e-07,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5512785911560059
+    },
+    {
+      "sample": 58,
+      "hull_vertices": 28,
+      "family": "perturbed common circle",
+      "local_best": -6.545136923190137e-06,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4618067741394043
+    },
+    {
+      "sample": 59,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -3.0234099981715075e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.526024341583252
+    },
+    {
+      "sample": 60,
+      "hull_vertices": 22,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.0456764957514673e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5928311347961426
+    },
+    {
+      "sample": 61,
+      "hull_vertices": 28,
+      "family": "perturbed common circle",
+      "local_best": -7.373495737688966e-08,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4827086925506592
+    },
+    {
+      "sample": 62,
+      "hull_vertices": 23,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -4.894316090206942e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.567873477935791
+    },
+    {
+      "sample": 63,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.258725585446037e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5128986835479736
+    },
+    {
+      "sample": 64,
+      "hull_vertices": 22,
+      "family": "perturbed common circle",
+      "local_best": -1.6106824762666113e-08,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5453999042510986
+    },
+    {
+      "sample": 65,
+      "hull_vertices": 25,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.9134603600570647e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4987170696258545
+    },
+    {
+      "sample": 66,
+      "hull_vertices": 28,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.1824263594907753e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.4813835620880127
+    },
+    {
+      "sample": 67,
+      "hull_vertices": 26,
+      "family": "perturbed common circle",
+      "local_best": -3.7806840252966035e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5481760501861572
+    },
+    {
+      "sample": 68,
+      "hull_vertices": 18,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -6.444272881523141e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5710234642028809
+    },
+    {
+      "sample": 69,
+      "hull_vertices": 19,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.901698865188161e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.634502649307251
+    },
+    {
+      "sample": 70,
+      "hull_vertices": 25,
+      "family": "perturbed common circle",
+      "local_best": -6.420558127467949e-09,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5674233436584473
+    },
+    {
+      "sample": 71,
+      "hull_vertices": 15,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -4.4434077821572585e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.6506385803222656
+    },
+    {
+      "sample": 72,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.2068584838611963e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.6027069091796875
+    },
+    {
+      "sample": 73,
+      "hull_vertices": 22,
+      "family": "perturbed common circle",
+      "local_best": -5.170191709948031e-11,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.6009571552276611
+    },
+    {
+      "sample": 74,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -9.752579780830254e-13,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5511491298675537
+    },
+    {
+      "sample": 75,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -8.18400758246439e-12,
+      "global_best": -2.62038820363267e-13,
+      "seconds": 1.5610449314117432
+    },
+    {
+      "sample": 76,
+      "hull_vertices": 23,
+      "family": "perturbed common circle",
+      "local_best": -3.9801274146624e-14,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.527691125869751
+    },
+    {
+      "sample": 77,
+      "hull_vertices": 18,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.3011371226762545e-13,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5694544315338135
+    },
+    {
+      "sample": 78,
+      "hull_vertices": 23,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.0288312180707989e-11,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6210072040557861
+    },
+    {
+      "sample": 79,
+      "hull_vertices": 23,
+      "family": "perturbed common circle",
+      "local_best": -1.9866528824208295e-13,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6390740871429443
+    },
+    {
+      "sample": 80,
+      "hull_vertices": 19,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.2798519497962484e-12,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.677138328552246
+    },
+    {
+      "sample": 81,
+      "hull_vertices": 18,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.3289934977327288e-12,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6979517936706543
+    },
+    {
+      "sample": 82,
+      "hull_vertices": 21,
+      "family": "perturbed common circle",
+      "local_best": -1.1485295002346079e-09,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6780600547790527
+    },
+    {
+      "sample": 83,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.6464400485893224e-11,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6578028202056885
+    },
+    {
+      "sample": 84,
+      "hull_vertices": 25,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.2064470192191358e-08,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.652043342590332
+    },
+    {
+      "sample": 85,
+      "hull_vertices": 26,
+      "family": "perturbed common circle",
+      "local_best": -5.551093716853139e-05,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5469415187835693
+    },
+    {
+      "sample": 86,
+      "hull_vertices": 23,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.7588515083236448e-11,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6507165431976318
+    },
+    {
+      "sample": 87,
+      "hull_vertices": 17,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.0434991574775646e-11,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6611547470092773
+    },
+    {
+      "sample": 88,
+      "hull_vertices": 20,
+      "family": "perturbed common circle",
+      "local_best": -2.2805150771410376e-13,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6148388385772705
+    },
+    {
+      "sample": 89,
+      "hull_vertices": 24,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.559994131217479e-11,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5966169834136963
+    },
+    {
+      "sample": 90,
+      "hull_vertices": 22,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -3.978414468409261e-12,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6098787784576416
+    },
+    {
+      "sample": 91,
+      "hull_vertices": 22,
+      "family": "perturbed common circle",
+      "local_best": -1.6149340185228783e-12,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.7222471237182617
+    },
+    {
+      "sample": 92,
+      "hull_vertices": 24,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.0416981387034292e-13,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.6479499340057373
+    },
+    {
+      "sample": 93,
+      "hull_vertices": 23,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.0427656005149483e-12,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.634946584701538
+    },
+    {
+      "sample": 94,
+      "hull_vertices": 24,
+      "family": "perturbed common circle",
+      "local_best": -2.606548184111656e-06,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.4778637886047363
+    },
+    {
+      "sample": 95,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.511998978104497e-08,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5070226192474365
+    },
+    {
+      "sample": 96,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -5.484602337791985e-13,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5138344764709473
+    },
+    {
+      "sample": 97,
+      "hull_vertices": 29,
+      "family": "perturbed common circle",
+      "local_best": -4.7997465331416605e-08,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5146214962005615
+    },
+    {
+      "sample": 98,
+      "hull_vertices": 14,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.2891148679623693e-12,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5300424098968506
+    },
+    {
+      "sample": 99,
+      "hull_vertices": 29,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -3.202089957114122e-13,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.4596028327941895
+    },
+    {
+      "sample": 100,
+      "hull_vertices": 24,
+      "family": "perturbed common circle",
+      "local_best": -4.842307892821641e-12,
+      "global_best": -3.9801274146624e-14,
+      "seconds": 1.5468976497650146
+    },
+    {
+      "sample": 101,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -9.198132930454137e-15,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.51424241065979
+    },
+    {
+      "sample": 102,
+      "hull_vertices": 24,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.1404691204891755e-12,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.522946834564209
+    },
+    {
+      "sample": 103,
+      "hull_vertices": 25,
+      "family": "perturbed common circle",
+      "local_best": -6.795981964587114e-12,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.533705234527588
+    },
+    {
+      "sample": 104,
+      "hull_vertices": 25,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.0748186557823321e-11,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5548875331878662
+    },
+    {
+      "sample": 105,
+      "hull_vertices": 15,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.6301811287951e-13,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.4202256202697754
+    },
+    {
+      "sample": 106,
+      "hull_vertices": 27,
+      "family": "perturbed common circle",
+      "local_best": -1.009212553639308e-10,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.589606523513794
+    },
+    {
+      "sample": 107,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.4268672846842746e-12,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5894601345062256
+    },
+    {
+      "sample": 108,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -9.402470053982155e-13,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.6231441497802734
+    },
+    {
+      "sample": 109,
+      "hull_vertices": 28,
+      "family": "perturbed common circle",
+      "local_best": -2.0261956632500592e-07,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.6192150115966797
+    },
+    {
+      "sample": 110,
+      "hull_vertices": 23,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.0779512595745762e-12,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.6893322467803955
+    },
+    {
+      "sample": 111,
+      "hull_vertices": 17,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -6.9580118639090004e-12,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.6008656024932861
+    },
+    {
+      "sample": 112,
+      "hull_vertices": 21,
+      "family": "perturbed common circle",
+      "local_best": -6.249225244592608e-09,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5901005268096924
+    },
+    {
+      "sample": 113,
+      "hull_vertices": 21,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.1723383512454344e-11,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5974993705749512
+    },
+    {
+      "sample": 114,
+      "hull_vertices": 25,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -6.984117342685633e-10,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5633511543273926
+    },
+    {
+      "sample": 115,
+      "hull_vertices": 25,
+      "family": "perturbed common circle",
+      "local_best": -8.404692893542229e-08,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5580668449401855
+    },
+    {
+      "sample": 116,
+      "hull_vertices": 18,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -2.4051919223639e-12,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.558617353439331
+    },
+    {
+      "sample": 117,
+      "hull_vertices": 20,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -4.612601676314387e-13,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.565938949584961
+    },
+    {
+      "sample": 118,
+      "hull_vertices": 26,
+      "family": "perturbed common circle",
+      "local_best": -3.572171382935337e-10,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.52232027053833
+    },
+    {
+      "sample": 119,
+      "hull_vertices": 24,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -4.952150189291814e-12,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5143141746520996
+    },
+    {
+      "sample": 120,
+      "hull_vertices": 22,
+      "family": "Gaussian integer spectra / 16",
+      "local_best": -1.206962803635279e-11,
+      "global_best": -9.198132930454137e-15,
+      "seconds": 1.5457944869995117
+    }
+  ],
+  "seconds": 187.09063005447388,
+  "checks": "DP support equals full permutation enumeration through order seven; unitary tangent derivative and ascent sign checked; final unitarity checked.",
+  "scope": "Finite floating-point fixed-spectra search, with no global-optimality or universal claim. A positive candidate requires exact independent verification."
+}

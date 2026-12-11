@@ -14,3 +14,7 @@ The verifier checks the exact retained problem set, inventory headings, source a
 - Negative control: temporarily reintroducing a removed reference-only page makes the scope check fail; the temporary page was removed.
 
 The original ErdosGPT source files and research algorithms were not changed. Expensive searches and complete mathematical proofs were not rerun for this selection-only cleanup.
+
+## December 2026 additions
+
+On 11 December 2026 three numbered entries were added: #141, #364 and #829. The scope is now 42 numbered Erdős problems plus the Erdős–Straus entry. `verify_import.py` passes with the updated `retained_problem_ids`. The added files are not hash-listed in `SOURCE_MANIFEST.json`; [README.md](README.md#december-2026-backup) describes them.

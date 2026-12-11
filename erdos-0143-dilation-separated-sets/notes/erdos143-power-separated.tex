@@ -1,0 +1,453 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\w}{\mathrm w}
+\title{Algebraically independent counterexamples with power separation on tails}
+\author{Research draft extending Apicella's rational construction}
+\date{14 November 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Status and attribution.}
+This is a full proof draft, internally checked but without external
+expert acceptance or established research priority.
+Apicella's rational counterexample and its private-prime grid construction
+are prior work \cite{apicella}. The additional conclusion here treats
+integer multiples of powers on both sides, growing separation on tails,
+and algebraic independence. No priority certification is claimed.
+
+Put $\N=\{1,2,\ldots\}$, $\w(x)=1/(x\log x)$ for $x>1$, and
+$W(B)=\sum_{b\in B}\w(b)$ for a countable $B\subset(1,\infty)$.
+All logarithms are natural.
+
+\begin{theorem}\label{main}
+For every function $\varepsilon:\N\to(0,\infty)$ there is a countably
+infinite set $A=\{a_1,a_2,\ldots\}\subset(2,\infty)$, algebraically
+independent over $\Q$, with
+\[
+ |ka_i-a_j|>1\quad(i\ne j,\ k\in\N),\qquad W(A)=\infty,
+\]
+and distinct integers $z_i\ge2$ satisfying $|a_i-z_i|<\varepsilon(z_i)$.
+Furthermore, for every $d\in\N$ and $H>0$ there is a finite
+$F_{d,H}\subset A$ such that
+\[
+ |ka^r-b^s|>H
+ \quad\left(
+ a,b\in A\setminus F_{d,H},\ a\ne b,\quad
+ k\in\N,\quad 1\le r,s\le d
+ \right).
+\]
+\end{theorem}
+
+The quantifiers concern one set $A$ and every fixed finite exponent bound
+$d$; no assertion is made about a single tail working for all unbounded
+exponents simultaneously. Algebraic independence means that every
+nonzero rational-coefficient polynomial in finitely many distinct
+members of $A$ has nonzero value.
+
+\paragraph{Squarefree level selection.}
+Let $\Omega(n)$ count prime factors with multiplicity.
+
+\begin{lemma}\label{select}
+If $E\subset\N$ is periodic with density $\delta>3/4$, then beyond
+every threshold $N\ge2$ there is a finite nonempty $P\subset E\cap[N,\infty)$
+with $W(P)>1/1000$ such that all its elements are squarefree and
+have the same value of $\Omega$.
+\end{lemma}
+\begin{proof}
+Write $L=\log\log X$ and $S(X)=\sum_{2\le n\le X}\w(n)=L+O(1)$.
+For $\sigma=1+1/\log X$, the Euler product and integral test give
+\[
+ \sum_{p\le X}\frac1p
+ \le e\sum_{p\le X}p^{-\sigma}
+ \le e\log\zeta(\sigma)
+ \le e\log(1+\log X)\le3L+O(1).
+\]
+Also $\sum_p\sum_{j\ge2}p^{-j}\le
+\sum_{m\ge2}1/(m(m-1))=1$. Consequently
+$T(X)=\sum_{p^j\le X}p^{-j}\le3L+O(1)$, and
+\[
+ \sum_{2\le n\le X}\Omega(n)\w(n)
+ =\sum_{p^j\le X}p^{-j}
+       \sum_{m\le X/p^j}\frac1{m\log(p^jm)}
+ \le S(X)(T(X)+1)\le3L^2+O(L).
+\]
+For this bound the terms $m\ge2$ are dominated by $S(X)T(X)$;
+the $m=1$ terms are at most $S(X)$ since prime powers are distinct.
+
+The constant $C_2=\sum_p p^{-2}$ is less than $1/2$. An elementary
+bound, counting all odd integers at least seven instead of primes, is
+\[
+ C_2\le\frac14+\frac19+\frac1{25}
+             +\frac1{49}+\frac1{14}<\frac12.
+\]
+Indeed $\sum_{j\ge0}(7+2j)^{-2}\le1/49+\int_0^\infty(7+2t)^{-2}\,dt$.
+The union bound over $p^2\mid n$ gives
+\[
+ \sum_{\substack{2\le n\le X\\ n\ \mathrm{not\ squarefree}}}\w(n)
+ \le C_2 S(X)+O(1).
+\]
+Here $m\ge2$ in $n=p^2m$ contributes at most $p^{-2}S(X)$,
+and the $m=1$ contributions have convergent total.
+Periodicity gives $\sum_{n\in E\cap[N,X]}\w(n)=\delta L+O_{E,N}(1)$.
+Thus the squarefree terms in this set have weight
+at least $(\delta-C_2)L+O_{E,N}(1)$, with $\delta-C_2>1/4$.
+Those with $\Omega(n)>\lfloor60L\rfloor$ have weight at most
+$L/20+O(1)$ by the first-moment bound.
+The remaining at most $60L$ positive levels have total weight
+greater than $L/5+O_{E,N}(1)$. If every level had weight at most
+$1/1000$, their total would be at most $3L/50$, a contradiction
+for large $X$. A level of sufficient weight supplies $P$.
+\end{proof}
+
+\begin{lemma}\label{integergeometry}
+Let $P$ be squarefree, contained in one level of $\Omega$, and
+coprime to an integer $D$. If $n,n'\in P$ are distinct, then
+\[
+ |k(Dn)^r-(Dn')^s|\ge D
+ \qquad(k,r,s\in\N).
+\]
+\end{lemma}
+\begin{proof}
+Equality of the two powered expressions would imply that every prime
+dividing $n$ divides $Dn'$, hence divides $n'$. Squarefreeness and
+equality of the numbers of prime factors imply $n=n'$, a contradiction.
+Their nonzero difference is an integer divisible by $D$.
+\end{proof}
+
+Ordinary primitivity is insufficient for this lemma:
+$\{12,18\}$ is primitive, but $27\cdot12=18^2$.
+The squarefree equal-level condition supplies the stronger
+prime-support antichain used here.
+
+\paragraph{States and dense preparation.}
+A finite state has labeled rational points $x_i>2$, positive integer
+tags $\tau_i$, positive integer degree caps $c_i$, distinct odd private
+primes $p_1,\ldots,p_t$, an assignment $h(i)$, and representations
+\[
+ x_i=p_{h(i)}u_i/v_i,\qquad u_i,v_i\in\N.
+\]
+It is admissible if
+\begin{gather}
+ |kx_i^r-x_j^s|>\min(\tau_i,\tau_j)
+ \quad\left(i\ne j,\ k\in\N,\ 1\le r,s\le\min(c_i,c_j)\right),
+                                                        \tag{G}\label{G}\\
+ x_i>4\tau_i p_{h(i)},                                  \tag{S}\label{S}\\
+ p_j\nmid u_i\quad\hbox{for all }i,j,\qquad
+ p_{h(i)}\nmid v_i,\qquad
+ \sum_j1/p_j<1/100.                                     \tag{P}\label{P}
+\end{gather}
+It is prepared if, in addition, every $u_i$ is a prime larger
+than every private prime and $\sum_i1/u_i<1/200$.
+The empty state is prepared. Empty maxima of point sets are zero.
+
+\begin{lemma}\label{prepare}
+Fix the tags, caps, private primes and assignments, with the prime sum
+less than $1/100$. The set of prepared rational states is dense in
+every nonempty open geometric region satisfying \eqref{G}--\eqref{S}.
+It can avoid the zero sets of any finite collection of nonzero
+real polynomials.
+\end{lemma}
+\begin{proof}
+Let $M=\prod_jp_j$, and prescribe any sufficiently large lower bound
+$B$ for the prime quotients $u_i$. For an assigned prime $p$, numbers
+$pu/v$ with $u>B$ prime and $v\equiv1\pmod M$ are dense in
+$(0,\infty)$. To approximate $z>0$, let $u\to\infty$ through primes
+and choose a positive $v\equiv1\pmod M$ nearest $pu/z$.
+Then $|pu/v-z|\le zM/(2v)\to0$.
+Take $B>\max(200m,\max_jp_j)$, where $m$ is the number of coordinates.
+The resulting representations satisfy \eqref{P} and the preparation
+bound. The coordinatewise product of these dense scalar sets is dense.
+The complement of finitely many nonzero polynomial zero sets is open
+and dense, which proves the final assertion.
+\end{proof}
+
+\begin{lemma}\label{open}
+For fixed finite tags, caps and assignments, the geometric region
+\eqref{G}--\eqref{S} is open.
+\end{lemma}
+\begin{proof}
+Restrict coordinates locally to $[a,b]$ with $1<a<b$.
+Put $C=\max_i c_i$ and $T=\max_i\tau_i$.
+For $k>(b^C+T)/a$ all relevant inequalities are automatic,
+since $x_i^r\ge a$ and $x_j^s\le b^C$.
+Only finitely many strict continuous inequalities remain.
+\end{proof}
+
+\paragraph{A residue estimate for two powers.}
+\begin{lemma}\label{residue}
+Let $D\ge2$, $R,C\ge1$ be integers and $p,q$ be distinct primes
+larger than both $D$ and $C$. Put $b=Dpq/(pq-1)$.
+There is a periodic set $\mathcal B_{p,q}\subset\N$ of density at most
+$3RC^4/D$ with the following property: if $\ell$ is coprime to $pq$
+and outside $\mathcal B_{p,q}$, then
+\[
+ |b^r h-(D\ell)^s|>R
+ \qquad(h\in\Z,\ 1\le r,s\le C).
+\]
+\end{lemma}
+\begin{proof}
+Fix $r,s$ and put $m=\min(r,s)$, $Q=(pq)^r$.
+Failure of the inequality gives an integer
+\[
+ z=D^{r-m}(pq)^r h-D^{s-m}(pq-1)^r\ell^s,\qquad
+ |z|\le \frac{R(pq-1)^r}{D^m}.
+\]
+Modulo $Q$ the coefficient of $\ell^s$ is a unit.
+For each $z$, the resulting congruence has at most $s^2$ unit solutions
+modulo $Q$. Indeed modulo $p$ a degree-$s$ polynomial has at most $s$
+roots; each unit root lifts uniquely from $p^j$ to $p^{j+1}$ because
+$p>s$ and the derivative $s\ell^{s-1}$ is a unit. The same argument
+applies to $q$, and the Chinese remainder theorem gives $s^2$.
+This defines a periodic exceptional set, restricted to units, of density
+at most
+\[
+ s^2\left(\frac{2R}{D^m}+\frac1{(pq)^r}\right)
+ \le \frac{3Rs^2}{D}.
+\]
+Take the union over $1\le r,s\le C$ and use
+$C\sum_{s=1}^C s^2\le C^4$.
+\end{proof}
+
+\paragraph{The finite extension.}
+\begin{lemma}\label{extend}
+Fix $\varepsilon:\N\to(0,\infty)$ and a prepared finite state.
+Let integers $R,C\ge1$ be at least, respectively, every old tag
+and every old cap. There is a finite admissible extension, preserving
+all old values and arithmetic data, whose new points all have tag $R$
+and cap $C$, and whose total new weight exceeds
+\[
+ \frac{\gamma}{RC^4},\qquad \gamma=\frac1{128000}.
+\]
+Each new point $y$ has an integer anchor $z\ge2$ with
+$0<y-z<\min(\varepsilon(z),1/4)/4$.
+The resulting state need not be prepared.
+\end{lemma}
+\begin{proof}
+Choose an odd prime $l>200$ different from all private primes and
+all numerator primes of the prepared state. For a sufficiently large
+$K\in\N$ set
+\[
+ D=l^K\prod_i u_i^{c_i}\ge64RC^4.
+\]
+Every private prime avoids $D$, and
+$\sum_{\pi\mid D,\ \pi\ {\rm prime}}1/\pi<1/100$.
+For an initial point $x_i=p u_i/v_i$, an exponent $1\le r\le c_i$,
+and a label $\ell$ not divisible by $p$, write $w=D/u_i^r\in\N$.
+For every $s\ge1$,
+\[
+ |kx_i^r-(D\ell)^s|
+ = (x_i/p)^r
+       |kp^r-D^{s-1}wv_i^r\ell^s|>4\tau_i\quad(k\in\Z).       \tag{1}
+\]
+The integer factor is nonzero modulo $p$ and
+$(x_i/p)^r>(4\tau_i)^r\ge4\tau_i$.
+
+Keep this $D$ fixed while adding
+$J=\lfloor D/(16RC^4)\rfloor$ blocks. Each new block has
+\[
+ y_n=\frac{Dnpq}{pq-1}\quad(n\in P),                         \tag{2}
+\]
+and tag $R$, cap $C$, private prime $p$, numerator quotient
+$u_n=qDn$, and denominator $v_n=pq-1$.
+Maintain auxiliary prime sum $\sum 1/q<1/100$ for the blocks
+inserted in this round; no such sum is required for earlier rounds.
+
+After $j<J$ blocks, choose a new prime $p$ larger than $D,C$,
+all current private primes, all current numerator quotients, and
+$\bigl(1/100-\sum_i1/p_i\bigr)^{-1}$.
+The enlarged private-prime sum stays below $1/100$.
+Let $E$ be the periodic set of positive labels coprime to $D$,
+divisible by no current private prime (including this $p$) and no
+auxiliary prime $q$ of this round, and avoiding the $j$ sets
+$\mathcal B_{p_i,q_i}$ from Lemma~\ref{residue}.
+The density satisfies
+\[
+ \mathrm d(E)>1-\frac1{100}-\frac1{100}-\frac1{100}
+                    -\frac{3jRC^4}{D}
+ \ge\frac{97}{100}-\frac3{16}>\frac34.                       \tag{3}
+\]
+Equation (1) controls every initial point and Lemma~\ref{residue}
+controls every point in a block already inserted at this scale:
+in the latter case take $h=kn^r$.
+Consequently, for every current point $x$ of tag $\tau_x$ and cap $c_x$,
+\[
+ |kx^r-(D\ell)^s|>\tau_x
+ \quad(k\in\Z,\ \ell\in E,\ 1\le r,s\le c_x).               \tag{4}
+\]
+
+Use Lemma~\ref{select} to choose $P\subset E$ in one squarefree
+$\Omega$-level with $W(P)>1/1000$, beyond a threshold ensuring
+\[
+ \min P\ge2D,\qquad
+ D\min P>\max\left(4Rp,\ \max_{x\ {\rm current}}x^{c_x}+R+2\right).
+                                                                    \tag{5}
+\]
+At the integer vector $(Dn)_{n\in P}$, Lemma~\ref{integergeometry}
+gives all required within-block distances at least $D>R$.
+By Lemma~\ref{open}, the within-block geometric inequalities remain
+valid when (2) is sufficiently close to this vector.
+
+Write each current rational point in lowest terms as $A_x/B_x$.
+Choose the auxiliary prime $q$ arbitrarily large, greater than
+$D,C,p,\max P$, every current private prime, and
+$\bigl(1/100-\sum_{\rm current\ round}1/q_i\bigr)^{-1}$.
+Primes are unbounded, so additionally impose, for every $n\in P$,
+\begin{gather}
+ 0<y_n-Dn<\tfrac14\min(\varepsilon(Dn),1/4),                 \tag{6}\\
+ |y_n^s-(Dn)^s|<
+ \min\left(1,\ \min_{\substack{x\ {\rm current}\\1\le r\le c_x}}
+                         B_x^{-r}\right)
+ \qquad(1\le s\le C),                                    \tag{7}
+\end{gather}
+omitting the second minimum for an empty state, and impose all the
+within-block inequalities just obtained. These are finitely many
+conditions valid for all sufficiently large $q$, since $y_n\to Dn$.
+
+For a current point $x$, integer tags and the lattice
+$kx^r-(Dn)^s\in B_x^{-r}\Z$ upgrade (4) to
+$|kx^r-(Dn)^s|\ge\tau_x+B_x^{-r}$.
+Condition (7) therefore gives $|kx^r-y_n^s|>\tau_x$ for all
+$k\in\Z$ and $1\le r,s\le c_x$.
+In the reverse direction (5) implies
+$ky_n^r-x^s>R+2\ge\tau_x$ for all positive $k$ and all required
+$r,s$, since $y_n^r\ge y_n>x^{c_x}+R+2$.
+Together with the within-block inequalities these prove \eqref{G}.
+Condition (5) also gives $y_n/p>4R$.
+
+All private primes avoid $u_n=qDn$: they avoid $D$, avoid $n\in E$,
+and avoid $q$ by its size. The new private prime avoids its own
+denominator $pq-1$ and all old numerator quotients by its choice.
+Thus \eqref{P} is preserved. The auxiliary prime sum remains below
+$1/100$, and all primes $p,q$ in this round exceed $D,C$, as needed
+for the residue lemma. This completes one block insertion.
+
+Finally $y_n<2Dn\le n^2$ gives $\w(y_n)>\w(n)/(4D)$.
+Each block adds weight $>1/(4000D)$.
+Since $J\ge D/(32RC^4)$, the whole round adds weight
+$>1/(128000RC^4)$. The anchors $z=Dn$ satisfy (6).
+\end{proof}
+
+\paragraph{Fusion and proof of Theorem~\ref{main}.}
+Fix $\varepsilon$ and let $e(z)=\min(\varepsilon(z),1/4)$.
+Enumerate all nonzero integer-coefficient polynomials in finitely many
+variables from $X_1,X_2,\ldots$ as $f_1,f_2,\ldots$.
+For $v\ge1$ let $t_v$ be the positive integer with
+$t_v^5\le v<(t_v+1)^5$. Thus $t_v$ is nondecreasing, tends to
+infinity, and $t_v^5\le v$.
+
+Inductively construct a prepared rational state at stage $v$, with
+labels $1,\ldots,m_v$ and positive-length rational-endpoint closed
+intervals $I_{i,v}$ around its rational coordinates. Require:
+\begin{itemize}
+\item the full product of the intervals lies inside the geometric
+region \eqref{G}--\eqref{S};
+\item each interval has diameter at most $2^{-v}$, and each old
+interval is contained in the interior of its preceding interval;
+\item the product avoids the zeros of $f_j$ for $j\le v$ whenever
+all the variables of $f_j$ have labels at most $m_v$.
+\end{itemize}
+Every point born at stage $v$ has fixed tag and cap
+$\tau_i=c_i=t_v$, a recorded rational birth value $b_i$, and an integer
+anchor $z_i$. Its first interval must lie inside
+$(b_i-e(z_i)/4,b_i+e(z_i)/4)$.
+
+Start from the empty prepared state. At stage $v$, apply
+Lemma~\ref{extend} to the preceding prepared state with $R=C=t_v$.
+The old tags and caps are at most $t_v$. The extension preserves every
+old center and adds points of total birth weight
+\[
+ \sum_{\text{born at }v}\w(b_i)>\frac{\gamma}{t_v^5}
+                                      \ge\frac{\gamma}{v}.          \tag{8}
+\]
+Assign consecutive new labels and record their anchors and birth values.
+The product of the previous interval interiors for the old labels
+and the prescribed birth windows for the new labels contains the
+extended state's vector. Its intersection with the geometric region
+is therefore nonempty and open by Lemma~\ref{open}.
+Apply Lemma~\ref{prepare} in that open region, also avoiding the finitely
+many currently required polynomial zero sets. Keep all tags, caps,
+private primes and assignments, and replace the rational values and
+their numerator/denominator representations by those of this prepared
+state. Around its coordinates choose rational-endpoint closed intervals
+of positive length, diameter at most $2^{-v}$, whose product lies in
+the indicated open region and avoids those zero sets.
+The centers lie in the interiors of their intervals.
+This completes the induction. Every stage adds at least one point, so
+$m_v\to\infty$.
+
+For each label $i$, the nested compact intervals $I_{i,v}$ have
+diameters tending to zero. Let $a_i$ be their unique common point.
+For every fixed pair $i\ne j$, the closed product box at the stage
+when both labels first exist contains their final coordinates and
+lies in the strict geometric region. Hence
+\[
+ |ka_i^r-a_j^s|>\min(\tau_i,\tau_j)
+ \quad\left(k\in\N,\ 1\le r,s\le\min(c_i,c_j)\right).         \tag{9}
+\]
+This preserves strict inequalities, rather than merely non-strict
+limits: the entire closed box lies in their strict solution set.
+Also $a_i>4\tau_i p_{h(i)}>2$.
+In particular $r=s=1$ in (9) gives separation greater than one.
+Thus the limit points are distinct, and $A$ is countably infinite
+and locally finite.
+
+The birth window gives $|a_i-b_i|<e(z_i)/4\le1/16$.
+Together with the extension's $|b_i-z_i|<e(z_i)/4$, this yields
+$|a_i-z_i|<e(z_i)/2<\varepsilon(z_i)$.
+If two anchors were equal, their two limit points would differ by
+less than $1/4$, contrary to separation; the anchors are distinct.
+
+Each polynomial $f_j$ is handled once its index and all its variable
+labels are present, and its avoidance persists inside that stage's
+closed box. Therefore every such polynomial is nonzero at the final
+coordinates. Clearing coefficient denominators proves algebraic
+independence over $\Q$.
+
+Since $b_i>2$ and $|a_i-b_i|<1/16$, we have
+$a_i<2b_i$ and $\log a_i<2\log b_i$, so
+$\w(a_i)>\w(b_i)/4$.
+Consequently the points born in the first $V$ stages have total
+limit weight greater than
+\[
+ \frac{\gamma}{4}\sum_{v=1}^V\frac1v,
+\]
+by (8). This tends to infinity and proves $W(A)=\infty$.
+
+Finally, for fixed $d\in\N$ and $H>0$, let $F_{d,H}$ consist of all
+points born in stages for which $t_v<d$ or $t_v\le H$.
+There are finitely many such stages and finitely many points per
+stage. Every remaining point has cap at least $d$ and tag greater
+than $H$. Formula (9) proves the required power separation on this
+tail. This establishes all assertions of Theorem~\ref{main}.
+
+\paragraph{The additions to the rational construction.}
+Apicella's private-prime grid and finite-block extension are the starting
+point. Arbitrary prescribed proximity to integers is a routine extra
+denominator bound, not an independent novelty claim.
+For the two-power extension, a squarefree common $\Omega$-level gives
+integer blocks with no exact $k(Dn)^r=(Dn')^s$ relation. Prime numerator
+quotients keep the reset grid's excluded prime density uniformly small.
+The power-map root count bounds each current block's exceptional labels
+by $3RC^4/D$. The resulting weight gain is proportional to $1/(RC^4)$,
+and taking tags and degree caps to grow as the integer fifth root of the
+stage number leaves a divergent harmonic lower bound.
+Dense arithmetic re-encoding and nested closed boxes then add algebraic
+independence while preserving every previously protected inequality.
+No rational arithmetic representation is asserted for the limit points.
+
+\begin{thebibliography}{2}
+\bibitem{apicella} M. Apicella,
+\emph{A rational counterexample to the reciprocal-logarithmic assertion
+in Erd\H{o}s problem 143}, revised 26 October 2026.
+\url{https://github.com/mapice/erdos-143-candidate-disproof/blob/3a9189c3e0c6a400e368948fc47ab2d449d1c1de/paper/erdos143-candidate.tex}.
+\bibitem{kll} D. Koukoulopoulos, Y. Lamzouri, J. D. Lichtman,
+\emph{Erd\H{o}s's integer dilation approximation problem and GCD graphs},
+2025. \url{https://arxiv.org/abs/2502.09539}.
+\end{thebibliography}
+\end{document}

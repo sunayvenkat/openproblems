@@ -1,0 +1,23 @@
+name = "erdos143_extension"
+version = "0.1.0"
+defaultTargets = ["Erdos143Extension"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+path = "../.research-tools/mathlib435"
+
+[[require]]
+name = "formal_conjectures"
+path = "../.research-tools/formal-conjectures435"
+
+[[lean_lib]]
+name = "Erdos143Extension"
+
+[[lean_lib]]
+name = "TaskSupport"
+
+[[lean_lib]]
+name = "SiteRefutation"

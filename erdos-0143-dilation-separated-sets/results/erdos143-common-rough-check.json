@@ -1,0 +1,97 @@
+{
+  "roughening": [
+    {
+      "Y": 47,
+      "small_primes_excluded": 15,
+      "denominator_bits": 84,
+      "numerator_quotient_bits": [
+        96,
+        104,
+        105
+      ],
+      "minimum_power_distance": "702610916226724112944142490034630281565838425625057944290722469899/14471946826637720508947162782795855180239899723911911704086904100",
+      "extra_denominator_exponents": {
+        "13": 3,
+        "17": 2,
+        "19": 4
+      }
+    },
+    {
+      "Y": 71,
+      "small_primes_excluded": 20,
+      "denominator_bits": 114,
+      "numerator_quotient_bits": [
+        126,
+        134,
+        135
+      ],
+      "minimum_power_distance": "578491028814543713365439160242908722374667214007043681038810538254522411928639834131/11915401846657980369977675117058447306925254748340306835504678752693233373811008100",
+      "extra_denominator_exponents": {
+        "13": 3,
+        "17": 2,
+        "19": 4
+      }
+    },
+    {
+      "Y": 101,
+      "small_primes_excluded": 26,
+      "denominator_bits": 152,
+      "numerator_quotient_bits": [
+        165,
+        172,
+        173
+      ],
+      "minimum_power_distance": "100767142976660849280198809468494022174836266206845515158815036084617976215525030482721727874088875547371579/2075539535966555629248766396636426258371592528780009391357100081596548848338767089034202678780690219388900",
+      "extra_denominator_exponents": {
+        "13": 3,
+        "17": 2,
+        "19": 4
+      }
+    },
+    {
+      "Y": 257,
+      "small_primes_excluded": 55,
+      "denominator_bits": 352,
+      "numerator_quotient_bits": [
+        364,
+        372,
+        373
+      ],
+      "minimum_power_distance": "228970199062264555974041835884477743295990803935176601853521018314309218485028646217433436165022971783350859917080768802483455969362146941696518619230651444131549390797069473171110052297596768070752280140350908964076875891843851/4716187108946159653902905051293659634023417515361011580486680893821204895010566921327303884962487259567353898677964287563163440180408547578761718069439292915122588888296751199405065964625560179089236093601441856206095716780900",
+      "extra_denominator_exponents": {
+        "13": 3,
+        "17": 2,
+        "19": 4
+      }
+    }
+  ],
+  "original_private_valuations": [
+    [
+      1,
+      -1
+    ],
+    [
+      -2,
+      1
+    ],
+    [
+      1,
+      -2
+    ]
+  ],
+  "reduced_fraction_interval_counts": [
+    {
+      "actual": 822,
+      "main_term": "5760/7"
+    },
+    {
+      "actual": 822,
+      "main_term": "5760/7"
+    },
+    {
+      "actual": 116,
+      "main_term": "576/5"
+    }
+  ],
+  "scope": "Finite exact checks of small-prime avoidance, private valuation preservation, height data, and geometry. No claim that the sampled Y reaches the final 1/200 support budget. That limit and the dense G_delta theorem require the proof."
+}

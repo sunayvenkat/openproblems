@@ -1,0 +1,14 @@
+{
+  "private_primes": [
+    211,
+    223
+  ],
+  "points": 4,
+  "ordered_pairs_checked": 12,
+  "minimum_pair_distance": "221408459778019973659/158143827921187400835",
+  "old_linear_relation_broken": true,
+  "maximum_repositioning_error": "46412099/470542233790",
+  "reset_grid_checks": 800,
+  "arithmetic": "Exact rational arithmetic; the minimum over all positive integer multipliers is obtained at one of the two neighboring integers.",
+  "scope": "Finite checks of flexible rational re-encoding and restart-grid invariants only. Every finite point here is rational. Algebraic independence of the infinite limits requires the separate fusion proof."
+}
