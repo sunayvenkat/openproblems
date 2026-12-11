@@ -18,7 +18,7 @@ What was done, all with our own code (nothing Lean-checked):
    | candidates (`out/cand<n>.txt`) | 0 | 1 | 0 | 8 | 147 |
    | edge-critical (`out/crit<n>.txt`) | – | 1 | – | 2 | 25 |
 
-   Order 20 used 25,185 cubes and 180,900 CPU-s (`out/run20.log`). Its counts match Kirchweger–Peitl–Szeider Table 4. `embed.py` then proved **all 147 order-20 candidates unembeddable over R^3** (`out/embed20.log`). This independently re-confirms "no KS set of order ≤ 20", which was already known.
+   Order 20 used 25,185 cubes and 180,900 CPU-s (`out/run20.log`). Its counts match Kirchweger–Peitl–Szeider Table 4. `embed.py` then proved **all 147 order-20 candidates unembeddable over R^3** (`out/embed20.log`). This independently re-confirms, over R^3 only, that there is no KS set of order ≤ 20, which was already known. C^3 embeddability was not tested by our code.
 3. **Lemma hunt** (`LEMMAS.md`). Four pruning ideas were measured at order 17:
    - Edge-criticality shrinks the embed list 8→2 at order 19, with no search speedup.
    - Eager colouring cut conflicts by 7.8% and was dropped.

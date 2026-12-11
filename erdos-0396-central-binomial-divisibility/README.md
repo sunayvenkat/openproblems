@@ -1,6 +1,6 @@
 # Erdős Problem #396 — working repository
 
-> **Archive.** This folder is a snapshot of the former `sunayvenkat/erdos396` repository (Nov 2026; that repository no longer exists) plus two later scripts (`code/h2/toppiece_m1r_*.py`). Its full 13-commit git history is preserved on the branch [`archive/erdos396-history`](https://github.com/sunayvenkat/openproblems/tree/archive/erdos396-history) of this repository.
+> **Archive.** This folder is a snapshot of the former `sunayvenkat/erdos396` repository (Nov 2026; that repository has been unreachable since 2026-12-11: HTTP 404, deleted or private) plus two later scripts (`code/h2/toppiece_m1r_*.py`). Its full 13-commit git history is preserved on the branch [`archive/erdos396-history`](https://github.com/sunayvenkat/openproblems/tree/archive/erdos396-history) of this repository.
 >
 > Large scan data, written by `code/h2/toppiece_rscan.py`, is included here:
 > - `code/h2/rscan_m1.npz` (33 MB).
