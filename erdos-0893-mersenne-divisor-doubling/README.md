@@ -25,7 +25,12 @@ Proved here (see the paper):
 ## Layout
 
 ```
-paper/                     mersenne_doubling_paper.tex (+ .html render, PDF of the barrier write-up),
+paper/                     mersenne_final_paper.tex + .pdf: CURRENT version (2026-11-11), supersedes
+                             mersenne_doubling_paper.tex; adds AI disclosure, sharpened barrier and tools sections
+                           adversarial_checks.py: independent re-verification of every finitely testable claim
+                             (needs sympy; reads oeis_cache/); run after paper_checks.py
+                           mersenne_doubling_paper.tex (+ .html render): earlier draft (2026-11-01)
+                           Mersenne Doubling barrier.pdf: barrier write-up
                            paper_checks.py (all numerical claims), oeis_cache/ (b-files used by the checks)
 notes/                     tau_mersenne_doubling.tex: earlier "what the method proves and needs" note
 prompts/                   doubling_prompt.tex: the research prompt for the f(2n)/f(n) attack

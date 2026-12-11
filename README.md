@@ -51,6 +51,8 @@ Only problems with concrete research progress are listed below: partial results,
 | [erdos-1082-general-position-distances](erdos-1082-general-position-distances/) | Erdős #1082: Distinct distances in general position, part (i) | **OPEN / partial**. Exact inversion-orbit, local Jacobian rigidity and centroid-switch family exclusions for the sixteen-point source. No general classification or counterexample. |
 | [erdos-1192-thin-additive-bases](erdos-1192-thin-additive-bases/) | Erdős #1192: order-r bases A with Σ_{n≤x} f_{r,A}(n)² = O(x), every r ≥ 2 | **Open**. Exact finite reformulation; a gluing obstruction removed. |
 | [green-15-additive-square-free-words](green-15-additive-square-free-words/) | Green #15: infinite additive-square-free word over a finite set of integers | **Retired**. Solved externally (approved 11 Sep 2026). Our spectral sufficient condition and searches are kept for reference. |
+| [hxk-sic-exact-rank-thresholds](hxk-sic-exact-rank-thresholds/) | Höhn–Xu–Kleinmann: for every r, a graph whose minimal rank for state-independent contextuality is exactly r | **Proved here** (Nov 2026; not peer reviewed). F_r = (Elford–Lisoněk KS set, coned) ∨ C_{2r+1}; manuscript, PDF and verifiers included. Mixed-rank case open. |
+| [kochen-specker-3d-order-24](kochen-specker-3d-order-24/) | Smallest Kochen–Specker set in dimension 3: does one with 24 vectors exist? (bounds 24 ≤ min ≤ 31) | **OPEN / NUM**. Own CDCL+symmetry solver reproduces published candidate counts through order 20 and proves all 147 order-20 candidates unembeddable; pruning-lemma measurements show no ≥10x speedup; order 24 remains a cluster-scale job. |
 | [marcus-block-permanent-conjecture](marcus-block-permanent-conjecture/) | Marcus: per(A) ≥ per(G), G = matrix of block permanents of PSD A | **Open in general**. Proved (with equality case) for (m,k) = (3,2), (4,2), (3,3), via exact SOS certificates. |
 | [marcus-de-oliveira-conjecture](marcus-de-oliveira-conjecture/) | Marcus–de Oliveira: det(A+B) for normal A, B lies in the convex hull of permutation products | **Open**. Numerical counterexample search; none found. |
 
@@ -67,9 +69,17 @@ To keep the repository small, these were omitted. Each one is third-party materi
 
 - third-party papers and their text extractions (`*.pdf.txt`, `seed-source.*`, `NoPreparata.troff`). Links to them are kept as citations.
 - downloaded datasets: `perfect15` for #624, from arXiv:0806.2513 (SHA-256 is recorded in `research_state.json`).
-- generated blobs over 2 MB: `rscan_*` scan dumps for #396, one 3 MB Green-15 SMT file. The script that wrote each one is included.
+- generated blobs over 2 MB: one 3 MB Green-15 SMT file. The script that wrote it is included. (The #396 `rscan_*` scan data *is* included: `rscan_m1.npz` as is, the two >80 MB text dumps xz-compressed.)
+- compiled binaries and LaTeX build by-products (`*.exe`, `*.obj`, `*.aux`, `*.log`, `*.toc`, `*.out`). Sources are included.
 - vendored dependencies, caches and `__pycache__`.
 
 The ErdosGPT import retains compressed proof certificates even when larger than 2 MB; see [its provenance and verification record](meta/erdosgpt/README.md).
 
-The full #396 history, including the 33 MB `rscan_m1.npz`, is in [sunayvenkat/erdos396](https://github.com/sunayvenkat/erdos396).
+The full #396 git history (formerly the separate repository `sunayvenkat/erdos396`, now deleted) is preserved on the branch [`archive/erdos396-history`](https://github.com/sunayvenkat/openproblems/tree/archive/erdos396-history).
+
+## Continuing the work (for humans and LLMs)
+
+1. Pick a folder from the table and read its `README.md` first: it states the problem, what is proved, what is open, and maps every file.
+2. Larger folders (#168, #396, #624, #893, the Kochen–Specker and HXK folders) have their own status ledgers (`STATUS.md`, `M0-spec.md`, `LEMMAS.md`, `PROOF.md`, paper `.tex`); the README says which file is authoritative when drafts disagree.
+3. Re-run the folder's verification scripts before building on a numerical claim; most are plain Python 3 (some need `sympy`, `numpy`, `networkx` or `python-sat`).
+4. Treat every **proved here** claim as unrefereed until an independent check is recorded next to it.

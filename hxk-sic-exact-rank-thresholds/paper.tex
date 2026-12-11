@@ -1,0 +1,540 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amssymb,amsthm,mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage[capitalise]{cleveref}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,language=Python,showstringspaces=false}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\DeclareMathOperator{\STAB}{STAB}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\chif}{\chi_f}
+\newcommand{\one}{\mathbf{1}}
+
+\begin{document}
+
+\title[Exact rank thresholds for state-independent contextuality]{Exact projector-rank thresholds\\ for state-independent contextuality}
+\author{Sunay Venkat}
+\date{11 November 2026}
+
+\begin{abstract}
+For every integer $r\ge1$ we construct a finite exclusivity graph $F_r$ with the following two
+properties. First, $F_r$ has a projective representation by pairwise distinct projectors of rank $r$
+that exhibits state-independent contextuality. Second, no projective representation of $F_r$ by
+projectors of any common rank $s<r$, in any finite dimension, exhibits state-independent
+contextuality; in every such representation the maximally mixed state is noncontextual. This
+establishes, for every $r$, the ``rank efficient'' scenarios sought by H\"ohn, Xu and Kleinmann, for
+which only numerical evidence at $r=2,3$ was available. The graph is the disjunctive product of an
+odd cycle $C_{2r+1}$ with the orthogonality structure of a rank-one contextuality set whose
+fractional chromatic number exceeds its dimension by an arbitrarily small amount. Such sets are
+obtained from the infinite family of Kochen--Specker parity proofs in $\R^4$ of Elford and
+Lison\v{e}k, together with a coning construction that raises the dimension by one.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+A finite family of projectors exhibits \emph{state-independent contextuality} (SIC) if, for every
+quantum state, the outcome probabilities are incompatible with every noncontextual hidden-variable
+model \cite{YuOh,BudroniRMP}. In the graph-theoretic approach \cite{CSW,RH,CKB} the relevant datum is
+the exclusivity graph, which records which projectors are orthogonal. Most known SIC sets consist of
+rank-one projectors. Xu, Yu and Kleinmann \cite{XYK} showed that there are exclusivity graphs for
+which SIC is possible with projectors of rank two but impossible with rank one.
+
+H\"ohn, Xu and Kleinmann \cite{HXK} gave a systematic construction, based on the disjunctive graph
+product with odd cycles, of graphs that admit SIC at some rank but at no rank up to a prescribed $r$,
+with explicit examples for $r\le5$, and conjectured that such examples exist for every $r$. This
+conjecture was recently proved by Westberg \cite{Westberg}, using the arc graphs from Kohlmeyer and
+Kruer's solution of Erd\H{o}s problem 108 \cite{KK,NW}. Both works leave open a stronger question.
+In \cite[Section~7]{HXK} the authors seek graphs that are \emph{rank efficient}, ``in the sense that
+rank $r$ is sufficient for SIC, while for $r-1$ no representation with SIC can be found'', and report
+numerical evidence for $r=2$ and $r=3$. Westberg states that his theorem does not ``determine a
+prescribed exact minimum rank'' \cite[Section~6]{Westberg}. In the constructions of
+\cite{HXK,Westberg} the first rank at which SIC occurs is much larger than the excluded range and is
+not controlled.
+
+We settle the question for every $r$.
+
+\begin{theorem}\label{thm:main}
+For every integer $r\ge1$ there is a finite graph $F_r$ such that:
+\begin{enumerate}
+\item[(i)] $F_r$ has a projective representation $(\Pi_v)_v$ on some $\C^{p}$ by pairwise distinct
+projectors of rank $r$, and weights $W_v\ge0$, with
+\[\sum_v W_v\Pi_v=\lambda\,\one \qquad\text{and}\qquad \alpha(F_r,W)<\lambda .\]
+In particular this representation exhibits state-independent contextuality.
+\item[(ii)] For every $1\le s<r$ and every projective representation of $F_r$ by projectors of rank
+$s$ on a finite-dimensional Hilbert space, the probability vector of the maximally mixed state lies
+in $\STAB(F_r)$. In particular no such representation exhibits state-independent contextuality.
+\end{enumerate}
+\end{theorem}
+
+For $r\ge2$ one may take $F_r=B\vee C_{2r+1}$, where $B$ is described in \cref{sec:proof}; then
+$p=D(2r+1)$, where $D\ge4$ is the least integer coprime to $r$, and the SIC ratio of the
+representation in (i) is at least $1+\frac{4}{D(N-1)}$ for a parameter $N$ of order $r^2$.
+
+The method of \cite{Westberg} cannot give exact thresholds: it excludes low ranks through a large
+chromatic number, whereas a graph that has an $r$-fold colouring with $q$ colours has chromatic
+number at most $q$. The Kohlmeyer--Kruer theorem is therefore not used here. We use instead the
+rigidity of projective representations of odd cycles and the integrality of the dimension. The idea
+is as follows. If $B$ contains a clique of size $D$, any rank-$s$ representation of $B\vee C_{2r+1}$
+contains a rank-$sD$ representation of $C_{2r+1}$, which forces the dimension to be at least
+$2sD+\lceil sD/r\rceil$. If $\gcd(D,r)=1$ and $s<r$ the rounding gains at least $1/r$. If moreover the
+fractional chromatic number of $B$ exceeds $D$ by a sufficiently small amount, this gain pushes the
+dimension above $s\,\chif(B\vee C_{2r+1})$, and then the maximally mixed state is noncontextual. At
+rank $r$ there is no rounding and a tensor-product representation is contextual. The same template
+underlies \cite[Theorem~3]{HXK}; the new ingredients are the use of the rounding term to pin the
+threshold at $r$ itself, and the supply of rank-one SIC sets $B$ with $\chif(B)-D$ arbitrarily small
+in every dimension $D\ge4$.
+
+\section{Definitions}
+
+All graphs are finite and simple; all Hilbert spaces are finite-dimensional and complex. We follow
+\cite{HXK}.
+
+A \emph{projective representation} (PR) of a graph $G$ on $\C^d$ assigns to each vertex $v$ a
+nonzero orthogonal projector $\Pi_v$ such that $\Pi_u\Pi_v=0$ for every edge $uv$. It has
+\emph{rank $s$} if $\rank\Pi_v=s$ for all $v$. Let $\STAB(G)\subset\R^{V(G)}$ be the convex hull of
+the indicator vectors of the independent sets of $G$, and for $w\colon V(G)\to\R_{\ge0}$ let
+$\alpha(G,w)$ be the maximum of $\sum_{v\in S}w_v$ over independent sets $S$. A PR \emph{exhibits
+SIC} if for no density matrix $\rho$ the vector $(\tr\rho\Pi_v)_v$ lies in $\STAB(G)$. If
+$\sum_vW_v\Pi_v\succeq\lambda\one$ with $\lambda>\alpha(G,W)$, then every state violates the
+inequality $\sum_vW_vp_v\le\alpha(G,W)$, which is valid on $\STAB(G)$, so the PR exhibits SIC.
+
+The fractional chromatic number $\chif(G)$ is the least total weight of a fractional colouring, that
+is, of a function $y\ge0$ on independent sets with $\sum_{S\ni v}y_S\ge1$ for every $v$. The
+\emph{disjunctive product} $G\vee H$ has vertex set $V(G)\times V(H)$, with $(u,v)\sim(u',v')$ if
+$u\sim u'$ or $v\sim v'$. The cycle $C_n$ has vertex set $\Z_n$ and edges $\{j,j+1\}$.
+
+\section{Lemmas}
+
+\begin{lemma}[Odd cycles]\label{lem:cycle}
+Let $(Q_j)_{j\in\Z_{2r+1}}$ be projectors of rank $m$ on $\C^d$ with $Q_jQ_{j+1}=0$ for all $j$.
+Then $d\ge 2m+\lceil m/r\rceil$.
+\end{lemma}
+
+\begin{proof}
+Let $V_j$ be the range of $Q_j$ and $T_j=V_0\cap V_2\cap\dots\cap V_{2j}$ for $0\le j\le r$. Both
+$T_j\subseteq V_{2j}$ and $V_{2j+2}$ are contained in $V_{2j+1}^{\perp}$, which has dimension $d-m$.
+Hence $\dim T_{j+1}\ge\dim T_j+m-(d-m)$, and so $\dim T_r\ge m-r(d-2m)$. Since $2r$ and $0$ are
+adjacent, $T_r\subseteq V_0\cap V_{2r}=\{0\}$. Thus $d\ge2m+m/r$, and $d$ is an integer.
+\end{proof}
+
+This is the dimension count behind the value $2+1/r$ of the projective rank of $C_{2r+1}$
+\cite{Roberson}; it sharpens \cite[Lemma~4]{HXK}.
+
+\begin{lemma}[{\cite[Lemma~2.2]{Westberg}}]\label{lem:cube}
+If $0\le t\le1/\chif(G)$, then $t\,\one\in\STAB(G)$.
+\end{lemma}
+
+\begin{proof}
+Normalising an optimal fractional colouring gives a random independent set containing each vertex
+$v$ with probability $m_v\ge1/\chif(G)$. Retain each of its vertices independently with probability
+$t/m_v$. The result is a random independent set that contains each vertex with probability $t$.
+\end{proof}
+
+\begin{lemma}[Products, cf.\ {\cite[Theorem~1]{HXK}}]\label{lem:prod}
+\textup{(a)} $\alpha(G\vee H,w\otimes a)\le\alpha(G,w)\,\alpha(H,a)$ for weights $w,a\ge0$.
+\textup{(b)} $\chif(G\vee H)\le\chif(G)\,\chif(H)$.
+\end{lemma}
+
+\begin{proof}
+(a) The coordinate projections $S_G,S_H$ of an independent set $S$ of $G\vee H$ are independent and
+$S\subseteq S_G\times S_H$. (b) If $I,J$ are independent then so is $I\times J$; take the product of
+two fractional colourings.
+\end{proof}
+
+\begin{lemma}[The cycle factor, {\cite[Section~4]{HXK}}]\label{lem:E}
+Index the standard basis of $\C^{2r+1}$ by $\Z_{2r+1}$ and let $E_j$ be the projector onto the
+coordinates $jr,jr+1,\dots,jr+r-1$. Then $(E_j)$ is a PR of $C_{2r+1}$ of rank $r$ by pairwise
+distinct projectors, $\sum_jE_j=r\,\one$, $\alpha(C_{2r+1})=r$ and $\chif(C_{2r+1})\le(2r+1)/r$.
+\end{lemma}
+
+\begin{proof}
+The coordinate blocks of $E_j$ and $E_{j+1}$ are consecutive of total length $2r<2r+1$, hence
+disjoint. As $\gcd(r,2r+1)=1$, the blocks are pairwise distinct and each coordinate $c$ lies in
+exactly $r$ of them. The set $I_c$ of those $j$ is independent, because adjacent blocks are disjoint.
+The $2r+1$ sets $I_c$ cover each vertex $r$ times, so $\chif\le(2r+1)/r$. Finally
+$\alpha(C_{2r+1})=r$.
+\end{proof}
+
+\begin{definition}\label{def:datum}
+A \emph{datum of dimension $D$ with parameters $(\lambda,\alpha_0,T)$} consists of a graph $B$, unit
+vectors $x_b\in\C^D$ $(b\in V(B))$ spanning pairwise distinct rays, with $P_b=|x_b\rangle\langle x_b|$,
+and weights $w_b\ge0$, such that
+\begin{enumerate}
+\item[(D1)] $x_b\perp x_{b'}$ for every edge $bb'$ of $B$;
+\item[(D2)] $\sum_bw_bP_b=\lambda\,\one$;
+\item[(D3)] $\alpha(B,w)\le\alpha_0<\lambda$;
+\item[(D4)] $B$ contains a clique of size $D$;
+\item[(D5)] $\chif(B)\le T$.
+\end{enumerate}
+\end{definition}
+
+By (D1)--(D3) a datum is a rank-one SIC set. By (D4), $\chif(B)\ge D$; we need data with $T-D$ small.
+
+\begin{lemma}[Base data]\label{lem:base}
+Let $p,q\ge3$ be odd and coprime and $N=pq$. There is a datum of dimension $4$ with parameters
+$\lambda=N/2$, $\alpha_0=(N-1)/2$ and $T=4+\frac4{N-1}$.
+\end{lemma}
+
+\begin{proof}
+By Elford and Lison\v{e}k \cite[Theorem~1 and Proposition~1]{EL} there are an orthogonal matrix $M$
+of order $N$ on $\R^4$, vectors $a,b\in\R^4$, and an integer $\rho$ with $\rho\equiv1\pmod p$ and
+$\rho\equiv-1\pmod q$, such that for every $i\in\Z_N$
+\[\beta_i=\{M^ia,\;M^{i-1}a,\;M^ib,\;M^{i-\rho}b\}\]
+is an orthogonal basis of $\R^4$, and the $2N$ vectors $M^ia$, $M^ib$ $(i\in\Z_N)$ are pairwise
+linearly independent. Thus $M^ia$ lies in exactly the bases $\beta_i,\beta_{i+1}$ and $M^ib$ in
+exactly $\beta_i,\beta_{i+\rho}$. Let $\Gamma$ be the graph on $\Z_N$ with edges
+$\{i,i+1\}$ and $\{i,i+\rho\}$; it is simple and $4$-regular because $\rho\not\equiv\pm1\pmod N$ and
+$N$ is odd. Identify the edge $\{i,i+1\}$ with the ray of $M^ia$ and $\{i,i+\rho\}$ with the ray of
+$M^ib$; then the four edges at the vertex $i$ are the four rays of $\beta_i$. Let $B=L(\Gamma)$ be
+the line graph, $x_e$ the normalised vector of the edge $e$, and $w\equiv1$.
+
+(D1) Adjacent edges lie in a common basis. (D2) Each ray lies in exactly two bases, so
+$\sum_eP_e=\frac12\sum_{i}\sum_{e\ni i}P_e=\frac N2\one$. (D3) An independent set of $L(\Gamma)$ is a
+matching of $\Gamma$, which has at most $(N-1)/2$ edges since $N$ is odd. (D4) The four edges at a
+vertex. (D5) Since $\gcd(\rho,N)=1$, each of the two edge classes $\{i,i+1\}$ and $\{i,i+\rho\}$ is a
+Hamiltonian cycle of odd length $N$. A cycle of length $N$ has a matching with $(N-1)/2$ edges, and
+its $N$ rotations cover every edge of the cycle exactly $(N-1)/2$ times. Giving weight $2/(N-1)$ to
+each of these $2N$ matchings yields a fractional colouring of $B$ of total weight $4N/(N-1)$.
+\end{proof}
+
+\begin{remark}
+The 18-ray set of Cabello, Estebaranz and Garc\'ia-Alcaine \cite{CEG} has $N=9$ bases and the same
+parameters; its basis graph is $K_3\,\square\,K_3$. Pulling its rays back along the covering maps
+$C_{3a}\,\square\,C_{3a}\to C_3\,\square\,C_3$ ($a$ odd) gives an alternative proof of
+\cref{thm:main} without the distinctness of the projectors. The family of \cite{EL} gives distinct
+rays.
+\end{remark}
+
+\begin{lemma}[Coning]\label{lem:cone}
+From a datum of dimension $D$ with parameters $(\lambda,\alpha_0,T)$ one obtains a datum of dimension
+$D+1$ with parameters $(D\lambda+\alpha_0,\,(D+1)\alpha_0,\,T+1)$.
+\end{lemma}
+
+Note that $(D\lambda+\alpha_0)-(D+1)\alpha_0=D(\lambda-\alpha_0)>0$ and that $T-D$ is unchanged.
+
+\begin{proof}
+Let $e_0,\dots,e_D$ be the standard basis of $\C^{D+1}$ and $J_i\colon\C^D\to e_i^\perp$ the
+coordinate embedding. Since unitary images of a datum are data, we may choose unitaries
+$U_0,\dots,U_D$ of $\C^D$ such that no vector $U_ix_b$ has a zero coordinate; the unitaries violating
+this for a given $i$, $b$ and coordinate form a nowhere dense closed subset of the unitary group, and
+there are finitely many conditions.
+
+The graph $B'$ consists of $D+1$ disjoint copies of $B$, with vertices $(i,b)$, and further vertices
+$a_0,\dots,a_D$. Its edges are the copies of the edges of $B$, the pairs $a_i\sim(i,b)$ for all $b$,
+and the pairs $a_i\sim a_j$ for $i\ne j$. Put $x'_{(i,b)}=J_iU_ix_b$, $x'_{a_i}=e_i$,
+$w'_{(i,b)}=w_b$ and $w'_{a_i}=\alpha_0$.
+
+\emph{Distinct rays.} The vector $x'_{(i,b)}$ vanishes in coordinate $i$ and in no other
+coordinate. Hence rays from different copies differ, rays in the same copy differ because $J_iU_i$ is
+injective, and no $x'_{(i,b)}$ is a multiple of some $e_j$ because $D+1\ge3$.
+
+(D1) $J_iU_i$ is an isometry with range $e_i^\perp$. (D2)
+$\sum_i\bigl[\lambda(\one-|e_i\rangle\langle e_i|)+\alpha_0|e_i\rangle\langle e_i|\bigr]
+=(D\lambda+\alpha_0)\one$. (D3) An independent set of $B'$ contains at most one of the $a_i$. If it
+contains none, its weight is at most $(D+1)\alpha_0$. If it contains $a_i$, it contains no vertex of
+copy $i$, so its weight is at most $\alpha_0+D\alpha_0$. (D4) A $D$-clique of copy $i$ together with
+$a_i$.
+
+(D5) We have $T\ge\chif(B)\ge D$. Regard a fractional colouring of $B$ of total weight $T$ as a
+piecewise constant map from $[0,T)$ to independent sets under which every vertex is present for
+total time at least $1$. Divide $[0,T+1)$ into unit intervals $I_0,\dots,I_D$ and a final interval
+of length $T-D$. During $I_i$ colour $a_i$. Copy $j$ runs its schedule during the $D$ intervals
+$I_i$, $i\ne j$, and during the final interval, which have total length $T$. At every time the
+coloured set is a union of independent sets of distinct copies together with at most one vertex
+$a_i$, whose copy $i$ is then idle; it is therefore independent. Every vertex is coloured for time
+at least $1$, so $\chif(B')\le T+1$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+For $r=1$ any rank-one SIC set, for instance that of \cref{lem:base}, satisfies (i), and (ii) is
+vacuous. Let $r\ge2$. Let $D\ge4$ be the least integer with $\gcd(D,r)=1$, and choose odd coprime
+$p,q\ge3$ with
+\[N=pq\ge4(r-1)(2r+1)+1.\]
+Apply \cref{lem:base}, and then \cref{lem:cone} $D-4$ times. This gives a datum $B$ of dimension $D$
+with parameters $(\lambda,\alpha_0,T)$, where $\lambda>\alpha_0$ and
+\begin{equation}\label{eq:small}
+T-D=\frac4{N-1}\le\frac1{(r-1)(2r+1)} .
+\end{equation}
+Put $F_r=B\vee C_{2r+1}$.
+
+\subsection*{Proof of (i)}
+On $\C^D\otimes\C^{2r+1}$ let $\Pi_{(b,j)}=P_b\otimes E_j$, with $E_j$ as in \cref{lem:E}, and
+$W_{(b,j)}=w_b/r$. These projectors have rank $r$ and are pairwise distinct, because the $P_b$ are
+pairwise distinct and so are the $E_j$. If $(b,j)\sim(b',j')$ then $P_bP_{b'}=0$ or $E_jE_{j'}=0$, so
+$(\Pi_v)$ is a PR of $F_r$. By (D2) and \cref{lem:E},
+\[\sum_vW_v\Pi_v=\Bigl(\sum_bw_bP_b\Bigr)\otimes\Bigl(\frac1r\sum_jE_j\Bigr)=\lambda\,\one .\]
+By \cref{lem:prod}(a), (D3) and $\alpha(C_{2r+1})=r$ we get $\alpha(F_r,W)\le\alpha_0<\lambda$.
+
+\subsection*{Proof of (ii)}
+Let $1\le s<r$ and let $(\Pi_v)$ be a PR of $F_r$ of rank $s$ on $\C^d$. Let $K$ be a clique of size
+$D$ in $B$ and put $Q_j=\sum_{b\in K}\Pi_{(b,j)}$ for $j\in\Z_{2r+1}$. For fixed $j$ the vertices
+$(b,j)$, $b\in K$, are pairwise adjacent, so $Q_j$ is a projector of rank $sD$. If $j\sim j'$ then
+every $(b,j)$ is adjacent to every $(b',j')$, so $Q_jQ_{j'}=0$. By \cref{lem:cycle},
+\[d\ge2sD+\Bigl\lceil\frac{sD}{r}\Bigr\rceil .\]
+Since $\gcd(D,r)=1$ and $0<s<r$, the integer $r$ does not divide $sD$, hence
+$\lceil sD/r\rceil\ge sD/r+1/r$ and
+\[d\ge\frac{sD(2r+1)}{r}+\frac1r .\]
+On the other hand, by \cref{lem:prod}(b), \cref{lem:E} and (D5), $\chif(F_r)\le T(2r+1)/r$, and by
+\eqref{eq:small}
+\[s\,\chif(F_r)\le\frac{sD(2r+1)}{r}+\frac{s(T-D)(2r+1)}{r}\le\frac{sD(2r+1)}{r}+\frac1r\le d .\]
+For the maximally mixed state every vertex has probability $s/d\le1/\chif(F_r)$. By \cref{lem:cube}
+the probability vector lies in $\STAB(F_r)$. \qed
+
+\begin{remark}[Coprimality]
+If $\gcd(D,r)=g>1$ then for $s=r/g<r$ the rounding term vanishes and the argument for (ii) fails.
+Parity proofs exist only in even dimension \cite{EL}, so an odd $D$, needed for even $r$, is not
+available from \cref{lem:base} alone. This is the purpose of \cref{lem:cone}.
+\end{remark}
+
+\begin{remark}[Size]
+With $p=3$ the smallest admissible parameters give, for $r=2,3,4,5,6$: $N=21,57,111,177,267$;
+$|V(F_r)|=1075,798,10035,3894,34775$; Hilbert space dimension $25,28,45,44,65$; and SIC ratio at
+least $26/25$, $57/56$, $277/275$, $177/176$, $667/665$. No attempt was made to optimise these.
+\end{remark}
+
+\section{Scope and open points}
+
+\begin{itemize}
+\item \emph{Uniform rank.} Part (ii) concerns representations in which all projectors have the same
+rank $s<r$, the setting of \cite{HXK}. Whether a representation of $F_r$ with unequal ranks, all
+smaller than $r$, can exhibit SIC is not decided here.
+\item \emph{Faithfulness.} The projectors in (i) are pairwise distinct, but the representation is not
+claimed to be faithful: non-adjacent vertices of $F_r$ may carry orthogonal projectors.
+\item \emph{Ranks above $r$.} Nothing is claimed for ranks $s>r$ that are not multiples of $r$.
+\item \emph{Optimality.} The number of projectors and the size of the violation are far from optimal.
+\end{itemize}
+
+\section*{Verification}
+
+The Python script listed in \cref{app:script} builds the datum $B$ for $r=2,\dots,6$ and
+checks: conditions (D1), (D2) and the pairwise distinctness of the rays numerically (tolerance
+$10^{-9}$), including the construction of \cite{EL} for several $(p,q)$; and, in exact arithmetic,
+(D4), the independence and covering property of every colour class of the explicit fractional
+colouring, and the inequality $2sD+\lceil sD/r\rceil\ge sT(2r+1)/r$ for all $s<r$.
+Lemmas~\ref{lem:cycle}--\ref{lem:prod}, condition (D3) and the deduction of the theorem are proved
+only on paper. The proof has not been formalised in a proof assistant and has not been peer reviewed.
+
+\section*{AI disclosure}
+
+The author reports that the argument was generated entirely by Claude Fable~5.2 (Anthropic),
+including the construction and its mathematical justification. The choice of problem, the
+replacement of the original base construction by the family of Elford and Lison\v{e}k, and the
+adversarial checks of novelty and correctness were subsequently developed through further
+interaction with the model. The model also produced the verification code, the exposition and the
+\LaTeX{} manuscript. This disclosure describes the provenance of the argument; it does not
+supersede the attribution of previously published mathematical methods cited in the paper or
+constitute independent verification of the proofs. The human author retains responsibility for the
+correctness of the mathematical claims, the accuracy of this disclosure, and the decision to submit
+or disseminate the work.
+
+\appendix
+\section{Verification script}\label{app:script}
+
+The script requires Python~3 with NumPy. It is reproduced here in full.
+
+\begin{lstlisting}
+# Check of the construction in paper.tex, with the Elford-Lisonek parity proofs as base.
+# Combinatorial claims are checked exactly; vector identities in floating point (tolerance TOL).
+# Usage: python verify_el.py [r ...]      (default: 2 3 4 5 6)
+import sys
+from fractions import Fraction as Fr
+from math import gcd, ceil, cos, sin, pi, sqrt
+import numpy as np
+
+TOL = 1e-9
+rng = np.random.default_rng(1)
+
+
+def el_family(p, q):
+    """Elford-Lisonek KS pair in R^4: N = pq bases B_i = {M^i a, M^(i-1) a, M^i b, M^(i-r) b}."""
+    assert p % 2 == q % 2 == 1 and p >= 3 and q >= 3 and gcd(p, q) == 1
+    for kp in range(1, p):
+        for kq in range(1, q):
+            if gcd(kp, p) == 1 and gcd(kq, q) == 1:
+                c2 = -cos(2 * pi * (kp / p - kq / q)) / cos(2 * pi * (kp / p + kq / q))
+                if c2 > 1e-6 and abs(c2 - 1) > 1e-6:
+                    break
+        else:
+            continue
+        break
+    c = sqrt(c2)
+    R = lambda m, s: np.array([[cos(2 * pi * s / m), -sin(2 * pi * s / m)], [sin(2 * pi * s / m), cos(2 * pi * s / m)]])
+    M = np.kron(R(p, kp), R(q, kq))
+    t = 2 * pi * kq / q
+    a = np.array([(1 - c) * cos(t), (1 - c) * sin(t), -(1 + c) * sin(t), (1 + c) * cos(t)])
+    b = np.array([c + 1, 0, 0, c - 1])
+    N = p * q
+    r = next(x for x in range(1, N) if x % p == 1 and x % q == q - 1)
+    A = [np.linalg.matrix_power(M, i) @ a for i in range(N)]
+    Bv = [np.linalg.matrix_power(M, i) @ b for i in range(N)]
+    rays = [v / np.linalg.norm(v) for v in A + Bv]           # index i: M^i a ; N+i: M^i b
+    bases = [[i, (i - 1) % N, N + i, N + (i - r) % N] for i in range(N)]
+    edges = {(min(x, y), max(x, y)) for B in bases for x in B for y in B if x != y}
+    # fractional colouring: rotations of a near-perfect matching of each Hamiltonian cycle
+    # ray i (M^i a) is the edge {i, i+1} of the basis graph; ray N+i (M^i b) is the edge {i, i+r}.
+    assert gcd(r, N) == 1 and r % N not in (1, N - 1)
+    col = []
+    for s in range(N):
+        col.append(frozenset((s + 2 * j) % N for j in range((N - 1) // 2)))                # edges {x, x+1}
+        col.append(frozenset(N + (s + 2 * j * r) % N for j in range((N - 1) // 2)))        # edges {x, x+r}
+    return dict(rays=rays, edges=edges, w=[Fr(1)] * (2 * N), lam=Fr(N, 2), alpha0=Fr(N - 1, 2), D=4,
+                clique=bases[0], colouring=col, N=N)
+
+
+def cone(d):
+    """Coning lemma with a random rotation of every copy (keeps the rays pairwise non-collinear)."""
+    D, n, N = d["D"], len(d["rays"]), d["N"]
+    rays, w, edges = [], [], set()
+    for i in range(D + 1):
+        off = i * (n + 1)
+        U, _ = np.linalg.qr(rng.normal(size=(D, D)) + 1j * rng.normal(size=(D, D)))
+        for x in d["rays"]:
+            y = U @ x
+            rays.append(np.concatenate([y[:i], [0], y[i:]]))
+        e = np.zeros(D + 1, dtype=complex); e[i] = 1
+        rays.append(e)
+        w += list(d["w"]) + [d["alpha0"]]
+        edges |= {(off + a, off + b) for a, b in d["edges"]}
+        edges |= {(off + a, off + n) for a in range(n)}
+    for i in range(D + 1):
+        for j in range(i + 1, D + 1):
+            edges.add((i * (n + 1) + n, j * (n + 1) + n))
+    c, u = d["colouring"], (N - 1) // 2
+    assert len(c) == D * u + 2
+    col = []
+    for i in range(D + 1):
+        for s in range(u):
+            S = {i * (n + 1) + n}
+            for j in range(D + 1):
+                if j != i:
+                    slot = i if i < j else i - 1
+                    S |= {j * (n + 1) + a for a in c[slot * u + s]}
+            col.append(frozenset(S))
+    for s in range(2):
+        col.append(frozenset(j * (n + 1) + a for j in range(D + 1) for a in c[D * u + s]))
+    return dict(rays=rays, edges=edges, w=w, lam=D * d["lam"] + d["alpha0"], alpha0=(D + 1) * d["alpha0"],
+                D=D + 1, clique=list(d["clique"]) + [n], colouring=col, N=N)
+
+
+def check_datum(d):
+    D, N = d["D"], d["N"]
+    X = np.array(d["rays"], dtype=complex)
+    n = len(X)
+    G = np.abs(X.conj() @ X.T)
+    E = np.array(sorted(d["edges"]))
+    assert G[E[:, 0], E[:, 1]].max() < TOL, "(D1) fails"
+    wf = np.array([float(x) for x in d["w"]])
+    S = (X.T * wf) @ X.conj()
+    assert np.abs(S - float(d["lam"]) * np.eye(D)).max() < 1e-7, "(D2) fails"
+    off = G - np.eye(n)
+    assert off.max() < 1 - 1e-9, "two rays are collinear"
+    K = d["clique"]
+    assert len(K) == D and all((min(a, b), max(a, b)) in d["edges"] for a in K for b in K if a != b)
+    adj = np.zeros((n, n), dtype=bool)
+    adj[E[:, 0], E[:, 1]] = adj[E[:, 1], E[:, 0]] = True
+    cover = np.zeros(n, dtype=int)
+    for S_ in d["colouring"]:
+        ix = np.fromiter(S_, dtype=int)
+        assert not adj[np.ix_(ix, ix)].any(), "colour class not independent"
+        cover[ix] += 1
+    assert cover.min() >= (N - 1) // 2
+    T = Fr(2 * len(d["colouring"]), N - 1)
+    assert T == D + Fr(4, N - 1) and d["lam"] > d["alpha0"]
+    return T
+
+
+def run(r):
+    D = 4
+    while gcd(D, r) != 1:
+        D += 1
+    q = 5
+    while gcd(q, 3) != 1 or 3 * q - 1 < 4 * (r - 1) * (2 * r + 1):
+        q += 2
+    d = el_family(3, q)
+    for _ in range(D - 4):
+        d = cone(d)
+    T = check_datum(d)
+    chi = T * Fr(2 * r + 1, r)
+    for s in range(1, r):
+        assert 2 * s * D + ceil(Fr(s * D, r)) >= s * chi
+    print(f"r={r}: D={D}, N=3*{q}={d['N']}, |V(B)|={len(d['rays'])}, |V(F)|={len(d['rays'])*(2*r+1)}, "
+          f"dim={D*(2*r+1)}, chi_f(B)<={T}, SIC ratio>={d['lam']/d['alpha0']}  OK", flush=True)
+
+
+if __name__ == "__main__":
+    for p, q in [(3, 5), (3, 7), (5, 7), (5, 9), (7, 11)]:   # the Elford-Lisonek theorem itself
+        check_datum(el_family(p, q))
+    print("Elford-Lisonek family: OK", flush=True)
+    for r in [int(x) for x in sys.argv[1:]] or [2, 3, 4, 5, 6]:
+        run(r)
+\end{lstlisting}
+
+\begin{thebibliography}{99}
+
+\bibitem{BudroniRMP} C.~Budroni, A.~Cabello, O.~G\"uhne, M.~Kleinmann and J.-\AA.~Larsson,
+\emph{Kochen--Specker contextuality}, Rev. Mod. Phys. \textbf{94} (2022), 045007.
+
+\bibitem{CEG} A.~Cabello, J.~M.~Estebaranz and G.~Garc\'ia-Alcaine,
+\emph{Bell--Kochen--Specker theorem: a proof with 18 vectors}, Phys. Lett. A \textbf{212} (1996), 183--187.
+
+\bibitem{CKB} A.~Cabello, M.~Kleinmann and C.~Budroni,
+\emph{Necessary and sufficient condition for quantum state-independent contextuality},
+Phys. Rev. Lett. \textbf{114} (2015), 250402.
+
+\bibitem{CSW} A.~Cabello, S.~Severini and A.~Winter,
+\emph{Graph-theoretic approach to quantum correlations}, Phys. Rev. Lett. \textbf{112} (2014), 040401.
+
+\bibitem{EL} B.~Elford and P.~Lison\v{e}k,
+\emph{Kochen--Specker sets in four-dimensional spaces},
+Quantum Inf. Comput. \textbf{24} (2024), no.~13--14, 1157--1167.
+
+\bibitem{HXK} P.~H\"ohn, Z.-P.~Xu and M.~Kleinmann,
+\emph{Systematic construction of quantum contextuality scenarios with rank advantage},
+arXiv:2207.11183 (2022).
+
+\bibitem{KK} J.~Kohlmeyer and L.~Kruer,
+\emph{A counterexample to Erd\H{o}s problem 108 via arc graphs}, manuscript (2026),
+\url{https://jenwin.io/papers/erdos108-arc-graphs.pdf}.
+
+\bibitem{NW} T.~Nguyen and B.~Walczak,
+\emph{On the solution to the Erd\H{o}s--Hajnal problem on high-girth high-chromatic subgraphs},
+arXiv:2609.40192 (2026).
+
+\bibitem{RH} R.~Ramanathan and P.~Horodecki,
+\emph{Necessary and sufficient condition for state-independent contextual measurement scenarios},
+Phys. Rev. Lett. \textbf{112} (2014), 040404.
+
+\bibitem{Roberson} D.~E.~Roberson,
+\emph{Variations on a theme: graph homomorphisms}, PhD thesis, University of Waterloo, 2013.
+
+\bibitem{Westberg} G.~Westberg,
+\emph{Unbounded projector-rank thresholds for state-independent contextuality},
+Zenodo (2026), doi:10.5281/zenodo.24074025.
+
+\bibitem{XYK} Z.-P.~Xu, X.-D.~Yu and M.~Kleinmann,
+\emph{State-independent quantum contextuality with projectors of nonunit rank},
+New J. Phys. \textbf{23} (2021), 043025.
+
+\bibitem{YuOh} S.~Yu and C.~H.~Oh,
+\emph{State-independent proof of Kochen--Specker theorem with 13 rays},
+Phys. Rev. Lett. \textbf{108} (2012), 030402.
+
+\end{thebibliography}
+
+\end{document}

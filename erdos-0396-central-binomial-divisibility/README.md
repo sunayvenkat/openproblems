@@ -1,6 +1,10 @@
 # Erdős Problem #396 — working repository
 
-> **Mirror.** This folder is a snapshot of [sunayvenkat/erdos396](https://github.com/sunayvenkat/erdos396) (Nov 2026) plus two later scripts (`code/h2/toppiece_m1r_*.py`). Not mirrored: the 33 MB `code/h2/rscan_m1.npz` (in the original repo) and the >80 MB `rscan_111546435_e*.txt` scan dumps.
+> **Archive.** This folder is a snapshot of the former `sunayvenkat/erdos396` repository (Nov 2026; that repository no longer exists) plus two later scripts (`code/h2/toppiece_m1r_*.py`). Its full 13-commit git history is preserved on the branch [`archive/erdos396-history`](https://github.com/sunayvenkat/openproblems/tree/archive/erdos396-history) of this repository.
+>
+> Large scan data, written by `code/h2/toppiece_rscan.py`, is included here:
+> - `code/h2/rscan_m1.npz` (33 MB).
+> - `code/h2/rscan_111546435_e2.txt.xz` and `code/h2/rscan_111546435_e3.txt.xz`. These are xz-compressed from 82 MB and 122 MB; decompress them with `xz -dk <file>`. The SHA-256 values of the uncompressed text are `ec171333328460b7eb134d74746236d388d2d8a7178e4fd0707ffbd735d74f53` (e2) and `a335cd102654a32cd0c65fa811ac982201157df767f48831521c6b662978bd5f` (e3).
 
 
 **Problem (Erdős–Graham 1980).** Is it true that for every k ≥ 0 there is an n with
@@ -60,7 +64,7 @@ By Kummer, ν_q(C(2n,n)) is the number of carries when adding n + n in base q. F
 
 ## Scope note
 
-This repository holds only the Erdős #396 work. Full-text copies of third-party papers and third-party repositories that were used during research are **not** included (copyright); they are listed in [REFERENCES.md](REFERENCES.md).
+This repository holds only the Erdős #396 work. Full-text copies of third-party papers and third-party repositories that were used during research are **not** included (copyright); they are listed in [REFERENCES.md](REFERENCES.md). The two third-party repositories are [lacker/erdos396](https://github.com/lacker/erdos396) (conditional k = 1 program; source of `THE-OPEN-PROBLEM.md`, `LITERATURE_REPORT.md`, `TIER_B_REPORT.md`, `citations.md`, `literature-dependencies.md` that were consulted) and [jdehorty/erdos396](https://github.com/jdehorty/erdos396) (MIT; Lean proof of the small-prime barrier, minimal witnesses k = 8–13). Paper text extractions used during research (not included): Pomerance, AMM 122 (2015) and "Remarks on the middle binomial coefficient"; Balog–Wooley, J. Austral. Math. Soc. A 64 (1998); McNamara, arXiv:2312.08544.
 
 ## ErdosGPT progress mapped 2026-11-19
 

@@ -1,0 +1,24 @@
+25185 cubes in 1.5s
+25185 cubes in 1.6s
+resuming: 0 cubes done, 25185 left
+1259/25185 cubes, 37 candidates, cpu 71354s
+2518/25185 cubes, 39 candidates, cpu 94171s
+3777/25185 cubes, 39 candidates, cpu 108827s
+5036/25185 cubes, 39 candidates, cpu 112413s
+6295/25185 cubes, 39 candidates, cpu 113009s
+7554/25185 cubes, 100 candidates, cpu 124177s
+8813/25185 cubes, 100 candidates, cpu 124333s
+10072/25185 cubes, 100 candidates, cpu 124388s
+11331/25185 cubes, 100 candidates, cpu 127660s
+12590/25185 cubes, 100 candidates, cpu 127711s
+13849/25185 cubes, 100 candidates, cpu 127753s
+15108/25185 cubes, 100 candidates, cpu 127803s
+16367/25185 cubes, 100 candidates, cpu 127856s
+17626/25185 cubes, 100 candidates, cpu 127921s
+18885/25185 cubes, 100 candidates, cpu 128025s
+20144/25185 cubes, 100 candidates, cpu 128112s
+21403/25185 cubes, 100 candidates, cpu 128205s
+22662/25185 cubes, 100 candidates, cpu 128463s
+23921/25185 cubes, 100 candidates, cpu 128525s
+25180/25185 cubes, 100 candidates, cpu 128637s
+n=20 candidates=147 cubes=25185 cpu=180900.1s wall=16125.8s

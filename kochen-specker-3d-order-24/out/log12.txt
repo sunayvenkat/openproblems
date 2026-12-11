@@ -1,0 +1,1 @@
+n=12 solutions=0 time=0.01s decisions=639 conflicts=458 symClauses=140 colClauses=3 symBudgetHits=0 clauses=3635
